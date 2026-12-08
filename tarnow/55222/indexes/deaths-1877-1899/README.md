@@ -2,12 +2,13 @@
 
 Plain-text Markdown tables transcribed from the deaths index of the Jewish registry district of Tarnów (Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie), Archiwum Narodowe w Krakowie, Oddział w Tarnowie, signature 33/276/0/-/79.
 
-Transcribed so far (R block, deaths 1889-1896):
+Transcribed so far (R block, deaths 1889-1899):
 
 | File | Scan | Index pages | Letters | Years |
 |---|---|---|---|---|
 | [scan-120.md](scan-120.md) | 120 | 314-315 | R | 1889-1892 |
 | [scan-121.md](scan-121.md) | 121 | 316-317 | R | 1892-1894 |
 | [scan-122.md](scan-122.md) | 122 | 318-319 | R | 1894-1896 |
+| [scan-123.md](scan-123.md) | 123 | 320-321 | R | 1896-1899 |
 
 The full book has 174 scans. More will be added.
