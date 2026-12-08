@@ -40,3 +40,17 @@ jobs:
           echo "### Signature check" >> "$GITHUB_STEP_SUMMARY"
           echo "Every commit on main must show Verified on GitHub." >> "$GITHUB_STEP_SUMMARY"
           exit $bad
+  index-fresh:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Regenerate the surname index and fail on drift
+        run: |
+          python3 tools/build_index.py
+          git diff --exit-code -- surnames index.md
+          {
+            echo "### Surname index freshness"
+            echo "Regenerated surnames/ and the scan list in index.md; any diff fails the build."
+          } >> "$GITHUB_STEP_SUMMARY"

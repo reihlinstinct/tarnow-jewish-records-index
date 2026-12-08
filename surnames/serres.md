@@ -1,0 +1,14 @@
+---
+title: "Serres - Tarnow Jewish records index"
+description: "Index entries for the surname Serres in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+---
+
+# Serres
+
+1 index entry, deaths 1896-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+
+| Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
+|---|---|---|---|---|---|---|---|
+| Dawid | 1896 | 51 | 59 | 371 | [?] | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
+
+[Back to the surname list](index)

@@ -1,0 +1,17 @@
+---
+title: "Rosenbluth - Tarnow Jewish records index"
+description: "Index entries for the surname Rosenbluth in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+---
+
+# Rosenbluth
+
+4 index entries, deaths 1890-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+
+| Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
+|---|---|---|---|---|---|---|---|
+| Sara | 1890 | 109 | 1 | 314 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
+| niezywa urodzone (stillborn) | 1891 | 167 | 49 | 314 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
+| niezywa urodzone (stillborn) | 1894 | 321 | 10 | 317 |  | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |
+| Ester | 1898 | 158 | 72 | 321 | [?] | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
+
+[Back to the surname list](index)

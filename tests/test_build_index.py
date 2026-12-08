@@ -1,0 +1,79 @@
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
+import build_index  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+
+SCAN = '''---
+archive: Test Archive
+zespol: 55222
+unit: 5832228
+book: Indeks zgonow 1877-1899
+scan: 900
+pages: 1-2
+scan_url: https://photos.example.gov.pl/abc123_max
+letters: R
+years: 1891
+---
+
+# Deaths index, scan 900
+
+## Page 1
+
+| Surname | Given name / note | Rok | karty | pozycyj |
+|---|---|---|---|---|
+| Rosenberg | Chana | 1891 | 191 | 193 |
+| Rosenbluth [?] | Sara | 1891 | 144 | 215 |
+'''
+
+
+class BuildIndexTest(unittest.TestCase):
+    def make_repo(self):
+        tmp = Path(tempfile.mkdtemp())
+        scan_dir = tmp / 'tarnow' / '55222' / 'indexes' / 'deaths-1877-1899'
+        scan_dir.mkdir(parents=True)
+        (scan_dir / 'scan-900.md').write_text(SCAN, encoding='utf-8')
+        self.addCleanup(shutil.rmtree, tmp)
+        return tmp
+
+    def test_parses_rows_and_writes_pages(self):
+        tmp = self.make_repo()
+        names, rows = build_index.build(tmp)
+        self.assertEqual((names, rows), (2, 2))
+        page = (tmp / 'surnames' / 'rosenberg.md').read_text(encoding='utf-8')
+        self.assertIn('| Chana | 1891 | 191 | 193 | 1 |', page)
+        self.assertIn('https://photos.example.gov.pl/abc123_max', page)
+        index = (tmp / 'surnames' / 'index.md').read_text(encoding='utf-8')
+        self.assertIn('| Rosenberg | 1 | 1891 | [Rosenberg](rosenberg) |', index)
+
+    def test_uncertainty_marker_carried_not_in_surname(self):
+        tmp = self.make_repo()
+        build_index.build(tmp)
+        page = (tmp / 'surnames' / 'rosenbluth.md').read_text(encoding='utf-8')
+        self.assertIn('# Rosenbluth', page)
+        self.assertIn('| Sara | 1891 | 144 | 215 | 1 | [?] |', page)
+        index = (tmp / 'surnames' / 'index.md').read_text(encoding='utf-8')
+        self.assertIn('| Rosenbluth [?] |', index)
+
+    def test_real_repo_output_is_fresh(self):
+        before = {p.name: p.read_text(encoding='utf-8') for p in (ROOT / 'surnames').glob('*.md')}
+        before_home = (ROOT / 'index.md').read_text(encoding='utf-8')
+        names, rows = build_index.build(ROOT)
+        self.assertGreater(names, 0)
+        self.assertGreater(rows, 0)
+        after = {p.name: p.read_text(encoding='utf-8') for p in (ROOT / 'surnames').glob('*.md')}
+        self.assertEqual(before, after, 'run tools/build_index.py and commit the result')
+        self.assertEqual(before_home, (ROOT / 'index.md').read_text(encoding='utf-8'))
+
+    def test_no_family_notes_in_output(self):
+        for p in (ROOT / 'surnames').glob('*.md'):
+            self.assertNotIn('Family notes', p.read_text(encoding='utf-8'))
+
+
+if __name__ == '__main__':
+    unittest.main()

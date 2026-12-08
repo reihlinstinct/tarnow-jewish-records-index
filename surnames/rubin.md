@@ -1,0 +1,27 @@
+---
+title: "Rubin - Tarnow Jewish records index"
+description: "Index entries for the surname Rubin in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+---
+
+# Rubin
+
+14 index entries, deaths 1890-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+
+| Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
+|---|---|---|---|---|---|---|---|
+| Malka | 1890 | 115 | 39 | 314 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
+| Jakob | 1890 | 118 | 57 | 314 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
+| Jakob Israel | 1892 | 246 | 168 | 316 |  | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |
+| Alber [?] | 1893 | 271 | 28 | 317 | [?] | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |
+| Jonas [?] | 1894 | 362 | 158 | 318 | [?] | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
+| Rywka | 1895 | 380 | 41 | 318 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
+| Maria | 1896 | 60 | 114 | 319 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
+| Ryfka | 1896 | 83 | 247 | 320 |  | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
+| Maryem [?] | 1897 | 105 | 76 | 320 | [?] | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
+| bez imienia (unnamed) | 1898 | 192 | 274 | 321 |  | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
+| Gitel | 1899 | 10 | 57 | 321 |  | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
+| Rachel | 1899 | 29 | 172 | 322 |  | [scan 124](../tarnow/55222/indexes/deaths-1877-1899/scan-124) | [scan 124](https://photos.szukajwarchiwach.gov.pl/225ee8cf85362ea7dc69601f4b47a15570a468b293c7c79d6abe77f7efb4fef2_max) |
+| Matel | 1899 | 36 | 215 | 322 |  | [scan 124](../tarnow/55222/indexes/deaths-1877-1899/scan-124) | [scan 124](https://photos.szukajwarchiwach.gov.pl/225ee8cf85362ea7dc69601f4b47a15570a468b293c7c79d6abe77f7efb4fef2_max) |
+| Jonas | 1899 | 57 | 337 | 322 |  | [scan 124](../tarnow/55222/indexes/deaths-1877-1899/scan-124) | [scan 124](https://photos.szukajwarchiwach.gov.pl/225ee8cf85362ea7dc69601f4b47a15570a468b293c7c79d6abe77f7efb4fef2_max) |
+
+[Back to the surname list](index)

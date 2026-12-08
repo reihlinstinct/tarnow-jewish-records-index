@@ -1,0 +1,34 @@
+---
+title: "Steiner - Tarnow Jewish records index"
+description: "Index entries for the surname Steiner in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+---
+
+# Steiner
+
+21 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+
+| Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
+|---|---|---|---|---|---|---|---|
+| Dawid | 1877 | 4 | 20 | 323 |  | [scan 125](../tarnow/55222/indexes/deaths-1877-1899/scan-125) | [scan 125](https://photos.szukajwarchiwach.gov.pl/352a6b655ab7211698d2cddcd553aeda60633976502458cfc4aa66fe2258c443_max) |
+| Ryfa [?] | 1878 | 109 | 291 | 332 | [?] | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
+| Chune [?] | 1879 | 139 | 112 | 333 | [?] | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
+| Debora | 1879 | 156 | 212 | 334 |  | [scan 128](../tarnow/55222/indexes/deaths-1877-1899/scan-128) | [scan 128](https://photos.szukajwarchiwach.gov.pl/e490cb0b95dde6e4c6f51667730091f9e96b4b119212cf6bca9ce55d6d2514a1_max) |
+| Jonas | 1881 | 40 | 183 | 338 |  | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
+| Sara Matha [?] | 1881 | 54 | 266 | 339 | [?] | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
+| Hinde | 1881 | 55 | 276 | 339 |  | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
+| niezywo urodzone (stillborn) | 1882 | 79 | 32 | 340 |  | [scan 131](../tarnow/55222/indexes/deaths-1877-1899/scan-131) | [scan 131](https://photos.szukajwarchiwach.gov.pl/efbddbb17caef8f5ea00a76d82379afac80f7c9361247efd902da3f8de28b1e4_max) |
+| Mottel Jozef [?] | 1882 | 96 | 134 | 340 | [?] | [scan 131](../tarnow/55222/indexes/deaths-1877-1899/scan-131) | [scan 131](https://photos.szukajwarchiwach.gov.pl/efbddbb17caef8f5ea00a76d82379afac80f7c9361247efd902da3f8de28b1e4_max) |
+| Klonzjow [?] | 1883 | 141 | 67 | 341 | [?] | [scan 131](../tarnow/55222/indexes/deaths-1877-1899/scan-131) | [scan 131](https://photos.szukajwarchiwach.gov.pl/efbddbb17caef8f5ea00a76d82379afac80f7c9361247efd902da3f8de28b1e4_max) |
+| Chaja Sara | 1883 | 176 | 247 | 342 |  | [scan 132](../tarnow/55222/indexes/deaths-1877-1899/scan-132) | [scan 132](https://photos.szukajwarchiwach.gov.pl/f4424c86497c4463e9c7be22572532da5d69640fec22c58162cc59a6144e122a_max) |
+| Rachel | 1885 | 277 | 260 | 347 |  | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
+| Sourhind [?] | 1887 | 336 | 27 | 349 | [?] | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
+| Kalt [?] | 1887 | 366 | 210 | 351 | [?] | [scan 136](../tarnow/55222/indexes/deaths-1877-1899/scan-136) | [scan 136](https://photos.szukajwarchiwach.gov.pl/b01b2d01300fd250fec9728e49a048a3224cdd40f02bc3175a40b6c4a9fef326_max) |
+| Aige Aniesa [?] | 1888 | 17 | 75 | 352 | [?] | [scan 137](../tarnow/55222/indexes/deaths-1877-1899/scan-137) | [scan 137](https://photos.szukajwarchiwach.gov.pl/64a38e61e38cbcd93131d56d09f040d2543ffb740a55cb97f82b7b32a05b0c23_max) |
+| Mindel | 1890 | 137 | 168 | 357 |  | [scan 139](../tarnow/55222/indexes/deaths-1877-1899/scan-139) | [scan 139](https://photos.szukajwarchiwach.gov.pl/d5292d54bee0011e1584a9cd364b816eecb58b484243e92f5998dab9874bc364_max) |
+| Matta [?] | 1891 | 217 | 352 | 362 | [?] | [scan 142](../tarnow/55222/indexes/deaths-1877-1899/scan-142) | [scan 142](https://photos.szukajwarchiwach.gov.pl/eb6cb0f38085173a7eaf3ba3fe53f3a190060ab07257b3ae930686e81feb8e13_max) |
+| Mindel | 1894 | 322 | 18 | 365 |  | [scan 143](../tarnow/55222/indexes/deaths-1877-1899/scan-143) | [scan 143](https://photos.szukajwarchiwach.gov.pl/e2c2121339e72f9563fd200c68b497dc5999f5d6cb496bcb018b2f4d93d296fa_max) |
+| Chana | 1894 | 339 | 120 | 366 |  | [scan 144](../tarnow/55222/indexes/deaths-1877-1899/scan-144) | [scan 144](https://photos.szukajwarchiwach.gov.pl/6fe735131429de1e204081ec1f1eac2d75a725039ddbedb1c1ace3bc5c5d8236_max) |
+| Abraham | 1896 | 44 | 17 | 370 |  | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
+| Matthes [?] | 1896 | 47 | 32 | 371 | [?] | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
+
+[Back to the surname list](index)
