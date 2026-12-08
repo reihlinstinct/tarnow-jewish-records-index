@@ -5,7 +5,7 @@ description: "Index entries for the surname Salomon in the Jewish civil registry
 
 # Salomon
 
-16 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -44,5 +44,8 @@ description: "Index entries for the surname Salomon in the Jewish civil registry
 | niezywo urodzone (stillborn) | 1892 | 246 | 169 | 363 |  | [scan 142](../tarnow/55222/indexes/deaths-1877-1899/scan-142) | [scan 142](https://photos.szukajwarchiwach.gov.pl/eb6cb0f38085173a7eaf3ba3fe53f3a190060ab07257b3ae930686e81feb8e13_max) |
 | Chawa Gittel | 1893 | 291 | 148 | 364 | given [?] | [scan 143](../tarnow/55222/indexes/deaths-1877-1899/scan-143) | [scan 143](https://photos.szukajwarchiwach.gov.pl/e2c2121339e72f9563fd200c68b497dc5999f5d6cb496bcb018b2f4d93d296fa_max) |
 | Perl | 1896 | 65 | 143 | 371 |  | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
+| Aron | 1898 | 190 | 263 | 376 |  | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
+| nie zywo (stillborn) | 1898 | 194 | 286 | 376 | given [?] | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
+| Schmiel | 1899 | 46 | 274 | 378 | given [?] | [scan 150](../tarnow/55222/indexes/deaths-1877-1899/scan-150) | [scan 150](https://photos.szukajwarchiwach.gov.pl/aecc62bd2dcef44b04a7b03ccfa30e6b1e47d0b699b610909ef216b4ae25a0ae_max) |
 
 [Back to the surname list](index)

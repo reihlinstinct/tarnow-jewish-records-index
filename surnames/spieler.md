@@ -5,7 +5,7 @@ description: "Index entries for the surname Spieler in the Jewish civil registry
 
 # Spieler
 
-9 index entries, deaths 1882-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1882-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,6 @@ description: "Index entries for the surname Spieler in the Jewish civil registry
 | Mendel | 1895 | 378 | 26 | 368 |  | [scan 145](../tarnow/55222/indexes/deaths-1877-1899/scan-145) | [scan 145](https://photos.szukajwarchiwach.gov.pl/6fc424fc6ac479ebfcbf755d3cdc7e7e9c43e341476dc0dbd8df14e41b7b9f9f_max) |
 | niezywo urodzone (stillborn) | 1896 | 52 | 66 | 371 |  | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
 | Chaim | 1896 | 66 | 148 | 371 | surname [?] | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
+| Victor | 1899 | 35 | 206 | 378 | given [?] | [scan 150](../tarnow/55222/indexes/deaths-1877-1899/scan-150) | [scan 150](https://photos.szukajwarchiwach.gov.pl/aecc62bd2dcef44b04a7b03ccfa30e6b1e47d0b699b610909ef216b4ae25a0ae_max) |
 
 [Back to the surname list](index)

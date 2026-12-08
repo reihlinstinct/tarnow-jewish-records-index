@@ -5,7 +5,7 @@ description: "Index entries for the surname Spirg in the Jewish civil registry o
 
 # Spirg
 
-1 index entry, deaths 1895-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1895-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Spirg in the Jewish civil registry o
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Myzisz | 1895 | 378 | 29 | 368 | surname [?] given [?] | [scan 145](../tarnow/55222/indexes/deaths-1877-1899/scan-145) | [scan 145](https://photos.szukajwarchiwach.gov.pl/6fc424fc6ac479ebfcbf755d3cdc7e7e9c43e341476dc0dbd8df14e41b7b9f9f_max) |
+| Jozef | 1899 | 41 | 246 | 378 | surname [?] | [scan 150](../tarnow/55222/indexes/deaths-1877-1899/scan-150) | [scan 150](https://photos.szukajwarchiwach.gov.pl/aecc62bd2dcef44b04a7b03ccfa30e6b1e47d0b699b610909ef216b4ae25a0ae_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Schmerling in the Jewish civil regis
 
 # Schmerling
 
-12 index entries, deaths 1877-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+14 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -40,5 +40,7 @@ description: "Index entries for the surname Schmerling in the Jewish civil regis
 | umarla bez imienia (died unnamed) | 1890 | 136 | 166 | 357 |  | [scan 139](../tarnow/55222/indexes/deaths-1877-1899/scan-139) | [scan 139](https://photos.szukajwarchiwach.gov.pl/d5292d54bee0011e1584a9cd364b816eecb58b484243e92f5998dab9874bc364_max) |
 | Isaak | 1891 | 169 | 65 | 359 |  | [scan 140](../tarnow/55222/indexes/deaths-1877-1899/scan-140) | [scan 140](https://photos.szukajwarchiwach.gov.pl/91089ded03ec10841dfd3f41776f452a71da36c4578ed135ac5a9c9eaad36f8b_max) |
 | Bluma | 1893 | 300 | 198 | 365 |  | [scan 143](../tarnow/55222/indexes/deaths-1877-1899/scan-143) | [scan 143](https://photos.szukajwarchiwach.gov.pl/e2c2121339e72f9563fd200c68b497dc5999f5d6cb496bcb018b2f4d93d296fa_max) |
+| David Markus | 1898 | 175 | 171 | 375 |  | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
+| Sara | 1898 | 195 | 291 | 376 |  | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 
 [Back to the surname list](index)

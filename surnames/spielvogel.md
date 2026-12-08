@@ -5,7 +5,7 @@ description: "Index entries for the surname Spielvogel in the Jewish civil regis
 
 # Spielvogel
 
-12 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+13 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -40,5 +40,6 @@ description: "Index entries for the surname Spielvogel in the Jewish civil regis
 | Rywka | 1894 | 344 | 145 | 367 | given [?] | [scan 144](../tarnow/55222/indexes/deaths-1877-1899/scan-144) | [scan 144](https://photos.szukajwarchiwach.gov.pl/6fe735131429de1e204081ec1f1eac2d75a725039ddbedb1c1ace3bc5c5d8236_max) |
 | Helena | 1897 | 94 | 10 | 372 |  | [scan 147](../tarnow/55222/indexes/deaths-1877-1899/scan-147) | [scan 147](https://photos.szukajwarchiwach.gov.pl/4cd1a13868a2d5a642f5fbe232743b0dc70d66f89741cc4f9fba790118bf24ee_max) |
 | Franciszka Fanny | 1897 | 107 | 85 | 373 | given [?] | [scan 147](../tarnow/55222/indexes/deaths-1877-1899/scan-147) | [scan 147](https://photos.szukajwarchiwach.gov.pl/4cd1a13868a2d5a642f5fbe232743b0dc70d66f89741cc4f9fba790118bf24ee_max) |
+| Moses | 1899 | 22 | 127 | 377 | given [?] | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Silberman in the Jewish civil regist
 
 # Silberman
 
-31 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+32 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -59,5 +59,6 @@ description: "Index entries for the surname Silberman in the Jewish civil regist
 | Herz f. Hersz | 1894 | 352 | 197 | 367 | given [?] | [scan 144](../tarnow/55222/indexes/deaths-1877-1899/scan-144) | [scan 144](https://photos.szukajwarchiwach.gov.pl/6fe735131429de1e204081ec1f1eac2d75a725039ddbedb1c1ace3bc5c5d8236_max) |
 | Salomon | 1895 | 15 | 208 | 369 |  | [scan 145](../tarnow/55222/indexes/deaths-1877-1899/scan-145) | [scan 145](https://photos.szukajwarchiwach.gov.pl/6fc424fc6ac479ebfcbf755d3cdc7e7e9c43e341476dc0dbd8df14e41b7b9f9f_max) |
 | niezywo urodzone (stillborn) | 1897 | 97 | 29 | 372 |  | [scan 147](../tarnow/55222/indexes/deaths-1877-1899/scan-147) | [scan 147](https://photos.szukajwarchiwach.gov.pl/4cd1a13868a2d5a642f5fbe232743b0dc70d66f89741cc4f9fba790118bf24ee_max) |
+| Kaia | 1899 | 51 | 302 | 378 | given [?] | [scan 150](../tarnow/55222/indexes/deaths-1877-1899/scan-150) | [scan 150](https://photos.szukajwarchiwach.gov.pl/aecc62bd2dcef44b04a7b03ccfa30e6b1e47d0b699b610909ef216b4ae25a0ae_max) |
 
 [Back to the surname list](index)

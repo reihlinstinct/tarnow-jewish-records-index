@@ -5,7 +5,7 @@ description: "Index entries for the surname Solender in the Jewish civil registr
 
 # Solender
 
-2 index entries, deaths 1882-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1882-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Solender in the Jewish civil registr
 |---|---|---|---|---|---|---|---|
 | Samuel David | 1882 | 75 | 11 | 339 | surname [?] given [?] | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
 | Chana | 1890 | 152 | 262 | 358 | surname [?] | [scan 140](../tarnow/55222/indexes/deaths-1877-1899/scan-140) | [scan 140](https://photos.szukajwarchiwach.gov.pl/91089ded03ec10841dfd3f41776f452a71da36c4578ed135ac5a9c9eaad36f8b_max) |
+| Jochwed | 1898 | 176 | 178 | 376 | surname [?] given [?] | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 
 [Back to the surname list](index)

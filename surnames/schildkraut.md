@@ -5,7 +5,7 @@ description: "Index entries for the surname Schildkraut in the Jewish civil regi
 
 # Schildkraut
 
-1 index entry, deaths 1894-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1894-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Schildkraut in the Jewish civil regi
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Taube | 1894 | 340 | 124 | 366 |  | [scan 144](../tarnow/55222/indexes/deaths-1877-1899/scan-144) | [scan 144](https://photos.szukajwarchiwach.gov.pl/6fe735131429de1e204081ec1f1eac2d75a725039ddbedb1c1ace3bc5c5d8236_max) |
+| Natan | 1899 | 28 | 168 | 378 |  | [scan 150](../tarnow/55222/indexes/deaths-1877-1899/scan-150) | [scan 150](https://photos.szukajwarchiwach.gov.pl/aecc62bd2dcef44b04a7b03ccfa30e6b1e47d0b699b610909ef216b4ae25a0ae_max) |
 
 [Back to the surname list](index)

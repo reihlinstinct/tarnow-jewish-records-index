@@ -5,7 +5,7 @@ description: "Index entries for the surname Steger in the Jewish civil registry 
 
 # Steger
 
-1 index entry, deaths 1891-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1891-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Steger in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Senna | 1891 | 194 | 211 | 361 | surname [?] given [?] | [scan 141](../tarnow/55222/indexes/deaths-1877-1899/scan-141) | [scan 141](https://photos.szukajwarchiwach.gov.pl/2777e796364528e53f027cab2b5aab6ab52e6e9a4e3d3980f2f57a3fee05cb3f_max) |
+| Malka | 1898 | 161 | 85 | 375 | surname [?] | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
 
 [Back to the surname list](index)

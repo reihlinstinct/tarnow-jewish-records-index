@@ -5,7 +5,7 @@ description: "Index entries for the surname Salat in the Jewish civil registry o
 
 # Salat
 
-7 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,6 @@ description: "Index entries for the surname Salat in the Jewish civil registry o
 | Bert | 1892 | 259 | 250 | 363 | surname [?] given [?] | [scan 142](../tarnow/55222/indexes/deaths-1877-1899/scan-142) | [scan 142](https://photos.szukajwarchiwach.gov.pl/eb6cb0f38085173a7eaf3ba3fe53f3a190060ab07257b3ae930686e81feb8e13_max) |
 | Gittel | 1895 | 17 | 217 | 369 | surname [?] | [scan 145](../tarnow/55222/indexes/deaths-1877-1899/scan-145) | [scan 145](https://photos.szukajwarchiwach.gov.pl/6fc424fc6ac479ebfcbf755d3cdc7e7e9c43e341476dc0dbd8df14e41b7b9f9f_max) |
 | Rachel | 1896 | 69 | 168 | 371 | surname [?] | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
+| Rywka | 1897 | 136 | 261 | 374 | given [?] | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
 
 [Back to the surname list](index)

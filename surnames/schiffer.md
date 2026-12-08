@@ -5,7 +5,7 @@ description: "Index entries for the surname Schiffer in the Jewish civil registr
 
 # Schiffer
 
-5 index entries, deaths 1878-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Schiffer in the Jewish civil registr
 | umarla bez imienia (died unnamed) | 1885 | 263 | 175 | 347 |  | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
 | Szymon | 1893 | 281 | 87 | 364 |  | [scan 143](../tarnow/55222/indexes/deaths-1877-1899/scan-143) | [scan 143](https://photos.szukajwarchiwach.gov.pl/e2c2121339e72f9563fd200c68b497dc5999f5d6cb496bcb018b2f4d93d296fa_max) |
 | Szyma | 1895 | 18 | 225 | 370 | given [?] | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
+| Szymon | 1899 | 24 | 141 | 377 |  | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 
 [Back to the surname list](index)

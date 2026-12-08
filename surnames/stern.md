@@ -5,7 +5,7 @@ description: "Index entries for the surname Stern in the Jewish civil registry o
 
 # Stern
 
-12 index entries, deaths 1877-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+15 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -40,5 +40,8 @@ description: "Index entries for the surname Stern in the Jewish civil registry o
 | umarla bez imienia (died unnamed) | 1892 | 257 | 236 | 363 |  | [scan 142](../tarnow/55222/indexes/deaths-1877-1899/scan-142) | [scan 142](https://photos.szukajwarchiwach.gov.pl/eb6cb0f38085173a7eaf3ba3fe53f3a190060ab07257b3ae930686e81feb8e13_max) |
 | Jozef | 1893 | 306 | 236 | 365 |  | [scan 143](../tarnow/55222/indexes/deaths-1877-1899/scan-143) | [scan 143](https://photos.szukajwarchiwach.gov.pl/e2c2121339e72f9563fd200c68b497dc5999f5d6cb496bcb018b2f4d93d296fa_max) |
 | niezywo urodzone (stillborn) | 1895 | 16 | 215 | 369 |  | [scan 145](../tarnow/55222/indexes/deaths-1877-1899/scan-145) | [scan 145](https://photos.szukajwarchiwach.gov.pl/6fc424fc6ac479ebfcbf755d3cdc7e7e9c43e341476dc0dbd8df14e41b7b9f9f_max) |
+| Maurycy Leor p. Myzisz | 1897 | 141 | 289 | 374 | given [?] | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
+| umarla bez imienia (died unnamed) | 1898 | 158 | 63 | 375 |  | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
+| Ernestyna | 1899 | 40 | 289 | 378 |  | [scan 150](../tarnow/55222/indexes/deaths-1877-1899/scan-150) | [scan 150](https://photos.szukajwarchiwach.gov.pl/aecc62bd2dcef44b04a7b03ccfa30e6b1e47d0b699b610909ef216b4ae25a0ae_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Schindel in the Jewish civil registr
 
 # Schindel
 
-15 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+16 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -43,5 +43,6 @@ description: "Index entries for the surname Schindel in the Jewish civil registr
 | Chaja | 1892 | 256 | 228 | 363 |  | [scan 142](../tarnow/55222/indexes/deaths-1877-1899/scan-142) | [scan 142](https://photos.szukajwarchiwach.gov.pl/eb6cb0f38085173a7eaf3ba3fe53f3a190060ab07257b3ae930686e81feb8e13_max) |
 | Chaja Beila | 1894 | 337 | 107 | 366 | given [?] | [scan 144](../tarnow/55222/indexes/deaths-1877-1899/scan-144) | [scan 144](https://photos.szukajwarchiwach.gov.pl/6fe735131429de1e204081ec1f1eac2d75a725039ddbedb1c1ace3bc5c5d8236_max) |
 | Rachel | 1897 | 115 | 137 | 373 |  | [scan 147](../tarnow/55222/indexes/deaths-1877-1899/scan-147) | [scan 147](https://photos.szukajwarchiwach.gov.pl/4cd1a13868a2d5a642f5fbe232743b0dc70d66f89741cc4f9fba790118bf24ee_max) |
+| Rosalia | 1899 | 8 | 44 | 376 |  | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 
 [Back to the surname list](index)
