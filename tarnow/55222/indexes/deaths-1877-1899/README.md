@@ -36,5 +36,6 @@ Transcribed so far (R block scans 120-124, S block from scan 125):
 | [scan-147.md](scan-147.md) | 147 | 372-373 | S | 1896-1897 |
 | [scan-148.md](scan-148.md) | 148 | 374-375 | S | 1897-1898 |
 | [scan-149.md](scan-149.md) | 149 | 376-377 | S | 1898-1899 |
+| [scan-150.md](scan-150.md) | 150 | 378 | S | 1899 |
 
 The full book has 174 scans. More will be added.
