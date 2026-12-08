@@ -10,5 +10,6 @@ Transcribed so far (R block, deaths 1889-1899):
 | [scan-121.md](scan-121.md) | 121 | 316-317 | R | 1892-1894 |
 | [scan-122.md](scan-122.md) | 122 | 318-319 | R | 1894-1896 |
 | [scan-123.md](scan-123.md) | 123 | 320-321 | R | 1896-1899 |
+| [scan-124.md](scan-124.md) | 124 | 322 | R | 1899 |
 
 The full book has 174 scans. More will be added.
