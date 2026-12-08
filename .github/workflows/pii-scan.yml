@@ -1,0 +1,22 @@
+name: PII scan
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Scan for personal data patterns and run tests
+        run: |
+          python3 tools/pii_scan.py
+          python3 -m unittest discover -s tests
+          {
+            echo "### PII scan and tests"
+            echo "Scanned tracked text files for emails, phones, ID-like numbers and tokens; ran unit tests."
+          } >> "$GITHUB_STEP_SUMMARY"
