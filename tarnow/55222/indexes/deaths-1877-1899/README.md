@@ -14,5 +14,6 @@ Transcribed so far (R block scans 120-124, S block from scan 125):
 | [scan-125.md](scan-125.md) | 125 | 323 | S | 1877 |
 | [scan-126.md](scan-126.md) | 126 | 330-331 | S | 1877-1878 |
 | [scan-127.md](scan-127.md) | 127 | 332-333 | S | 1878-1879 |
+| [scan-128.md](scan-128.md) | 128 | 334-335 | S | 1879-1880 |
 
 The full book has 174 scans. More will be added.
