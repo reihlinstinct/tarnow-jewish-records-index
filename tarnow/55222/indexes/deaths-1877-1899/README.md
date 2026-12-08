@@ -29,5 +29,6 @@ Transcribed so far (R block scans 120-124, S block from scan 125):
 | [scan-140.md](scan-140.md) | 140 | 358-359 | S | 1890-1891 |
 | [scan-141.md](scan-141.md) | 141 | 360-361 | S | 1891 |
 | [scan-142.md](scan-142.md) | 142 | 362-363 | S | 1891-1892 |
+| [scan-143.md](scan-143.md) | 143 | 364-365 | S | 1892-1894 |
 
 The full book has 174 scans. More will be added.
