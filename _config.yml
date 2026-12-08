@@ -3,3 +3,10 @@ description: Searchable transcriptions of Jewish civil registry indexes from Tar
 theme: jekyll-theme-minimal
 lang: en
 exclude: [tools, tests, CODE_OF_CONDUCT.md, CONTRIBUTING.md, SECURITY.md, SUPPORT.md, ACCESSIBILITY.md]
+
+defaults:
+  - scope:
+      path: "tarnow"
+    values:
+      layout: scan
+      source_lang: pl

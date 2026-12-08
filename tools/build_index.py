@@ -5,6 +5,7 @@ surnames/<slug>.md. Verbatim data only: spellings are not normalised,
 variants stay separate, [?] uncertainty markers are carried through.
 Stdlib only. Run before committing; CI fails if the output drifts.
 """
+import json
 import re
 import sys
 import unicodedata
@@ -50,8 +51,13 @@ def parse_scan(path):
         surname, given, year, karty, pozycyj = (g.strip() for g in m.groups())
         if surname.lower() == 'surname':
             continue
-        uncertain = UNCERTAIN in surname or UNCERTAIN in given
+        uncertain = []
+        if UNCERTAIN in surname:
+            uncertain.append('surname')
+        if UNCERTAIN in given:
+            uncertain.append('given')
         surname = surname.replace(UNCERTAIN, '').strip()
+        given = given.replace(UNCERTAIN, '').strip()
         rows.append({
             'surname': surname,
             'given': given,
@@ -64,7 +70,26 @@ def parse_scan(path):
             'scan_file': str(path),
             'uncertain': uncertain,
         })
+
     return rows
+
+
+def guide_panel(root, lang='pl'):
+    terms = json.loads((Path(root) / '_data' / 'table_terms.json').read_text(encoding='utf-8'))[lang]
+    rows = ''.join(
+        f'      <tr><td lang="{terms["code"]}">{t["source"]}</td><td lang="en">{t["en"]}</td><td lang="he" dir="rtl">{t["he"]}</td></tr>\n'
+        for t in terms['terms'])
+    return (
+        '<section class="table-guide" aria-labelledby="table-guide-heading">\n'
+        f'  <h2 id="table-guide-heading">About this table · <span lang="he" dir="rtl">על הטבלה</span> · <span lang="{terms["code"]}">{terms["source_name"]}</span></h2>\n'
+        f'  <p lang="en">{terms["intro_en"]}</p>\n'
+        f'  <p lang="he" dir="rtl">{terms["intro_he"]}</p>\n'
+        '  <table>\n    <thead>\n      <tr>'
+        f'<th scope="col" lang="{terms["code"]}">{terms["source_name"]}</th>'
+        '<th scope="col" lang="en">English</th><th scope="col" lang="he" dir="rtl">עברית</th>'
+        '</tr>\n    </thead>\n    <tbody>\n'
+        + rows +
+        '    </tbody>\n  </table>\n</section>\n')
 
 
 def build(root):
@@ -113,13 +138,15 @@ def build(root):
             'Spelling as written in the index; check the [surname list](index) for variants. '
             'Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.',
             '',
+            '',
+            guide_panel(root),
             '| Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |',
             '|---|---|---|---|---|---|---|---|',
         ]
         for r in entries:
             scan_file = f"[scan {r['scan']}](../{r['scan_file'].replace('.md', '')})"
             original = f"[scan {r['scan']}]({r['scan_url']})" if r['scan_url'] else '-'
-            unc = UNCERTAIN if r['uncertain'] else ''
+            unc = ' '.join(f'{field} {UNCERTAIN}' for field in r['uncertain'])
             lines.append(f"| {r['given']} | {r['year']} | {r['karty']} | {r['pozycyj']} | {r['page']} | {unc} | {scan_file} | {original} |")
         lines += ['', '[Back to the surname list](index)', '']
         (out_dir / f"{slugs[name]}.md").write_text('\n'.join(lines), encoding='utf-8')
@@ -141,10 +168,19 @@ def build(root):
         entries = by_surname[name]
         years = sorted({r['year'] for r in entries})
         span = years[0] if len(years) == 1 else f'{years[0]}-{years[-1]}'
-        mark = ' [?]' if any(r['uncertain'] for r in entries) else ''
+        mark = ' [?]' if any('surname' in r['uncertain'] for r in entries) else ''
         lines.append(f'| {name}{mark} | {len(entries)} | {span} | [{name}]({slugs[name]}) |')
     lines += ['', '[Back to the home page](../)', '']
     (out_dir / 'index.md').write_text('\n'.join(lines), encoding='utf-8')
+
+    search = [
+        {'s': r['surname'], 'g': r['given'], 'y': r['year'], 'k': r['karty'],
+         'p': r['pozycyj'], 'n': r['scan'], 'u': f"surnames/{slugs[r['surname']]}",
+         'o': r['scan_url']}
+        for r in sorted(rows, key=lambda r: (r['surname'].casefold(), r['year'], int(r['karty']), int(r['pozycyj'])))
+    ]
+    (root / 'search-index.json').write_text(
+        json.dumps(search, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 
     home = root / 'index.md'
     if home.exists():

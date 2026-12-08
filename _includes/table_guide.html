@@ -1,0 +1,25 @@
+{%- assign tlang = include.lang | default: page.source_lang | default: "pl" -%}
+{%- assign terms = site.data.table_terms[tlang] -%}
+<section class="table-guide" aria-labelledby="table-guide-heading" style="border:1px solid #ccc; padding:0.5em 1em; margin-bottom:1em;">
+  <h2 id="table-guide-heading">About this table · <span lang="he" dir="rtl">על הטבלה</span> · <span lang="{{ terms.code }}">{{ terms.source_name }}</span></h2>
+  <p lang="en">{{ terms.intro_en }}</p>
+  <p lang="he" dir="rtl">{{ terms.intro_he }}</p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col" lang="{{ terms.code }}">{{ terms.source_name }}</th>
+        <th scope="col" lang="en">English</th>
+        <th scope="col" lang="he" dir="rtl">עברית</th>
+      </tr>
+    </thead>
+    <tbody>
+      {%- for term in terms.terms %}
+      <tr>
+        <td lang="{{ terms.code }}">{{ term.source }}</td>
+        <td lang="en">{{ term.en }}</td>
+        <td lang="he" dir="rtl">{{ term.he }}</td>
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+</section>

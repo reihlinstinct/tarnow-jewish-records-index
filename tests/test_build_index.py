@@ -37,6 +37,7 @@ class BuildIndexTest(unittest.TestCase):
         tmp = Path(tempfile.mkdtemp())
         scan_dir = tmp / 'tarnow' / '55222' / 'indexes' / 'deaths-1877-1899'
         scan_dir.mkdir(parents=True)
+        shutil.copytree(ROOT / '_data', tmp / '_data')
         (scan_dir / 'scan-900.md').write_text(SCAN, encoding='utf-8')
         self.addCleanup(shutil.rmtree, tmp)
         return tmp
@@ -51,24 +52,44 @@ class BuildIndexTest(unittest.TestCase):
         index = (tmp / 'surnames' / 'index.md').read_text(encoding='utf-8')
         self.assertIn('| Rosenberg | 1 | 1891 | [Rosenberg](rosenberg) |', index)
 
-    def test_uncertainty_marker_carried_not_in_surname(self):
+    def test_uncertainty_marker_names_the_field(self):
         tmp = self.make_repo()
         build_index.build(tmp)
         page = (tmp / 'surnames' / 'rosenbluth.md').read_text(encoding='utf-8')
         self.assertIn('# Rosenbluth', page)
-        self.assertIn('| Sara | 1891 | 144 | 215 | 1 | [?] |', page)
+        self.assertIn('| Sara | 1891 | 144 | 215 | 1 | surname [?] |', page)
         index = (tmp / 'surnames' / 'index.md').read_text(encoding='utf-8')
         self.assertIn('| Rosenbluth [?] |', index)
+
+    def test_guide_panel_in_surname_pages(self):
+        tmp = self.make_repo()
+        build_index.build(tmp)
+        page = (tmp / 'surnames' / 'rosenberg.md').read_text(encoding='utf-8')
+        self.assertIn('table-guide', page)
+        self.assertIn('lang="he" dir="rtl"', page)
+        self.assertIn('scope="col"', page)
+
+    def test_search_index_written(self):
+        import json
+        tmp = self.make_repo()
+        build_index.build(tmp)
+        data = json.loads((tmp / 'search-index.json').read_text(encoding='utf-8'))
+        self.assertEqual(len(data), 2)
+        self.assertEqual(data[0]['s'], 'Rosenberg')
+        self.assertEqual(data[0]['u'], 'surnames/rosenberg')
+        self.assertTrue(data[0]['o'].startswith('https://photos.example.gov.pl/'))
 
     def test_real_repo_output_is_fresh(self):
         before = {p.name: p.read_text(encoding='utf-8') for p in (ROOT / 'surnames').glob('*.md')}
         before_home = (ROOT / 'index.md').read_text(encoding='utf-8')
+        before_search = (ROOT / 'search-index.json').read_text(encoding='utf-8')
         names, rows = build_index.build(ROOT)
         self.assertGreater(names, 0)
         self.assertGreater(rows, 0)
         after = {p.name: p.read_text(encoding='utf-8') for p in (ROOT / 'surnames').glob('*.md')}
         self.assertEqual(before, after, 'run tools/build_index.py and commit the result')
         self.assertEqual(before_home, (ROOT / 'index.md').read_text(encoding='utf-8'))
+        self.assertEqual(before_search, (ROOT / 'search-index.json').read_text(encoding='utf-8'))
 
     def test_no_family_notes_in_output(self):
         for p in (ROOT / 'surnames').glob('*.md'):

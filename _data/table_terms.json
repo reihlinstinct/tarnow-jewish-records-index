@@ -1,0 +1,30 @@
+{
+  "pl": {
+    "code": "pl",
+    "source_name": "Polish (original)",
+    "intro_en": "This page is a verbatim transcription of a handwritten index. Only the labels are translated; every entry is exactly as read from the scan.",
+    "intro_he": "העמוד הוא תעתיק מדויק של אינדקס בכתב יד. תורגמו רק הכותרות; הרשומות עצמן מובאות כפי שנקראו מהסריקה.",
+    "intro_source": "Ta strona to wierna transkrypcja ręcznie pisanego indeksu.",
+    "terms": [
+      {"source": "Imię i nazwisko", "en": "Given name and surname", "he": "שם פרטי ושם משפחה"},
+      {"source": "Rok", "en": "Year (of death)", "he": "שנת הפטירה"},
+      {"source": "Liczba: karty", "en": "Register page (karty)", "he": "עמוד בפנקס (karty)"},
+      {"source": "pozycyj", "en": "Act number", "he": "מספר רשומה"},
+      {"source": "nieżywe urodzone", "en": "Stillborn", "he": "נולד מת"}
+    ]
+  },
+  "de": {
+    "code": "de",
+    "source_name": "German (original)",
+    "intro_en": "This page is a verbatim transcription of a handwritten register. Only the labels are translated; every entry is exactly as read from the scan.",
+    "intro_he": "העמוד הוא תעתיק מדויק של פנקס בכתב יד. תורגמו רק הכותרות; הרשומות עצמן מובאות כפי שנקראו מהסריקה.",
+    "intro_source": "Diese Seite ist eine wörtliche Abschrift eines handschriftlichen Registers.",
+    "terms": [
+      {"source": "Vor- und Familienname", "en": "Given name and surname", "he": "שם פרטי ושם משפחה"},
+      {"source": "Jahr", "en": "Year", "he": "שנה"},
+      {"source": "Seite / Karte", "en": "Register page", "he": "עמוד בפנקס"},
+      {"source": "Nummer / Zahl", "en": "Act number", "he": "מספר רשומה"},
+      {"source": "totgeboren", "en": "Stillborn", "he": "נולד מת"}
+    ]
+  }
+}
