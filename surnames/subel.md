@@ -5,7 +5,7 @@ description: "Index entries for the surname Subel in the Jewish civil registry o
 
 # Subel
 
-2 index entries, deaths 1882-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1878-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,8 @@ description: "Index entries for the surname Subel in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Chana | 1878 | 118 | 342 | 332 | surname [?] karty [?] | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
+| Salomon | 1880 | 243 | 422 | 337 | surname [?] karty [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
 | Marya | 1882 | 101 | 167 | 340 | surname [?] | [scan 131](../tarnow/55222/indexes/deaths-1877-1899/scan-131) | [scan 131](https://photos.szukajwarchiwach.gov.pl/efbddbb17caef8f5ea00a76d82379afac80f7c9361247efd902da3f8de28b1e4_max) |
 | Chana | 1883 | 155 | 149 | 342 | surname [?] given [?] | [scan 132](../tarnow/55222/indexes/deaths-1877-1899/scan-132) | [scan 132](https://photos.szukajwarchiwach.gov.pl/f4424c86497c4463e9c7be22572532da5d69640fec22c58162cc59a6144e122a_max) |
 

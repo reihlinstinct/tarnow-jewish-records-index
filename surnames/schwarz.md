@@ -5,7 +5,7 @@ description: "Index entries for the surname Schwarz in the Jewish civil registry
 
 # Schwarz
 
-22 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+24 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,6 +35,7 @@ description: "Index entries for the surname Schwarz in the Jewish civil registry
 | Abraham | 1882 | 74 | 1 | 339 |  | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
 | Hirsch | 1882 | 114 | 242 | 340 |  | [scan 131](../tarnow/55222/indexes/deaths-1877-1899/scan-131) | [scan 131](https://photos.szukajwarchiwach.gov.pl/efbddbb17caef8f5ea00a76d82379afac80f7c9361247efd902da3f8de28b1e4_max) |
 | Hirsch | 1884 | 187 | 76 | 343 |  | [scan 132](../tarnow/55222/indexes/deaths-1877-1899/scan-132) | [scan 132](https://photos.szukajwarchiwach.gov.pl/f4424c86497c4463e9c7be22572532da5d69640fec22c58162cc59a6144e122a_max) |
+| umarla bez imienia (died unnamed) | 1886 | 306 | 129 | 348 | pozycyj [?] | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
 | Sara | 1890 | 120 | 70 | 356 |  | [scan 139](../tarnow/55222/indexes/deaths-1877-1899/scan-139) | [scan 139](https://photos.szukajwarchiwach.gov.pl/d5292d54bee0011e1584a9cd364b816eecb58b484243e92f5998dab9874bc364_max) |
 | Mindel | 1890 | 134 | 152 | 357 |  | [scan 139](../tarnow/55222/indexes/deaths-1877-1899/scan-139) | [scan 139](https://photos.szukajwarchiwach.gov.pl/d5292d54bee0011e1584a9cd364b816eecb58b484243e92f5998dab9874bc364_max) |
 | Wolf | 1891 | 168 | 60 | 359 |  | [scan 140](../tarnow/55222/indexes/deaths-1877-1899/scan-140) | [scan 140](https://photos.szukajwarchiwach.gov.pl/91089ded03ec10841dfd3f41776f452a71da36c4578ed135ac5a9c9eaad36f8b_max) |
@@ -48,6 +49,7 @@ description: "Index entries for the surname Schwarz in the Jewish civil registry
 | Rachel Myzisz | 1895 | 378 | 30 | 368 | given [?] | [scan 145](../tarnow/55222/indexes/deaths-1877-1899/scan-145) | [scan 145](https://photos.szukajwarchiwach.gov.pl/6fc424fc6ac479ebfcbf755d3cdc7e7e9c43e341476dc0dbd8df14e41b7b9f9f_max) |
 | Feiga | 1896 | 52 | 64 | 371 |  | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
 | Abraham David | 1897 | 122 | 180 | 374 |  | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
+| Seindel | 1898 | 184 | 209 | 376 | karty [?] | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 | Samuel | 1899 | 18 | 103 | 377 |  | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 | Cyla | 1899 | 24 | 140 | 377 |  | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 

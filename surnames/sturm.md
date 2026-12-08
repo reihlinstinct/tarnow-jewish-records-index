@@ -5,7 +5,7 @@ description: "Index entries for the surname Sturm in the Jewish civil registry o
 
 # Sturm
 
-39 index entries, deaths 1881-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+41 index entries, deaths 1881-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,6 +35,7 @@ description: "Index entries for the surname Sturm in the Jewish civil registry o
 | Juhnan Tobias | 1884 | 207 | 197 | 344 | surname [?] given [?] | [scan 133](../tarnow/55222/indexes/deaths-1877-1899/scan-133) | [scan 133](https://photos.szukajwarchiwach.gov.pl/f0ba1aab29f7469a1e47bed7c69e18279174dca5d998df111175e46ba787436b_max) |
 | Naftuly | 1884 | 231 | 337 | 345 | surname [?] | [scan 133](../tarnow/55222/indexes/deaths-1877-1899/scan-133) | [scan 133](https://photos.szukajwarchiwach.gov.pl/f0ba1aab29f7469a1e47bed7c69e18279174dca5d998df111175e46ba787436b_max) |
 | Rinde | 1885 | 251 | 105 | 346 | surname [?] | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
+| umarla bez imienia (died unnamed) | 1886 | 330 | 274 | 349 | surname [?] pozycyj [?] | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
 | Alta Jozef | 1887 | 2 | 301 | 351 | surname [?] given [?] | [scan 136](../tarnow/55222/indexes/deaths-1877-1899/scan-136) | [scan 136](https://photos.szukajwarchiwach.gov.pl/b01b2d01300fd250fec9728e49a048a3224cdd40f02bc3175a40b6c4a9fef326_max) |
 | umarla bez imienia (died unnamed) | 1887 | 351 | 119 | 350 | surname [?] | [scan 136](../tarnow/55222/indexes/deaths-1877-1899/scan-136) | [scan 136](https://photos.szukajwarchiwach.gov.pl/b01b2d01300fd250fec9728e49a048a3224cdd40f02bc3175a40b6c4a9fef326_max) |
 | Neche | 1887 | 361 | 179 | 350 | surname [?] given [?] | [scan 136](../tarnow/55222/indexes/deaths-1877-1899/scan-136) | [scan 136](https://photos.szukajwarchiwach.gov.pl/b01b2d01300fd250fec9728e49a048a3224cdd40f02bc3175a40b6c4a9fef326_max) |
@@ -67,5 +68,6 @@ description: "Index entries for the surname Sturm in the Jewish civil registry o
 | Hera | 1898 | 147 | 2 | 375 | given [?] | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
 | Sara | 1898 | 175 | 169 | 375 |  | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
 | Ryfka | 1899 | 16 | 95 | 377 |  | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
+| Feiga | 1899 | 47 | 281 | 378 | karty [?] | [scan 150](../tarnow/55222/indexes/deaths-1877-1899/scan-150) | [scan 150](https://photos.szukajwarchiwach.gov.pl/aecc62bd2dcef44b04a7b03ccfa30e6b1e47d0b699b610909ef216b4ae25a0ae_max) |
 
 [Back to the surname list](index)

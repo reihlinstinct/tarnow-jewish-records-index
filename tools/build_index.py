@@ -11,7 +11,8 @@ import sys
 import unicodedata
 from pathlib import Path
 
-ROW = re.compile(r'^\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*(\d{4})\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*$')
+NUM = r'(?:\d+(?:\s*\[\?\])?|-)'
+ROW = re.compile(r'^\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*(\d{4})\s*\|\s*(' + NUM + r')\s*\|\s*(' + NUM + r')\s*\|\s*$')
 PAGE = re.compile(r'^## Page (\d+)')
 UNCERTAIN = '[?]'
 
@@ -56,8 +57,14 @@ def parse_scan(path):
             uncertain.append('surname')
         if UNCERTAIN in given:
             uncertain.append('given')
+        if UNCERTAIN in karty:
+            uncertain.append('karty')
+        if UNCERTAIN in pozycyj:
+            uncertain.append('pozycyj')
         surname = surname.replace(UNCERTAIN, '').strip()
         given = given.replace(UNCERTAIN, '').strip()
+        karty = karty.replace(UNCERTAIN, '').strip()
+        pozycyj = pozycyj.replace(UNCERTAIN, '').strip()
         rows.append({
             'surname': surname,
             'given': given,
@@ -72,6 +79,11 @@ def parse_scan(path):
         })
 
     return rows
+
+
+def numsort(value):
+    """Sort key for act numbers; missing values ('-') sort first."""
+    return -1 if value == '-' else int(value)
 
 
 def guide_panel(root, lang='pl'):
@@ -124,7 +136,7 @@ def build(root):
 
     for name in names:
         entries = sorted(by_surname[name],
-                         key=lambda r: (r['year'], int(r['karty']), int(r['pozycyj'])))
+                         key=lambda r: (r['year'], numsort(r['karty']), numsort(r['pozycyj'])))
         years = sorted({r['year'] for r in entries})
         lines = [
             '---',
@@ -173,12 +185,14 @@ def build(root):
     lines += ['', '[Back to the home page](../)', '']
     (out_dir / 'index.md').write_text('\n'.join(lines), encoding='utf-8')
 
-    search = [
-        {'s': r['surname'], 'g': r['given'], 'y': r['year'], 'k': r['karty'],
-         'p': r['pozycyj'], 'n': r['scan'], 'u': f"surnames/{slugs[r['surname']]}",
-         'o': r['scan_url']}
-        for r in sorted(rows, key=lambda r: (r['surname'].casefold(), r['year'], int(r['karty']), int(r['pozycyj'])))
-    ]
+    search = []
+    for r in sorted(rows, key=lambda r: (r['surname'].casefold(), r['year'], numsort(r['karty']), numsort(r['pozycyj']))):
+        entry = {'s': r['surname'], 'g': r['given'], 'y': r['year'], 'k': r['karty'],
+                 'p': r['pozycyj'], 'n': r['scan'], 'u': f"surnames/{slugs[r['surname']]}",
+                 'o': r['scan_url']}
+        if r['uncertain']:
+            entry['x'] = ' '.join(r['uncertain'])
+        search.append(entry)
     (root / 'search-index.json').write_text(
         json.dumps(search, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 

@@ -5,7 +5,7 @@ description: "Index entries for the surname Steiner in the Jewish civil registry
 
 # Steiner
 
-24 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+29 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,6 +32,8 @@ description: "Index entries for the surname Steiner in the Jewish civil registry
 | Ryfa | 1878 | 109 | 291 | 332 | given [?] | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
 | Chune | 1879 | 139 | 112 | 333 | given [?] | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
 | Debora | 1879 | 156 | 212 | 334 |  | [scan 128](../tarnow/55222/indexes/deaths-1877-1899/scan-128) | [scan 128](https://photos.szukajwarchiwach.gov.pl/e490cb0b95dde6e4c6f51667730091f9e96b4b119212cf6bca9ce55d6d2514a1_max) |
+| Hinel Bline | 1880 | 237 | 314 | 337 | given [?] karty [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
+| Jakob Leib | 1880 | 249 | 465 | 337 | karty [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
 | Jonas | 1881 | 40 | 183 | 338 |  | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
 | Sara Matha | 1881 | 54 | 266 | 339 | surname [?] given [?] | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
 | Hinde | 1881 | 55 | 276 | 339 |  | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
@@ -39,7 +41,10 @@ description: "Index entries for the surname Steiner in the Jewish civil registry
 | Mottel Jozef | 1882 | 96 | 134 | 340 | given [?] | [scan 131](../tarnow/55222/indexes/deaths-1877-1899/scan-131) | [scan 131](https://photos.szukajwarchiwach.gov.pl/efbddbb17caef8f5ea00a76d82379afac80f7c9361247efd902da3f8de28b1e4_max) |
 | Klonzjow | 1883 | 141 | 67 | 341 | given [?] | [scan 131](../tarnow/55222/indexes/deaths-1877-1899/scan-131) | [scan 131](https://photos.szukajwarchiwach.gov.pl/efbddbb17caef8f5ea00a76d82379afac80f7c9361247efd902da3f8de28b1e4_max) |
 | Chaja Sara | 1883 | 176 | 247 | 342 |  | [scan 132](../tarnow/55222/indexes/deaths-1877-1899/scan-132) | [scan 132](https://photos.szukajwarchiwach.gov.pl/f4424c86497c4463e9c7be22572532da5d69640fec22c58162cc59a6144e122a_max) |
+| umarla bez imienia (died unnamed) | 1885 | 242 | 54 | 346 | karty [?] | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
+| Henzyk | 1885 | 271 | 218 | 347 | surname [?] given [?] karty [?] | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
 | Rachel | 1885 | 277 | 260 | 347 |  | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
+| Mature | 1886 | 328 | - | 349 | given [?] | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
 | Sourhind | 1887 | 336 | 27 | 349 | given [?] | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
 | Kalt | 1887 | 366 | 210 | 351 | surname [?] given [?] | [scan 136](../tarnow/55222/indexes/deaths-1877-1899/scan-136) | [scan 136](https://photos.szukajwarchiwach.gov.pl/b01b2d01300fd250fec9728e49a048a3224cdd40f02bc3175a40b6c4a9fef326_max) |
 | Aige Aniesa | 1888 | 17 | 75 | 352 | given [?] | [scan 137](../tarnow/55222/indexes/deaths-1877-1899/scan-137) | [scan 137](https://photos.szukajwarchiwach.gov.pl/64a38e61e38cbcd93131d56d09f040d2543ffb740a55cb97f82b7b32a05b0c23_max) |

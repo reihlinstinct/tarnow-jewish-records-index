@@ -5,7 +5,7 @@ description: "Index entries for the surname Seiden in the Jewish civil registry 
 
 # Seiden
 
-9 index entries, deaths 1880-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1880-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,6 +30,7 @@ description: "Index entries for the surname Seiden in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Stuer | 1880 | 226 | 344 | 336 | surname [?] given [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
 | Nicke | 1880 | 231 | 378 | 336 | surname [?] given [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
+| Ruben | 1885 | 247 | 49 | 346 | surname [?] karty [?] | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
 | umarla bez imienia (died unnamed) | 1886 | 329 | 266 | 349 |  | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
 | Rywka Rora | 1888 | 23 | 112 | 352 | surname [?] given [?] | [scan 137](../tarnow/55222/indexes/deaths-1877-1899/scan-137) | [scan 137](https://photos.szukajwarchiwach.gov.pl/64a38e61e38cbcd93131d56d09f040d2543ffb740a55cb97f82b7b32a05b0c23_max) |
 | Myzur | 1889 | 73 | 96 | 354 | surname [?] given [?] | [scan 138](../tarnow/55222/indexes/deaths-1877-1899/scan-138) | [scan 138](https://photos.szukajwarchiwach.gov.pl/8dbb6e94b7ffda75452bea0c2acd0ea21027592e18a4a764705df0fd461e11c9_max) |

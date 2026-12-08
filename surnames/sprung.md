@@ -5,7 +5,7 @@ description: "Index entries for the surname Sprung in the Jewish civil registry 
 
 # Sprung
 
-8 index entries, deaths 1878-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1878-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,6 +32,8 @@ description: "Index entries for the surname Sprung in the Jewish civil registry 
 | umarla bez imienia (died unnamed) | 1878 | 104 | 262 | 332 |  | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
 | Mendel | 1879 | 128 | 30 | 333 |  | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
 | Fraindel | 1886 | 318 | 202 | 348 | given [?] | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
+| niezywo urodzone (stillborn) | 1887 | 366 | 209 | 351 | karty [?] | [scan 136](../tarnow/55222/indexes/deaths-1877-1899/scan-136) | [scan 136](https://photos.szukajwarchiwach.gov.pl/b01b2d01300fd250fec9728e49a048a3224cdd40f02bc3175a40b6c4a9fef326_max) |
+| Leizer | 1887 | 377 | 273 | 351 | karty [?] | [scan 136](../tarnow/55222/indexes/deaths-1877-1899/scan-136) | [scan 136](https://photos.szukajwarchiwach.gov.pl/b01b2d01300fd250fec9728e49a048a3224cdd40f02bc3175a40b6c4a9fef326_max) |
 | niezywo urodzone (stillborn) | 1888 | 46 | 249 | 353 |  | [scan 137](../tarnow/55222/indexes/deaths-1877-1899/scan-137) | [scan 137](https://photos.szukajwarchiwach.gov.pl/64a38e61e38cbcd93131d56d09f040d2543ffb740a55cb97f82b7b32a05b0c23_max) |
 | Wolf Ber | 1893 | 267 | 2 | 364 |  | [scan 143](../tarnow/55222/indexes/deaths-1877-1899/scan-143) | [scan 143](https://photos.szukajwarchiwach.gov.pl/e2c2121339e72f9563fd200c68b497dc5999f5d6cb496bcb018b2f4d93d296fa_max) |
 | Cyria | 1896 | 86 | 264 | 372 | given [?] | [scan 147](../tarnow/55222/indexes/deaths-1877-1899/scan-147) | [scan 147](https://photos.szukajwarchiwach.gov.pl/4cd1a13868a2d5a642f5fbe232743b0dc70d66f89741cc4f9fba790118bf24ee_max) |

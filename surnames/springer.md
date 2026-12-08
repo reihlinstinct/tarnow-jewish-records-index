@@ -5,7 +5,7 @@ description: "Index entries for the surname Springer in the Jewish civil registr
 
 # Springer
 
-13 index entries, deaths 1878-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+14 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -41,5 +41,6 @@ description: "Index entries for the surname Springer in the Jewish civil registr
 | Oren | 1891 | 172 | 80 | 359 | given [?] | [scan 140](../tarnow/55222/indexes/deaths-1877-1899/scan-140) | [scan 140](https://photos.szukajwarchiwach.gov.pl/91089ded03ec10841dfd3f41776f452a71da36c4578ed135ac5a9c9eaad36f8b_max) |
 | niezywo urodzone (stillborn) | 1897 | 114 | 127 | 373 |  | [scan 147](../tarnow/55222/indexes/deaths-1877-1899/scan-147) | [scan 147](https://photos.szukajwarchiwach.gov.pl/4cd1a13868a2d5a642f5fbe232743b0dc70d66f89741cc4f9fba790118bf24ee_max) |
 | bez imienia (unnamed) | 1897 | 144 | 309 | 375 |  | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
+| Israel | 1899 | 26 | 142 | 377 | pozycyj [?] | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 
 [Back to the surname list](index)

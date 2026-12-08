@@ -5,7 +5,7 @@ description: "Index entries for the surname Salat in the Jewish civil registry o
 
 # Salat
 
-8 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,6 +29,7 @@ description: "Index entries for the surname Salat in the Jewish civil registry o
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Gittel Feiga | 1877 | 9 | 50 | 323 | surname [?] | [scan 125](../tarnow/55222/indexes/deaths-1877-1899/scan-125) | [scan 125](https://photos.szukajwarchiwach.gov.pl/352a6b655ab7211698d2cddcd553aeda60633976502458cfc4aa66fe2258c443_max) |
+| Menase Jozef | 1888 | 46 | 247 | 353 | surname [?] given [?] pozycyj [?] | [scan 137](../tarnow/55222/indexes/deaths-1877-1899/scan-137) | [scan 137](https://photos.szukajwarchiwach.gov.pl/64a38e61e38cbcd93131d56d09f040d2543ffb740a55cb97f82b7b32a05b0c23_max) |
 | Jakob | 1888 | 49 | 265 | 353 | surname [?] | [scan 137](../tarnow/55222/indexes/deaths-1877-1899/scan-137) | [scan 137](https://photos.szukajwarchiwach.gov.pl/64a38e61e38cbcd93131d56d09f040d2543ffb740a55cb97f82b7b32a05b0c23_max) |
 | umarla bez imienia (died unnamed) | 1889 | 99 | 249 | 355 | surname [?] | [scan 138](../tarnow/55222/indexes/deaths-1877-1899/scan-138) | [scan 138](https://photos.szukajwarchiwach.gov.pl/8dbb6e94b7ffda75452bea0c2acd0ea21027592e18a4a764705df0fd461e11c9_max) |
 | Chana | 1890 | 122 | 80 | 356 | surname [?] | [scan 139](../tarnow/55222/indexes/deaths-1877-1899/scan-139) | [scan 139](https://photos.szukajwarchiwach.gov.pl/d5292d54bee0011e1584a9cd364b816eecb58b484243e92f5998dab9874bc364_max) |

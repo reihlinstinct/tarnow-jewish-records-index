@@ -5,7 +5,7 @@ description: "Index entries for the surname Samuel in the Jewish civil registry 
 
 # Samuel
 
-10 index entries, deaths 1878-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1878-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,6 +31,7 @@ description: "Index entries for the surname Samuel in the Jewish civil registry 
 | Samuel | 1878 | 61 | 2 | 330 |  | [scan 126](../tarnow/55222/indexes/deaths-1877-1899/scan-126) | [scan 126](https://photos.szukajwarchiwach.gov.pl/eeaaa47b80a37fb149c32a3c759cab142091ba57097edb0af44c332bb68a9308_max) |
 | Chana | 1879 | 121 | 4 | 333 |  | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
 | niezywo urodzone (stillborn) | 1881 | 23 | 82 | 338 |  | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
+| Szygne Gittel | 1884 | 184 | 57 | 343 | given [?] karty [?] | [scan 132](../tarnow/55222/indexes/deaths-1877-1899/scan-132) | [scan 132](https://photos.szukajwarchiwach.gov.pl/f4424c86497c4463e9c7be22572532da5d69640fec22c58162cc59a6144e122a_max) |
 | Stol | 1885 | 251 | 106 | 346 | given [?] | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
 | Samuel | 1888 | 54 | 297 | 353 |  | [scan 137](../tarnow/55222/indexes/deaths-1877-1899/scan-137) | [scan 137](https://photos.szukajwarchiwach.gov.pl/64a38e61e38cbcd93131d56d09f040d2543ffb740a55cb97f82b7b32a05b0c23_max) |
 | Maka | 1890 | 139 | 185 | 357 | given [?] | [scan 139](../tarnow/55222/indexes/deaths-1877-1899/scan-139) | [scan 139](https://photos.szukajwarchiwach.gov.pl/d5292d54bee0011e1584a9cd364b816eecb58b484243e92f5998dab9874bc364_max) |

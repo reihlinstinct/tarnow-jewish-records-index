@@ -5,7 +5,7 @@ description: "Index entries for the surname Summer in the Jewish civil registry 
 
 # Summer
 
-1 index entry, deaths 1880-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1880-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Summer in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Pinkas | 1880 | 176 | 47 | 335 | surname [?] | [scan 128](../tarnow/55222/indexes/deaths-1877-1899/scan-128) | [scan 128](https://photos.szukajwarchiwach.gov.pl/e490cb0b95dde6e4c6f51667730091f9e96b4b119212cf6bca9ce55d6d2514a1_max) |
+| Swinad Reizel | 1880 | 246 | 446 | 337 | given [?] karty [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
 
 [Back to the surname list](index)

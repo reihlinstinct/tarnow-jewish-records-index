@@ -5,7 +5,7 @@ description: "Index entries for the surname Strohbing in the Jewish civil regist
 
 # Strohbing
 
-1 index entry, deaths 1890-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1890-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Strohbing in the Jewish civil regist
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Sara | 1890 | 120 | 71 | 356 | surname [?] | [scan 139](../tarnow/55222/indexes/deaths-1877-1899/scan-139) | [scan 139](https://photos.szukajwarchiwach.gov.pl/d5292d54bee0011e1584a9cd364b816eecb58b484243e92f5998dab9874bc364_max) |
+| Leonora | 1891 | 177 | 109 | 359 | surname [?] given [?] pozycyj [?] | [scan 140](../tarnow/55222/indexes/deaths-1877-1899/scan-140) | [scan 140](https://photos.szukajwarchiwach.gov.pl/91089ded03ec10841dfd3f41776f452a71da36c4578ed135ac5a9c9eaad36f8b_max) |
 
 [Back to the surname list](index)

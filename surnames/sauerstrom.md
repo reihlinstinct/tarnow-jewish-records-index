@@ -5,7 +5,7 @@ description: "Index entries for the surname Sauerstrom in the Jewish civil regis
 
 # Sauerstrom
 
-1 index entry, deaths 1878-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1878-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Sauerstrom in the Jewish civil regis
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Chaotil | 1878 | 82 | 130 | 331 | surname [?] given [?] | [scan 126](../tarnow/55222/indexes/deaths-1877-1899/scan-126) | [scan 126](https://photos.szukajwarchiwach.gov.pl/eeaaa47b80a37fb149c32a3c759cab142091ba57097edb0af44c332bb68a9308_max) |
+| Ester | 1888 | 36 | 0 | 353 | surname [?] pozycyj [?] | [scan 137](../tarnow/55222/indexes/deaths-1877-1899/scan-137) | [scan 137](https://photos.szukajwarchiwach.gov.pl/64a38e61e38cbcd93131d56d09f040d2543ffb740a55cb97f82b7b32a05b0c23_max) |
 
 [Back to the surname list](index)

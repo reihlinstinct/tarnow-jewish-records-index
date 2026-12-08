@@ -5,7 +5,7 @@ description: "Index entries for the surname Sommer in the Jewish civil registry 
 
 # Sommer
 
-8 index entries, deaths 1881-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1880-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Sommer in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Leiser Mayer | 1880 | 241 | 419 | 337 | karty [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
 | Michel | 1881 | 32 | 135 | 338 |  | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
 | Szymon | 1881 | 37 | 166 | 338 |  | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
 | Chaym Jozef | 1881 | 53 | 260 | 339 |  | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |

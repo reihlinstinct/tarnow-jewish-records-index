@@ -12,6 +12,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
+| Jucher [?] | 1 | 1885 | [Jucher](jucher) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
@@ -24,6 +25,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Raiski [?] | 1 | 1890 | [Raiski](raiski) |
 | Rames [?] | 1 | 1893 | [Rames](rames) |
 | Rapaport | 1 | 1891 | [Rapaport](rapaport) |
+| Rappaport | 1 | 1896 | [Rappaport](rappaport) |
 | Rassner | 1 | 1894 | [Rassner](rassner) |
 | Rauch | 3 | 1892-1899 | [Rauch](rauch) |
 | Raucher [?] | 1 | 1889 | [Raucher](raucher) |
@@ -116,25 +118,27 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Safir [?] | 9 | 1888-1895 | [Safir](safir) |
 | Safrman [?] | 1 | 1892 | [Safrman](safrman) |
 | Salamon [?] | 10 | 1877-1896 | [Salamon](salamon) |
-| Salat [?] | 8 | 1877-1897 | [Salat](salat) |
+| Salat [?] | 9 | 1877-1897 | [Salat](salat) |
 | Saloman | 2 | 1898-1899 | [Saloman](saloman) |
-| Salomon | 19 | 1877-1899 | [Salomon](salomon) |
+| Salomon | 20 | 1877-1899 | [Salomon](salomon) |
 | Salpeter | 6 | 1877-1894 | [Salpeter](salpeter) |
 | Saly [?] | 1 | 1886 | [Saly](saly) |
 | Salz | 7 | 1890-1898 | [Salz](salz) |
-| Salzman | 2 | 1884-1889 | [Salzman](salzman) |
+| Salzman | 3 | 1882-1889 | [Salzman](salzman) |
 | Salzmann | 1 | 1884 | [Salzmann](salzmann) |
 | Samet | 1 | 1897 | [Samet](samet) |
 | Samter [?] | 1 | 1895 | [Samter](samter) |
-| Samuel | 10 | 1878-1895 | [Samuel](samuel) |
+| Samuel | 11 | 1878-1895 | [Samuel](samuel) |
+| Samuilow | 1 | 1881 | [Samuilow](samuilow) |
 | Samuylow [?] | 1 | 1882 | [Samuylow](samuylow) |
 | Sandhaus [?] | 1 | 1880 | [Sandhaus](sandhaus) |
 | Sandig [?] | 1 | 1886 | [Sandig](sandig) |
 | Sanger [?] | 1 | 1881 | [Sanger](sanger) |
 | Sangfel [?] | 1 | 1884 | [Sangfel](sangfel) |
-| Satal [?] | 4 | 1881-1887 | [Satal](satal) |
+| Sapirot [?] | 1 | 1886 | [Sapirot](sapirot) |
+| Satal [?] | 5 | 1880-1887 | [Satal](satal) |
 | Saudaufrey [?] | 1 | 1881 | [Saudaufrey](saudaufrey) |
-| Sauerstrom [?] | 1 | 1878 | [Sauerstrom](sauerstrom) |
+| Sauerstrom [?] | 2 | 1878-1888 | [Sauerstrom](sauerstrom) |
 | Sauerstrum [?] | 1 | 1885 | [Sauerstrum](sauerstrum) |
 | Sauner [?] | 1 | 1890 | [Sauner](sauner) |
 | Saunwald [?] | 1 | 1887 | [Saunwald](saunwald) |
@@ -157,7 +161,8 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Scheider [?] | 1 | 1879 | [Scheider](scheider) |
 | Scheidl [?] | 1 | 1892 | [Scheidl](scheidl) |
 | Scheier [?] | 3 | 1877-1885 | [Scheier](scheier) |
-| Schein [?] | 8 | 1877-1899 | [Schein](schein) |
+| Schein [?] | 10 | 1877-1899 | [Schein](schein) |
+| Scheine [?] | 1 | 1885 | [Scheine](scheine) |
 | Scheiner | 4 | 1877-1893 | [Scheiner](scheiner) |
 | Scheinmetter [?] | 1 | 1878 | [Scheinmetter](scheinmetter) |
 | Scheintel [?] | 16 | 1878-1890 | [Scheintel](scheintel) |
@@ -165,7 +170,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Scheinwetter [?] | 1 | 1884 | [Scheinwetter](scheinwetter) |
 | Schenkel | 2 | 1897-1898 | [Schenkel](schenkel) |
 | Schentel [?] | 1 | 1888 | [Schentel](schentel) |
-| Scheps | 8 | 1881-1899 | [Scheps](scheps) |
+| Scheps [?] | 10 | 1880-1899 | [Scheps](scheps) |
 | Schepsel [?] | 1 | 1885 | [Schepsel](schepsel) |
 | Schepter [?] | 1 | 1889 | [Schepter](schepter) |
 | Scherdut [?] | 1 | 1883 | [Scherdut](scherdut) |
@@ -179,6 +184,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Scheutler [?] | 1 | 1881 | [Scheutler](scheutler) |
 | Schiebl [?] | 1 | 1886 | [Schiebl](schiebl) |
 | Schiell [?] | 1 | 1896 | [Schiell](schiell) |
+| Schiender [?] | 1 | 1890 | [Schiender](schiender) |
 | Schiessel [?] | 1 | 1895 | [Schiessel](schiessel) |
 | Schiessler [?] | 1 | 1893 | [Schiessler](schiessler) |
 | Schiff | 21 | 1877-1895 | [Schiff](schiff) |
@@ -200,19 +206,19 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Schimel [?] | 2 | 1877-1889 | [Schimel](schimel) |
 | Schinberg [?] | 1 | 1879 | [Schinberg](schinberg) |
 | Schincryt [?] | 1 | 1887 | [Schincryt](schincryt) |
-| Schindel | 16 | 1877-1899 | [Schindel](schindel) |
+| Schindel | 17 | 1877-1899 | [Schindel](schindel) |
 | Schindl [?] | 1 | 1886 | [Schindl](schindl) |
 | Schindler | 2 | 1877-1893 | [Schindler](schindler) |
 | Schindling [?] | 1 | 1888 | [Schindling](schindling) |
 | Schinelli [?] | 1 | 1890 | [Schinelli](schinelli) |
-| Schinfeld | 1 | 1894 | [Schinfeld](schinfeld) |
+| Schinfeld | 2 | 1894-1896 | [Schinfeld](schinfeld) |
 | Schinholz [?] | 1 | 1888 | [Schinholz](schinholz) |
 | Schinpes [?] | 1 | 1889 | [Schinpes](schinpes) |
 | Schiokel [?] | 1 | 1899 | [Schiokel](schiokel) |
 | Schipfer [?] | 1 | 1890 | [Schipfer](schipfer) |
 | Schipper | 4 | 1890-1897 | [Schipper](schipper) |
 | Schipps [?] | 1 | 1882 | [Schipps](schipps) |
-| Schipster [?] | 3 | 1881-1887 | [Schipster](schipster) |
+| Schipster [?] | 4 | 1881-1887 | [Schipster](schipster) |
 | Schirtaj [?] | 1 | 1878 | [Schirtaj](schirtaj) |
 | Schlager [?] | 5 | 1887-1894 | [Schlager](schlager) |
 | Schlajer [?] | 1 | 1890 | [Schlajer](schlajer) |
@@ -257,6 +263,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Schneier | 1 | 1877 | [Schneier](schneier) |
 | Schneir [?] | 2 | 1894-1895 | [Schneir](schneir) |
 | Schnell [?] | 1 | 1880 | [Schnell](schnell) |
+| Schnepfstein [?] | 1 | 1880 | [Schnepfstein](schnepfstein) |
 | Schneps | 1 | 1898 | [Schneps](schneps) |
 | Schnied [?] | 1 | 1879 | [Schnied](schnied) |
 | Schnier [?] | 2 | 1888 | [Schnier](schnier) |
@@ -266,7 +273,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Schnupflabats [?] | 5 | 1884-1889 | [Schnupflabats](schnupflabats) |
 | Schnupflabatt [?] | 1 | 1892 | [Schnupflabatt](schnupflabatt) |
 | Schnupflatab [?] | 1 | 1883 | [Schnupflatab](schnupflatab) |
-| Schnur | 7 | 1878-1892 | [Schnur](schnur) |
+| Schnur [?] | 9 | 1878-1899 | [Schnur](schnur) |
 | Schnyper [?] | 1 | 1886 | [Schnyper](schnyper) |
 | Schnyps [?] | 1 | 1893 | [Schnyps](schnyps) |
 | Schobenhin [?] | 1 | 1892 | [Schobenhin](schobenhin) |
@@ -292,6 +299,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Schrell [?] | 1 | 1886 | [Schrell](schrell) |
 | Schrift [?] | 1 | 1879 | [Schrift](schrift) |
 | Schrott [?] | 1 | 1880 | [Schrott](schrott) |
+| Schtallhud [?] | 1 | 1883 | [Schtallhud](schtallhud) |
 | Schucier [?] | 1 | 1899 | [Schucier](schucier) |
 | Schuester [?] | 1 | 1895 | [Schuester](schuester) |
 | Schufler [?] | 1 | 1898 | [Schufler](schufler) |
@@ -301,10 +309,11 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Schutzer [?] | 2 | 1894-1895 | [Schutzer](schutzer) |
 | Schwab [?] | 1 | 1895 | [Schwab](schwab) |
 | Schwafstein [?] | 1 | 1897 | [Schwafstein](schwafstein) |
+| Schwager | 1 | 1888 | [Schwager](schwager) |
 | Schwalb [?] | 1 | 1898 | [Schwalb](schwalb) |
 | Schwander | 1 | 1881 | [Schwander](schwander) |
 | Schwanenfeld [?] | 6 | 1886-1897 | [Schwanenfeld](schwanenfeld) |
-| Schwarz | 22 | 1878-1899 | [Schwarz](schwarz) |
+| Schwarz | 24 | 1878-1899 | [Schwarz](schwarz) |
 | Schwarz Michel [?] | 1 | 1899 | [Schwarz Michel](schwarz-michel) |
 | Schwarz Rachel [?] | 1 | 1896 | [Schwarz Rachel](schwarz-rachel) |
 | Schwarz Richel [?] | 1 | 1898 | [Schwarz Richel](schwarz-richel) |
@@ -312,6 +321,8 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Schwarzman [?] | 1 | 1894 | [Schwarzman](schwarzman) |
 | Schweber | 1 | 1881 | [Schweber](schweber) |
 | Schweid | 1 | 1877 | [Schweid](schweid) |
+| Schweifel [?] | 1 | 1885 | [Schweifel](schweifel) |
+| Schweiger | 1 | 1880 | [Schweiger](schweiger) |
 | Schweiry [?] | 1 | 1892 | [Schweiry](schweiry) |
 | Schweiss | 1 | 1895 | [Schweiss](schweiss) |
 | Schweitzer | 1 | 1882 | [Schweitzer](schweitzer) |
@@ -325,7 +336,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Seelz [?] | 1 | 1877 | [Seelz](seelz) |
 | Segler [?] | 2 | 1898 | [Segler](segler) |
 | Seidelbach [?] | 1 | 1898 | [Seidelbach](seidelbach) |
-| Seiden [?] | 9 | 1880-1898 | [Seiden](seiden) |
+| Seiden [?] | 10 | 1880-1898 | [Seiden](seiden) |
 | Seidenbaum [?] | 3 | 1890-1896 | [Seidenbaum](seidenbaum) |
 | Seidman | 1 | 1894 | [Seidman](seidman) |
 | Seind [?] | 1 | 1880 | [Seind](seind) |
@@ -358,6 +369,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Siegler | 5 | 1877-1890 | [Siegler](siegler) |
 | Sieglitz [?] | 2 | 1885-1890 | [Sieglitz](sieglitz) |
 | Sieru [?] | 1 | 1895 | [Sieru](sieru) |
+| Sifrs [?] | 1 | 1889 | [Sifrs](sifrs) |
 | Sifskind [?] | 2 | 1883-1884 | [Sifskind](sifskind) |
 | Sifstein [?] | 1 | 1881 | [Sifstein](sifstein) |
 | Silber | 5 | 1877-1889 | [Silber](silber) |
@@ -369,11 +381,12 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Simber [?] | 1 | 1880 | [Simber](simber) |
 | Simon | 1 | 1898 | [Simon](simon) |
 | Singer [?] | 22 | 1877-1897 | [Singer](singer) |
+| Sinnfeld [?] | 1 | 1880 | [Sinnfeld](sinnfeld) |
 | Sipkind [?] | 1 | 1883 | [Sipkind](sipkind) |
 | Sipskind [?] | 2 | 1887-1890 | [Sipskind](sipskind) |
 | Sirgitz [?] | 1 | 1882 | [Sirgitz](sirgitz) |
 | Siss [?] | 3 | 1894-1899 | [Siss](siss) |
-| Sisskind | 2 | 1897 | [Sisskind](sisskind) |
+| Sisskind | 3 | 1897 | [Sisskind](sisskind) |
 | Sitcher [?] | 1 | 1884 | [Sitcher](sitcher) |
 | Sittenreich [?] | 2 | 1893-1894 | [Sittenreich](sittenreich) |
 | Sitter [?] | 1 | 1879 | [Sitter](sitter) |
@@ -391,8 +404,8 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Solat [?] | 1 | 1886 | [Solat](solat) |
 | Soldinger | 1 | 1895 | [Soldinger](soldinger) |
 | Solender [?] | 3 | 1882-1898 | [Solender](solender) |
-| Somer [?] | 6 | 1877-1898 | [Somer](somer) |
-| Sommer | 8 | 1881-1895 | [Sommer](sommer) |
+| Somer [?] | 7 | 1877-1898 | [Somer](somer) |
+| Sommer | 9 | 1880-1895 | [Sommer](sommer) |
 | Sonenfeld | 1 | 1877 | [Sonenfeld](sonenfeld) |
 | Songer [?] | 1 | 1892 | [Songer](songer) |
 | Sonnabend | 1 | 1878 | [Sonnabend](sonnabend) |
@@ -409,14 +422,15 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Spenadel [?] | 7 | 1884-1895 | [Spenadel](spenadel) |
 | Sper [?] | 1 | 1878 | [Sper](sper) |
 | Sperandel [?] | 1 | 1884 | [Sperandel](sperandel) |
-| Sperber | 13 | 1880-1897 | [Sperber](sperber) |
+| Sperber [?] | 14 | 1880-1897 | [Sperber](sperber) |
 | Spiegel | 14 | 1877-1898 | [Spiegel](spiegel) |
 | Spiel [?] | 1 | 1896 | [Spiel](spiel) |
 | Spieler [?] | 10 | 1882-1899 | [Spieler](spieler) |
-| Spielholz | 7 | 1877-1896 | [Spielholz](spielholz) |
+| Spielholz | 9 | 1877-1896 | [Spielholz](spielholz) |
 | Spielman | 2 | 1878-1894 | [Spielman](spielman) |
 | Spielmann [?] | 1 | 1889 | [Spielmann](spielmann) |
 | Spielvogel | 13 | 1877-1899 | [Spielvogel](spielvogel) |
+| Spilner [?] | 1 | 1885 | [Spilner](spilner) |
 | Spinad | 1 | 1881 | [Spinad](spinad) |
 | Spindler | 2 | 1895-1896 | [Spindler](spindler) |
 | Spiny [?] | 1 | 1884 | [Spiny](spiny) |
@@ -427,11 +441,13 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Spirg [?] | 2 | 1895-1899 | [Spirg](spirg) |
 | Spiry [?] | 1 | 1899 | [Spiry](spiry) |
 | Spitzer [?] | 1 | 1887 | [Spitzer](spitzer) |
+| Spiwader [?] | 1 | 1880 | [Spiwader](spiwader) |
 | Spol [?] | 6 | 1883-1892 | [Spol](spol) |
 | Sporn [?] | 1 | 1878 | [Sporn](sporn) |
 | Spray [?] | 1 | 1886 | [Spray](spray) |
-| Springer [?] | 13 | 1878-1897 | [Springer](springer) |
-| Sprung | 8 | 1878-1898 | [Sprung](sprung) |
+| Springer [?] | 14 | 1878-1899 | [Springer](springer) |
+| Sprung | 10 | 1878-1898 | [Sprung](sprung) |
+| Sprungel [?] | 1 | 1886 | [Sprungel](sprungel) |
 | Sprunger | 1 | 1894 | [Sprunger](sprunger) |
 | Spun [?] | 1 | 1884 | [Spun](spun) |
 | Spur [?] | 1 | 1894 | [Spur](spur) |
@@ -450,9 +466,9 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Steber [?] | 1 | 1899 | [Steber](steber) |
 | Stechler [?] | 4 | 1888-1897 | [Stechler](stechler) |
 | Steger [?] | 2 | 1891-1898 | [Steger](steger) |
-| Steiger [?] | 3 | 1881-1891 | [Steiger](steiger) |
-| Steiglitz | 2 | 1879-1884 | [Steiglitz](steiglitz) |
-| Steim [?] | 1 | 1885 | [Steim](steim) |
+| Steiger [?] | 4 | 1877-1891 | [Steiger](steiger) |
+| Steiglitz | 3 | 1879-1895 | [Steiglitz](steiglitz) |
+| Steim [?] | 2 | 1884-1885 | [Steim](steim) |
 | Steimel [?] | 1 | 1882 | [Steimel](steimel) |
 | Steimer [?] | 1 | 1892 | [Steimer](steimer) |
 | Stein [?] | 6 | 1878-1898 | [Stein](stein) |
@@ -460,9 +476,10 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Steinbach | 1 | 1880 | [Steinbach](steinbach) |
 | Steinberg | 5 | 1885-1899 | [Steinberg](steinberg) |
 | Steineier [?] | 1 | 1891 | [Steineier](steineier) |
-| Steiner [?] | 24 | 1877-1899 | [Steiner](steiner) |
+| Steiner [?] | 29 | 1877-1899 | [Steiner](steiner) |
 | Steinery [?] | 1 | 1889 | [Steinery](steinery) |
 | Steinfeld | 1 | 1895 | [Steinfeld](steinfeld) |
+| Steinkauf [?] | 1 | 1878 | [Steinkauf](steinkauf) |
 | Steinlauf [?] | 3 | 1886-1892 | [Steinlauf](steinlauf) |
 | Steinlaufer [?] | 1 | 1898 | [Steinlaufer](steinlaufer) |
 | Steinling [?] | 2 | 1888-1893 | [Steinling](steinling) |
@@ -472,6 +489,8 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Steinstling [?] | 1 | 1899 | [Steinstling](steinstling) |
 | Steisenberg [?] | 1 | 1890 | [Steisenberg](steisenberg) |
 | Stemmel [?] | 1 | 1880 | [Stemmel](stemmel) |
+| Stepal [?] | 1 | 1880 | [Stepal](stepal) |
+| Stepe [?] | 1 | 1896 | [Stepe](stepe) |
 | Stern | 15 | 1877-1899 | [Stern](stern) |
 | Sterner [?] | 1 | 1893 | [Sterner](sterner) |
 | Sternlicht | 1 | 1896 | [Sternlicht](sternlicht) |
@@ -502,11 +521,12 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Streim [?] | 4 | 1877-1891 | [Streim](streim) |
 | Strein [?] | 1 | 1897 | [Strein](strein) |
 | Streit [?] | 3 | 1885-1890 | [Streit](streit) |
+| Stremler [?] | 1 | 1884 | [Stremler](stremler) |
 | Strenger [?] | 1 | 1887 | [Strenger](strenger) |
 | Stroh [?] | 3 | 1883-1891 | [Stroh](stroh) |
-| Strohbing [?] | 1 | 1890 | [Strohbing](strohbing) |
+| Strohbing [?] | 2 | 1890-1891 | [Strohbing](strohbing) |
 | Strohbinger [?] | 1 | 1887 | [Strohbinger](strohbinger) |
-| Strom [?] | 8 | 1884-1897 | [Strom](strom) |
+| Strom [?] | 10 | 1880-1897 | [Strom](strom) |
 | Stroszman [?] | 1 | 1889 | [Stroszman](stroszman) |
 | Strum [?] | 5 | 1880-1884 | [Strum](strum) |
 | Stub [?] | 1 | 1889 | [Stub](stub) |
@@ -520,16 +540,18 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Stummel [?] | 1 | 1894 | [Stummel](stummel) |
 | Stumpf [?] | 1 | 1889 | [Stumpf](stumpf) |
 | Sturiel [?] | 1 | 1894 | [Sturiel](sturiel) |
-| Sturm [?] | 39 | 1881-1899 | [Sturm](sturm) |
+| Sturm [?] | 41 | 1881-1899 | [Sturm](sturm) |
 | Sturmthal [?] | 1 | 1895 | [Sturmthal](sturmthal) |
 | Sturmwisd [?] | 1 | 1892 | [Sturmwisd](sturmwisd) |
 | Sturonion [?] | 1 | 1888 | [Sturonion](sturonion) |
 | Sturrel [?] | 1 | 1891 | [Sturrel](sturrel) |
 | Sturwald [?] | 1 | 1891 | [Sturwald](sturwald) |
+| Sturz [?] | 1 | 1880 | [Sturz](sturz) |
 | Stys [?] | 1 | 1883 | [Stys](stys) |
-| Subel [?] | 2 | 1882-1883 | [Subel](subel) |
+| Subel [?] | 4 | 1878-1883 | [Subel](subel) |
 | Subert [?] | 1 | 1891 | [Subert](subert) |
 | Sucher [?] | 1 | 1898 | [Sucher](sucher) |
+| Suchetter [?] | 1 | 1880 | [Suchetter](suchetter) |
 | Suchs [?] | 2 | 1889-1890 | [Suchs](suchs) |
 | Suchwald [?] | 1 | 1880 | [Suchwald](suchwald) |
 | Suchwalda [?] | 1 | 1881 | [Suchwalda](suchwalda) |
@@ -540,9 +562,10 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Suene [?] | 2 | 1878 | [Suene](suene) |
 | Sufir [?] | 1 | 1889 | [Sufir](sufir) |
 | Suft [?] | 6 | 1878-1882 | [Suft](suft) |
+| Sufts [?] | 1 | 1886 | [Sufts](sufts) |
 | Suga [?] | 1 | 1889 | [Suga](suga) |
 | Suhd [?] | 1 | 1888 | [Suhd](suhd) |
-| Suiff [?] | 6 | 1878-1887 | [Suiff](suiff) |
+| Suiff [?] | 7 | 1878-1887 | [Suiff](suiff) |
 | Suiffman [?] | 1 | 1882 | [Suiffman](suiffman) |
 | Suipper [?] | 1 | 1881 | [Suipper](suipper) |
 | Suizy [?] | 1 | 1889 | [Suizy](suizy) |
@@ -552,7 +575,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Suly [?] | 1 | 1887 | [Suly](suly) |
 | Sulz [?] | 14 | 1877-1891 | [Sulz](sulz) |
 | Sumer [?] | 1 | 1890 | [Sumer](sumer) |
-| Summer [?] | 1 | 1880 | [Summer](summer) |
+| Summer [?] | 2 | 1880 | [Summer](summer) |
 | Sunct [?] | 1 | 1899 | [Sunct](sunct) |
 | Supis [?] | 1 | 1883 | [Supis](supis) |
 | Supsim [?] | 1 | 1883 | [Supsim](supsim) |
@@ -565,6 +588,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Sussner [?] | 1 | 1878 | [Sussner](sussner) |
 | Sustral [?] | 1 | 1891 | [Sustral](sustral) |
 | Suttein [?] | 1 | 1882 | [Suttein](suttein) |
+| Symane [?] | 1 | 1878 | [Symane](symane) |
 | Syna [?] | 3 | 1879-1884 | [Syna](syna) |
 | Synag [?] | 1 | 1891 | [Synag](synag) |
 | Syneche [?] | 1 | 1881 | [Syneche](syneche) |
@@ -639,12 +663,14 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Tranyetel [?] | 1 | 1885 | [Tranyetel](tranyetel) |
 | Trau [?] | 1 | 1893 | [Trau](trau) |
 | Trauberman [?] | 2 | 1889-1890 | [Trauberman](trauberman) |
+| Traum [?] | 1 | 1884 | [Traum](traum) |
 | Traunschehrer [?] | 1 | 1884 | [Traunschehrer](traunschehrer) |
 | Traur [?] | 1 | 1880 | [Traur](traur) |
 | Trausend [?] | 1 | 1898 | [Trausend](trausend) |
 | Traustein [?] | 2 | 1892-1893 | [Traustein](traustein) |
 | Treiger [?] | 2 | 1888-1891 | [Treiger](treiger) |
 | Treing [?] | 2 | 1877-1881 | [Treing](treing) |
+| Trenkner [?] | 1 | 1894 | [Trenkner](trenkner) |
 | Treurig [?] | 1 | 1893 | [Treurig](treurig) |
 | Trieger [?] | 3 | 1894-1897 | [Trieger](trieger) |
 | Triger [?] | 3 | 1882-1892 | [Triger](triger) |
@@ -676,7 +702,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Vogeljung [?] | 1 | 1878 | [Vogeljung](vogeljung) |
 | Vollman [?] | 1 | 1882 | [Vollman](vollman) |
 | Vorschin [?] | 8 | 1880-1887 | [Vorschin](vorschin) |
-| Vorschirn [?] | 2 | 1898-1899 | [Vorschirn](vorschirn) |
+| Vorschirn [?] | 3 | 1898-1899 | [Vorschirn](vorschirn) |
 | Vortreflich [?] | 3 | 1877-1887 | [Vortreflich](vortreflich) |
 | Wachs [?] | 5 | 1884-1897 | [Wachs](wachs) |
 | Wachsberg | 6 | 1880-1895 | [Wachsberg](wachsberg) |

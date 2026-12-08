@@ -5,7 +5,7 @@ description: "Index entries for the surname Schindel in the Jewish civil registr
 
 # Schindel
 
-16 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+17 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -36,6 +36,7 @@ description: "Index entries for the surname Schindel in the Jewish civil registr
 | Simche | 1880 | 198 | 180 | 335 |  | [scan 128](../tarnow/55222/indexes/deaths-1877-1899/scan-128) | [scan 128](https://photos.szukajwarchiwach.gov.pl/e490cb0b95dde6e4c6f51667730091f9e96b4b119212cf6bca9ce55d6d2514a1_max) |
 | Laje | 1881 | 46 | 218 | 338 | given [?] | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
 | Salkol | 1884 | 183 | 53 | 343 | given [?] | [scan 132](../tarnow/55222/indexes/deaths-1877-1899/scan-132) | [scan 132](https://photos.szukajwarchiwach.gov.pl/f4424c86497c4463e9c7be22572532da5d69640fec22c58162cc59a6144e122a_max) |
+| Rosa | 1884 | 203 | 172 | 344 | pozycyj [?] | [scan 133](../tarnow/55222/indexes/deaths-1877-1899/scan-133) | [scan 133](https://photos.szukajwarchiwach.gov.pl/f0ba1aab29f7469a1e47bed7c69e18279174dca5d998df111175e46ba787436b_max) |
 | Mira | 1885 | 239 | 34 | 345 | given [?] | [scan 133](../tarnow/55222/indexes/deaths-1877-1899/scan-133) | [scan 133](https://photos.szukajwarchiwach.gov.pl/f0ba1aab29f7469a1e47bed7c69e18279174dca5d998df111175e46ba787436b_max) |
 | Liebe | 1885 | 239 | 35 | 345 |  | [scan 133](../tarnow/55222/indexes/deaths-1877-1899/scan-133) | [scan 133](https://photos.szukajwarchiwach.gov.pl/f0ba1aab29f7469a1e47bed7c69e18279174dca5d998df111175e46ba787436b_max) |
 | Debora | 1885 | 268 | 208 | 347 |  | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |

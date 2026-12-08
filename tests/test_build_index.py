@@ -31,6 +31,29 @@ years: 1891
 | Rosenbluth [?] | Sara | 1891 | 144 | 215 |
 '''
 
+SCAN_NUMERIC_UNCERTAIN = '''---
+archive: Test Archive
+zespol: 55222
+unit: 5832228
+book: Indeks zgonow 1877-1899
+scan: 901
+pages: 1-2
+scan_url: https://photos.example.gov.pl/def456_max
+letters: S
+years: 1898-1899
+---
+
+# Deaths index, scan 901
+
+## Page 1
+
+| Surname | Given name / note | Rok | karty | pozycyj |
+|---|---|---|---|---|
+| Schwarz | Seindel | 1898 | 184 [?] | 209 |
+| Springer | Israel | 1899 | 26 | 142 [?] |
+| Steiner | Mature [?] | 1886 | 328 | - |
+'''
+
 
 class BuildIndexTest(unittest.TestCase):
     def make_repo(self):
@@ -78,6 +101,51 @@ class BuildIndexTest(unittest.TestCase):
         self.assertEqual(data[0]['s'], 'Rosenberg')
         self.assertEqual(data[0]['u'], 'surnames/rosenberg')
         self.assertTrue(data[0]['o'].startswith('https://photos.example.gov.pl/'))
+
+
+class NumericUncertaintyTest(unittest.TestCase):
+    """Regression: rows with [?] in karty or pozycyj must not be dropped."""
+
+    def make_repo(self):
+        tmp = Path(tempfile.mkdtemp())
+        scan_dir = tmp / 'tarnow' / '55222' / 'indexes' / 'deaths-1877-1899'
+        scan_dir.mkdir(parents=True)
+        shutil.copytree(ROOT / '_data', tmp / '_data')
+        (scan_dir / 'scan-901.md').write_text(SCAN_NUMERIC_UNCERTAIN, encoding='utf-8')
+        self.addCleanup(shutil.rmtree, tmp)
+        return tmp
+
+    def test_uncertain_karty_row_kept_with_marker(self):
+        tmp = self.make_repo()
+        names, rows = build_index.build(tmp)
+        self.assertEqual((names, rows), (3, 3))
+        page = (tmp / 'surnames' / 'schwarz.md').read_text(encoding='utf-8')
+        self.assertIn('| Seindel | 1898 | 184 | 209 | 1 | karty [?] |', page)
+
+    def test_uncertain_pozycyj_row_kept_with_marker(self):
+        tmp = self.make_repo()
+        build_index.build(tmp)
+        page = (tmp / 'surnames' / 'springer.md').read_text(encoding='utf-8')
+        self.assertIn('| Israel | 1899 | 26 | 142 | 1 | pozycyj [?] |', page)
+
+    def test_missing_act_number_row_kept(self):
+        tmp = self.make_repo()
+        build_index.build(tmp)
+        page = (tmp / 'surnames' / 'steiner.md').read_text(encoding='utf-8')
+        self.assertIn('| Mature | 1886 | 328 | - | 1 | given [?] |', page)
+
+    def test_numeric_uncertainty_in_search_data(self):
+        import json
+        tmp = self.make_repo()
+        build_index.build(tmp)
+        data = json.loads((tmp / 'search-index.json').read_text(encoding='utf-8'))
+        self.assertEqual(len(data), 3)
+        by_surname = {e['s']: e for e in data}
+        self.assertEqual(by_surname['Schwarz']['k'], '184')
+        self.assertEqual(by_surname['Schwarz']['x'], 'karty')
+        self.assertEqual(by_surname['Springer']['p'], '142')
+        self.assertEqual(by_surname['Springer']['x'], 'pozycyj')
+        self.assertEqual(by_surname['Steiner']['p'], '-')
 
     def test_real_repo_output_is_fresh(self):
         before = {p.name: p.read_text(encoding='utf-8') for p in (ROOT / 'surnames').glob('*.md')}

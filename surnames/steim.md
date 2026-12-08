@@ -5,7 +5,7 @@ description: "Index entries for the surname Steim in the Jewish civil registry o
 
 # Steim
 
-1 index entry, deaths 1885-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1884-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Steim in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Feiga | 1884 | 214 | 240 | 345 | surname [?] karty [?] | [scan 133](../tarnow/55222/indexes/deaths-1877-1899/scan-133) | [scan 133](https://photos.szukajwarchiwach.gov.pl/f0ba1aab29f7469a1e47bed7c69e18279174dca5d998df111175e46ba787436b_max) |
 | Feiga | 1885 | 269 | 211 | 347 | surname [?] | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
 
 [Back to the surname list](index)

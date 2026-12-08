@@ -5,7 +5,7 @@ description: "Index entries for the surname Salomon in the Jewish civil registry
 
 # Salomon
 
-19 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+20 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,6 +31,7 @@ description: "Index entries for the surname Salomon in the Jewish civil registry
 | Aide | 1877 | 4 | 24 | 323 | given [?] | [scan 125](../tarnow/55222/indexes/deaths-1877-1899/scan-125) | [scan 125](https://photos.szukajwarchiwach.gov.pl/352a6b655ab7211698d2cddcd553aeda60633976502458cfc4aa66fe2258c443_max) |
 | Israel | 1877 | 38 | 227 | 330 |  | [scan 126](../tarnow/55222/indexes/deaths-1877-1899/scan-126) | [scan 126](https://photos.szukajwarchiwach.gov.pl/eeaaa47b80a37fb149c32a3c759cab142091ba57097edb0af44c332bb68a9308_max) |
 | umarla bez imienia (died unnamed) | 1879 | 163 | 258 | 334 |  | [scan 128](../tarnow/55222/indexes/deaths-1877-1899/scan-128) | [scan 128](https://photos.szukajwarchiwach.gov.pl/e490cb0b95dde6e4c6f51667730091f9e96b4b119212cf6bca9ce55d6d2514a1_max) |
+| Majzor Chaym | 1880 | 230 | 261 | 336 | given [?] pozycyj [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
 | Abraham Bner | 1880 | 231 | 372 | 336 | given [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
 | Salmon | 1881 | 17 | 44 | 337 | given [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
 | Sifel | 1881 | 17 | 45 | 337 | given [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
