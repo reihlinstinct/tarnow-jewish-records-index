@@ -48,5 +48,6 @@ Transcribed so far (R block scans 120-124, S block from scan 125):
 | [scan-159.md](scan-159.md) | 159 | 414 | V | 1897-1899 |
 | [scan-160.md](scan-160.md) | 160 | 423 | W | 1877-1878 |
 | [scan-161.md](scan-161.md) | 161 | 424-425 | W | 1878-1880 |
+| [scan-162.md](scan-162.md) | 162 | 426-427 | W | 1880-1882 |
 
 The full book has 174 scans. More will be added.
