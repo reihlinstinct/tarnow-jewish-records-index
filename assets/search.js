@@ -20,6 +20,11 @@
     });
   }
 
+  function unc(r, field) {
+    var fields = (r.x || '').split(' ');
+    return fields.indexOf(field) !== -1 ? ' [?]' : '';
+  }
+
   function render(query, rows) {
     var he = 'תוצאות', en = 'results';
     status.textContent = rows.length + ' ' + en + ' · ' + rows.length + ' ' + he;
@@ -31,8 +36,8 @@
       '<th scope="col" lang="en">Act (karty/pozycyj)</th>' +
       '<th scope="col" lang="en">Scan</th></tr></thead><tbody>';
     rows.slice(0, 200).forEach(function (r) {
-      html += '<tr><td><a href="' + esc(r.u) + '">' + esc(r.s) + '</a></td><td>' + esc(r.g) +
-        '</td><td>' + esc(r.y) + '</td><td>' + esc(r.k) + '/' + esc(r.p) +
+      html += '<tr><td><a href="' + esc(r.u) + '">' + esc(r.s) + unc(r, 'surname') + '</a></td><td>' + esc(r.g) + unc(r, 'given') +
+        '</td><td>' + esc(r.y) + '</td><td>' + esc(r.k) + unc(r, 'karty') + '/' + esc(r.p) + unc(r, 'pozycyj') +
         '</td><td><a href="' + esc(r.o) + '" lang="en">scan ' + esc(r.n) + '</a></td></tr>';
     });
     out.innerHTML = html + '</tbody></table>';

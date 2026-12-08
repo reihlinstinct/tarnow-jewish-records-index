@@ -102,6 +102,22 @@ class BuildIndexTest(unittest.TestCase):
         self.assertEqual(data[0]['u'], 'surnames/rosenberg')
         self.assertTrue(data[0]['o'].startswith('https://photos.example.gov.pl/'))
 
+    def test_surname_uncertainty_in_search_data(self):
+        import json
+        tmp = self.make_repo()
+        build_index.build(tmp)
+        data = json.loads((tmp / 'search-index.json').read_text(encoding='utf-8'))
+        by_surname = {e['s']: e for e in data}
+        self.assertEqual(by_surname['Rosenbluth']['x'], 'surname')
+        self.assertNotIn('x', by_surname['Rosenberg'])
+
+    def test_search_js_renders_uncertainty_for_every_field(self):
+        js = (ROOT / 'assets' / 'search.js').read_text(encoding='utf-8')
+        self.assertIn('r.x', js)
+        self.assertIn('[?]', js)
+        for field in ('surname', 'given', 'karty', 'pozycyj'):
+            self.assertIn(f"unc(r, '{field}')", js)
+
 
 class NumericUncertaintyTest(unittest.TestCase):
     """Regression: rows with [?] in karty or pozycyj must not be dropped."""
@@ -134,6 +150,15 @@ class NumericUncertaintyTest(unittest.TestCase):
         page = (tmp / 'surnames' / 'steiner.md').read_text(encoding='utf-8')
         self.assertIn('| Mature | 1886 | 328 | - | 1 | given [?] |', page)
 
+    def test_given_uncertainty_in_search_data(self):
+        import json
+        tmp = self.make_repo()
+        build_index.build(tmp)
+        data = json.loads((tmp / 'search-index.json').read_text(encoding='utf-8'))
+        by_surname = {e['s']: e for e in data}
+        self.assertEqual(by_surname['Steiner']['x'], 'given')
+        self.assertEqual(by_surname['Steiner']['p'], '-')
+
     def test_numeric_uncertainty_in_search_data(self):
         import json
         tmp = self.make_repo()
@@ -145,7 +170,6 @@ class NumericUncertaintyTest(unittest.TestCase):
         self.assertEqual(by_surname['Schwarz']['x'], 'karty')
         self.assertEqual(by_surname['Springer']['p'], '142')
         self.assertEqual(by_surname['Springer']['x'], 'pozycyj')
-        self.assertEqual(by_surname['Steiner']['p'], '-')
 
     def test_real_repo_output_is_fresh(self):
         before = {p.name: p.read_text(encoding='utf-8') for p in (ROOT / 'surnames').glob('*.md')}
