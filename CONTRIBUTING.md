@@ -7,3 +7,4 @@
 - Only add records from public archive indexes, with the direct scan URL in the file header.
 - No living people, no personal data about anyone alive, no phone numbers, emails, ID numbers or tokens. `python tools/pii_scan.py` must pass.
 - File layout: `tarnow/<zespol>/indexes/<book>/scan-NNN.md`, and `tarnow/<zespol>/acts/` for transcribed acts.
+- After adding or changing a scan file, run `python tools/pii_scan.py` and `python tools/build_index.py` and commit the regenerated `surnames/` pages and `index.md` in the same signed commit. CI fails if they drift.

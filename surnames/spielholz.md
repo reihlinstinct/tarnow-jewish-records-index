@@ -1,0 +1,41 @@
+---
+title: "Spielholz - Tarnow Jewish records index"
+description: "Index entries for the surname Spielholz in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+---
+
+# Spielholz
+
+9 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+
+
+<section class="table-guide" aria-labelledby="table-guide-heading">
+  <h2 id="table-guide-heading">About this table · <span lang="he" dir="rtl">על הטבלה</span> · <span lang="pl">Polish (original)</span></h2>
+  <p lang="en">This page is a verbatim transcription of a handwritten index. Only the labels are translated; every entry is exactly as read from the scan.</p>
+  <p lang="he" dir="rtl">העמוד הוא תעתיק מדויק של אינדקס בכתב יד. תורגמו רק הכותרות; הרשומות עצמן מובאות כפי שנקראו מהסריקה.</p>
+  <table>
+    <thead>
+      <tr><th scope="col" lang="pl">Polish (original)</th><th scope="col" lang="en">English</th><th scope="col" lang="he" dir="rtl">עברית</th></tr>
+    </thead>
+    <tbody>
+      <tr><td lang="pl">Imię i nazwisko</td><td lang="en">Given name and surname</td><td lang="he" dir="rtl">שם פרטי ושם משפחה</td></tr>
+      <tr><td lang="pl">Rok</td><td lang="en">Year (of death)</td><td lang="he" dir="rtl">שנת הפטירה</td></tr>
+      <tr><td lang="pl">Liczba: karty</td><td lang="en">Register page (karty)</td><td lang="he" dir="rtl">עמוד בפנקס (karty)</td></tr>
+      <tr><td lang="pl">pozycyj</td><td lang="en">Act number</td><td lang="he" dir="rtl">מספר רשומה</td></tr>
+      <tr><td lang="pl">nieżywe urodzone</td><td lang="en">Stillborn</td><td lang="he" dir="rtl">נולד מת</td></tr>
+    </tbody>
+  </table>
+</section>
+
+| Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
+|---|---|---|---|---|---|---|---|
+| Chaym | 1877 | 26 | 155 | 330 |  | [scan 126](../tarnow/55222/indexes/deaths-1877-1899/scan-126) | [scan 126](https://photos.szukajwarchiwach.gov.pl/eeaaa47b80a37fb149c32a3c759cab142091ba57097edb0af44c332bb68a9308_max) |
+| Laje | 1880 | 199 | 183 | 335 |  | [scan 128](../tarnow/55222/indexes/deaths-1877-1899/scan-128) | [scan 128](https://photos.szukajwarchiwach.gov.pl/e490cb0b95dde6e4c6f51667730091f9e96b4b119212cf6bca9ce55d6d2514a1_max) |
+| Leizer | 1880 | 248 | 457 | 337 | karty [?] | [scan 129](../tarnow/55222/indexes/deaths-1877-1899/scan-129) | [scan 129](https://photos.szukajwarchiwach.gov.pl/8341e0e4ce2657152a1708eca25394d90710823d21a17e1f968bc37960634e41_max) |
+| Berl | 1883 | 151 | 126 | 342 |  | [scan 132](../tarnow/55222/indexes/deaths-1877-1899/scan-132) | [scan 132](https://photos.szukajwarchiwach.gov.pl/f4424c86497c4463e9c7be22572532da5d69640fec22c58162cc59a6144e122a_max) |
+| Fishel | 1884 | 203 | 172 | 344 | pozycyj [?] | [scan 133](../tarnow/55222/indexes/deaths-1877-1899/scan-133) | [scan 133](https://photos.szukajwarchiwach.gov.pl/f0ba1aab29f7469a1e47bed7c69e18279174dca5d998df111175e46ba787436b_max) |
+| Dresel | 1886 | 307 | 134 | 348 | given [?] | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
+| Berl | 1889 | 96 | 232 | 355 |  | [scan 138](../tarnow/55222/indexes/deaths-1877-1899/scan-138) | [scan 138](https://photos.szukajwarchiwach.gov.pl/8dbb6e94b7ffda75452bea0c2acd0ea21027592e18a4a764705df0fd461e11c9_max) |
+| Ettel | 1894 | 352 | 196 | 367 |  | [scan 144](../tarnow/55222/indexes/deaths-1877-1899/scan-144) | [scan 144](https://photos.szukajwarchiwach.gov.pl/6fe735131429de1e204081ec1f1eac2d75a725039ddbedb1c1ace3bc5c5d8236_max) |
+| Ryfka | 1896 | 72 | 186 | 371 |  | [scan 146](../tarnow/55222/indexes/deaths-1877-1899/scan-146) | [scan 146](https://photos.szukajwarchiwach.gov.pl/e35bd1ac9ee34be73fffb39a67551d2695df9ca69148eb5dfb65898cb570ae09_max) |
+
+[Back to the surname list](index)
