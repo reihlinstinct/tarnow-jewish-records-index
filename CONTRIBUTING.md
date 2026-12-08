@@ -1,5 +1,6 @@
 # Contributing
 
+- All commits must be GPG-signed and show Verified on GitHub.
 - Work on a branch or fork and open a PR. One scan or one focused fix per PR. Never push to `main` and never merge your own PR.
 - Transcribe what the handwriting says. Mark any uncertain reading with `[?]`. Do not normalise spellings, do not merge variants.
 - Keep inference out of the data files. Notes about who someone might be do not belong here.

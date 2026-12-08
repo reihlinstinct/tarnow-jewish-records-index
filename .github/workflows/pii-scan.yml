@@ -20,3 +20,23 @@ jobs:
             echo "### PII scan and tests"
             echo "Scanned tracked text files for emails, phones, ID-like numbers and tokens; ran unit tests."
           } >> "$GITHUB_STEP_SUMMARY"
+  signed-commits:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Verify every commit is GPG-signed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          bad=0
+          for sha in $(git rev-list HEAD); do
+            v=$(gh api "repos/${{ github.repository }}/commits/$sha" --jq '.commit.verification.verified')
+            [ "$v" = "true" ] || { echo "unsigned: $sha"; bad=1; }
+          done
+          echo "### Signature check" >> "$GITHUB_STEP_SUMMARY"
+          echo "Every commit on main must show Verified on GitHub." >> "$GITHUB_STEP_SUMMARY"
+          exit $bad
