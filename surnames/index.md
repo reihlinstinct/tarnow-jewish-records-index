@@ -950,6 +950,26 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Kutstein [?] | 1 | 1889 | [Kutstein](kutstein) |
 | Kuttler [?] | 1 | 1877 | [Kuttler](kuttler) |
 | Kwadratstein [?] | 2 | 1898-1899 | [Kwadratstein](kwadratstein) |
+| Lanctman [?] | 1 | 1877 | [Lanctman](lanctman) |
+| Landau | 1 | 1877 | [Landau](landau) |
+| Langer [?] | 1 | 1878 | [Langer](langer) |
+| Laufer | 2 | 1877 | [Laufer](laufer) |
+| Leib | 2 | 1877 | [Leib](leib) |
+| Leibel [?] | 1 | 1878 | [Leibel](leibel) |
+| Leig [?] | 1 | 1877 | [Leig](leig) |
+| Leiser [?] | 1 | 1877 | [Leiser](leiser) |
+| Leisten [?] | 2 | 1877 | [Leisten](leisten) |
+| Leser [?] | 3 | 1877-1878 | [Leser](leser) |
+| Leuchter [?] | 1 | 1877 | [Leuchter](leuchter) |
+| Lich [?] | 1 | 1877 | [Lich](lich) |
+| Lichtenberg [?] | 1 | 1877 | [Lichtenberg](lichtenberg) |
+| Lichtinger [?] | 1 | 1877 | [Lichtinger](lichtinger) |
+| Lichtman | 1 | 1877 | [Lichtman](lichtman) |
+| Limer [?] | 1 | 1877 | [Limer](limer) |
+| Lindel [?] | 1 | 1877 | [Lindel](lindel) |
+| Lubaor [?] | 1 | 1877 | [Lubaor](lubaor) |
+| Lustblau [?] | 1 | 1877 | [Lustblau](lustblau) |
+| Lustig [?] | 1 | 1877 | [Lustig](lustig) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |
