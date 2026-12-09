@@ -5,7 +5,7 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 
 # Klein
 
-25 index entries, deaths 1877-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+29 index entries, deaths 1877-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -53,5 +53,9 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 | Chaja | 1881 | 70 | 362 | 175 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
 | Meche | 1882 | 78 | 26 | 175 | given [?] | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
 | Rachel | 1882 | 81 | 43 | 175 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Feiga | 1882 | 97 | 113 | 176 |  | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
+| Blume | 1882 | 111 | 224 | 176 |  | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
+| Markus Dawid | 1883 | 136 | 39 | 176 |  | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
+| Heisel | 1883 | 163 | 190 | 177 | given [?] | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
 
 [Back to the surname list](index)

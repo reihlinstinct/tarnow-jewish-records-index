@@ -5,7 +5,7 @@ description: "Index entries for the surname Kichel in the Jewish civil registry 
 
 # Kichel
 
-1 index entry, deaths 1880-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1880-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Kichel in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Jozef | 1880 | 199 | 184 | 171 | surname [?] | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
+| Henoch | 1882 | 91 | 106 | 176 | surname [?] | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
 
 [Back to the surname list](index)
