@@ -5,7 +5,7 @@ description: "Index entries for the surname Friedman in the Jewish civil registr
 
 # Friedman
 
-3 index entries, deaths 1877-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,8 +28,11 @@ description: "Index entries for the surname Friedman in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Rywka | 1877 | 30 | 180 | 66 |  | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
-| Abe Sutke | 1877 | 49 | 292 | 66 | given [?] | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
-| umarla bez imienia (died unnamed) | 1878 | 67 | 41 | 66 |  | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
+| Rywka | 1877 | 30 | 180 | 79 |  | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
+| Abe Sutke | 1877 | 49 | 292 | 79 | given [?] | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
+| umarla bez imienia (died unnamed) | 1878 | 67 | 41 | 79 |  | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
+| Chaja | 1878 | 94 | 204 | 80 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
+| niezywo urodzone (stillborn) | 1879 | 147 | 161 | 80 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
+| Israel Izak | 1880 | 216 | 287 | 81 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
 
 [Back to the surname list](index)

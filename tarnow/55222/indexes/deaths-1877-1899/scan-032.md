@@ -5,19 +5,19 @@ sygnatura: 33/276/0/-/79
 unit: 5832228
 book: Indeks zgonow 1877-1899
 scan: 32
-pages: 66
+pages: 79
 scan_url: https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max
 unit_url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/5832228
 letters: F
 years: 1877-1878
 ---
 
-# Deaths index 1877-1899, scan 32 (pages 66)
+# Deaths index 1877-1899, scan 32 (pages 79)
 
 Handwriting readings; uncertain readings marked [?]. Columns as in the original:
 Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj (act no.)
 
-## Page 66
+## Page 79
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|

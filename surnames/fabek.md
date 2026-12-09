@@ -28,6 +28,6 @@ description: "Index entries for the surname Fabek in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Marjem | 1878 | 78 | 105 | 66 | surname [?] | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
+| Marjem | 1878 | 78 | 105 | 79 | surname [?] | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
 
 [Back to the surname list](index)
