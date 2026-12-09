@@ -5,7 +5,7 @@ description: "Index entries for the surname Leser in the Jewish civil registry o
 
 # Leser
 
-9 index entries, deaths 1877-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1877-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,7 @@ description: "Index entries for the surname Leser in the Jewish civil registry o
 | Cheel | 1878 | 91 | 182 | 206 | given [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
 | Chaja Bruche | 1878 | 113 | 314 | 206 | given [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
 | Israel | 1879 | 142 | 132 | 207 |  | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
+| Matha | 1880 | 239 | 411 | 208 | given [?] | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
+| Wolf | 1881 | 19 | 59 | 209 | surname [?] | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
 
 [Back to the surname list](index)

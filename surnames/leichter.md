@@ -5,7 +5,7 @@ description: "Index entries for the surname Leichter in the Jewish civil registr
 
 # Leichter
 
-1 index entry, deaths 1878-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1878-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Leichter in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Efraim | 1878 | 99 | 229 | 206 | surname [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
+| Brattes | 1881 | 44 | 208 | 209 | surname [?] given [?] | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
 
 [Back to the surname list](index)

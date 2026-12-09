@@ -5,7 +5,7 @@ description: "Index entries for the surname Lustblau in the Jewish civil registr
 
 # Lustblau
 
-3 index entries, deaths 1877-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1877-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,10 @@ description: "Index entries for the surname Lustblau in the Jewish civil registr
 | Mayer Morkele | 1877 | 25 | 145 | 205 | surname [?] given [?] | [scan 84](../tarnow/55222/indexes/deaths-1877-1899/scan-084) | [scan 84](https://photos.szukajwarchiwach.gov.pl/004470ca49a14cf0dc23f0f8ddbb2f1cbab0eef22514775dc77158fc393d2b06_max) |
 | Mojzesz | 1878 | 92 | 195 | 206 | surname [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
 | Chana Dina | 1879 | 148 | 164 | 207 | surname [?] pozycyj [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
+| Rachel | 1880 | 226 | 347 | 208 | surname [?] | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
+| Mojzesz Jozef | 1880 | 228 | 359 | 208 |  | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
+| Taube | 1880 | 236 | 408 | 208 |  | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
+| Abraham Dawid | 1881 | 33 | 144 | 209 |  | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
+| Sara | 1881 | 42 | 192 | 209 |  | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
 
 [Back to the surname list](index)
