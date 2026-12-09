@@ -5,7 +5,7 @@ description: "Index entries for the surname Epstein in the Jewish civil registry
 
 # Epstein
 
-4 index entries, deaths 1886-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1886-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,7 @@ description: "Index entries for the surname Epstein in the Jewish civil registry
 | Feiga | 1889 | 58 | 2 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 | Rachel | 1889 | 77 | 116 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 | Benjamin | 1893 | 282 | 90 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| Feiga | 1897 | 135 | 256 | 65 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
+| nie zyjaco urodzone | 1898 | 167 | 124 | 65 | given [?] | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
 
 [Back to the surname list](index)

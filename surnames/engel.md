@@ -5,7 +5,7 @@ description: "Index entries for the surname Engel in the Jewish civil registry o
 
 # Engel
 
-7 index entries, deaths 1884-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1884-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,7 @@ description: "Index entries for the surname Engel in the Jewish civil registry o
 | Chaja Sara | 1888 | 54 | 294 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 | Hinda | 1891 | 170 | 67 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 | Ester | 1892 | 264 | 276 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| Juda | 1895 | 39 | 348 | 64 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
+| Ester | 1898 | 171 | 157 | 65 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
 
 [Back to the surname list](index)

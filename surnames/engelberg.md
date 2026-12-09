@@ -5,7 +5,7 @@ description: "Index entries for the surname Engelberg in the Jewish civil regist
 
 # Engelberg
 
-1 index entry, deaths 1884-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1884-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Engelberg in the Jewish civil regist
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Pinkas | 1884 | 233 | 350 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Feiga Sara | 1899 | 56 | 332 | 65 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
 
 [Back to the surname list](index)

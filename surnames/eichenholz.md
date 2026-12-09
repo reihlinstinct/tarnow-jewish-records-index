@@ -5,7 +5,7 @@ description: "Index entries for the surname Eichenholz in the Jewish civil regis
 
 # Eichenholz
 
-8 index entries, deaths 1881-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1881-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -36,5 +36,8 @@ description: "Index entries for the surname Eichenholz in the Jewish civil regis
 | Gitel Gela | 1892 | 259 | 249 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 | niezywo urodzone (stillborn) | 1893 | 292 | 154 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 | umarla bez imienia (died unnamed) | 1893 | 296 | 174 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| niezywo urodzone (stillborn) | 1895 | 25 | 265 | 64 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
+| Aron Samuel | 1896 | 59 | 107 | 64 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
+| Israel Aron | 1896 | 90 | 289 | 64 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
 
 [Back to the surname list](index)

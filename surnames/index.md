@@ -268,36 +268,41 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Drucker | 5 | 1880-1891 | [Drucker](drucker) |
 | Durchschlag | 3 | 1877-1892 | [Durchschlag](durchschlag) |
 | Durst | 8 | 1877-1897 | [Durst](durst) |
-| Eberstark | 4 | 1877-1893 | [Eberstark](eberstark) |
-| Edelstein | 7 | 1881-1892 | [Edelstein](edelstein) |
-| Eder | 3 | 1883-1888 | [Eder](eder) |
+| Ebendorf [?] | 1 | 1896 | [Ebendorf](ebendorf) |
+| Eberholz [?] | 2 | 1896-1897 | [Eberholz](eberholz) |
+| Eberstark | 5 | 1877-1895 | [Eberstark](eberstark) |
+| Edelstein | 8 | 1881-1896 | [Edelstein](edelstein) |
+| Eder | 4 | 1883-1895 | [Eder](eder) |
 | Ehrenberg | 1 | 1884 | [Ehrenberg](ehrenberg) |
 | Ehrenreich | 1 | 1886 | [Ehrenreich](ehrenreich) |
-| Ehrlich | 27 | 1878-1894 | [Ehrlich](ehrlich) |
-| Ehrman | 7 | 1879-1892 | [Ehrman](ehrman) |
-| Eichenholz | 8 | 1881-1893 | [Eichenholz](eichenholz) |
+| Ehrlich | 29 | 1878-1895 | [Ehrlich](ehrlich) |
+| Ehrman | 8 | 1879-1899 | [Ehrman](ehrman) |
+| Eichenholz | 11 | 1881-1896 | [Eichenholz](eichenholz) |
 | Eiland [?] | 5 | 1881-1894 | [Eiland](eiland) |
 | Eilband | 1 | 1879 | [Eilband](eilband) |
-| Eilend [?] | 3 | 1881-1891 | [Eilend](eilend) |
-| Einhorn | 2 | 1880 | [Einhorn](einhorn) |
+| Eilbaum | 1 | 1896 | [Eilbaum](eilbaum) |
+| Eilend [?] | 5 | 1881-1895 | [Eilend](eilend) |
+| Einhorn | 3 | 1880-1895 | [Einhorn](einhorn) |
 | Einspruch [?] | 1 | 1890 | [Einspruch](einspruch) |
-| Eisen | 7 | 1879-1894 | [Eisen](eisen) |
-| Eisenbach | 4 | 1879-1893 | [Eisenbach](eisenbach) |
+| Eisen | 12 | 1879-1899 | [Eisen](eisen) |
+| Eisenbach | 6 | 1879-1894 | [Eisenbach](eisenbach) |
 | Eisenberg | 6 | 1877-1891 | [Eisenberg](eisenberg) |
 | Eisenschutz | 4 | 1877-1893 | [Eisenschutz](eisenschutz) |
 | Eisenschutz / Eichenholz [overwritten] | 1 | 1893 | [Eisenschutz / Eichenholz [overwritten]](eisenschutz-eichenholz-overwritten) |
 | Eisig | 1 | 1887 | [Eisig](eisig) |
-| Eisner [?] | 2 | 1884-1892 | [Eisner](eisner) |
+| Eisner [?] | 3 | 1884-1899 | [Eisner](eisner) |
 | Elias | 3 | 1889-1892 | [Elias](elias) |
 | Eller | 1 | 1888 | [Eller](eller) |
-| Engel | 7 | 1884-1892 | [Engel](engel) |
-| Engelberg | 1 | 1884 | [Engelberg](engelberg) |
+| Emer | 1 | 1896 | [Emer](emer) |
+| Engel | 9 | 1884-1898 | [Engel](engel) |
+| Engelberg | 2 | 1884-1899 | [Engelberg](engelberg) |
 | Englander | 1 | 1886 | [Englander](englander) |
-| Epstein | 4 | 1886-1893 | [Epstein](epstein) |
+| Eppel [?] | 1 | 1896 | [Eppel](eppel) |
+| Epstein | 6 | 1886-1898 | [Epstein](epstein) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
-| Ettinger | 9 | 1879-1891 | [Ettinger](ettinger) |
+| Ettinger | 10 | 1879-1897 | [Ettinger](ettinger) |
 | Ettlein [?] | 1 | 1888 | [Ettlein](ettlein) |
-| Ezryl [?] | 3 | 1880-1894 | [Ezryl](ezryl) |
+| Ezryl [?] | 4 | 1880-1895 | [Ezryl](ezryl) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
