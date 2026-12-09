@@ -303,6 +303,27 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Ettinger | 10 | 1879-1897 | [Ettinger](ettinger) |
 | Ettlein [?] | 1 | 1888 | [Ettlein](ettlein) |
 | Ezryl [?] | 4 | 1880-1895 | [Ezryl](ezryl) |
+| Fabek [?] | 1 | 1878 | [Fabek](fabek) |
+| Fass [?] | 1 | 1877 | [Fass](fass) |
+| Feit | 1 | 1877 | [Feit](feit) |
+| Feiwel | 2 | 1877 | [Feiwel](feiwel) |
+| Feld | 1 | 1877 | [Feld](feld) |
+| Fenichel | 1 | 1878 | [Fenichel](fenichel) |
+| Fenig | 1 | 1877 | [Fenig](fenig) |
+| Feuer | 1 | 1878 | [Feuer](feuer) |
+| Finder | 2 | 1878 | [Finder](finder) |
+| Fisch | 1 | 1877 | [Fisch](fisch) |
+| Fischbein | 1 | 1877 | [Fischbein](fischbein) |
+| Fischel | 2 | 1878 | [Fischel](fischel) |
+| Flammenhaft [?] | 1 | 1877 | [Flammenhaft](flammenhaft) |
+| Flugelman | 1 | 1878 | [Flugelman](flugelman) |
+| Follman | 1 | 1877 | [Follman](follman) |
+| Frankel | 1 | 1877 | [Frankel](frankel) |
+| Freiman | 1 | 1877 | [Freiman](freiman) |
+| Fried | 1 | 1877 | [Fried](fried) |
+| Friedman | 3 | 1877-1878 | [Friedman](friedman) |
+| Fries | 1 | 1877 | [Fries](fries) |
+| Fuks | 1 | 1877 | [Fuks](fuks) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
