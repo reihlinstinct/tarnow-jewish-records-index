@@ -5,7 +5,7 @@ description: "Index entries for the surname Braw in the Jewish civil registry of
 
 # Braw
 
-7 index entries, deaths 1895-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Braw in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Ester | 1877 | 8 | 45 | 17 |  | [scan 11](../tarnow/55222/indexes/deaths-1877-1899/scan-011) | [scan 11](https://photos.szukajwarchiwach.gov.pl/a9918fa3d0fafb581f91e0c4f05a64a4b58ea8c83d9dc4302399324c6ea7cc10_max) |
 | Chaja Sara | 1895 | 23 | 254 | 6 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Gitel Ruta | 1896 | 43 | 9 | 7 | given [?] | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Feiga | 1896 | 44 | 15 | 7 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |

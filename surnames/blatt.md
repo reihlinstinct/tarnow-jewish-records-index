@@ -5,7 +5,7 @@ description: "Index entries for the surname Blatt in the Jewish civil registry o
 
 # Blatt
 
-8 index entries, deaths 1895-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Blatt in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Izak | 1877 | 57 | 340 | 17 |  | [scan 11](../tarnow/55222/indexes/deaths-1877-1899/scan-011) | [scan 11](https://photos.szukajwarchiwach.gov.pl/a9918fa3d0fafb581f91e0c4f05a64a4b58ea8c83d9dc4302399324c6ea7cc10_max) |
 | Chaya | 1895 | 19 | 230 | 6 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Jozef | 1895 | 34 | 318 | 7 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Chana | 1896 | 49 | 48 | 7 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
