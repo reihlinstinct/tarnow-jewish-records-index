@@ -5,7 +5,7 @@ description: "Index entries for the surname Franzblau in the Jewish civil regist
 
 # Franzblau
 
-6 index entries, deaths 1880-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1880-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,6 @@ description: "Index entries for the surname Franzblau in the Jewish civil regist
 | Nisen | 1883 | 131 | 11 | 83 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
 | Benjamin | 1883 | 140 | 64 | 83 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
 | Matka | 1883 | 149 | 97 | 83 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
+| Rochma | 1885 | 247 | 82 | 85 | given [?] | [scan 35](../tarnow/55222/indexes/deaths-1877-1899/scan-035) | [scan 35](https://photos.szukajwarchiwach.gov.pl/5c6808bc908b04d21c5e75ed2ebb38ba4fc5a0fbd46fb1d60546e28b9dc93746_max) |
 
 [Back to the surname list](index)

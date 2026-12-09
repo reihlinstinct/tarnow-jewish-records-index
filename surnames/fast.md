@@ -5,7 +5,7 @@ description: "Index entries for the surname Fast in the Jewish civil registry of
 
 # Fast
 
-1 index entry, deaths 1881-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1881-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Fast in the Jewish civil registry of
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Jozef | 1881 | 72 | 378 | 82 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
+| Beile | 1884 | 177 | 14 | 84 |  | [scan 35](../tarnow/55222/indexes/deaths-1877-1899/scan-035) | [scan 35](https://photos.szukajwarchiwach.gov.pl/5c6808bc908b04d21c5e75ed2ebb38ba4fc5a0fbd46fb1d60546e28b9dc93746_max) |
 
 [Back to the surname list](index)

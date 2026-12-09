@@ -306,57 +306,72 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Fabek [?] | 1 | 1878 | [Fabek](fabek) |
 | Falk | 2 | 1878-1879 | [Falk](falk) |
 | Fass [?] | 4 | 1877-1881 | [Fass](fass) |
-| Fast | 1 | 1881 | [Fast](fast) |
-| Faust | 2 | 1882-1883 | [Faust](faust) |
+| Fast | 2 | 1881-1884 | [Fast](fast) |
+| Faust | 3 | 1882-1884 | [Faust](faust) |
 | Feig | 1 | 1881 | [Feig](feig) |
-| Feigenbaum | 3 | 1878-1882 | [Feigenbaum](feigenbaum) |
+| Feigenbaum | 5 | 1878-1884 | [Feigenbaum](feigenbaum) |
 | Feinbuch [?] | 2 | 1878 | [Feinbuch](feinbuch) |
 | Feinel [?] | 1 | 1881 | [Feinel](feinel) |
-| Feingold | 1 | 1879 | [Feingold](feingold) |
+| Feingold | 2 | 1879-1885 | [Feingold](feingold) |
 | Feit | 1 | 1877 | [Feit](feit) |
-| Feitel | 1 | 1880 | [Feitel](feitel) |
-| Feiwel | 2 | 1877 | [Feiwel](feiwel) |
-| Feld | 9 | 1877-1883 | [Feld](feld) |
+| Feitel | 3 | 1880-1884 | [Feitel](feitel) |
+| Feiwel | 3 | 1877-1885 | [Feiwel](feiwel) |
+| Feld | 12 | 1877-1885 | [Feld](feld) |
+| Feldbaum | 1 | 1885 | [Feldbaum](feldbaum) |
 | Feldman | 2 | 1881-1883 | [Feldman](feldman) |
-| Fenichel | 12 | 1878-1883 | [Fenichel](fenichel) |
+| Fels | 1 | 1883 | [Fels](fels) |
+| Fenichel | 14 | 1878-1884 | [Fenichel](fenichel) |
 | Fenig | 1 | 1877 | [Fenig](fenig) |
 | Ferbig [?] | 3 | 1881-1882 | [Ferbig](ferbig) |
 | Feuer | 3 | 1878-1880 | [Feuer](feuer) |
+| Feuerstein | 1 | 1885 | [Feuerstein](feuerstein) |
 | Feuerzeug | 1 | 1881 | [Feuerzeug](feuerzeug) |
 | Finder | 2 | 1878 | [Finder](finder) |
-| Fink | 2 | 1880-1882 | [Fink](fink) |
+| Fink | 3 | 1880-1884 | [Fink](fink) |
 | Finkel | 1 | 1880 | [Finkel](finkel) |
 | Finkelstein | 2 | 1878-1881 | [Finkelstein](finkelstein) |
-| Fisch | 7 | 1877-1882 | [Fisch](fisch) |
-| Fischbein | 4 | 1877-1882 | [Fischbein](fischbein) |
-| Fischel | 2 | 1878 | [Fischel](fischel) |
-| Fischer | 2 | 1879-1882 | [Fischer](fischer) |
+| Fisch | 10 | 1877-1885 | [Fisch](fisch) |
+| Fischbein | 6 | 1877-1885 | [Fischbein](fischbein) |
+| Fischel | 3 | 1878-1884 | [Fischel](fischel) |
+| Fischer | 3 | 1879-1884 | [Fischer](fischer) |
+| Fischman | 1 | 1883 | [Fischman](fischman) |
 | Flamm [?] | 1 | 1879 | [Flamm](flamm) |
 | Flammenhaft [?] | 2 | 1877-1882 | [Flammenhaft](flammenhaft) |
+| Flantt [?] | 1 | 1884 | [Flantt](flantt) |
+| Flaschen | 2 | 1884-1885 | [Flaschen](flaschen) |
 | Flaum | 3 | 1881-1882 | [Flaum](flaum) |
 | Fleischer | 1 | 1883 | [Fleischer](fleischer) |
 | Flerstenzel [?] | 1 | 1879 | [Flerstenzel](flerstenzel) |
+| Flink | 2 | 1884-1885 | [Flink](flink) |
 | Flugelman | 2 | 1878 | [Flugelman](flugelman) |
 | Fluhr [?] | 4 | 1880-1883 | [Fluhr](fluhr) |
+| Flus [?] | 1 | 1884 | [Flus](flus) |
 | Follman | 1 | 1877 | [Follman](follman) |
+| Fornal [?] | 1 | 1885 | [Fornal](fornal) |
 | Foschner [?] | 1 | 1883 | [Foschner](foschner) |
-| Frankel | 6 | 1877-1881 | [Frankel](frankel) |
-| Franzblau | 6 | 1880-1883 | [Franzblau](franzblau) |
+| Frankel | 7 | 1877-1885 | [Frankel](frankel) |
+| Franzblau | 7 | 1880-1885 | [Franzblau](franzblau) |
 | Freiberg | 1 | 1881 | [Freiberg](freiberg) |
 | Freilich | 2 | 1878-1879 | [Freilich](freilich) |
 | Freiman | 1 | 1877 | [Freiman](freiman) |
+| Freirich [?] | 1 | 1883 | [Freirich](freirich) |
+| Freund | 2 | 1883-1885 | [Freund](freund) |
 | Frey | 1 | 1880 | [Frey](frey) |
 | Freyberg | 1 | 1878 | [Freyberg](freyberg) |
 | Fried | 1 | 1877 | [Fried](fried) |
 | Friedlander | 3 | 1878-1881 | [Friedlander](friedlander) |
-| Friedman | 10 | 1877-1882 | [Friedman](friedman) |
-| Fries | 3 | 1877-1879 | [Fries](fries) |
+| Friedler | 1 | 1884 | [Friedler](friedler) |
+| Friedman | 12 | 1877-1884 | [Friedman](friedman) |
+| Fries | 8 | 1877-1885 | [Fries](fries) |
+| Frist [?] | 1 | 1884 | [Frist](frist) |
 | Frohdunst [?] | 2 | 1880-1882 | [Frohdunst](frohdunst) |
 | Frohlich | 1 | 1882 | [Frohlich](frohlich) |
 | Frys | 1 | 1880 | [Frys](frys) |
 | Frysz | 2 | 1880-1881 | [Frysz](frysz) |
+| Fucher [?] | 1 | 1885 | [Fucher](fucher) |
 | Fuchsman [?] | 1 | 1881 | [Fuchsman](fuchsman) |
-| Fuhrman | 2 | 1880-1882 | [Fuhrman](fuhrman) |
+| Fuhrer [?] | 1 | 1885 | [Fuhrer](fuhrer) |
+| Fuhrman | 4 | 1880-1885 | [Fuhrman](fuhrman) |
 | Fuks | 1 | 1877 | [Fuks](fuks) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
