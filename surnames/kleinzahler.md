@@ -5,7 +5,7 @@ description: "Index entries for the surname Kleinzahler in the Jewish civil regi
 
 # Kleinzahler
 
-1 index entry, deaths 1879-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1879-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Kleinzahler in the Jewish civil regi
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Elias | 1879 | 160 | 238 | 170 | surname [?] | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
+| umarla bez imienia (died unnamed) | 1882 | 80 | 37 | 175 | surname [?] | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
 
 [Back to the surname list](index)

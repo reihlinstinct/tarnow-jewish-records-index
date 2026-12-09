@@ -5,7 +5,7 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 
 # Klein
 
-15 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+25 index entries, deaths 1877-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -43,5 +43,15 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 | Chaja | 1880 | 6 | 445 | 173 |  | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
 | Mojzesz | 1880 | 207 | 229 | 171 |  | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
 | umarla bez imienia (died unnamed) | 1880 | 228 | 358 | 173 |  | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
+| Salomon | 1881 | 27 | 87 | 174 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| niezywo urodzone (stillborn) | 1881 | 28 | 111 | 174 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Markus Dawid | 1881 | 30 | 123 | 174 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Markus | 1881 | 31 | 130 | 174 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Leib | 1881 | 48 | 232 | 174 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Cyre | 1881 | 64 | 329 | 175 | given [?] | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Samuel | 1881 | 65 | 346 | 175 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Chaja | 1881 | 70 | 362 | 175 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Meche | 1882 | 78 | 26 | 175 | given [?] | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Rachel | 1882 | 81 | 43 | 175 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Krampf in the Jewish civil registry 
 
 # Krampf
 
-5 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1877-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Krampf in the Jewish civil registry 
 | Izak | 1879 | 123 | 15 | 169 |  | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
 | umarla bez imienia (died unnamed) | 1880 | 169 | 7 | 171 |  | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
 | Freude | 1880 | 205 | 220 | 171 |  | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
+| Izak | 1881 | 33 | 142 | 174 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
 
 [Back to the surname list](index)

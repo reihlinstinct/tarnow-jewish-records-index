@@ -5,7 +5,7 @@ description: "Index entries for the surname Katz in the Jewish civil registry of
 
 # Katz
 
-2 index entries, deaths 1880-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1880-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Katz in the Jewish civil registry of
 |---|---|---|---|---|---|---|---|
 | niezywo urodzone (stillborn) | 1880 | 4 | 433 | 173 | surname [?] | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
 | Markus | 1880 | 187 | 113 | 171 | surname [?] | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
+| Izak | 1881 | 69 | 360 | 175 | surname [?] | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
 
 [Back to the surname list](index)

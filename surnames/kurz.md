@@ -5,7 +5,7 @@ description: "Index entries for the surname Kurz in the Jewish civil registry of
 
 # Kurz
 
-9 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+14 index entries, deaths 1877-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,10 @@ description: "Index entries for the surname Kurz in the Jewish civil registry of
 | Leivere  [struck out] | 1879 | 158 | 203 | 172 | given [?] | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
 | Israel | 1880 | 199 | 186 | 171 |  | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
 | Neile | 1880 | 227 | 349 | 173 | given [?] | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
+| Olive | 1881 | 25 | 94 | 174 | given [?] | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| umarla bez imienia (died unnamed) | 1881 | 39 | 178 | 174 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Abraham | 1881 | 63 | 324 | 175 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Jozef Izak | 1881 | 64 | 327 | 175 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
+| Eidel | 1882 | 77 | 22 | 175 |  | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
 
 [Back to the surname list](index)
