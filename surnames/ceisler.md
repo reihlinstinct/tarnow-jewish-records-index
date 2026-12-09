@@ -5,7 +5,7 @@ description: "Index entries for the surname Ceisler in the Jewish civil registry
 
 # Ceisler
 
-2 index entries, deaths 1881-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1881-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,8 @@ description: "Index entries for the surname Ceisler in the Jewish civil registry
 |---|---|---|---|---|---|---|---|
 | Chaym Markus | 1881 | 62 | 317 | 41 | surname [?] | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
 | Gitel | 1885 | 236 | 15 | 41 |  | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
+| Liba | 1887 | 237 | 33 | 42 | given [?] | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
+| umarla bez imienia (died unnamed) | 1888 | 7 | 17 | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
+| Beila | 1893 | 298 | 140 | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
 
 [Back to the surname list](index)

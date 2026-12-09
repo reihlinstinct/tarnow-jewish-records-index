@@ -10,7 +10,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Surname | Entries | Years | Page |
 |---|---|---|---|
 |  [?] | 1 | 1887 | [](unknown) |
-| [struck out] [?] | 1 | 1884 | [[struck out]](struck-out) |
+| [struck out] [?] | 6 | 1884-1896 | [[struck out]](struck-out) |
 | Abend | 5 | 1888-1899 | [Abend](abend) |
 | Ablerman [?] | 1 | 1888 | [Ablerman](ablerman) |
 | Abraham | 10 | 1887-1899 | [Abraham](abraham) |
@@ -216,19 +216,28 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Busler [?] | 1 | 1884 | [Busler](busler) |
 | Butterfass | 4 | 1882-1894 | [Butterfass](butterfass) |
 | Butterman | 8 | 1880-1897 | [Butterman](butterman) |
-| Cebula | 1 | 1883 | [Cebula](cebula) |
-| Ceisler [?] | 2 | 1881-1885 | [Ceisler](ceisler) |
+| Cebula | 3 | 1883-1896 | [Cebula](cebula) |
+| Ceisler [?] | 5 | 1881-1893 | [Ceisler](ceisler) |
 | Celt [?] | 4 | 1878-1884 | [Celt](celt) |
 | Cevitel [?] | 1 | 1882 | [Cevitel](cevitel) |
+| Chaim | 4 | 1892-1896 | [Chaim](chaim) |
+| Chajet | 2 | 1886-1899 | [Chajet](chajet) |
 | Chaym | 2 | 1877-1878 | [Chaym](chaym) |
 | Chemont [?] | 4 | 1881-1884 | [Chemont](chemont) |
+| Chmielnicka | 2 | 1895 | [Chmielnicka](chmielnicka) |
+| Choczner | 2 | 1895 | [Choczner](choczner) |
+| Chomet | 4 | 1887-1899 | [Chomet](chomet) |
+| Chrobak | 2 | 1894-1897 | [Chrobak](chrobak) |
 | Chrobell [?] | 1 | 1884 | [Chrobell](chrobell) |
+| Copf | 1 | 1888 | [Copf](copf) |
 | Crop | 2 | 1882-1883 | [Crop](crop) |
 | Cwiler [?] | 1 | 1883 | [Cwiler](cwiler) |
 | Cyell [?] | 1 | 1883 | [Cyell](cyell) |
 | Cyger [?] | 1 | 1882 | [Cyger](cyger) |
 | Cymet | 2 | 1881-1882 | [Cymet](cymet) |
+| Cyzer | 2 | 1889-1891 | [Cyzer](cyzer) |
 | Cyzis [?] | 1 | 1881 | [Cyzis](cyzis) |
+| Czech | 3 | 1887-1894 | [Czech](czech) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
