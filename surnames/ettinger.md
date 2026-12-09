@@ -5,7 +5,7 @@ description: "Index entries for the surname Ettinger in the Jewish civil registr
 
 # Ettinger
 
-6 index entries, deaths 1879-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1879-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,8 @@ description: "Index entries for the surname Ettinger in the Jewish civil registr
 | Juliusz (: Joel :) | 1884 | 224 | 299 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
 | Leib | 1887 | 342 | 62 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
 | Szymon | 1887 | 357 | 152 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Jakob | 1888 | 21 | 102 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| Mirel | 1889 | 95 | 225 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| Samuel | 1891 | 211 | 315 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 
 [Back to the surname list](index)

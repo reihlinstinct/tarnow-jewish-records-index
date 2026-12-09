@@ -5,7 +5,7 @@ description: "Index entries for the surname Eichenholz in the Jewish civil regis
 
 # Eichenholz
 
-2 index entries, deaths 1881-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1881-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,11 @@ description: "Index entries for the surname Eichenholz in the Jewish civil regis
 |---|---|---|---|---|---|---|---|
 | Dawid | 1881 | 34 | 149 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
 | umarla bez imienia (died unnamed) | 1883 | 141 | 110 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Blume | 1888 | 27 | 136 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| Paja | 1890 | 136 | 163 | 62 | given [?] | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| Reizel | 1891 | 192 | 201 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| Gitel Gela | 1892 | 259 | 249 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| niezywo urodzone (stillborn) | 1893 | 292 | 154 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| umarla bez imienia (died unnamed) | 1893 | 296 | 174 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Ezryl in the Jewish civil registry o
 
 # Ezryl
 
-1 index entry, deaths 1880-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1880-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Ezryl in the Jewish civil registry o
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Ezryl Ber | 1880 | 221 | 318 | 59 | surname [?] | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Mendel | 1891 | 198 | 237 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| Chancia | 1894 | 354 | 205 | 63 | given [?] pozycyj [?] | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 
 [Back to the surname list](index)
