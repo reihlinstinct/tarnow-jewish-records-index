@@ -5,7 +5,7 @@ description: "Index entries for the surname Frankel in the Jewish civil registry
 
 # Frankel
 
-4 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1877-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,7 @@ description: "Index entries for the surname Frankel in the Jewish civil registry
 | Leib | 1880 | 181 | 75 | 81 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
 | Chaym | 1880 | 206 | 242 | 81 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
 | Nathan Feiwel | 1880 | 212 | 261 | 81 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
+| Sali | 1881 | 40 | 181 | 82 | given [?] | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
+| Chana | 1881 | 69 | 330 | 82 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Feigenbaum in the Jewish civil regis
 
 # Feigenbaum
 
-1 index entry, deaths 1878-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1878-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Feigenbaum in the Jewish civil regis
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Marjem | 1878 | 105 | 269 | 80 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
+| Nuchem Mayer | 1881 | 53 | 262 | 82 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
+| Jakob | 1882 | 121 | 288 | 83 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
 
 [Back to the surname list](index)
