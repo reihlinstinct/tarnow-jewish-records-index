@@ -5,7 +5,7 @@ description: "Index entries for the surname Berger in the Jewish civil registry 
 
 # Berger
 
-5 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,6 +32,9 @@ description: "Index entries for the surname Berger in the Jewish civil registry 
 | Jona | 1877 | 56 | 336 | 17 |  | [scan 11](../tarnow/55222/indexes/deaths-1877-1899/scan-011) | [scan 11](https://photos.szukajwarchiwach.gov.pl/a9918fa3d0fafb581f91e0c4f05a64a4b58ea8c83d9dc4302399324c6ea7cc10_max) |
 | Mojzesz | 1879 | 144 | 140 | 19 |  | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
 | Szeindel | 1879 | 146 | 152 | 19 |  | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
+| Lemel | 1880 | 177 | 53 | 20 |  | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
+| Malie | 1880 | 198 | - | 20 | given [?] | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
+| Mendel | 1880 | 228 | 356 | 21 |  | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
 | Henryk Salo | 1898 | 172 | 155 | 11 |  | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
 
 [Back to the surname list](index)

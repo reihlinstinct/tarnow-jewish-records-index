@@ -5,7 +5,7 @@ description: "Index entries for the surname Balsam in the Jewish civil registry 
 
 # Balsam
 
-7 index entries, deaths 1896-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1880-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Balsam in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Jessel | 1880 | 174 | 32 | 20 | given [?] | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
 | Markus | 1896 | 55 | 79 | 7 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Rywka | 1896 | 69 | 165 | 8 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | niezywo urodzone (stillborn) | 1897 | 124 | 192 | 9 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
