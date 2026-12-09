@@ -26,7 +26,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Braw | Chaya | 1887 | 371 | 239 |
 | Blatt | Rachel | 1887 | 379 | 284 |
 | Braun | Reizel Gitel | 1887 | 380 | 289 |
-| Balsam | umarla bez imienia (died unnamed) | 1887 | 380 | 294 |
+| Balsam | umarla bez imienia | 1887 | 380 | 294 |
 | Bau | Franciszka | 1887 | 1 | 297 |
 | Bloch | Aron | 1887 | 3 | 308 |
 | Braun | Izak | 1888 | 5 | 5 |
@@ -38,7 +38,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Balamut | Gitel | 1888 | 17 | 74 |
 | Beer | Jakob | 1888 | 17 | 77 |
 | Berger | Izak Salomon | 1888 | 22 | 104 |
-| Beer | umarla bez imienia (died unnamed) | 1888 | 25 | 125 |
+| Beer | umarla bez imienia | 1888 | 25 | 125 |
 | Blatt | Nute | 1888 | 27 | 134 |
 | Battist | Szeindel | 1888 | 28 | 143 |
 | Bleiweiss | Eisig [?] | 1888 | 29 | 150 |
@@ -52,19 +52,19 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Bau | Blume | 1888 | 32 | 166 |
 | Blatt | Ester | 1888 | 32 | 167 |
 | Broder | Gutzel [?] | 1888 | 33 | 171 |
-| Brandstetter | umarla bez imienia (died unnamed) | 1888 | 34 | 175 |
+| Brandstetter | umarla bez imienia | 1888 | 34 | 175 |
 | Blatt | Dobra | 1888 | 36 | 188 |
 | Bloch | Dwora | 1888 | 37 | 193 |
 | Blumenfeld | Abraham David | 1888 | 38 | 199 [?] |
 | Bienenstock | Tema [?] | 1888 | 38 | 201 |
 | Balsam | Rywka | 1888 | 40 | 214 |
 | Balamut | Mayer Szaye | 1888 | 43 | 232 |
-| Burg | niezywo urodzone (stillborn) | 1888 | 45 | 240 |
+| Burg | niezywo urodzone | 1888 | 45 | 240 |
 | Basler | Salomon Jozef | 1888 | 47 | 251 |
-| Bryl | umarla bez imienia (died unnamed) | 1888 | 47 | 252 |
+| Bryl | umarla bez imienia | 1888 | 47 | 252 |
 | Bibelman | Sara | 1888 | 49 | 264 |
 | Brandstetter | Leib | 1888 | 52 | 266 [?] |
-| Braw | umarla bez imienia (died unnamed) | 1888 | 53 | 292 |
+| Braw | umarla bez imienia | 1888 | 53 | 292 |
 | Brenner | Hirsz Israel | 1889 | 63 | 36 |
 | Bonat | Israel | 1889 | 65 | 46 |
 | Blumner | Reizel Brandel | 1889 | 66 | 52 |

@@ -28,7 +28,7 @@ description: "Index entries for the surname Saloman in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| bez imienia (unnamed) | 1898 | 150 | 24 | 375 |  | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
+| bez imienia | 1898 | 150 | 24 | 375 |  | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
 | Maryas | 1899 | 16 | 87 | 377 | given [?] | [scan 149](../tarnow/55222/indexes/deaths-1877-1899/scan-149) | [scan 149](https://photos.szukajwarchiwach.gov.pl/9b771ff32ca44e44026922991d7da6d6899ff98977a2e27997505849843d0733_max) |
 
 [Back to the surname list](index)

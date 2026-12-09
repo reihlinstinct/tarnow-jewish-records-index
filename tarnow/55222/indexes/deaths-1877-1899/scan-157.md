@@ -28,17 +28,17 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Unterberger | Mendel | 1886 | 308 | 142 |
 | Unterberger | Michal [?] | 1887 | 335 | 24 |
 | Unterberger | Sara | 1887 | 371 | 240 |
-| Unterberger | umarla bez imienia (died unnamed) | 1887 | 3 | 307 |
-| Uhrmacher | niezywo urodzone (stillborn) | 1888 | 11 | 40 |
+| Unterberger | umarla bez imienia | 1887 | 3 | 307 |
+| Uhrmacher | niezywo urodzone | 1888 | 11 | 40 |
 | Ungar | Chana [?] | 1888 | 33 | 172 |
 | Ulman | Myzisz [?] | 1889 | 69 | 71 |
 | Ungar | Lea | 1891 | 188 | 176 |
 | Ungar | Jakob Izak [?] | 1891 | 214 | 335 |
-| Ungar | umarla bez imienia (died unnamed) | 1894 | 322 | 15 |
+| Ungar | umarla bez imienia | 1894 | 322 | 15 |
 | Ulman | Peslla [?] | 1894 | 361 | 249 |
 | Uryess [?] | Chawa [?] | 1895 | 26 | 273 |
 | Ulman | Chana Rywka [?] | 1896 | 87 | 275 |
 | Ulman | Ernestyna p. Ester f. [?] | 1897 | 127 | 105 |
 | Ungar | Seindel [?] | 1898 | 153 | 172 |
-| Unterberger | bez imienia (unnamed) | 1899 | 9 | 53 |
+| Unterberger | bez imienia | 1899 | 9 | 53 |
 | Ungar | Jakob Dawid [?] | 1899 | 27 | 109 |

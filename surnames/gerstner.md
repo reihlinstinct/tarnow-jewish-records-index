@@ -28,6 +28,6 @@ description: "Index entries for the surname Gerstner in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1879 | 145 | 141 | 105 | surname [?] | [scan 44](../tarnow/55222/indexes/deaths-1877-1899/scan-044) | [scan 44](https://photos.szukajwarchiwach.gov.pl/295b8daa423a5eeda1cf3c3656d82a435e08d1ba3debf954468ec1006bec93a5_max) |
+| umarla bez imienia | 1879 | 145 | 141 | 105 | surname [?] | [scan 44](../tarnow/55222/indexes/deaths-1877-1899/scan-044) | [scan 44](https://photos.szukajwarchiwach.gov.pl/295b8daa423a5eeda1cf3c3656d82a435e08d1ba3debf954468ec1006bec93a5_max) |
 
 [Back to the surname list](index)

@@ -24,14 +24,14 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Semel | Rywa [?] | 1889 | 107 | 300 |
 | Sulz | Hinde | 1890 | 110 | 9 |
 | Scheintel [?] | Ryfka Feiga [?] | 1890 | 110 | 11 |
-| Sauner [?] | niezywo urodzone (stillborn) | 1890 | 111 | 15 |
+| Sauner [?] | niezywo urodzone | 1890 | 111 | 15 |
 | Springer | Chaja Brucha [?] | 1890 | 111 | 17 |
 | Springer | Racia [?] | 1890 | 112 | 21 |
 | Scheintel [?] | Mira [?] | 1890 | 112 | 22 |
 | Scharfeld [?] | Taube | 1890 | 114 | 32 |
 | Szyglow [?] | Chancia [?] | 1890 | 114 | 33 |
 | Seiden | Getel | 1890 | 114 | 36 |
-| Scheintel [?] | umarla bez imienia (died unnamed) | 1890 | 117 | 50 |
+| Scheintel [?] | umarla bez imienia | 1890 | 117 | 50 |
 | Salomon | Mattha [?] | 1890 | 119 | 62 |
 | Steinlauf | Feiga | 1890 | 119 | 64 |
 | Somer [?] | Abraham Moses [?] | 1890 | 120 | 69 |
@@ -39,8 +39,8 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Strohbing [?] | Sara | 1890 | 120 | 71 |
 | Suchs [?] | Mendel | 1890 | 121 | 78 |
 | Salat [?] | Chana | 1890 | 122 | 80 |
-| Schmulowicz | umarla bez imienia (died unnamed) | 1890 | 122 | 81 |
-| Scheintel [?] | umarla bez imienia (died unnamed) | 1890 | 122 | 84 |
+| Schmulowicz | umarla bez imienia | 1890 | 122 | 81 |
+| Scheintel [?] | umarla bez imienia | 1890 | 122 | 84 |
 | Schipper | Hory [?] | 1890 | 123 | 90 |
 | Siegler | Roza | 1890 | 125 | 99 |
 | Sturm [?] | Szyfra [?] | 1890 | 125 | 102 |
@@ -58,17 +58,17 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schipfer [?] | Anna | 1890 | 134 | 151 |
 | Schwarz | Mindel | 1890 | 134 | 152 |
 | Silberling [?] | Benjamin | 1890 | 134 | 155 |
-| Schmerling | umarla bez imienia (died unnamed) | 1890 | 135 | 157 |
+| Schmerling | umarla bez imienia | 1890 | 135 | 157 |
 | Schlajer [?] | Chaja | 1890 | 136 | 162 |
-| Schmerling | umarla bez imienia (died unnamed) | 1890 | 136 | 166 |
+| Schmerling | umarla bez imienia | 1890 | 136 | 166 |
 | Steiner | Mindel | 1890 | 137 | 168 |
 | Sobelsohn [?] | Ida | 1890 | 138 | 177 |
 | Samuel | Maka [?] | 1890 | 139 | 185 |
 | Semel | Mecha [?] | 1890 | 140 | 186 |
 | Sipskind [?] | Mayzem [?] | 1890 | 140 | 188 |
 | Salz | Henryk | 1890 | 141 | 192 |
-| Seidenbaum | umarla bez imienia (died unnamed) | 1890 | 141 | 194 |
+| Seidenbaum | umarla bez imienia | 1890 | 141 | 194 |
 | Semel | Henryk | 1890 | 141 | 197 |
 | Silberman | Teofilia [?] | 1890 | 142 | 200 |
 | Schild [?] | Feiga | 1890 | 143 | 205 |
-| Schiff | niezywo urodzone (stillborn) | 1890 | 143 | 209 |
+| Schiff | niezywo urodzone | 1890 | 143 | 209 |

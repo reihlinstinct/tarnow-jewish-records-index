@@ -28,6 +28,6 @@ description: "Index entries for the surname Vogelhut in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1880 | 179 | 62 | 413 | surname [?] | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |
+| niezywo urodzone | 1880 | 179 | 62 | 413 | surname [?] | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |
 
 [Back to the surname list](index)

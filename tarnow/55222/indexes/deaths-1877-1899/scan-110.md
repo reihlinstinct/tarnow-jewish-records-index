@@ -30,7 +30,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Plachke [?] | Leib | 1878 | 96 | 214 |
 | Promoch [?] | Sametha [?] | 1878 | 116 | 331 |
 | Porillaw [?] | Sara [?] | 1878 | 120 | 337 |
-| Pulter [?] | umarla bez imienia (died unnamed) | 1879 | 153 | 194 |
+| Pulter [?] | umarla bez imienia | 1879 | 153 | 194 |
 | Plachke [?] | Friedel [?] | 1880 | 170 | 8 |
 | Podmale [?] | urodzona nieznanego pochodzenia [?] | 1880 | 187 | 50 [?] |
 | Pulter [?] | Mojzesz Freiwel [?] | 1880 | 195 | 161 |

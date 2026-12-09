@@ -24,10 +24,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Gross | Ester | 1895 | 388 | 86 |
 | Gumprecht | Matka | 1895 | 391 | 103 |
 | Goldman | Feiga | 1895 | 391 | 104 |
-| Gelb | niezywo urodzone (stillborn) | 1895 | 393 | 118 |
+| Gelb | niezywo urodzone | 1895 | 393 | 118 |
 | Grunfeld | Berl | 1895 | 393 | 119 |
-| Grunbaum | niezywo urodzone (stillborn) | 1895 | 9 | 170 |
-| Galicer | [struck out] niezywo urodzone (stillborn) | 1895 | 9 | 171 |
+| Grunbaum | niezywo urodzone | 1895 | 9 | 170 |
+| Galicer | [wykreślone] niezywo urodzone | 1895 | 9 | 171 |
 | Goldklang | Chawa | 1895 | 16 | 212 |
 | Gross | Wolf | 1895 | 19 | 229 |
 | Goldklang | Chaim | 1895 | 19 | 234 |
@@ -41,28 +41,28 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Geminder | Dawid | 1895 | 34 | 320 |
 | Goldstein | Abraham | 1895 | 34 | 321 |
 | Gehl [?] | Sara | 1895 | 35 | 325 |
-| Grobluch [?] | umarla bez imienia (died unnamed) | 1895 | 37 | 340 |
+| Grobluch [?] | umarla bez imienia | 1895 | 37 | 340 |
 | Gehl [?] | Pesla [?] | 1895 | 38 | 342 |
-| Gewurz | umarla bez imienia (died unnamed) | 1895 | 38 | 343 |
+| Gewurz | umarla bez imienia | 1895 | 38 | 343 |
 
 ## Page 121
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Gottlieb | Lea | 1895 | 38 | 346 |
-| Gottlieb | niezywo urodzone (stillborn) | 1896 | 46 | 28 |
+| Gottlieb | niezywo urodzone | 1896 | 46 | 28 |
 | Gestring | Sprynca | 1896 | 47 | 34 |
 | Geiger | Wigdor | 1896 | 47 | 35 |
 | Gottlieb | Natan | 1896 | 48 | 40 |
-| Goldberg | Jakob Markus | 1896 | 50 | 54 [struck out and rewritten] |
-| Goldwerth | Sara | 1896 | 51 | 55 [struck out and rewritten] |
-| Gutfreund | niezywo urodzone (stillborn) | 1896 | 53 | 67 |
+| Goldberg | Jakob Markus | 1896 | 50 | 54 [wykreślone i zapisane ponownie] |
+| Goldwerth | Sara | 1896 | 51 | 55 [wykreślone i zapisane ponownie] |
+| Gutfreund | niezywo urodzone | 1896 | 53 | 67 |
 | Glasberg | Jakob | 1896 | 57 | 96 |
 | Grunstein | Dawid | 1896 | 60 | 109 |
 | Grunfeld | Josef | 1896 | 62 | 123 |
 | Gottlieb | Lissel [?] | 1896 | 65 | 144 |
 | Grossbart | Czarna | 1896 | 67 | 151 |
-| Glinek [?] | umarla bez imienia (died unnamed) | 1896 | 67 | 155 |
+| Glinek [?] | umarla bez imienia | 1896 | 67 | 155 |
 | Gerlich | Abraham | 1896 | 72 | 184 |
 | Grun | Leib | 1896 | 73 | 187 |
 | Grossbart | Salomon | 1896 | 76 | 206 |
@@ -71,4 +71,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Grun | Izak | 1896 | 82 | 235 |
 | Goldberg | Izak | 1896 | 84 | 253 |
 | Gewurz | Hinda | 1896 | 84 | 255 |
-| Goldman vel Wasserman [as written: "Goldman vel Wasserman"] | Abraham | 1896 | 84 | 257 |
+| Goldman vel Wasserman [tak zapisano: "Goldman vel Wasserman"] | Abraham | 1896 | 84 | 257 |

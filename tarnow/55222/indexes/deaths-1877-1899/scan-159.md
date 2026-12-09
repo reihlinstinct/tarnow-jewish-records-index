@@ -24,7 +24,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Vogel | Taub Taube [?] | 1897 | 115 | 135 |
 | Vorschirn [?] | Chaja | 1898 | 184 | 244 |
 | Vogel | Rebeka Rachel [?] | 1898 | 192 | 275 |
-| Vorschirn [?] | niezywo urodzone (stillborn) | 1899 | 6 | 36 |
-| Verstandig | bez imienia (unnamed) | 1899 | 31 | 181 |
+| Vorschirn [?] | niezywo urodzone | 1899 | 6 | 36 |
+| Verstandig | bez imienia | 1899 | 31 | 181 |
 | Vogel | Seindel | 1899 | 55 | 329 |
 | Vorschirn [?] | Leib | 1899 | 50 [?] | 300 |

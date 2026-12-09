@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Michlstein [?] | umarla bez imienia (died unnamed) | 1884 | 200 | 153 |
+| Michlstein [?] | umarla bez imienia | 1884 | 200 | 153 |
 | Muntz [?] | Izak [?] | 1884 | 205 | 181 |
 | Margaryna [?] | Libe Lea [?] | 1884 | 211 | 220 |
 | Mailbod [?] | Roda [?] | 1884 | 217 | 237 |
@@ -36,12 +36,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Munz | Abraham | 1885 | 253 | 115 |
 | Mahler [?] | Jozef | 1885 | 254 | 125 |
 | Meschel [?] | Mojzesz Dawid | 1885 | 255 | 127 |
-| Manes [?] | umarla bez imienia (died unnamed) | 1885 | 255 | 130 |
+| Manes [?] | umarla bez imienia | 1885 | 255 | 130 |
 | Moses [?] | Lea | 1885 | 258 | 145 |
 | Menasche | Israel | 1885 | 260 | 160 |
-| Mendlinger | niezywo urodzone (stillborn) | 1885 | 262 | 173 |
-| Mann [?] | umarla bez imienia (died unnamed) | 1885 | 268 | 207 |
-| Muller | umarla bez imienia (died unnamed) | 1885 | 276 | 218 |
+| Mendlinger | niezywo urodzone | 1885 | 262 | 173 |
+| Mann [?] | umarla bez imienia | 1885 | 268 | 207 |
+| Muller | umarla bez imienia | 1885 | 276 | 218 |
 | Markus [?] | Szygnee [?] | 1885 | 271 | 226 |
 | Maybruch [?] | Neche [?] | 1885 | 273 | 235 |
 | Markus | Zisle [?] | 1885 | 273 | 238 |
@@ -54,15 +54,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Mergel [?] | Marjem Dwora | 1885 | 282 | 294 |
 | Mechlowicz [?] | Jonye [?] | 1886 | 286 | 12 |
-| Mattenlof [?] | niezywo urodzone (stillborn) | 1886 | 293 | 52 |
-| Mattenlof [?] | niezywo urodzone (stillborn) | 1886 | 293 | 53 |
+| Mattenlof [?] | niezywo urodzone | 1886 | 293 | 52 |
+| Mattenlof [?] | niezywo urodzone | 1886 | 293 | 53 |
 | Milel [?] | Brindel [?] | 1886 | 293 | 54 |
 | Mow [?] | Rachel | 1886 | 296 | 67 |
 | Metzger | Mojzesz | 1886 | 298 | 81 |
 | Mandel | Jozef | 1886 | 299 | 89 |
 | Mepinger [?] | Efraim Makan [?] | 1886 | 304 | 115 |
 | Muller | Chaim | 1886 | 304 | 117 |
-| Mezinger [?] | umarla bez imienia (died unnamed) | 1886 | 300 | 120 [?] |
+| Mezinger [?] | umarla bez imienia | 1886 | 300 | 120 [?] |
 | Man [?] | Sattel [?] | 1886 | 307 | 136 |
 | Metzger | Hinde | 1886 | 311 | 160 |
 | Mattlowicz [?] | Marthes [?] | 1886 | 318 | 194 |

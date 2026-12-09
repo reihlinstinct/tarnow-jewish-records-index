@@ -28,6 +28,6 @@ description: "Index entries for the surname Blechman in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1897 | 105 | 73 | 9 | surname [?] | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
+| umarla bez imienia | 1897 | 105 | 73 | 9 | surname [?] | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 
 [Back to the surname list](index)

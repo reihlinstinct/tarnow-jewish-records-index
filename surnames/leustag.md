@@ -28,7 +28,7 @@ description: "Index entries for the surname Leustag in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1878 | 110 | 299 | 206 | surname [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
-| niezywo urodzone (stillborn) | 1879 | 162 | 251 | 207 | surname [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
+| niezywo urodzone | 1878 | 110 | 299 | 206 | surname [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
+| niezywo urodzone | 1879 | 162 | 251 | 207 | surname [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
 
 [Back to the surname list](index)

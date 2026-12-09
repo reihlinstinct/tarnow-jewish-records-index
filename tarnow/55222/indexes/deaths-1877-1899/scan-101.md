@@ -37,7 +37,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Muller | Feiga [?] | 1893 | 293 | 156 |
 | Moses [?] | Feiga Sypca [?] | 1893 | 300 | 203 |
 | Mityengrien [?] | Roza [?] | 1893 | 301 | 206 |
-| Mantel [?] | niezywo urodzone (stillborn) | 1893 | 312 | 273 |
+| Mantel [?] | niezywo urodzone | 1893 | 312 | 273 |
 | Morgenstern [?] | Rachel | 1893 | 317 | 304 |
 | Munz [?] | Mendel [?] | 1894 | 320 | 4 |
 | Mechlowicz [?] | Jonas [?] | 1894 | 321 | 11 |
@@ -54,22 +54,22 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Moses [?] | Laizer [?] | 1894 | 337 | 106 |
 | Morel [?] | Abraham | 1894 | 339 | 115 |
 | Margulies | Jozef | 1894 | 339 | 116 |
-| Menez [?] | niezywo urodzone (stillborn) | 1894 | 347 | 164 |
+| Menez [?] | niezywo urodzone | 1894 | 347 | 164 |
 | Melinger [?] | Marjem [?] | 1894 | 350 | 185 |
 | Marbach [?] | Reisel [?] | 1894 | 358 | 231 |
 | Munz [?] | Rafael [?] | 1894 | 362 | 254 |
-| Munz | umarla bez imienia (died unnamed) | 1894 | 367 | 285 |
+| Munz | umarla bez imienia | 1894 | 367 | 285 |
 | Mikolajowicz [?] | Regina Cygla (: Rachel :) [?] | 1894 | 367 | 286 |
-| Merl [?] | umarla bez imienia (died unnamed) | 1894 | 368 | 293 |
+| Merl [?] | umarla bez imienia | 1894 | 368 | 293 |
 | Moses [?] | Rachel | 1894 | 369 | 295 |
 | Manheit [?] | Cerka [?] | 1894 | 369 | 298 |
-| Muller | umarla bez imienia (died unnamed) | 1894 | 370 | 303 |
-| Manishein [?] | umarla bez imienia (died unnamed) | 1894 | 373 | 319 |
+| Muller | umarla bez imienia | 1894 | 370 | 303 |
+| Manishein [?] | umarla bez imienia | 1894 | 373 | 319 |
 | Muller | Maksymilian [?] | 1895 | 374 | 1 |
 | Moses [?] | Samuel | 1895 | 375 | 8 |
 | Mangel [?] | Rachel | 1895 | 377 | 19 |
 | Mahler [?] | Gitel | 1895 | 378 | 28 |
-| Man [?] | niezywo urodzone (stillborn) | 1895 | 382 | 54 |
-| Mayer [?] | niezywo urodzone (stillborn) | 1895 | 386 | 75 |
-| Melinger [?] | niezywo urodzone (stillborn) | 1895 | 391 | 106 |
+| Man [?] | niezywo urodzone | 1895 | 382 | 54 |
+| Mayer [?] | niezywo urodzone | 1895 | 386 | 75 |
+| Melinger [?] | niezywo urodzone | 1895 | 391 | 106 |
 | Muller | Rywka Lea [?] | 1895 | 393 | 116 |

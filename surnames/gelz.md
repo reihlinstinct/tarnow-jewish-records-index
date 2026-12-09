@@ -28,6 +28,6 @@ description: "Index entries for the surname Gelz in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Chaym (margin: Tom 8) | 1877 | 7 | 39 | 103 | surname [?] | [scan 43](../tarnow/55222/indexes/deaths-1877-1899/scan-043) | [scan 43](https://photos.szukajwarchiwach.gov.pl/8431e23e46ef4b39863054afbcffd9409ae01cf5d2d3de6310a4641c7579a9ca_max) |
+| Chaym (margines: Tom 8) | 1877 | 7 | 39 | 103 | surname [?] | [scan 43](../tarnow/55222/indexes/deaths-1877-1899/scan-043) | [scan 43](https://photos.szukajwarchiwach.gov.pl/8431e23e46ef4b39863054afbcffd9409ae01cf5d2d3de6310a4641c7579a9ca_max) |
 
 [Back to the surname list](index)

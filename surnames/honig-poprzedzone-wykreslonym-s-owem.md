@@ -1,11 +1,11 @@
 ---
-title: "Forschner / Fortzner [as written: "Forschner lub Fortzner"] - Tarnow Jewish records index"
-description: "Index entries for the surname Forschner / Fortzner [as written: "Forschner lub Fortzner"] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+title: "Honig [poprzedzone wykreślonym słowem] - Tarnow Jewish records index"
+description: "Index entries for the surname Honig [poprzedzone wykreślonym słowem] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
 ---
 
-# Forschner / Fortzner [as written: "Forschner lub Fortzner"]
+# Honig [poprzedzone wykreślonym słowem]
 
-1 index entry, deaths 1891-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+1 index entry, deaths 1896-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,6 @@ description: "Index entries for the surname Forschner / Fortzner [as written: "F
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Micha | 1891 | 171 | 93 | 89 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
+| Abraham Mojzesz | 1896 | 97 | 300 | 141 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
 
 [Back to the surname list](index)

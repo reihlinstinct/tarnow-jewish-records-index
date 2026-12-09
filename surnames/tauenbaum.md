@@ -28,6 +28,6 @@ description: "Index entries for the surname Tauenbaum in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1878 | 112 | 317 | 389 | surname [?] | [scan 151](../tarnow/55222/indexes/deaths-1877-1899/scan-151) | [scan 151](https://photos.szukajwarchiwach.gov.pl/5a1c559c5170d3406b713cf94b1cdb71c9f5b5ef87e99360c392aa3b03d78e60_max) |
+| umarla bez imienia | 1878 | 112 | 317 | 389 | surname [?] | [scan 151](../tarnow/55222/indexes/deaths-1877-1899/scan-151) | [scan 151](https://photos.szukajwarchiwach.gov.pl/5a1c559c5170d3406b713cf94b1cdb71c9f5b5ef87e99360c392aa3b03d78e60_max) |
 
 [Back to the surname list](index)

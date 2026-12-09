@@ -21,13 +21,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Lustgarten [?] | niezywo urodzone (stillborn) | 1886 | 297 | 43 |
+| Lustgarten [?] | niezywo urodzone | 1886 | 297 | 43 |
 | Lichtblau | Szymon [?] | 1886 | 298 | 44 |
 | Leibel | Eriel [?] | 1886 | 296 | 61 [?] |
 | Lustenberg [?] | Syenche [?] | 1886 | 297 | 76 [?] |
 | Leivi [?] | Benjamin [?] | 1886 | 297 | 73 [?] |
-| Lichtblau | niezywo urodzone (stillborn) | 1886 | 300 | 97 [?] |
-| Lenzenberg [?] | umarla bez imienia (died unnamed) | 1886 | 300 | 99 [?] |
+| Lichtblau | niezywo urodzone | 1886 | 300 | 97 [?] |
+| Lenzenberg [?] | umarla bez imienia | 1886 | 300 | 99 [?] |
 | Lichtblau | Wolf | 1886 | 311 | 157 |
 | Lebann [?] | Szygnet [?] | 1886 | 312 | 165 |
 | Leuchter | Feiga | 1886 | 317 | 193 |
@@ -45,9 +45,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Lichtblau | Jan [?] | 1887 | 352 | 124 |
 | Langer | Maurycy | 1887 | 353 | 128 |
 | Langer | Jost [?] | 1887 | 356 | 148 |
-| Lubin [?] | niezywo urodzone (stillborn) | 1887 | 364 | 194 |
+| Lubin [?] | niezywo urodzone | 1887 | 364 | 194 |
 | Laub | Leib | 1887 | 371 | 235 |
-| Leibel | umarla bez imienia (died unnamed) | 1887 | 377 | 274 |
+| Leibel | umarla bez imienia | 1887 | 377 | 274 |
 
 ## Page 215
 
@@ -61,7 +61,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Lustenberg [?] | Dante [?] | 1888 | 26 | 129 |
 | Lubasch [?] | Chaim | 1888 | 26 | 131 |
 | Lenowitz [?] | Chawa [?] | 1888 | 28 | 139 |
-| Leuchter | umarla bez imienia (died unnamed) | 1888 | 31 | 158 |
+| Leuchter | umarla bez imienia | 1888 | 31 | 158 |
 | Lustgarten | Chaja Gitel | 1888 | 32 | 163 |
 | Langer | Jakob | 1888 | 33 | 169 |
 | Lederberger [?] | Matka Brandel [?] | 1888 | 33 | 170 |
@@ -71,9 +71,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Lenzenberg | Ruchem [?] | 1888 | 41 | 212 |
 | Linzer [?] | Isaak | 1888 | 41 | 218 |
 | Leizer [?] | Mojzesz Mayer [?] | 1888 | 44 | 235 |
-| Leser [?] | niezywo urodzone (stillborn) | 1888 | 44 | 236 |
+| Leser [?] | niezywo urodzone | 1888 | 44 | 236 |
 | Lubas [?] | Feigel [?] | 1888 | 48 | 259 |
-| Leber | umarla bez imienia (died unnamed) | 1888 | 50 | 273 |
+| Leber | umarla bez imienia | 1888 | 50 | 273 |
 | Lobicht [?] | Sara | 1888 | 52 | 282 |
 | Linder [?] | Chaim | 1888 | 53 | 290 |
 | Lederberger | Izak [?] | 1888 | 54 | 296 |

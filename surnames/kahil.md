@@ -28,6 +28,6 @@ description: "Index entries for the surname Kahil in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1882 | 126 | 317 | 176 | surname [?] | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
+| niezywo urodzone | 1882 | 126 | 317 | 176 | surname [?] | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
 
 [Back to the surname list](index)

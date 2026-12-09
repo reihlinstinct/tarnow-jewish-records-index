@@ -28,6 +28,6 @@ description: "Index entries for the surname Bredheim in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1886 | 323 | 234 | 29 | surname [?] | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
+| niezywo urodzone | 1886 | 323 | 234 | 29 | surname [?] | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
 
 [Back to the surname list](index)

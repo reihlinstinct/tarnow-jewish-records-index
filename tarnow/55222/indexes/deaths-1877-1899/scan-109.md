@@ -21,12 +21,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Ornstein [?] | niezywo urodzone (stillborn) | 1896 | 92 | 205 |
+| Ornstein [?] | niezywo urodzone | 1896 | 92 | 205 |
 | Osterman [?] | Szymon Dawid [?] | 1897 | 111 | 114 |
 | Oberlander [?] | Jozef [?] | 1897 | 136 | 259 |
 | Ormian [?] | Gidel [?] | 1898 | 174 | 163 |
-| Ornstein | Pinkas Benjamin [?] (checked) | 1898 | 174 | 164 |
-| Osterweil | Aron [?] (checked) | 1898 | 182 | 214 |
+| Ornstein | Pinkas Benjamin [?] (✓) | 1898 | 174 | 164 |
+| Osterweil | Aron [?] (✓) | 1898 | 182 | 214 |
 | Ormian [?] | Alte Chane [?] | 1899 | 41 | 241 |
-| Osterweil | nie zywo (stillborn) [?] | 1899 | 47 | 282 |
+| Osterweil | nie zywo [?] | 1899 | 47 | 282 |
 | Orgel [?] | Abraham | 1899 | 49 | 293 |

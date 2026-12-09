@@ -28,7 +28,7 @@ description: "Index entries for the surname Feldman in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1881 | 42 | 196 | 82 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
-| umarla bez imienia (died unnamed) | 1883 | 140 | 61 | 83 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
+| umarla bez imienia | 1881 | 42 | 196 | 82 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
+| umarla bez imienia | 1883 | 140 | 61 | 83 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
 
 [Back to the surname list](index)

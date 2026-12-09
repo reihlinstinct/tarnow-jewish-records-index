@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Brenner | niezywo urodzone (stillborn) | 1885 | 267 | 202 |
+| Brenner | niezywo urodzone | 1885 | 267 | 202 |
 | Berkowicz | Taube | 1885 | 268 | 206 |
 | Beitsch | Chaim | 1885 | 270 | 220 |
 | Bonat | Chana | 1885 | 278 | 268 |
@@ -33,8 +33,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Biber | Szymon Leib | 1886 | 294 | 59 |
 | Bau | Szeindel | 1886 | 297 | 77 |
 | Balamut | Naftaly | 1886 | 298 | 82 |
-| Baron | niezywo urodzone (stillborn) | 1886 | 299 | 85 |
-| Bonat [?] | umarla bez imienia (died unnamed) | 1886 | 301 | 95 [?] |
+| Baron | niezywo urodzone | 1886 | 299 | 85 |
+| Bonat [?] | umarla bez imienia | 1886 | 301 | 95 [?] |
 | Bass [?] | Eysel [?] | 1886 | 303 | 109 |
 | Berger [?] | Leib [?] | 1886 | 302 | 103 [?] |
 | Bernstein | Mojzesz | 1886 | 309 | 145 |
@@ -53,7 +53,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Bredheim [?] | niezywo urodzone (stillborn) | 1886 | 323 | 234 |
+| Bredheim [?] | niezywo urodzone | 1886 | 323 | 234 |
 | Berkowicz | Judes | 1886 | 324 | 239 |
 | Brandstetter | Anna | 1886 | 325 | 246 |
 | Baron | Oszel [?] | 1886 | 327 | 253 |
@@ -62,8 +62,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Butterfass | Abraham | 1887 | 340 | 50 |
 | Bernstein | Berl | 1887 | 341 | 59 |
 | Baum | Abraham | 1887 | 343 | 70 |
-| Bierer | umarla bez imienia (died unnamed) | 1887 | 346 | 86 |
-| Ber | umarla bez imienia (died unnamed) | 1887 | 347 | 94 |
+| Bierer | umarla bez imienia | 1887 | 346 | 86 |
+| Ber | umarla bez imienia | 1887 | 347 | 94 |
 | Bierer | Marya Mindel | 1887 | 347 | 95 |
 | Barenberg | Juliusz Karol | 1887 | 347 | 96 |
 | Blatt | Juda | 1887 | 348 | 97 |
@@ -77,4 +77,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Bergofen [?] | Abraham Jozef | 1887 | 365 | 202 |
 | Blumenkranz | Sara | 1887 | 366 | 206 |
 | Braunfeld | Sara | 1887 | 367 | 215 |
-| Berger | niezywo urodzone (stillborn) | 1887 | 368 | 219 |
+| Berger | niezywo urodzone | 1887 | 368 | 219 |

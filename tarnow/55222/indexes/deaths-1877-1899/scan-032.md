@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Frankel | Blume (margin: Tom 8) | 1877 | 1 | 4 |
+| Frankel | Blume (margines: Tom 8) | 1877 | 1 | 4 |
 | Fass [?] | Mindel | 1877 | 12 | 68 |
 | Fried | Nathan | 1877 | 13 | 73 |
 | Freiman | Cyna | 1877 | 13 | 77 |
@@ -40,8 +40,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Feit | Basia | 1877 | 59 | 350 |
 | Flugelman | Lea | 1878 | 64 | 19 |
 | Finder | Leiser | 1878 | 65 | 26 |
-| Friedman | umarla bez imienia (died unnamed) | 1878 | 67 | 41 |
-| Fischel | niezywo urodzone (stillborn) | 1878 | 69 | 54 |
+| Friedman | umarla bez imienia | 1878 | 67 | 41 |
+| Fischel | niezywo urodzone | 1878 | 69 | 54 |
 | Fischel | Cyne | 1878 | 70 | 55 |
 | Feuer | Debora | 1878 | 76 | 92 |
 | Fabek [?] | Marjem | 1878 | 78 | 105 |

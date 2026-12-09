@@ -29,6 +29,6 @@ description: "Index entries for the surname Merel in the Jewish civil registry o
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Sara | 1878 | 78 | 107 | 229 | surname [?] | [scan 95](../tarnow/55222/indexes/deaths-1877-1899/scan-095) | [scan 95](https://photos.szukajwarchiwach.gov.pl/2665482d2bc274a97d2364a52aa674bea67b5cbe587cc0856d6667ff99cef5b4_max) |
-| umarla bez imienia (died unnamed) | 1891 | 194 | 216 | 239 | surname [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
+| umarla bez imienia | 1891 | 194 | 216 | 239 | surname [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
 
 [Back to the surname list](index)

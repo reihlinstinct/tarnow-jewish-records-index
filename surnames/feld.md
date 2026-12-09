@@ -30,7 +30,7 @@ description: "Index entries for the surname Feld in the Jewish civil registry of
 |---|---|---|---|---|---|---|---|
 | Moses | 1877 | 15 | 86 | 79 |  | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
 | Abraham | 1878 | 93 | 197 | 80 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
-| umarla bez imienia (died unnamed) | 1880 | 177 | 52 | 81 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
+| umarla bez imienia | 1880 | 177 | 52 | 81 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
 | Reizel | 1880 | 188 | 117 | 81 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
 | Benjamin | 1880 | 194 | 147 | 81 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
 | Reba | 1882 | 79 | 31 | 82 | given [?] | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
@@ -44,12 +44,12 @@ description: "Index entries for the surname Feld in the Jewish civil registry of
 | Ester | 1889 | 95 | 228 | 88 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
 | Pinkas | 1890 | 133 | 144 | 89 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
 | Sabina | 1891 | 179 | 126 | 89 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
-| niezywo urodzone (stillborn) | 1891 | 215 | 340 | 90 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
+| niezywo urodzone | 1891 | 215 | 340 | 90 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
 | Abraham Izak | 1893 | 278 | 68 | 91 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
 | Golda | 1893 | 279 | 75 | 91 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
 | Golda | 1893 | 294 | 163 | 92 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
 | Chana Paja | 1895 | 385 | 67 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
-| niezywo urodzone (stillborn) | 1896 | 51 | 57 | 94 |  | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
+| niezywo urodzone | 1896 | 51 | 57 | 94 |  | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
 | Ewa (: Jetti :) | 1898 | 179 | 194 | 97 |  | [scan 41](../tarnow/55222/indexes/deaths-1877-1899/scan-041) | [scan 41](https://photos.szukajwarchiwach.gov.pl/efdc43885f108192315b8f44420853db35b3b0d65a115e60d3348d2c4c0fc235_max) |
 
 [Back to the surname list](index)

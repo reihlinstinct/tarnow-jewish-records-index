@@ -24,11 +24,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Gelber [?] | Hinde | 1883 | 157 | 158 |
 | Gottlieb | Dawid | 1883 | 159 | 167 |
 | Grossbard | Rachel | 1883 | 160 | 175 |
-| Gottlieb | umarla bez imienia (died unnamed) | 1883 | 160 | 177 |
+| Gottlieb | umarla bez imienia | 1883 | 160 | 177 |
 | Gehl [?] | Markus | 1883 | 162 | 116 [?] |
 | Geler [?] | Lea | 1883 | 163 | 193 |
-| Grunhut | umarla bez imienia (died unnamed) | 1883 | 165 | 205 |
-| Goldstein | Abr. umarl w Lutkowiczeniach [?] (as written: "umarl w Lutkowiecach" [?]) | 1883 | 165 | - |
+| Grunhut | umarla bez imienia | 1883 | 165 | 205 |
+| Goldstein | Abr. umarl w Lutkowiczeniach [?] (tak zapisano: "umarl w Lutkowiecach" [?]) | 1883 | 165 | - |
 | Greismann | Salomon | 1884 | 175 | 6 |
 | Glickmann | Feiga | 1884 | 181 | 37 |
 | Gross | Wigdor | 1884 | 185 | 63 |
@@ -37,9 +37,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Granicer | Zysel | 1884 | 193 | 113 |
 | Gimpel | Adela | 1884 | 194 | 115 |
 | Grunhut | Benzion | 1884 | 197 | 133 |
-| Gehl [?] | niezywo urodzone (stillborn) | 1884 | 200 | 156 |
+| Gehl [?] | niezywo urodzone | 1884 | 200 | 156 |
 | Geller | Reisel | 1884 | 201 | 158 |
-| Granicer | umarla bez imienia (died unnamed) | 1884 | 201 | 160 |
+| Granicer | umarla bez imienia | 1884 | 201 | 160 |
 | Goldblatt | Gele [?] | 1884 | 209 | 208 |
 | Gallus | Herman | 1884 | 212 | 243 |
 | Gunz [?] | Chana Fradel | 1884 | 212 | 246 |
@@ -59,7 +59,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Gruner | Szyfra [?] | 1885 | 241 | 46 |
 | Gewolber [?] | Dacha Brucha | 1885 | 245 | 71 |
 | Gutenberg | Mojzesz | 1885 | 246 | 73 |
-| Grun | niezywo urodzone (stillborn) | 1885 | 249 | 95 |
+| Grun | niezywo urodzone | 1885 | 249 | 95 |
 | Gewolb | Rinka [?] | 1885 | 250 | 100 |
 | Gewurz | Dawid Leib | 1885 | 251 | 104 |
 | Glinek [?] | Marjem | 1885 | 252 | 112 |
@@ -67,11 +67,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Goldberg | Lea | 1885 | 253 | 119 |
 | Goldklang | Jozef | 1885 | 258 | 147 |
 | Grabkowicz | Leib | 1885 | 260 | 169 |
-| Granicer | umarla bez imienia (died unnamed) | 1885 | 261 | 168 |
+| Granicer | umarla bez imienia | 1885 | 261 | 168 |
 | Goldsand [?] | Szymon Wolf | 1885 | 264 | 186 |
-| Gottlieb | umarla bez imienia (died unnamed) | 1885 | 265 | 188 |
+| Gottlieb | umarla bez imienia | 1885 | 265 | 188 |
 | Gross | Goldea Cyrna [?] | 1885 | 269 | 214 |
-| Gehl [?] | niezywo urodzone (stillborn) | 1885 | 269 | 216 |
+| Gehl [?] | niezywo urodzone | 1885 | 269 | 216 |
 | Grunberger | Leon | 1885 | 270 | 217 |
 | Gottlieb | Jela Jenta [?] | 1885 | 270 | 222 |
 | Goldfinger | Berl | 1885 | 273 | 236 |

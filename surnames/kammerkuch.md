@@ -28,6 +28,6 @@ description: "Index entries for the surname Kammerkuch in the Jewish civil regis
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| bez imienia (without name) | 1878 | 80 | 117 | 168 | surname [?] | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
+| bez imienia | 1878 | 80 | 117 | 168 | surname [?] | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
 
 [Back to the surname list](index)

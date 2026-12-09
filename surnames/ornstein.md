@@ -35,7 +35,7 @@ description: "Index entries for the surname Ornstein in the Jewish civil registr
 | Rachel | 1886 | 312 | 163 | 274 |  | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
 | Rijutka | 1887 | 357 | 153 | 274 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
 | Pinkas | 1895 | 19 | 233 | 275 | given [?] pozycyj [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
-| niezywo urodzone (stillborn) | 1896 | 92 | 205 | 276 | surname [?] | [scan 109](../tarnow/55222/indexes/deaths-1877-1899/scan-109) | [scan 109](https://photos.szukajwarchiwach.gov.pl/14632283bfea855474d7c0295f03e1e9bba24970bdc8c042a8af67a6a208fbd5_max) |
-| Pinkas Benjamin  (checked) | 1898 | 174 | 164 | 276 | given [?] | [scan 109](../tarnow/55222/indexes/deaths-1877-1899/scan-109) | [scan 109](https://photos.szukajwarchiwach.gov.pl/14632283bfea855474d7c0295f03e1e9bba24970bdc8c042a8af67a6a208fbd5_max) |
+| niezywo urodzone | 1896 | 92 | 205 | 276 | surname [?] | [scan 109](../tarnow/55222/indexes/deaths-1877-1899/scan-109) | [scan 109](https://photos.szukajwarchiwach.gov.pl/14632283bfea855474d7c0295f03e1e9bba24970bdc8c042a8af67a6a208fbd5_max) |
+| Pinkas Benjamin  (✓) | 1898 | 174 | 164 | 276 | given [?] | [scan 109](../tarnow/55222/indexes/deaths-1877-1899/scan-109) | [scan 109](https://photos.szukajwarchiwach.gov.pl/14632283bfea855474d7c0295f03e1e9bba24970bdc8c042a8af67a6a208fbd5_max) |
 
 [Back to the surname list](index)

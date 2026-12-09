@@ -25,7 +25,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Blonder | Debora | 1882 | 114 | 245 |
 | Beer | Salomon | 1882 | 115 | 249 |
 | Blumenfeld | Abraham | 1882 | 116 | 253 |
-| Blecheisen | umarla bez imienia (died unnamed) | 1882 | 116 | 257 |
+| Blecheisen | umarla bez imienia | 1882 | 116 | 257 |
 | Braw | Szymon | 1882 | 117 | 261 |
 | Berger | Golda | 1882 | 118 | 266 |
 | Bryl | Szeindel | 1882 | 118 | 267 |
@@ -42,7 +42,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Baum | Mindel | 1883 | 131 | 10 |
 | Braw | Hersz | 1883 | 133 | 21 |
 | Brenner | Chana | 1883 | 134 | 24 |
-| Brenner | umarla bez imienia (died unnamed) | 1883 | 134 | 27 |
+| Brenner | umarla bez imienia | 1883 | 134 | 27 |
 | Bleiweiss | Faiwel [?] | 1883 | 134 | 28 |
 
 ## Page 25
@@ -69,8 +69,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Bienenstock | Ghata [?] | 1883 | 164 | 197 |
 | Blecheisen | Aron | 1883 | 165 | 204 |
 | Blecheisen | Alter | 1883 | 167 | 216 [?] |
-| Blasbalg | umarla bez imienia (died unnamed) | 1883 | 168 | 219 |
+| Blasbalg | umarla bez imienia | 1883 | 168 | 219 |
 | Blas [?] | Jobel [?] | 1883 | 171 | 239 |
 | Blasbalg | Chawa | 1883 | 172 | 249 |
-| Bergman | niezywo urodzone (stillborn) | 1884 | 177 | 15 |
+| Bergman | niezywo urodzone | 1884 | 177 | 15 |
 | Braw | Chaskel | 1884 | 177 | 16 |

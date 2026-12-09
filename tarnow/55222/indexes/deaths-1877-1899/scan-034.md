@@ -23,7 +23,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Fenichel | Niche [?] | 1881 | 12 | 13 |
 | Flaum | Sara | 1881 | 18 | 50 |
-| Fluhr [?] | umarla bez imienia (died unnamed) | 1881 | 20 | 65 |
+| Fluhr [?] | umarla bez imienia | 1881 | 20 | 65 |
 | Ferbig [?] | Cyrcie [?] Lea | 1881 | 23 | 81 |
 | Friedman | Niche Lea | 1881 | 25 | 91 |
 | Frysz | Gitel | 1881 | 25 | 96 |
@@ -33,7 +33,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Finkelstein | Saul | 1881 | 35 | 156 |
 | Fass [?] | Mojzesz | 1881 | 39 | 180 |
 | Frankel | Sali [?] | 1881 | 40 | 181 |
-| Feldman | umarla bez imienia (died unnamed) | 1881 | 42 | 196 |
+| Feldman | umarla bez imienia | 1881 | 42 | 196 |
 | Feuerzeug | Beile | 1881 | 44 | 206 |
 | Flaum | Sorl [?] | 1881 | 45 | 214 |
 | Fischbein | Nisen | 1881 | 47 | 227 |
@@ -67,12 +67,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Frohdunst [?] | Freude | 1882 | 109 | 214 |
 | Fischer | Mayer | 1882 | 118 | 268 |
 | Fischbein | Moses | 1882 | 119 | 272 |
-| Fisch | umarla bez imienia (died unnamed) | 1882 | 120 | 278 |
+| Fisch | umarla bez imienia | 1882 | 120 | 278 |
 | Feigenbaum | Jakob | 1882 | 121 | 288 |
 | Franzblau | Nisen | 1883 | 131 | 11 |
 | Fluhr [?] | Rywka | 1883 | 132 | 15 |
 | Faust | Chana | 1883 | 139 | 58 |
-| Feldman | umarla bez imienia (died unnamed) | 1883 | 140 | 61 |
+| Feldman | umarla bez imienia | 1883 | 140 | 61 |
 | Franzblau | Benjamin | 1883 | 140 | 64 |
 | Fenichel | Rywka | 1883 | 142 | 75 |
 | Feld | Blume | 1883 | 143 | 77 |

@@ -28,6 +28,6 @@ description: "Index entries for the surname Scheutler in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1881 | 43 | 212 | 338 | surname [?] | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
+| niezywo urodzone | 1881 | 43 | 212 | 338 | surname [?] | [scan 130](../tarnow/55222/indexes/deaths-1877-1899/scan-130) | [scan 130](https://photos.szukajwarchiwach.gov.pl/87697811b6c935964476d6e46ec3adcda08c1349238733a123020adebc62aed6_max) |
 
 [Back to the surname list](index)

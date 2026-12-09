@@ -28,9 +28,9 @@ description: "Index entries for the surname Chomet in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1887 | 256 | 146 | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
-| umarla bez imienia (died unnamed) | 1889 | 81 | 139 | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
-| bez imienia (without name) | 1898 | 175 | 170 | 43 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
+| niezywo urodzone | 1887 | 256 | 146 | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
+| umarla bez imienia | 1889 | 81 | 139 | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
+| bez imienia | 1898 | 175 | 170 | 43 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
 | Blume | 1899 | 29 | 174 | 43 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
 
 [Back to the surname list](index)

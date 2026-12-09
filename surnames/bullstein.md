@@ -29,6 +29,6 @@ description: "Index entries for the surname Bullstein in the Jewish civil regist
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Mayer | 1892 | 258 | 242 | 37 | surname [?] | [scan 21](../tarnow/55222/indexes/deaths-1877-1899/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/2b609510b96e2f5053a2ae1f1f31153d715ac85ed1e422bfaf15d13527275ede_max) |
-| umarla bez imienia (died unnamed) | 1893 | 314 | 281 | 38 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
+| umarla bez imienia | 1893 | 314 | 281 | 38 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
 
 [Back to the surname list](index)

@@ -28,7 +28,7 @@ description: "Index entries for the surname Goldglanz in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Albert / Abraham [as written: "Albert alias Abraham"] | 1878 | 68 | 46 | 103 |  | [scan 43](../tarnow/55222/indexes/deaths-1877-1899/scan-043) | [scan 43](https://photos.szukajwarchiwach.gov.pl/8431e23e46ef4b39863054afbcffd9409ae01cf5d2d3de6310a4641c7579a9ca_max) |
+| Albert / Abraham [tak zapisano: "Albert alias Abraham"] | 1878 | 68 | 46 | 103 |  | [scan 43](../tarnow/55222/indexes/deaths-1877-1899/scan-043) | [scan 43](https://photos.szukajwarchiwach.gov.pl/8431e23e46ef4b39863054afbcffd9409ae01cf5d2d3de6310a4641c7579a9ca_max) |
 | Izak Nathan | 1879 | 150 | 175 | 105 |  | [scan 44](../tarnow/55222/indexes/deaths-1877-1899/scan-044) | [scan 44](https://photos.szukajwarchiwach.gov.pl/295b8daa423a5eeda1cf3c3656d82a435e08d1ba3debf954468ec1006bec93a5_max) |
 | Gerszon | 1891 | 190 | 192 | 116 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
 

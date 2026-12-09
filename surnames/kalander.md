@@ -28,6 +28,6 @@ description: "Index entries for the surname Kalander in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1888 | 46 | 246 | 183 | surname [?] | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
+| umarla bez imienia | 1888 | 46 | 246 | 183 | surname [?] | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
 
 [Back to the surname list](index)

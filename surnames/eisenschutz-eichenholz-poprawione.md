@@ -1,9 +1,9 @@
 ---
-title: "Eisenschutz / Eichenholz [overwritten] - Tarnow Jewish records index"
-description: "Index entries for the surname Eisenschutz / Eichenholz [overwritten] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+title: "Eisenschutz / Eichenholz [poprawione] - Tarnow Jewish records index"
+description: "Index entries for the surname Eisenschutz / Eichenholz [poprawione] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
 ---
 
-# Eisenschutz / Eichenholz [overwritten]
+# Eisenschutz / Eichenholz [poprawione]
 
 1 index entry, deaths 1893-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 

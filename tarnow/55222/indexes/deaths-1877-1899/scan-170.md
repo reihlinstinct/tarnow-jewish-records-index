@@ -23,7 +23,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 |---|---|---|---|---|
 | Wachsherz | Naftali | 1899 | 21 | 121 |
 | Weis | Izak [?] | 1899 | 22 | 130 |
-| Wechsler | nie zywo (stillborn) [?] | 1899 | 25 | 150 |
+| Wechsler | nie zywo [?] | 1899 | 25 | 150 |
 | Weber | Chana | 1899 | 26 | 157 |
 | Wolf | Markus Rubin [?] | 1899 | 31 | 175 |
 | Wildstein | Chana | 1899 | 32 | 192 |

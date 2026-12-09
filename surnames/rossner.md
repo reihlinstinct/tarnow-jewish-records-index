@@ -30,7 +30,7 @@ description: "Index entries for the surname Rossner in the Jewish civil registry
 |---|---|---|---|---|---|---|---|
 | Chana Szajndel | 1894 | 371 | 310 | 318 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
 | Maryen | 1894 | 372 | 317 | 318 | given [?] | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
-| niezywa urodzone (stillborn) | 1895 | 4 | 141 | 318 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
+| niezywa urodzone | 1895 | 4 | 141 | 318 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
 | Ites | 1896 | 49 | 44 | 319 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
 
 [Back to the surname list](index)

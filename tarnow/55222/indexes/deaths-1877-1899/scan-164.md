@@ -24,7 +24,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wachsherz | Naftuly [?] | 1885 | 264 | 141 |
 | Werthe [?] | Rywka [?] | 1885 | 266 | 196 |
 | Willer [?] | Chana | 1885 | 267 | 203 |
-| Weintraub | umarla bez imienia (died unnamed) | 1885 | 272 | 234 |
+| Weintraub | umarla bez imienia | 1885 | 272 | 234 |
 | Wachsler [?] | Rywka [?] | 1885 | 273 | 237 |
 | Wider | Neche [?] | 1885 | 276 | 255 |
 | Wajsowicz | Hera [?] | 1885 | 281 | 286 |
@@ -33,16 +33,16 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wilner | Rywka [?] | 1886 | 286 | 10 |
 | Wetsch [?] | Rechem [?] | 1886 | 288 | 22 |
 | Weiden | Markus [?] | 1886 | 288 | 23 |
-| Wolf | umarla bez imienia (died unnamed) | 1886 | 290 | 65 |
+| Wolf | umarla bez imienia | 1886 | 290 | 65 |
 | Weis | Szyel [?] | 1886 | 297 | 73 |
 | Wesperhell [?] | Abraham [?] | 1886 | 297 | 74 |
-| Wohla [?] | umarla bez imienia (died unnamed) | 1886 | 301 | 97 |
+| Wohla [?] | umarla bez imienia | 1886 | 301 | 97 |
 | Weis | Isak Herz [?] | 1886 | 306 | 178 |
-| Wietzner [?] | umarla bez imienia (died unnamed) | 1886 | 306 | 190 |
-| Wietzner | umarla bez imienia (died unnamed) | 1886 | 306 | 191 |
+| Wietzner [?] | umarla bez imienia | 1886 | 306 | 190 |
+| Wietzner | umarla bez imienia | 1886 | 306 | 191 |
 | Winter | Etta [?] | 1886 | 308 | 149 |
 | Wider | Berthold [?] | 1886 | 311 | 158 |
-| Wachsherz | umarla bez imienia (died unnamed) | 1886 | 316 | 188 |
+| Wachsherz | umarla bez imienia | 1886 | 316 | 188 |
 | Waperman | Roesel [?] | 1886 | 316 | 190 |
 | Weinfeld | Chaja [?] | 1886 | 321 | 217 |
 | Wertheimer | Markus [?] | 1886 | 322 | 224 |
@@ -61,8 +61,8 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Weis | Raze [?] | 1887 | 346 | 85 |
 | Wiesel [?] | Ryfka Rywen [?] | 1887 | 348 | 99 |
 | Wildstein | Herz Ber [?] | 1887 | 352 | 121 |
-| Wandel | niezywo urodzone (stillborn) | 1887 | 357 | 151 |
-| Wulwel [?] | umarla bez imienia (died unnamed) | 1887 | 360 | 174 |
+| Wandel | niezywo urodzone | 1887 | 357 | 151 |
+| Wulwel [?] | umarla bez imienia | 1887 | 360 | 174 |
 | Wettal [?] | Jozef Alter [?] | 1887 | 365 | 194 |
 | Westreich | Eudel [?] | 1887 | 368 | 201 |
 | Weinfeld | Herz [?] | 1887 | 370 | 224 |
@@ -72,7 +72,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wolf | Leib [?] | 1887 | 374 | 258 |
 | Waperman | Friwel [?] | 1887 | 376 | 266 |
 | Wechsler | Dwora p. Debora f. [?] | 1887 | 380 | 290 |
-| Weiser | umarla bez imienia (died unnamed) | 1887 | 380 | 292 |
+| Weiser | umarla bez imienia | 1887 | 380 | 292 |
 | Wolf | Dyna [?] | 1887 | 1 | 306 |
-| Winter | niezywo urodzone (stillborn) | 1887 | 2 | 302 |
+| Winter | niezywo urodzone | 1887 | 2 | 302 |
 | Wismayer [?] | Sara [?] | 1888 | 6 | 10 |

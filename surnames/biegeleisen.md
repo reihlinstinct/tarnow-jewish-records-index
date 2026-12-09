@@ -28,6 +28,6 @@ description: "Index entries for the surname Biegeleisen in the Jewish civil regi
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1897 | 126 | 199 | 10 | surname [?] | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
+| umarla bez imienia | 1897 | 126 | 199 | 10 | surname [?] | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
 
 [Back to the surname list](index)

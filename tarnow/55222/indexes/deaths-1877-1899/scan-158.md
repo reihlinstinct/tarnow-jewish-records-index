@@ -25,10 +25,10 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Vogeljung [?] | Cyli [?] | 1878 | 94 | 203 |
 | Vogel | Matha [?] | 1879 | 162 | 250 |
 | Viertel | Matha Lea [?] | 1879 | 166 | 272 |
-| Vogelhut [?] | niezywo urodzone (stillborn) | 1880 | 179 | 62 |
+| Vogelhut [?] | niezywo urodzone | 1880 | 179 | 62 |
 | Vorschin [?] | Chana [?] | 1880 | 204 | 215 |
 | Vortreflich | Abraham [?] | 1880 | 206 | 226 |
-| Vorschin | umarla bez imienia (died unnamed) | 1880 | 214 | 272 |
+| Vorschin | umarla bez imienia | 1880 | 214 | 272 |
 | Vogelfang [?] | Chaja [?] | 1880 | 236 | 400 |
 | Viertel | Sara | 1881 | 64 | 345 |
 | Vollman [?] | Rywka [?] | 1882 | 100 | 187 |
@@ -43,7 +43,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Viertel | Dawid | 1887 | 345 | 81 |
 | Vortreflich | Eidel [?] | 1887 | 356 | 147 |
 | Vogelfang [?] | Bluma [?] | 1887 | 3 | 311 |
-| Verstandig [?] | umarla bez imienia (died unnamed) | 1891 | 163 | 29 |
+| Verstandig [?] | umarla bez imienia | 1891 | 163 | 29 |
 | Vogelfang [?] | Salye [?] | 1891 | 183 | 146 |
 | Viertel | Chyel [?] | 1891 | 214 | 334 |
 | Viertel | Perla | 1893 | 287 | 123 |

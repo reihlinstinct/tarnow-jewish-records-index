@@ -28,6 +28,6 @@ description: "Index entries for the surname Lamb in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1898 | 178 | 161 | 224 | surname [?] | [scan 94](../tarnow/55222/indexes/deaths-1877-1899/scan-094) | [scan 94](https://photos.szukajwarchiwach.gov.pl/d712899c8dc45a3935001f42a329272fd92ff1dc57e8b05394e3fac7355e8954_max) |
+| umarla bez imienia | 1898 | 178 | 161 | 224 | surname [?] | [scan 94](../tarnow/55222/indexes/deaths-1877-1899/scan-094) | [scan 94](https://photos.szukajwarchiwach.gov.pl/d712899c8dc45a3935001f42a329272fd92ff1dc57e8b05394e3fac7355e8954_max) |
 
 [Back to the surname list](index)

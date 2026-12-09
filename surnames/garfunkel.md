@@ -28,7 +28,7 @@ description: "Index entries for the surname Garfunkel in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Marya (margin: Tom 9) | 1880 | 1 | 420 | 107 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
+| Marya (margines: Tom 9) | 1880 | 1 | 420 | 107 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
 | Wolf Ber | 1880 | 193 | 145 | 106 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
 | Urysz | 1882 | 96 | 138 | 108 | given [?] | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
 | Reizel | 1892 | 227 | 57 | 117 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |

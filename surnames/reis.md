@@ -30,8 +30,8 @@ description: "Index entries for the surname Reis in the Jewish civil registry of
 |---|---|---|---|---|---|---|---|
 | Rijutka | 1882 | 97 | 142 | 309 | surname [?] given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
 | Frube | 1883 | 160 | 177 | 310 | surname [?] given [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
-| niezywa urodzone (stillborn) | 1894 | 358 | 232 | 317 |  | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |
-| umarla bez imienia (died unnamed) | 1895 | 2 | 132 | 318 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
+| niezywa urodzone | 1894 | 358 | 232 | 317 |  | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |
+| umarla bez imienia | 1895 | 2 | 132 | 318 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
 | Salomon | 1896 | 64 | 137 | 319 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
 
 [Back to the surname list](index)

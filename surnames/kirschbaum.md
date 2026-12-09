@@ -29,6 +29,6 @@ description: "Index entries for the surname Kirschbaum in the Jewish civil regis
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Lea | 1893 | 296 | 175 | 189 | surname [?] | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
-| bez imienia (unnamed) | 1898 | 168 | 129 | 195 | surname [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
+| bez imienia | 1898 | 168 | 129 | 195 | surname [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
 
 [Back to the surname list](index)

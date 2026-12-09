@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Blasbalg | Ester (margin: Tom 8) | 1877 | 5 | 26 |
+| Blasbalg | Ester (margines: Tom 8) | 1877 | 5 | 26 |
 | Blasbalg | Nute [?] | 1877 | 5 | 27 |
 | Blasbalg | Jozef | 1877 | 6 | 31 |
 | Brenner | Ester Beile | 1877 | 7 | 41 |

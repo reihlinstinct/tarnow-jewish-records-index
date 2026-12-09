@@ -33,26 +33,26 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Tisch | Hirsch [?] | 1881 | 46 | 220 |
 | Tannenbaum | Michel [?] | 1881 | 60 | 305 |
 | Tugger [?] | Rebekka [?] | 1881 | 65 | 336 |
-| Tuchschehrer | umarla bez imienia (died unnamed) | 1881 | 68 | 350 |
+| Tuchschehrer | umarla bez imienia | 1881 | 68 | 350 |
 | Tannenbaum | David | 1881 | 71 | 369 |
 | Tulipan | Myzisz | 1882 | 76 | 10 |
 | Tannenbaum | Meche [?] | 1882 | 82 | 54 |
-| Tirsfeld | umarla bez imienia (died unnamed) | 1882 | 83 | 60 |
+| Tirsfeld | umarla bez imienia | 1882 | 83 | 60 |
 | Tannenbaum | Seindel Lea [?] | 1882 | 90 | 98 |
 | Teichner | Jonas | 1882 | 97 | 142 |
 | Triger [?] | Taube [?] | 1882 | 107 | 168 |
-| Teitelbaum | niezywo urodzone (stillborn) | 1882 | 112 | 209 |
+| Teitelbaum | niezywo urodzone | 1882 | 112 | 209 |
 | Tannenbaum | Henry [?] | 1882 | 120 | 252 |
 | Tuchschehrer | Izak | 1882 | 128 | 330 |
 | Tuchschehrer | Gittel | 1883 | 136 | 4 |
 | Tannenbaum | Atles Chasthel [?] | 1883 | 136 | 40 |
-| Teitelbaum | umarla bez imienia (died unnamed) | 1883 | 153 | 140 |
+| Teitelbaum | umarla bez imienia | 1883 | 153 | 140 |
 
 ## Page 391
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Tausch [?] | niezywo urodzone (stillborn) | 1883 | 168 | 201 |
+| Tausch [?] | niezywo urodzone | 1883 | 168 | 201 |
 | Tisch | Chana Sara [?] | 1883 | 169 | 228 |
 | Traunschehrer [?] | Lea [?] | 1884 | 171 | 17 |
 | Traum [?] | Chaja [?] | 1884 | 112 [?] | 43 |
@@ -60,9 +60,9 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Triger [?] | Abraham | 1884 | 120 | 116 |
 | Tannenbaum | Chaim Leib | 1884 | 118 | 233 |
 | Tuchvorleber [?] | Feiga [?] | 1884 | 216 | 208 |
-| Trakus [?] | umarla bez imienia (died unnamed) | 1884 | 223 | 272 |
+| Trakus [?] | umarla bez imienia | 1884 | 223 | 272 |
 | Tyder | Menasche | 1885 | 245 | 72 |
-| Tannenbaum | niezywo urodzone (stillborn) | 1885 | 247 | 84 |
+| Tannenbaum | niezywo urodzone | 1885 | 247 | 84 |
 | Tellerman [?] | Eliasz [?] | 1885 | 250 | 101 |
 | Tiefenbrun | Eiryl [?] | 1885 | 266 | 197 |
 | Tygger [?] | Channa [?] | 1885 | 279 | 273 |
@@ -74,7 +74,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Tuchband | Jakob | 1887 | 358 | 159 |
 | Teichler | Baruch David | 1887 | 364 | 183 |
 | Tuchvorleber | Sara Gittel [?] | 1887 | 365 | 189 |
-| Trachman [?] | niezywo urodzone (stillborn) | 1887 | 368 | 222 |
+| Trachman [?] | niezywo urodzone | 1887 | 368 | 222 |
 | Tieberger [?] | Chaim | 1887 | 370 | 244 |
 | Tisch | Szygma [?] | 1887 | 377 | 275 |
 | Taubenschlag | Cypra | 1888 | 7 | 10 |

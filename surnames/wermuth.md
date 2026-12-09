@@ -28,7 +28,7 @@ description: "Index entries for the surname Wermuth in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1891 | 174 | 95 | 434 | surname [?] | [scan 166](../tarnow/55222/indexes/deaths-1877-1899/scan-166) | [scan 166](https://photos.szukajwarchiwach.gov.pl/0806a342085c86a4ee252ff0474a0dc139d9f4c147b6277371a4bae5a41d3d2c_max) |
+| niezywo urodzone | 1891 | 174 | 95 | 434 | surname [?] | [scan 166](../tarnow/55222/indexes/deaths-1877-1899/scan-166) | [scan 166](https://photos.szukajwarchiwach.gov.pl/0806a342085c86a4ee252ff0474a0dc139d9f4c147b6277371a4bae5a41d3d2c_max) |
 | Paul | 1899 | 49 | 290 | 442 | given [?] | [scan 170](../tarnow/55222/indexes/deaths-1877-1899/scan-170) | [scan 170](https://photos.szukajwarchiwach.gov.pl/6f41f40d2da116c4bab3fc5069a0f0d12aa3da1294b343d741c1d7bed0b78197_max) |
 
 [Back to the surname list](index)

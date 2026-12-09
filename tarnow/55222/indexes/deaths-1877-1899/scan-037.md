@@ -24,15 +24,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Fenichel | Ezryl [?] | 1889 | 67 | 55 |
 | Fels | Matka | 1889 | 68 | 64 |
 | Ferbig [?] | Chaim | 1889 | 72 | 89 |
-| Fries | niezywo urodzone (stillborn) | 1889 | 73 | 92 |
+| Fries | niezywo urodzone | 1889 | 73 | 92 |
 | Fries | Chana | 1889 | 78 | 122 |
 | Feigenbaum | Rudel [?] | 1889 | 82 | 154 |
 | Fink | Szael [?] | 1889 | 88 | 183 |
 | Fries | Rachel | 1889 | 88 | 186 |
 | Feld | Balbina | 1889 | 90 | 197 |
-| Frankel | umarla bez imienia (died unnamed) | 1889 | 95 | 226 |
+| Frankel | umarla bez imienia | 1889 | 95 | 226 |
 | Feld | Ester | 1889 | 95 | 228 |
-| Friedman | niezywo urodzone (stillborn) | 1889 | 100 | 253 |
+| Friedman | niezywo urodzone | 1889 | 100 | 253 |
 | Feiwel | Sara | 1889 | 101 | 259 |
 | Falk | Golda | 1889 | 101 | 263 |
 | Finder | Chaime | 1889 | 102 | 267 |
@@ -41,8 +41,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Feiwel | Anna | 1889 | 106 | 290 |
 | Fries | Hersz | 1890 | 109 | 4 |
 | Fluhr [?] | Chewita [?] | 1890 | 110 | 10 |
-| Feuer | niezywo urodzone (stillborn) | 1890 | 112 | 19 |
-| Fries | umarla bez imienia (died unnamed) | 1890 | 118 | 56 |
+| Feuer | niezywo urodzone | 1890 | 112 | 19 |
+| Fries | umarla bez imienia | 1890 | 118 | 56 |
 | Fisch | Mayer | 1890 | 118 | 58 |
 | Fluhr [?] | Brandel | 1890 | 119 | 66 |
 
@@ -54,13 +54,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Fisch | Fischel | 1890 | 123 | 85 |
 | Fischman | Rywka | 1890 | 124 | 96 |
 | Ferbig [?] | Heinrich | 1890 | 125 | 98 |
-| Frankel | umarla bez imienia (died unnamed) | 1890 | 126 | 105 |
+| Frankel | umarla bez imienia | 1890 | 126 | 105 |
 | Frankel | Beila | 1890 | 128 | 117 |
 | Fisch | Gitel | 1890 | 128 | 118 |
 | Fass [?] | Jakob Wolf | 1890 | 130 | 131 |
 | Feingold | Mojzesz | 1890 | 131 | 133 |
 | Feld | Pinkas | 1890 | 133 | 144 |
-| Fass [?] | umarla bez imienia (died unnamed) | 1890 | 135 | 156 |
+| Fass [?] | umarla bez imienia | 1890 | 135 | 156 |
 | Fass [?] | Dennie Moe [?] | 1890 | 137 | 172 |
 | Fleischer | Maryja | 1890 | 138 | 174 |
 | Finkelstein | Hermann | 1890 | 142 | 202 |
@@ -69,8 +69,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Fries | Rachel | 1890 | 151 | 254 |
 | Frankel | Jakob | 1891 | 164 | 23 |
 | Friedman | Feiga | 1891 | 166 | 47 |
-| Feuerstein | umarla bez imienia (died unnamed) | 1891 | 168 | 57 |
-| Forschner / Fortzner [as written: "Forschner lub Fortzner"] | Micha | 1891 | 171 | 93 |
+| Feuerstein | umarla bez imienia | 1891 | 168 | 57 |
+| Forschner / Fortzner [tak zapisano: "Forschner lub Fortzner"] | Micha | 1891 | 171 | 93 |
 | Friedman | Rywka (: Rebeka :) | 1891 | 172 | 81 |
 | Feuer | Mayer | 1891 | 179 | 122 |
 | Feld | Sabina | 1891 | 179 | 126 |

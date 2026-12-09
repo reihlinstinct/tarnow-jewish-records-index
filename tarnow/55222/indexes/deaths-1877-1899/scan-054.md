@@ -22,26 +22,26 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Grunfeld | Matka | 1898 | 180 | 202 |
-| Gutwirth | bez imienia (without name) | 1898 | 188 | 247 |
-| Gewurz | Abraham | 1898 | 193 | 278 (check mark) |
+| Gutwirth | bez imienia | 1898 | 188 | 247 |
+| Gewurz | Abraham | 1898 | 193 | 278 (✓) |
 | Gotzler | Rywka | 1899 | 2 | 10 |
 | Guttfreund | Roza | 1899 | 3 | 13 |
 | Goldberg | Matka | 1899 | 6 | 35 |
 | Gran [?] | Elwira | 1899 | 12 | 72 |
-| Gehl [?] | Israel Wilhelm | 1899 | 13 | 78 (check mark) |
+| Gehl [?] | Israel Wilhelm | 1899 | 13 | 78 (✓) |
 | Goldschmied [?] | Rywka | 1899 | 15 | 90 |
-| Goldberg | Adolf Herman | 1899 | 22 | 131 (check mark) |
+| Goldberg | Adolf Herman | 1899 | 22 | 131 (✓) |
 | Grunbaum | Chana | 1899 | 22 | 132 |
-| Guitel [?] | bez imienia (without name) | 1899 | 25 | 147 |
-| Gottselig | Juda Leib | 1899 | 31 | 185 (check mark) |
-| Gutwirth | bez imienia (without name) | 1899 | 32 | 190 |
+| Guitel [?] | bez imienia | 1899 | 25 | 147 |
+| Gottselig | Juda Leib | 1899 | 31 | 185 (✓) |
+| Gutwirth | bez imienia | 1899 | 32 | 190 |
 | Goldfarb | nie zyro [?] | 1899 | 38 | 226 |
 | Galus | Teofilia | 1899 | 39 | 232 |
-| Gartner | bez imienia (without name) | 1899 | 40 [overwritten] | 238 |
+| Gartner | bez imienia | 1899 | 40 [poprawione] | 238 |
 | Grun | Mindel | 1899 | 43 | 256 |
 | Gottlieb | Rywka | 1899 | 44 | 259 |
 | Grun | Chiel | 1899 | 39 | 234 [?] |
 | Goldklang | Gitel | 1899 | 50 | 295 |
-| Gestring | Zallel [?] | 1899 | 50 | 299 (check mark) |
-| Goldberg | Herman | 1899 | 53 | 313 (check mark) |
+| Gestring | Zallel [?] | 1899 | 50 | 299 (✓) |
+| Goldberg | Herman | 1899 | 53 | 313 (✓) |
 | Gertner [?] | Hena [?] | 1899 | 53 | 317 |

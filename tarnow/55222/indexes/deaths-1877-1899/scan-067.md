@@ -24,7 +24,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Israel | Ettel | 1893 | 283 | 97 |
 | Israel | Freude | 1893 | 285 | 98 |
 | Jachimowicz | Leib | 1893 | 289 | 133 |
-| Jortner [?] | umarla bez imienia (died unnamed) | 1893 | 306 | 233 |
+| Jortner [?] | umarla bez imienia | 1893 | 306 | 233 |
 | Jakobowicz | Sara | 1893 | 319 | 313 |
 | Iam [?] | Samuel | 1894 | 321 | 9 |
 | Jakob | Abraham | 1894 | 333 | 31 |
@@ -53,17 +53,17 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Jutzenka [?] | Laja Reunela [?] | 1896 | 90 | 292 |
 | Jakobowicz | Sara | 1896 | 94 | 8 |
 | Israel | Ita Necha | 1897 | 100 | 48 |
-| Ingber | Hirsz | 1897 | 131 | 132 (check mark) |
+| Ingber | Hirsz | 1897 | 131 | 132 (✓) |
 | Isall [?] | Jakob | 1897 | 153 | 245 |
-| Jortner [?] | Edward Leon (: Dawid :) [?] | 1897 | 157 | 266 (check mark) |
-| Israel | Ezryel | 1897 | 192 | 294 (check mark) |
-| Ingber | Jakob | 1898 | 157 [?] | 61 (check mark) |
-| Israel | Mojzesz | 1898 | 177 | 184 (check mark) |
-| Jortner [?] | Mindel | 1898 | 185 | 289 (check mark) |
-| Jakob | Herman Jozef (margin: Sam XII [?]) | 1899 | 4 | 24 |
+| Jortner [?] | Edward Leon (: Dawid :) [?] | 1897 | 157 | 266 (✓) |
+| Israel | Ezryel | 1897 | 192 | 294 (✓) |
+| Ingber | Jakob | 1898 | 157 [?] | 61 (✓) |
+| Israel | Mojzesz | 1898 | 177 | 184 (✓) |
+| Jortner [?] | Mindel | 1898 | 185 | 289 (✓) |
+| Jakob | Herman Jozef (margines: Sam XII [?]) | 1899 | 4 | 24 |
 | Isak | Sara Ryfka | 1899 | 19 | 112 |
 | Jozef | Feiga | 1899 | 24 | 144 |
 | Isak | Sara Ryfka | 1899 | 25 [?] | 199 |
-| Israel | bez imienia (without name) | 1899 | 38 | 225 |
-| Jallob [?] | Einche [?] | 1899 | 41 | 244 (check mark) |
-| Jakubowicz | Herz | 1899 | 45 | 267 (check mark) |
+| Israel | bez imienia | 1899 | 38 | 225 |
+| Jallob [?] | Einche [?] | 1899 | 41 | 244 (✓) |
+| Jakubowicz | Herz | 1899 | 45 | 267 (✓) |

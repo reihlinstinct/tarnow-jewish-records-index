@@ -36,9 +36,9 @@ description: "Index entries for the surname Bleiweiss in the Jewish civil regist
 | Faiwel | 1883 | 134 | 28 | 24 | given [?] | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
 | Eisig | 1888 | 29 | 150 | 30 | given [?] | [scan 18](../tarnow/55222/indexes/deaths-1877-1899/scan-018) | [scan 18](https://photos.szukajwarchiwach.gov.pl/34152f3c66885ccc7720bf3a766ac8404704243220a9f56200eac76520712b26_max) |
 | Adolf (: Aron :) | 1891 | 201 | 258 | 35 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
-| umarla bez imienia (died unnamed) | 1894 | 338 | 109 | 39 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
+| umarla bez imienia | 1894 | 338 | 109 | 39 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
 | Naftale | 1895 | 4 | 140 | 6 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Salomon | 1899 | 5 | 29 | 11 | pozycyj [?] | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
-| niezywo urodzone (stillborn) | 1899 | 43 | 255 | 13 |  | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |
+| niezywo urodzone | 1899 | 43 | 255 | 13 |  | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |
 
 [Back to the surname list](index)

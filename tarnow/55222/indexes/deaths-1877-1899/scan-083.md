@@ -27,25 +27,25 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kurz | Filene [?] | 1898 | 186 | 236 |
 | Kleiner [?] | Judes [?] | 1898 | 187 | 240 |
 | Kohane [?] | Roka [?] | 1898 | 187 | 243 |
-| Klob [?] | Mojzesz [?] (checked) | 1898 | 188 | 250 |
+| Klob [?] | Mojzesz [?] (✓) | 1898 | 188 | 250 |
 | Kimel [?] | Perl [?] | 1898 | 190 | 262 |
-| Kwadratstein | Jakob (checked) | 1898 | 191 | 266 |
-| Kornblau [?] | nie zywo (stillborn) | 1898 | 193 | 276 |
-| Kleinman | Dawid (checked) | 1898 | 194 | 282 |
+| Kwadratstein | Jakob (✓) | 1898 | 191 | 266 |
+| Kornblau [?] | nie zywo | 1898 | 193 | 276 |
+| Kleinman | Dawid (✓) | 1898 | 194 | 282 |
 | Kimel [?] | Jozef Rywka [?] | 1898 | 194 | 283 |
-| Kalmuder [?] | Jakob Sem XII [?] (checked) | 1899 | 2 | 11 |
-| Kottay [?] | Manuel [?] (checked) | 1899 | 4 | 23 |
-| Korn | Markus Dawid (checked) | 1899 | 7 | 37 |
-| Koscher [?] | Chaim (checked) | 1899 | 8 | 46 |
+| Kalmuder [?] | Jakob Sem XII [?] (✓) | 1899 | 2 | 11 |
+| Kottay [?] | Manuel [?] (✓) | 1899 | 4 | 23 |
+| Korn | Markus Dawid (✓) | 1899 | 7 | 37 |
+| Koscher [?] | Chaim (✓) | 1899 | 8 | 46 |
 | Kramer [?] | Gitel | 1899 | 12 | 67 |
 | Kalfus [?] | Lea | 1899 | 12 | 68 |
 | Kleinhandler [?] | Chaim | 1899 | 12 | 70 |
-| Kalfus [?] | Salomon Dawid [?] (checked) | 1899 | 13 | 73 |
-| Kratzer [?] | Juda Leib (checked) | 1899 | 14 | 79 |
-| Kornfeld | Feiga Lea (checked) | 1899 | 15 | 88 |
-| Kanarienvogel [?] | Perl (checked) | 1899 | 15 | 89 |
+| Kalfus [?] | Salomon Dawid [?] (✓) | 1899 | 13 | 73 |
+| Kratzer [?] | Juda Leib (✓) | 1899 | 14 | 79 |
+| Kornfeld | Feiga Lea (✓) | 1899 | 15 | 88 |
+| Kanarienvogel [?] | Perl (✓) | 1899 | 15 | 89 |
 | Kampler [?] | Ester | 1899 | 19 | 109 |
-| Kluger [?] | bez imienia (unnamed) | 1899 | 21 | 123 |
+| Kluger [?] | bez imienia | 1899 | 21 | 123 |
 
 ## Page 197
 
@@ -53,23 +53,23 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Kalfar [?] | Perla [?] | 1899 | 21 | 124 |
 | Kauarell [?] | Brandel [?] | 1899 | 24 | 139 |
-| Klein | bez imienia (unnamed) | 1899 | 26 | 154 |
-| Kuhutt [?] | Samuel (checked) | 1899 | 27 | 160 |
-| Klaubauf [?] | bez imienia (unnamed) | 1899 | 31 | 177 |
+| Klein | bez imienia | 1899 | 26 | 154 |
+| Kuhutt [?] | Samuel (✓) | 1899 | 27 | 160 |
+| Klaubauf [?] | bez imienia | 1899 | 31 | 177 |
 | Klar [?] | Marjem [?] | 1899 | 31 | 186 |
-| Kurz | Abraham Chaim (checked) | 1899 | 32 | 191 |
-| Kratzer [?] | Dawid (checked) | 1899 | 34 | 202 |
-| Klein | Herman (checked) | 1899 | 37 | 219 |
-| Kestenbaum [?] | Alter [?] (checked) | 1899 | 37 | 222 |
-| Kleinhandler [?] | Herman (checked) | 1899 | 39 | 226 |
+| Kurz | Abraham Chaim (✓) | 1899 | 32 | 191 |
+| Kratzer [?] | Dawid (✓) | 1899 | 34 | 202 |
+| Klein | Herman (✓) | 1899 | 37 | 219 |
+| Kestenbaum [?] | Alter [?] (✓) | 1899 | 37 | 222 |
+| Kleinhandler [?] | Herman (✓) | 1899 | 39 | 226 |
 | Keller | Chaja Brucha [?] | 1899 | 39 | 230 |
-| Klein | Dawid (checked) | 1899 | 39 | 231 |
-| Kohane [?] | nie zywo (stillborn) | 1899 | 45 | 266 |
+| Klein | Dawid (✓) | 1899 | 39 | 231 |
+| Kohane [?] | nie zywo | 1899 | 45 | 266 |
 | Koscher [?] | Dobe [?] | 1899 | 45 | 270 |
-| Klein | Cheel [?] (checked) | 1899 | 39 | 234 |
-| Kwadratstein [?] | Leib (checked) | 1899 | 47 | 280 |
+| Klein | Cheel [?] (✓) | 1899 | 39 | 234 |
+| Kwadratstein [?] | Leib (✓) | 1899 | 47 | 280 |
 | Kampf [?] | Ewa [?] | 1899 | 52 | 307 |
-| Kramer [?] | nie zywo (stillborn) | 1899 | 52 | 308 |
-| Kaufer [?] | Salomon (checked) | 1899 | 53 | 311 |
-| Kurz | Benjamin [?] (checked) | 1899 | 54 | 320 |
-| Kamelhar [?] | Gershon [?] (checked) | 1899 | 54 | 321 |
+| Kramer [?] | nie zywo | 1899 | 52 | 308 |
+| Kaufer [?] | Salomon (✓) | 1899 | 53 | 311 |
+| Kurz | Benjamin [?] (✓) | 1899 | 54 | 320 |
+| Kamelhar [?] | Gershon [?] (✓) | 1899 | 54 | 321 |

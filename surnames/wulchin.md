@@ -28,6 +28,6 @@ description: "Index entries for the surname Wulchin in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1891 | 184 | 156 | 434 | surname [?] | [scan 166](../tarnow/55222/indexes/deaths-1877-1899/scan-166) | [scan 166](https://photos.szukajwarchiwach.gov.pl/0806a342085c86a4ee252ff0474a0dc139d9f4c147b6277371a4bae5a41d3d2c_max) |
+| umarla bez imienia | 1891 | 184 | 156 | 434 | surname [?] | [scan 166](../tarnow/55222/indexes/deaths-1877-1899/scan-166) | [scan 166](https://photos.szukajwarchiwach.gov.pl/0806a342085c86a4ee252ff0474a0dc139d9f4c147b6277371a4bae5a41d3d2c_max) |
 
 [Back to the surname list](index)

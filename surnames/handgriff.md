@@ -28,7 +28,7 @@ description: "Index entries for the surname Handgriff in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1882 | 79 | 34 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
+| umarla bez imienia | 1882 | 79 | 34 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Ester | 1882 | 104 | 166 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Moses | 1882 | 108 | 208 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Reizel | 1882 | 109 | 216 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
@@ -44,7 +44,7 @@ description: "Index entries for the surname Handgriff in the Jewish civil regist
 | Debora | 1892 | 235 | 107 | 137 |  | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
 | Chana Ruchel | 1892 | 250 | 195 | 137 |  | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
 | Chyel Dawid | 1892 | 251 | 202 | 137 |  | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
-| umarla bez imienia (died unnamed) | 1895 | 38 | 345 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
+| umarla bez imienia | 1895 | 38 | 345 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
 | Chaja Lea | 1899 | 42 | 252 | 143 |  | [scan 63](../tarnow/55222/indexes/deaths-1877-1899/scan-063) | [scan 63](https://photos.szukajwarchiwach.gov.pl/9e811b6dfcf56adfe0af699ab985fdbc78921122a23b0402a44f9b36da48c36e_max) |
 
 [Back to the surname list](index)

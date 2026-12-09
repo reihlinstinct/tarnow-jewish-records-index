@@ -29,6 +29,6 @@ description: "Index entries for the surname Sifskind in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Mayer | 1883 | 149 | 118 | 341 | surname [?] | [scan 131](../tarnow/55222/indexes/deaths-1877-1899/scan-131) | [scan 131](https://photos.szukajwarchiwach.gov.pl/efbddbb17caef8f5ea00a76d82379afac80f7c9361247efd902da3f8de28b1e4_max) |
-| umarla bez imienia (died unnamed) | 1884 | 196 | 128 | 343 | surname [?] | [scan 132](../tarnow/55222/indexes/deaths-1877-1899/scan-132) | [scan 132](https://photos.szukajwarchiwach.gov.pl/f4424c86497c4463e9c7be22572532da5d69640fec22c58162cc59a6144e122a_max) |
+| umarla bez imienia | 1884 | 196 | 128 | 343 | surname [?] | [scan 132](../tarnow/55222/indexes/deaths-1877-1899/scan-132) | [scan 132](https://photos.szukajwarchiwach.gov.pl/f4424c86497c4463e9c7be22572532da5d69640fec22c58162cc59a6144e122a_max) |
 
 [Back to the surname list](index)

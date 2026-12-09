@@ -26,18 +26,18 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Syna [?] | Griysa [?] | 1879 | 149 | 169 |
 | Schreiber | Sara | 1879 | 149 | 174 |
 | Schiffliel [?] | Majzliet [?] | 1879 | 150 | 176 |
-| Selinger | umarla bez imienia (died unnamed) | 1879 | 150 | 180 |
+| Selinger | umarla bez imienia | 1879 | 150 | 180 |
 | Schwarz | Nulmen [?] | 1879 | 151 | 184 |
 | Spangalet | Salomon | 1879 | 153 | 193 |
-| Szapallew [?] | umarla bez imienia (died unnamed) | 1879 | 154 | 200 |
+| Szapallew [?] | umarla bez imienia | 1879 | 154 | 200 |
 | Sentag [?] | Srylem [?] | 1879 | 154 | 202 |
 | Steiner | Debora | 1879 | 156 | 212 |
 | Spielvogel | Sara Lea | 1879 | 157 | 218 |
 | Stuilt [?] | Menasche | 1879 | 157 | 221 |
-| Schiff | niezywo urodzone (stillborn) | 1879 | 158 | 228 |
+| Schiff | niezywo urodzone | 1879 | 158 | 228 |
 | Sliwis [?] | Hirsch | 1879 | 159 | 229 |
 | Scheider [?] | Bartold [?] | 1879 | 160 | 239 |
-| Salomon | umarla bez imienia (died unnamed) | 1879 | 163 | 258 |
+| Salomon | umarla bez imienia | 1879 | 163 | 258 |
 | Schontel [?] | Bruche [?] | 1879 | 164 | 260 |
 | Suft [?] | Buchner [?] | 1879 | 164 | 262 |
 | Salamon | Rywka | 1880 | 167 | 5 |
@@ -59,7 +59,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Salamon | Sallob [?] | 1880 | 178 | 57 |
 | Steinaurieder [?] | Mendel | 1880 | 179 | 61 |
 | Spainer [?] | Chaja Sara | 1880 | 180 | 64 |
-| Schmerling | umarla bez imienia (died unnamed) | 1880 | 181 | 77 |
+| Schmerling | umarla bez imienia | 1880 | 181 | 77 |
 | Sandhaus [?] | Chaja | 1880 | 182 | 83 |
 | Span [?] | Chaja | 1880 | 183 | 89 |
 | Springer | Synna [?] | 1880 | 183 | 90 |

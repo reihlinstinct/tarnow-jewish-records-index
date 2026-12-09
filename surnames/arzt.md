@@ -28,7 +28,7 @@ description: "Index entries for the surname Arzt in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1888 | 48 | 260 | 1 |  | [scan 4](../tarnow/55222/indexes/deaths-1877-1899/scan-004) | [scan 4](https://photos.szukajwarchiwach.gov.pl/1688a0842be7d184a6adba7e49b0185f53c6e53c4ebc2cb09facd15aad909707_max) |
+| umarla bez imienia | 1888 | 48 | 260 | 1 |  | [scan 4](../tarnow/55222/indexes/deaths-1877-1899/scan-004) | [scan 4](https://photos.szukajwarchiwach.gov.pl/1688a0842be7d184a6adba7e49b0185f53c6e53c4ebc2cb09facd15aad909707_max) |
 | Mayer | 1895 | 36 | 335 | 4 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
 
 [Back to the surname list](index)

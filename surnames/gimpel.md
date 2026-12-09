@@ -35,8 +35,8 @@ description: "Index entries for the surname Gimpel in the Jewish civil registry 
 | Jozef | 1882 | 115 | 248 | 109 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
 | Salomon | 1884 | 192 | 103 | 110 |  | [scan 47](../tarnow/55222/indexes/deaths-1877-1899/scan-047) | [scan 47](https://photos.szukajwarchiwach.gov.pl/ff93c9ecdb16247602e9cad21ea153ea598f3dc89af538c75469c60596b24dd2_max) |
 | Adela | 1884 | 194 | 115 | 110 |  | [scan 47](../tarnow/55222/indexes/deaths-1877-1899/scan-047) | [scan 47](https://photos.szukajwarchiwach.gov.pl/ff93c9ecdb16247602e9cad21ea153ea598f3dc89af538c75469c60596b24dd2_max) |
-| niezywo urodzone (stillborn) | 1886 | 314 | 180 | 112 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
-| niezywo urodzone (stillborn) | 1886 | 323 | 233 | 112 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
+| niezywo urodzone | 1886 | 314 | 180 | 112 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
+| niezywo urodzone | 1886 | 323 | 233 | 112 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
 | Mojzesz | 1894 | 321 | 7 | 118 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
 
 [Back to the surname list](index)

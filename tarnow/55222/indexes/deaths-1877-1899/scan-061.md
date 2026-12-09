@@ -21,24 +21,24 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Hollander | umarla bez imienia (died unnamed) | 1893 | 287 | 120 |
-| Hirsz | umarla bez imienia (died unnamed) | 1893 | 288 | 127 |
+| Hollander | umarla bez imienia | 1893 | 287 | 120 |
+| Hirsz | umarla bez imienia | 1893 | 288 | 127 |
 | Horn | Golda | 1893 | 290 | 139 |
 | Hecht [?] | Abraham | 1893 | 290 | 142 |
 | Hollander | Rywka | 1893 | 290 | 143 |
 | Henig | Abraham | 1893 | 298 | 187 |
 | Herzig | Rafael | 1893 | 304 | 222 |
 | Holzer | Chaja Gitel | 1893 | 308 | 245 |
-| Henig | umarla bez imienia (died unnamed) | 1893 | 310 | 262 |
-| Henig | umarla bez imienia (died unnamed) | 1893 | 311 | 263 |
+| Henig | umarla bez imienia | 1893 | 310 | 262 |
+| Henig | umarla bez imienia | 1893 | 311 | 263 |
 | Hastel [?] | Debora | 1893 | 311 | 264 |
 | Henig | Marya | 1893 | 312 | 271 |
 | Haber | Naftali | 1893 | 312 | 274 |
 | Horner | Mayer | 1893 | 313 | 275 |
-| Herbst | umarla bez imienia (died unnamed) | 1893 | 313 | 276 |
+| Herbst | umarla bez imienia | 1893 | 313 | 276 |
 | Hiesiger | Izak | 1893 | 318 | 306 |
 | Hausman | Rywka | 1894 | 323 | 23 |
-| Hochhauser | niezywo urodzone (stillborn) | 1894 | 324 | 28 |
+| Hochhauser | niezywo urodzone | 1894 | 324 | 28 |
 | Hudes | Gitel | 1894 | 327 | 44 |
 | Haller | Salomon | 1894 | 334 | 89 |
 | Halbkram [?] | Abraham | 1894 | 346 | 158 |
@@ -54,10 +54,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Halbkram [?] | Rywka | 1894 | 350 | 182 |
 | Halbkram [?] | Baruch Dawid | 1894 | 350 | 184 |
 | Halbkram [?] | Blume | 1894 | 350 | 186 |
-| Henig | niezywo urodzone (stillborn) | 1894 | 351 | 190 |
+| Henig | niezywo urodzone | 1894 | 351 | 190 |
 | Haller | Hersz (: Herman :) | 1894 | 351 | 191 |
 | Herbst | Feiwel | 1894 | 356 | 217 |
-| Haber | niezywo urodzone (stillborn) | 1894 | 356 | 219 |
+| Haber | niezywo urodzone | 1894 | 356 | 219 |
 | Hutner | Rachel | 1894 | 356 | 221 |
 | Hollander | Chana | 1894 | 359 | 236 |
 | Haber | Anszel | 1894 | 366 | 281 |

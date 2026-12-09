@@ -25,14 +25,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Feinbuch [?] | Sara Feiga | 1878 | 87 | 157 |
 | Freyberg | Marjem | 1878 | 87 | 160 |
 | Finkelstein | Cyme Debora | 1878 | 92 | 188 |
-| Freilich | niezywo urodzone (stillborn) | 1878 | 93 | 193 |
+| Freilich | niezywo urodzone | 1878 | 93 | 193 |
 | Feld | Abraham | 1878 | 93 | 197 |
 | Friedman | Chaja | 1878 | 94 | 204 |
 | Fenichel | Moses | 1878 | 104 | 260 |
 | Feigenbaum | Marjem | 1878 | 105 | 269 |
-| Falk | umarla bez imienia (died unnamed) | 1878 | 112 | 307 |
+| Falk | umarla bez imienia | 1878 | 112 | 307 |
 | Fenichel | Mendel | 1878 | 114 | 323 |
-| Fries | umarla bez imienia (died unnamed) | 1878 | 116 | 332 |
+| Fries | umarla bez imienia | 1878 | 116 | 332 |
 | Friedlander | Cyna | 1878 | 116 | 334 |
 | Flugelman | Szlolos [?] | 1878 | 119 | 352 |
 | Fenichel | Sara | 1879 | 122 | 8 |
@@ -41,9 +41,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Fischer | Chaym | 1879 | 128 | 44 |
 | Fries | Feiga | 1879 | 132 | 68 |
 | Falk | Samuel Berisch [?] | 1879 | 134 | 80 |
-| Freilich | umarla bez imienia (died unnamed) | 1879 | 144 | 142 |
-| Fisch | umarla bez imienia (died unnamed) | 1879 | 145 | 150 |
-| Friedman | niezywo urodzone (stillborn) | 1879 | 147 | 161 |
+| Freilich | umarla bez imienia | 1879 | 144 | 142 |
+| Fisch | umarla bez imienia | 1879 | 145 | 150 |
+| Friedman | niezywo urodzone | 1879 | 147 | 161 |
 | Flerstenzel [?] | Mendel | 1879 | 157 | 222 |
 | Feingold | Reisel | 1879 | 162 | 248 |
 | Fischbein | Cipe | 1879 | 168 | 284 |
@@ -53,12 +53,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Fink | Abraham | 1880 | 173 | 29 |
-| Feld | umarla bez imienia (died unnamed) | 1880 | 177 | 52 |
+| Feld | umarla bez imienia | 1880 | 177 | 52 |
 | Frohdunst [?] | Izak | 1880 | 179 | 64 |
 | Friedlander | Sara | 1880 | 179 | 66 |
 | Frankel | Leib | 1880 | 181 | 75 |
 | Fluhr [?] | Hirsz | 1880 | 183 | 85 |
-| Fenichel | niezywo urodzone (stillborn) | 1880 | 183 | 88 |
+| Fenichel | niezywo urodzone | 1880 | 183 | 88 |
 | Fenichel | Czyel [?] | 1880 | 188 | 116 |
 | Feld | Reizel | 1880 | 188 | 117 |
 | Finkel | Israel | 1880 | 191 | 137 |
@@ -76,7 +76,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Feitel | Lea | 1880 | 236 | 406 |
 | Fass [?] | Nakle [?] | 1880 | 237 | 409 |
 | Fass [?] | Ettel | 1880 | 237 | 412 |
-| Franzblau | Sara Rywka (margin: Tom 9) | 1880 | 2 | 422 |
+| Franzblau | Sara Rywka (margines: Tom 9) | 1880 | 2 | 422 |
 | Frey | Adolf Alter Chiel | 1880 | 3 | 428 |
 | Frysz | Chancze | 1880 | 6 | 449 |
 | Fisch | Salomon | 1880 | 7 | 455 |

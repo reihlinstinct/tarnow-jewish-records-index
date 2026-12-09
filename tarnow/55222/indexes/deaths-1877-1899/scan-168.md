@@ -23,8 +23,8 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 |---|---|---|---|---|
 | Wurisner [?] | Libe Taube [?] | 1895 | 5 | 146 |
 | Wunder [?] | Chasthel [?] | 1895 | 7 | 169 |
-| Wohlfeiler [?] | umarla bez imienia (died unnamed) | 1895 | 7 | 172 |
-| Wulwelt | niezywo urodzone (stillborn) | 1895 | 9 | 174 |
+| Wohlfeiler [?] | umarla bez imienia | 1895 | 7 | 172 |
+| Wulwelt | niezywo urodzone | 1895 | 9 | 174 |
 | Wurisner | Myzisz [?] | 1895 | 10 | 180 |
 | Weiss | Dwora [?] | 1895 | 13 | 198 |
 | Welsch | Chaja Gittel [?] | 1895 | 14 | 201 |
@@ -40,17 +40,17 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Weisman | Abraham Chaim [?] | 1895 | 36 | 334 |
 | Wohlman [?] | Mattha [?] | 1895 | 37 | 339 |
 | Wachsman | Ettel [?] | 1896 | 44 | 16 |
-| Wolf | umarla bez imienia (died unnamed) | 1896 | 45 | 24 |
+| Wolf | umarla bez imienia | 1896 | 45 | 24 |
 | Wolf | Chaim Baruch [?] | 1896 | 46 | 30 |
 | Wernicer [?] | Rachel [?] | 1896 | 49 | 46 |
-| Weg | niezywo urodzone (stillborn) | 1896 | 55 | 84 |
+| Weg | niezywo urodzone | 1896 | 55 | 84 |
 
 ## Page 439
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Wernicer [?] | Juer [?] | 1896 | 59 | 106 |
-| Weg [?] | niezywo urodzone (stillborn) | 1896 | 64 | 134 |
+| Weg [?] | niezywo urodzone | 1896 | 64 | 134 |
 | Walsch [?] | Leib | 1896 | 64 | 138 |
 | Wurm [?] | Herz [?] | 1896 | 71 | 178 |
 | Wurder [?] | Jakob [?] | 1896 | 72 | 183 |

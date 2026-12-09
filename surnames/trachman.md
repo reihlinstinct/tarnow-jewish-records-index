@@ -28,9 +28,9 @@ description: "Index entries for the surname Trachman in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1887 | 368 | 222 | 391 | surname [?] | [scan 152](../tarnow/55222/indexes/deaths-1877-1899/scan-152) | [scan 152](https://photos.szukajwarchiwach.gov.pl/5fbcebeef7eb2fad1f73a389dad00a1458a4c5d9f41414497173c18b70f1ea98_max) |
-| niezywo urodzone (stillborn) | 1890 | 130 | 132 | 392 |  | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
-| niezywo urodzone (stillborn) | 1891 | 177 | 112 | 392 |  | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
-| niezywo urodzone (stillborn) | 1895 | 30 | 295 | 395 |  | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
+| niezywo urodzone | 1887 | 368 | 222 | 391 | surname [?] | [scan 152](../tarnow/55222/indexes/deaths-1877-1899/scan-152) | [scan 152](https://photos.szukajwarchiwach.gov.pl/5fbcebeef7eb2fad1f73a389dad00a1458a4c5d9f41414497173c18b70f1ea98_max) |
+| niezywo urodzone | 1890 | 130 | 132 | 392 |  | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
+| niezywo urodzone | 1891 | 177 | 112 | 392 |  | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
+| niezywo urodzone | 1895 | 30 | 295 | 395 |  | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
 
 [Back to the surname list](index)

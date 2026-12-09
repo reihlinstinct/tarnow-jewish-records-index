@@ -23,7 +23,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Loffelholz [?] | Szyjel [?] | 1881 | 70 | 365 |
 | Landman [?] | Isak Leib | 1882 | 76 | 17 |
-| Lenkiewicz [?] | umarla bez imienia (died unnamed) | 1882 | 79 | 25 |
+| Lenkiewicz [?] | umarla bez imienia | 1882 | 79 | 25 |
 | Leser [?] | Moses Mendel | 1882 | 81 | 46 |
 | Lautenbach [?] | Rafael [?] | 1882 | 81 | 47 |
 | Leibel [?] | Ester | 1882 | 87 | 99 |
@@ -47,7 +47,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Linzenberg | Samuel Schmel [?] | 1882 | 117 | 262 |
 | Lautlicht [?] | Chana | 1882 | 119 | 273 |
 | Leiser [?] | Syma | 1882 | 119 | 275 |
-| Linzer [?] | niezywo urodzone (stillborn) | 1882 | 120 | 280 |
+| Linzer [?] | niezywo urodzone | 1882 | 120 | 280 |
 
 ## Page 211
 
@@ -56,10 +56,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Lustgarten [?] | Mojzesz Jakob [?] | 1882 | 121 | 283 |
 | Leser [?] | Hene | 1882 | 124 | 302 |
 | Leiser [?] | Ester | 1882 | 127 | 321 |
-| Landman [?] | umarla bez imienia (died unnamed) | 1883 | 134 | 26 |
+| Landman [?] | umarla bez imienia | 1883 | 134 | 26 |
 | Laufer [?] | Nelle [?] | 1883 | 135 | 35 |
 | Low [?] | Lea | 1883 | 136 | 36 |
-| Leuchtag [?] | umarla bez imienia (died unnamed) | 1883 | 136 | 41 |
+| Leuchtag [?] | umarla bez imienia | 1883 | 136 | 41 |
 | Leisten [?] | Salomon | 1883 | 139 | 55 |
 | Leser [?] | Jozef Salomon | 1883 | 141 | 71 |
 | Lustgarten | Etya [?] | 1883 | 143 | 80 |
@@ -68,12 +68,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Leser [?] | Mendel | 1883 | 148 | 112 |
 | Leide [?] | Herz [?] | 1883 | 149 | 115 |
 | Lichl [?] | Salomon | 1883 | 155 | 152 |
-| Luban [?] | umarla bez imienia (died unnamed) | 1883 | 157 | 159 |
+| Luban [?] | umarla bez imienia | 1883 | 157 | 159 |
 | Lemberger [?] | Joachim [?] | 1883 | 160 | 189 |
 | Leser [?] | Matten Leizer [?] | 1883 | 165 | 203 |
 | Leiman [?] | Brendl [?] | 1883 | 167 | 213 |
 | Leuchter [?] | Baruch | 1883 | 170 | 236 |
 | Lobermund [?] | Wolf | 1883 | 171 | 240 |
 | Leber [?] | Beila Dyna [?] | 1883 | 174 | 245 |
-| Laufer [?] | umarla bez imienia (died unnamed) | 1884 | 176 | 7 |
+| Laufer [?] | umarla bez imienia | 1884 | 176 | 7 |
 | Laufer | Brandel [?] | 1884 | 176 | 10 |

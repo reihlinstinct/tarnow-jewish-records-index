@@ -22,35 +22,35 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Singer | Rall [?] | 1891 | 177 | 111 |
-| Samuel | niezywo urodzone (stillborn) | 1891 | 177 | 113 |
-| Storch | niezywo urodzone (stillborn) | 1891 | 178 | 116 |
-| Szyglow [?] | niezywo urodzone (stillborn) | 1891 | 179 | 121 |
+| Samuel | niezywo urodzone | 1891 | 177 | 113 |
+| Storch | niezywo urodzone | 1891 | 178 | 116 |
+| Szyglow [?] | niezywo urodzone | 1891 | 179 | 121 |
 | Stein | Friwel [?] | 1891 | 179 | 123 |
 | Singer | Itta [?] | 1891 | 180 | 127 |
 | Steiger [?] | Mayzen [?] | 1891 | 180 | 129 |
 | Szyglow [?] | Sara | 1891 | 180 | 131 |
-| Seidenbaum | umarla bez imienia (died unnamed) | 1891 | 181 | 137 |
+| Seidenbaum | umarla bez imienia | 1891 | 181 | 137 |
 | Schnur | Surlan [?] | 1891 | 181 | 138 |
 | Schwanenfeld | Rachel | 1891 | 182 | 139 |
 | Streim [?] | Selig [?] | 1891 | 182 | 141 |
-| Samuel | niezywo urodzone (stillborn) | 1891 | 182 | 144 |
-| Salomon | umarla bez imienia (died unnamed) | 1891 | 184 | 154 |
+| Samuel | niezywo urodzone | 1891 | 182 | 144 |
+| Salomon | umarla bez imienia | 1891 | 184 | 154 |
 | Salomon | Myzur [?] | 1891 | 187 | 173 |
 | Silberman | Ester | 1891 | 189 | 182 |
 | Schiff | Jozef | 1891 | 189 | 183 |
 | Schein | Golda [?] | 1891 | 189 | 185 |
 | Sulz | Abraham S. Abe [?] | 1891 | 191 | 194 |
 | Steinreich | Zalmen Mechem [?] | 1891 | 192 | 202 |
-| Schreier | niezywo urodzone (stillborn) | 1891 | 193 | 206 |
+| Schreier | niezywo urodzone | 1891 | 193 | 206 |
 
 ## Page 361
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Silberberg | Szymon | 1891 | 193 | 209 |
-| Sturm [?] | umarla bez imienia (died unnamed) | 1891 | 193 | 210 |
+| Sturm [?] | umarla bez imienia | 1891 | 193 | 210 |
 | Steger [?] | Senna [?] | 1891 | 194 | 211 |
-| Safir | niezywo urodzone (stillborn) | 1891 | 195 | 217 |
+| Safir | niezywo urodzone | 1891 | 195 | 217 |
 | Stieglitz | Israel | 1891 | 195 | 220 |
 | Spangalet | Myzla [?] | 1891 | 195 | 221 |
 | Sustral [?] | Reisel [?] | 1891 | 196 | 226 |
@@ -59,12 +59,12 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Silberman | Sara | 1891 | 199 | 243 |
 | Salpeter | Rafael | 1891 | 200 | 248 |
 | Safir | Debora f. Dobra [?] | 1891 | 200 | 252 |
-| Stroh [?] | niezywo urodzone (stillborn) | 1891 | 201 | 253 |
+| Stroh [?] | niezywo urodzone | 1891 | 201 | 253 |
 | Steineier [?] | Mojzen [?] | 1891 | 204 | 274 |
 | Spira | Herz [?] | 1891 | 205 | 278 |
 | Schonwetter [?] | Chancia [?] | 1891 | 205 | 282 |
 | Sesler [?] | Mindla f. Mendel [?] | 1891 | 206 | 285 |
-| Spielvogel | umarla bez imienia (died unnamed) | 1891 | 206 | 288 |
+| Spielvogel | umarla bez imienia | 1891 | 206 | 288 |
 | Safir | Dwoff Bengoz [?] | 1891 | 207 | 290 |
 | Szapira | Feiga | 1891 | 208 | 295 |
 | Stieglitz | Beila | 1891 | 213 | 325 |

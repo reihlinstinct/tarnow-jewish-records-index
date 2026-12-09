@@ -61,11 +61,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Rausch [?] | Sonja [?] | 1884 | 211 | 219 [?] |
 | Rauch [?] | Ralmen [?] | 1884 | 222 | 238 [?] |
 | Ryz [?] | Mojzesz Joref [?] | 1884 | 229 | 326 [?] |
-| Roth | niezywo urodzone (stillborn) | 1885 | 235 | 11 |
+| Roth | niezywo urodzone | 1885 | 235 | 11 |
 | Roth | Breinde [?] | 1885 | 238 | 27 [?] |
 | Rauch [?] | Naftaly [?] | 1885 | 244 | 63 |
-| Rudner [?] | niezywo urodzone (stillborn) [?] | 1885 | 256 | 123 [?] |
-| Rojtler [?] | niezywo urodzone (stillborn) [?] | 1885 | 256 | 125 [?] |
+| Rudner [?] | niezywo urodzone [?] | 1885 | 256 | 123 [?] |
+| Rojtler [?] | niezywo urodzone [?] | 1885 | 256 | 125 [?] |
 | Rauch [?] | Basie [?] | 1885 | 257 | 142 [?] |
 | Rottler [?] | Mojzesz [?] | 1885 | 263 | 180 [?] |
 | Reiter | Jakob [?] | 1885 | 264 | 183 [?] |
@@ -78,4 +78,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Rilett [?] | Jozef [?] | 1886 | 292 | 46 [?] |
 | Riegel [?] | Szaje [?] | 1886 | 298 | 53 [?] |
 | Rausch [?] | Ernestyna (: Ester :) [?] | 1886 | 299 | 56 [?] |
-| Ruda [?] | umarla bez imienia (died unnamed) [?] | 1886 | 301 | 100 [?] |
+| Ruda [?] | umarla bez imienia [?] | 1886 | 301 | 100 [?] |

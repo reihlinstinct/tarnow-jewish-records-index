@@ -28,6 +28,6 @@ description: "Index entries for the surname Tirsfeld in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1882 | 83 | 60 | 390 |  | [scan 152](../tarnow/55222/indexes/deaths-1877-1899/scan-152) | [scan 152](https://photos.szukajwarchiwach.gov.pl/5fbcebeef7eb2fad1f73a389dad00a1458a4c5d9f41414497173c18b70f1ea98_max) |
+| umarla bez imienia | 1882 | 83 | 60 | 390 |  | [scan 152](../tarnow/55222/indexes/deaths-1877-1899/scan-152) | [scan 152](https://photos.szukajwarchiwach.gov.pl/5fbcebeef7eb2fad1f73a389dad00a1458a4c5d9f41414497173c18b70f1ea98_max) |
 
 [Back to the surname list](index)

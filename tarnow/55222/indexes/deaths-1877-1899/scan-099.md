@@ -22,15 +22,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Mirt [?] | Marjem [?] | 1887 | 363 | 190 |
-| Margosches [?] | umarla bez imienia (died unnamed) | 1887 | 365 | 201 |
-| Margosches | umarla bez imienia (died unnamed) | 1887 | 365 | 209 |
+| Margosches [?] | umarla bez imienia | 1887 | 365 | 201 |
+| Margosches | umarla bez imienia | 1887 | 365 | 209 |
 | Muller [?] | Michal [?] | 1887 | 366 | 208 |
 | Manheimer | Adolf [?] | 1887 | 367 | 213 |
 | Mayer | Lea | 1887 | 370 | 228 |
 | Milti [?] | Joja [?] | 1887 | 375 | 260 |
 | Malinger [?] | Beiler [?] | 1887 | 376 | 270 |
 | Mangel [?] | Ester | 1888 | 11 | 39 |
-| Man [?] | umarla bez imienia (died unnamed) | 1888 | 12 | 44 |
+| Man [?] | umarla bez imienia | 1888 | 12 | 44 |
 | Mondere [?] | Chaim | 1888 | 12 | 46 |
 | Muntz [?] | Breindel | 1888 | 13 | 52 |
 | Mandel | Roman [?] | 1888 | 13 | 54 |
@@ -56,13 +56,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Maybruch aryl [?] | Benbruch Mattra [?] | 1889 | 65 | 44 |
 | Mayer [?] | Maryan [?] | 1889 | 67 | 59 |
 | Mesler [?] | Lea | 1889 | 68 | 66 |
-| Man | niezywo urodzone (stillborn) | 1889 | 70 | 79 |
+| Man | niezywo urodzone | 1889 | 70 | 79 |
 | Moses [?] | Libe [?] | 1889 | 86 | 175 |
 | Mikolajewicz [?] | Ruchel [?] | 1889 | 89 | 191 |
 | Metzger [?] | Gitel Reizel [?] | 1889 | 90 | 195 |
 | Moses [?] | Mathea [?] | 1889 | 91 | 204 |
 | Mire [?] | Sulem [?] | 1889 | 94 | 219 |
-| Moler [?] | niezywo urodzone (stillborn) | 1889 | 98 | - |
+| Moler [?] | niezywo urodzone | 1889 | 98 | - |
 | Muller | Sattel [?] | 1889 | 99 | 247 |
 | Man | Fauny (: Feiga :) [?] | 1889 | 100 | 258 |
 | Man | Jakob | 1889 | 103 | 274 |
@@ -70,7 +70,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Man | Sara Libe [?] | 1889 | 104 | 281 |
 | Meer [?] | Gitel [?] | 1889 | 104 | 282 |
 | Musler [?] | Beila [?] | 1889 | 105 | 286 |
-| Menasse [?] | umarla bez imienia (died unnamed) | 1889 | 106 | 294 |
-| Menasse | umarla bez imienia (died unnamed) | 1889 | 106 | 295 |
+| Menasse [?] | umarla bez imienia | 1889 | 106 | 294 |
+| Menasse | umarla bez imienia | 1889 | 106 | 295 |
 | Mandelberg [?] | Debora [?] | 1890 | 111 | 16 |
-| Munz [?] | umarla bez imienia (died unnamed) | 1890 | 113 | 27 |
+| Munz [?] | umarla bez imienia | 1890 | 113 | 27 |

@@ -21,23 +21,23 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Pasternall [?] | umarla bez imienia (died unnamed) | 1895 | 11 | 182 |
+| Pasternall [?] | umarla bez imienia | 1895 | 11 | 182 |
 | Pfeffer | Dwora [?] | 1895 | 11 | 185 |
 | Pfinginen [?] | Leib | 1895 | 25 | 329 |
 | Postring [?] | Chaim [?] | 1895 | 36 | 331 |
 | Plattner | Mayer [?] | 1896 | 47 | 36 |
-| Polaschmacher [?] | umarla bez imienia (died unnamed) | 1896 | 71 | 179 |
+| Polaschmacher [?] | umarla bez imienia | 1896 | 71 | 179 |
 | Plaum [?] | Rijutka [?] | 1896 | 72 | 182 |
 | Prewizw [?] | Keiz [?] | 1896 | 78 | 220 |
-| Plachle [?] | niezywo urodzone (stillborn) | 1897 | 101 | 53 |
+| Plachle [?] | niezywo urodzone | 1897 | 101 | 53 |
 | Porcelan [?] | Chaja [?] | 1897 | 105 | 78 [?] |
 | Pfeffer | Ita [?] | 1897 | 121 | 172 |
-| Popier [?] | Matttus [?] (checked) | 1897 | 135 | 257 |
-| Perlusfeld [?] | Srull Jakob [?] (checked) | 1897 | 141 | 293 |
+| Popier [?] | Matttus [?] (✓) | 1897 | 135 | 257 |
+| Perlusfeld [?] | Srull Jakob [?] (✓) | 1897 | 141 | 293 |
 | Pistrong [?] | Sara [?] | 1897 | 146 | 317 |
-| Pinkas [?] | niezywo urodzone (stillborn) | 1898 | 151 | 27 |
+| Pinkas [?] | niezywo urodzone | 1898 | 151 | 27 |
 | Perlberg [?] | Samuel [?] | 1898 | 150 | 20 |
-| Pinkas [?] | niezywo urodzone (stillborn) | 1898 | 151 | 27 [?] |
+| Pinkas [?] | niezywo urodzone | 1898 | 151 | 27 [?] |
 | Piperberg [?] | Krona [?] | 1898 | 169 | 134 [?] |
 | Pfeffer | Jochwed [?] | 1898 | 173 | 160 |
 | Pasler [?] | Rosalia [?] | 1898 | 187 | 292 |
@@ -47,7 +47,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Polter [?] | Bluma [?] (Tom 12) | 1899 | 7 | 40 |
-| Polikant [?] | Markus [?] (checked) | 1899 | 19 | 111 |
-| Pluckte [?] | Emanuel [?] (checked) | 1899 | 26 | 155 |
-| Potaschman [?] | nie zywo (stillborn) [?] | 1899 | 35 | 208 |
-| Polawiecki [?] | Mojzesz Israel [?] (checked) | 1899 | 46 | 276 |
+| Polikant [?] | Markus [?] (✓) | 1899 | 19 | 111 |
+| Pluckte [?] | Emanuel [?] (✓) | 1899 | 26 | 155 |
+| Potaschman [?] | nie zywo [?] | 1899 | 35 | 208 |
+| Polawiecki [?] | Mojzesz Israel [?] (✓) | 1899 | 46 | 276 |

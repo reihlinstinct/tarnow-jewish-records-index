@@ -22,13 +22,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Mikolajewicz [?] | Rafael | 1878 | 96 | 115 |
-| Muller | umarla bez imienia (died unnamed) | 1878 | 101 | 141 |
+| Muller | umarla bez imienia | 1878 | 101 | 141 |
 | Mire [?] | Wolf | 1878 | 102 | 145 [?] |
 | Majerinf [?] | Reisel [?] | 1878 | 118 | 243 |
 | Moses [?] | Jozef Leib | 1879 | 130 | 55 |
-| Munz | niezywo urodzone (stillborn) | 1879 | 135 | 85 |
+| Munz | niezywo urodzone | 1879 | 135 | 85 |
 | Manzel [?] | Eittel [?] | 1879 | 137 | 109 |
-| Margulies | niezywo urodzone (stillborn) | 1879 | 139 | 111 |
+| Margulies | niezywo urodzone | 1879 | 139 | 111 |
 | Muller | Jozef | 1879 | 140 | 118 |
 | Mohr [?] | Ozjas [?] | 1879 | 141 | 125 |
 | Mayer | Israel Aron | 1879 | 142 | 129 |
@@ -42,13 +42,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Muller | Rachel | 1880 | 172 | 24 |
 | Margulies | Bernhard Nathan [?] | 1880 | 173 | 26 |
 | Moszkowicz | Chaym [?] | 1880 | 173 | 27 |
-| Markus [?] | niezywo urodzone (stillborn) | 1880 | 174 | 31 |
+| Markus [?] | niezywo urodzone | 1880 | 174 | 31 |
 | Marin [?] | Leibl [?] | 1880 | 175 | 55 |
 | Muster [?] | Moses | 1880 | 180 | 67 |
-| Moses [?] | niezywo urodzone (stillborn) | 1880 | 182 | 79 |
+| Moses [?] | niezywo urodzone | 1880 | 182 | 79 |
 | Munz | Israel | 1880 | 183 | 87 |
 | Mergel [?] | Hene [?] | 1880 | 184 | 94 |
-| Manheimer [?] | umarla bez imienia (died unnamed) | 1880 | 187 | 114 |
+| Manheimer [?] | umarla bez imienia | 1880 | 187 | 114 |
 
 ## Page 231
 
@@ -62,14 +62,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Mendlinger | Perl | 1880 | 224 | 274 |
 | Mengel [?] | Brinie [?] | 1880 | 227 | 321 |
 | Munz | Dawid Salman [?] | 1880 | 227 | 323 |
-| Mayer [?] | umarla bez imienia (died unnamed) | 1880 | 224 | 336 |
+| Mayer [?] | umarla bez imienia | 1880 | 224 | 336 |
 | Morgenliger [?] | Chaym [?] | 1880 | 228 | 360 |
 | Mangel [?] | Mathea [?] | 1880 | 232 | 377 |
 | Mayer | Maurycy | 1880 | 234 | 395 |
 | Muller [?] | Gitel | 1880 | 235 | 397 |
 | Mayer | Sara Rywka (Tom 9) | 1881 | 3 | 429 |
 | Mayer | Sara | 1881 | 7 | 453 |
-| Maybruch [?] | niezywo urodzone (stillborn) | 1881 | 9 | 468 |
+| Maybruch [?] | niezywo urodzone | 1881 | 9 | 468 |
 | Mann [?] | Hersch | 1881 | 10 | 1 |
 | Manheimer | Hene Lea [?] | 1881 | 11 | 4 |
 | Munz | Rijotta Cheneke [?] | 1881 | 13 | 19 |

@@ -28,7 +28,7 @@ description: "Index entries for the surname Weintraub in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1885 | 272 | 234 | 430 |  | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
+| umarla bez imienia | 1885 | 272 | 234 | 430 |  | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
 | Goliasz | 1885 | 283 | 296 | 430 | given [?] | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
 | Blume | 1889 | 59 | 9 | 432 | given [?] | [scan 165](../tarnow/55222/indexes/deaths-1877-1899/scan-165) | [scan 165](https://photos.szukajwarchiwach.gov.pl/4734e5a095f8707fe55a9e058ffaa8684ecfc3f0813e1f5c168cab175b45215b_max) |
 | Henyk Dawid | 1894 | 345 | 152 | 437 | given [?] | [scan 167](../tarnow/55222/indexes/deaths-1877-1899/scan-167) | [scan 167](https://photos.szukajwarchiwach.gov.pl/5ce6ec133f9373821672b8a6963f0d8148858c88b5355ee6bbee3cab57b968c6_max) |

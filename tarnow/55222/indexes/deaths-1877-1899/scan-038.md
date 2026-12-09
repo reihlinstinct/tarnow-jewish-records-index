@@ -24,7 +24,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Forschner | Gola [?] | 1891 | 185 | 157 |
 | Flaum | Hedis [?] | 1891 | 186 | 163 |
 | Frankel | Gerson Izak | 1891 | 186 | 166 |
-| Fuhrer | umarla bez imienia (died unnamed) | 1891 | 192 | 200 |
+| Fuhrer | umarla bez imienia | 1891 | 192 | 200 |
 | Freund | Syma | 1891 | 193 | 207 |
 | Friedman | Chana | 1891 | 196 | 228 |
 | Fischbein | Wolf | 1891 | 197 | 231 |
@@ -36,7 +36,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Fluhr [?] | Samuel Dawid | 1891 | 212 | 323 |
 | Feuer | Beila | 1891 | 213 | 327 |
 | Fuks | Chaja | 1891 | 214 | 331 |
-| Feld | niezywo urodzone (stillborn) | 1891 | 215 | 340 |
+| Feld | niezywo urodzone | 1891 | 215 | 340 |
 | Fischer | Sara | 1892 | 218 | 1 |
 | Feingold | Wolf | 1892 | 223 | 23 |
 | Freund | Feigel | 1892 | 226 | 53 |
@@ -49,7 +49,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Franzblau | Samuel Aron | 1892 | 232 | 84 |
-| Friedman | niezywo urodzone (stillborn) | 1892 | 233 | 92 |
+| Friedman | niezywo urodzone | 1892 | 233 | 92 |
 | Fries | Naftaly | 1892 | 240 | 133 |
 | Frieber [?] | Cyna | 1892 | 241 | 138 |
 | Frankel | Jozef Mayer | 1892 | 242 | 147 |
@@ -57,8 +57,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Frankel | Nathan (: Nusen :) | 1892 | 255 | 226 |
 | Fuhrman | Salomon | 1892 | 258 | 244 |
 | Friedman | Hendel | 1892 | 261 | 263 |
-| Franzblau | umarla bez imienia (died unnamed) | 1892 | 262 | 268 |
-| Feuerstein | niezywo urodzone (stillborn) | 1892 | 266 | 290 |
+| Franzblau | umarla bez imienia | 1892 | 262 | 268 |
+| Feuerstein | niezywo urodzone | 1892 | 266 | 290 |
 | Feinbuch [?] | Beila | 1893 | 269 | 14 |
 | Fink | Gitla | 1893 | 270 | 23 |
 | Fries | Rafael | 1893 | 273 | 38 |

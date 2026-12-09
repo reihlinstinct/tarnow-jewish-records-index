@@ -23,20 +23,20 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Kurz | Izaak [?] | 1893 | 316 | 296 |
 | Kurz | Lea [?] | 1893 | 316 | 298 |
-| Kurz [?] | Dwoira Feiga [?] | 1894 | 319 | 315 [struck out] |
-| Korn [?] | Eidel [?] | 1894 | 320 | 2 [struck out] |
+| Kurz [?] | Dwoira Feiga [?] | 1894 | 319 | 315 [wykreślone] |
+| Korn [?] | Eidel [?] | 1894 | 320 | 2 [wykreślone] |
 | Klein | Chaim Hersz | 1894 | 322 | 13 |
 | Kurnberg [?] | Jozef | 1894 | 323 | 22 |
 | Kleinhandler | Blume [?] | 1894 | 324 | 30 |
 | Kicher [?] | Moses [?] | 1894 | 326 | 40 |
 | Klein | Dawid | 1894 | 329 | 56 |
-| Kapelner [?] | niezywo urodzone (stillborn) | 1894 | 332 | 73 |
+| Kapelner [?] | niezywo urodzone | 1894 | 332 | 73 |
 | Krohane [?] | Ryfka | 1894 | 332 | 77 |
 | Krohane | Mindel | 1894 | 337 | 78 |
 | Kapelner | Abraham | 1894 | 339 | 79 |
 | Kaner [?] | Gerson [?] | 1894 | 340 | 123 |
-| Kofel [?] | umarla bez imienia (died unnamed) | 1894 | 343 | 144 |
-| Kurz | niezywo urodzone (stillborn) | 1894 | 344 | 150 |
+| Kofel [?] | umarla bez imienia | 1894 | 343 | 144 |
+| Kurz | niezywo urodzone | 1894 | 344 | 150 |
 | Kurnberg | Israel | 1894 | 345 | 155 |
 | Keiner [?] | Rachel | 1894 | 357 | 227 |
 | Kogel [?] | Chawa | 1894 | 357 | 228 |
@@ -72,4 +72,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Krampf | Isaak | 1896 | 11 | 183 |
 | Kogel [?] | Manzion [?] | 1896 | 14 | 200 |
 | Korn | Reizel | 1896 | 15 | 206 |
-| Kanarvogel [?] | umarla bez imienia (died unnamed) | 1896 | 21 | 244 |
+| Kanarvogel [?] | umarla bez imienia | 1896 | 21 | 244 |

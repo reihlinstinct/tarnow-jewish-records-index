@@ -26,10 +26,10 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schwarz | Abraham David | 1897 | 122 | 180 |
 | Szybtower [?] | Taube [?] | 1897 | 126 | 200 |
 | Sperber | Lea | 1897 | 130 | 224 |
-| Sisskind | umarla bez imienia (died unnamed) | 1897 | 132 | 235 |
+| Sisskind | umarla bez imienia | 1897 | 132 | 235 |
 | Schilay [?] | Cypra [?] | 1897 | 132 | 236 |
-| Sisskind | umarla bez imienia (died unnamed) | 1897 | 132 | 139 [?] |
-| Schonberg | niezywo urodzone (stillborn) | 1897 | 133 | 242 |
+| Sisskind | umarla bez imienia | 1897 | 132 | 139 [?] |
+| Schonberg | niezywo urodzone | 1897 | 133 | 242 |
 | Stimler [?] | Chana Reisel [?] | 1897 | 133 | 243 |
 | Steiner | Leizer | 1897 | 134 | 251 |
 | Schilay | Chaja | 1897 | 135 | 253 |
@@ -40,22 +40,22 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Stern | Maurycy Leor p. Myzisz [?] | 1897 | 141 | 289 |
 | Schwanenfeld | Chaim | 1897 | 141 | 292 |
 | Sebel | Ester | 1897 | 142 | 295 |
-| Sturm | niezywo urodzone (stillborn) | 1897 | 143 | 303 |
-| Sturm | niezywo urodzone (stillborn) | 1897 | 143 | 304 |
+| Sturm | niezywo urodzone | 1897 | 143 | 303 |
+| Sturm | niezywo urodzone | 1897 | 143 | 304 |
 | Sturm | Gittel | 1897 | 144 | 306 |
 
 ## Page 375
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Springer | bez imienia (unnamed) | 1897 | 144 | 309 |
+| Springer | bez imienia | 1897 | 144 | 309 |
 | Schwafstein [?] | Leib [?] | 1897 | 144 | 310 |
 | Somer [?] | Sara | 1897 | 145 | 315 |
 | Sturm | Hera [?] | 1898 | 147 | 2 |
 | Selinder [?] | Kalmen [?] | 1898 | 148 | 7 |
 | Scheps | Samuel | 1898 | 148 | 9 |
 | Salz | Mojzesz | 1898 | 150 | 19 |
-| Saloman | bez imienia (unnamed) | 1898 | 150 | 24 |
+| Saloman | bez imienia | 1898 | 150 | 24 |
 | Schmalholz [?] | Beile Rose [?] | 1898 | 151 | 28 |
 | Steinlaufer [?] | Jakob | 1898 | 153 | 37 |
 | Spiegel | Denel [?] | 1898 | 153 | 39 |
@@ -63,7 +63,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Szigall [?] | Chana | 1898 | 155 | 51 |
 | Schafih [?] | Jakle Sara [?] | 1898 | 155 | 52 |
 | Schmukler | Bradl [?] | 1898 | 158 | 58 |
-| Stern | umarla bez imienia (died unnamed) | 1898 | 158 | 63 |
+| Stern | umarla bez imienia | 1898 | 158 | 63 |
 | Steger [?] | Malka | 1898 | 161 | 85 |
 | Schonberg | Debora | 1898 | 165 | 109 |
 | Spira | Salomon Wolf | 1898 | 165 | 114 |

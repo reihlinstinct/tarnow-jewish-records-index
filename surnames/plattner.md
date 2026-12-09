@@ -30,7 +30,7 @@ description: "Index entries for the surname Plattner in the Jewish civil registr
 |---|---|---|---|---|---|---|---|
 | Feiga Tejt | 1877 | 46 | 276 | 281 | given [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
 | Raszka | 1881 | 57 | 235 | 281 | given [?] pozycyj [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
-| niezywo urodzone (stillborn) | 1883 | 146 | 98 | 282 |  | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
+| niezywo urodzone | 1883 | 146 | 98 | 282 |  | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 | Matilda | 1891 | 204 | 275 | 285 | given [?] | [scan 112](../tarnow/55222/indexes/deaths-1877-1899/scan-112) | [scan 112](https://photos.szukajwarchiwach.gov.pl/0e42450820c197d561dae12c6c17eebdf1ec48f6fc7cce8bab08ebf25864faa4_max) |
 | Mayer | 1896 | 47 | 36 | 286 | given [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
 

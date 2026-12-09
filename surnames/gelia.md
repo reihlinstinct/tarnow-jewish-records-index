@@ -28,6 +28,6 @@ description: "Index entries for the surname Gelia in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1897 | 145 | 311 | 123 | surname [?] | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
+| umarla bez imienia | 1897 | 145 | 311 | 123 | surname [?] | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
 
 [Back to the surname list](index)

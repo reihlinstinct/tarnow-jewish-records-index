@@ -29,8 +29,8 @@ description: "Index entries for the surname Weiden in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Rosa | 1881 | 11 | 8 | 426 | given [?] | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
-| umarla bez imienia (died unnamed) | 1881 | 23 | 79 | 426 |  | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
-| umarla bez imienia (died unnamed) | 1881 | 23 | 80 | 426 |  | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
+| umarla bez imienia | 1881 | 23 | 79 | 426 |  | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
+| umarla bez imienia | 1881 | 23 | 80 | 426 |  | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
 | Ethel | 1881 | 60 | 304 | 427 | given [?] | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
 | Lea | 1883 | 147 | 106 | 428 | given [?] | [scan 163](../tarnow/55222/indexes/deaths-1877-1899/scan-163) | [scan 163](https://photos.szukajwarchiwach.gov.pl/7b4d58641580b44d83edcbecc6de7c8898f56dcb8175dfb12b2c036f5500cd1f_max) |
 | Markus | 1886 | 288 | 23 | 430 | given [?] | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |

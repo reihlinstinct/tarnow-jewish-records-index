@@ -28,6 +28,6 @@ description: "Index entries for the surname Fecker in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1886 | 294 | 60 | 86 | surname [?] | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
+| niezywo urodzone | 1886 | 294 | 60 | 86 | surname [?] | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
 
 [Back to the surname list](index)

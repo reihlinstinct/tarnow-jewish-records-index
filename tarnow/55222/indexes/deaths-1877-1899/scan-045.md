@@ -26,14 +26,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Gehl [?] | Samuel Jozef | 1880 | 182 | 84 |
 | Goldmann | Chluma [?] | 1880 | 183 | 86 |
 | Gleitsmann [?] | Szymche | 1880 | 184 | 95 |
-| Goldwasser [?] | niezywo urodzone (stillborn) | 1880 | 189 | 96 |
+| Goldwasser [?] | niezywo urodzone | 1880 | 189 | 96 |
 | Geigen [?] | Chana | 1880 | 185 | 99 |
-| Granicer | niezywo urodzone (stillborn) | 1880 | 187 | 109 |
+| Granicer | niezywo urodzone | 1880 | 187 | 109 |
 | Gewurz | Schulem | 1880 | 190 | 132 |
 | Gimpel | Eizyk [?] | 1880 | 191 | 138 |
 | Garfunkel | Wolf Ber | 1880 | 193 | 145 |
-| Goldwasser | niezywo urodzone (stillborn) | 1880 | 194 | 153 |
-| Goldwasser | umarla bez imienia (died unnamed) | 1880 | 194 | 154 |
+| Goldwasser | niezywo urodzone | 1880 | 194 | 153 |
+| Goldwasser | umarla bez imienia | 1880 | 194 | 154 |
 | Grunspan | Mordche | 1880 | 197 | 171 |
 | Goldfarb | Mayer | 1880 | 202 | 203 |
 | Grabkowicz | Laje | 1880 | 206 | 224 |
@@ -42,7 +42,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Gerstein [?] | Reizel | 1880 | 212 | 264 |
 | Grunblatt | Israel | 1880 | 215 | 279 |
 | Gerstel [?] | Rachel | 1880 | 217 | 291 |
-| Gewolb | umarla bez imienia (died unnamed) | 1880 | 218 | 297 |
+| Gewolb | umarla bez imienia | 1880 | 218 | 297 |
 | Getz | Sara | 1880 | 219 | 305 |
 | Grunberger | Jakob | 1880 | 220 | 310 |
 | Grun | Mojzesz | 1880 | 220 | 312 |
@@ -56,16 +56,16 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Grunberger | Wolf | 1880 | 223 | 330 |
 | Gottlieb | Abraham | 1880 | 226 | 345 |
 | Goldstein | Sporyze [?] Lea | 1880 | 227 | 350 |
-| Goldner | umarla bez imienia (died unnamed) | 1880 | 229 | 365 |
+| Goldner | umarla bez imienia | 1880 | 229 | 365 |
 | Gottlieb | Matka | 1880 | 230 | 367 |
 | Goldman | Michal Aleksander | 1880 | 232 | 381 |
 | Grobsbert [?] | Dawid | 1880 | 233 | 386 |
 | Gottlieb | Ber | 1880 | 234 | 397 |
 | Grun | Kalmen | 1880 | 236 | 403 |
-| Garfunkel | Marya (margin: Tom 9) | 1880 | 1 | 420 |
+| Garfunkel | Marya (margines: Tom 9) | 1880 | 1 | 420 |
 | Goldzahler | Rywka | 1880 | 4 | 428 |
 | Gries | Zlota | 1881 | 11 | 12 |
-| Grunbaum | niezywo urodzone (stillborn) | 1881 | 12 | 14 |
+| Grunbaum | niezywo urodzone | 1881 | 12 | 14 |
 | Grunfeld | Dawid | 1881 | 17 | 43 |
 | Grabkowicz | Szymche | 1881 | 17 | 46 |
 | Granicer | Szymche | 1881 | 18 | 52 |

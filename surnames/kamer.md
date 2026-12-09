@@ -28,7 +28,7 @@ description: "Index entries for the surname Kamer in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Feiga (surname written twice) | 1878 | 97 | 217 | 169 | surname [?] | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
+| Feiga (nazwisko zapisane dwa razy) | 1878 | 97 | 217 | 169 | surname [?] | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
 | Raizel | 1891 | 178 | 119 | 186 | surname [?] | [scan 78](../tarnow/55222/indexes/deaths-1877-1899/scan-078) | [scan 78](https://photos.szukajwarchiwach.gov.pl/415fc05294f62d8e6f07286fe5c0b14630f2eecb7998c900b16c3dfdebcd7ea2_max) |
 | Gutman | 1891 | 207 | 294 | 186 | surname [?] | [scan 78](../tarnow/55222/indexes/deaths-1877-1899/scan-078) | [scan 78](https://photos.szukajwarchiwach.gov.pl/415fc05294f62d8e6f07286fe5c0b14630f2eecb7998c900b16c3dfdebcd7ea2_max) |
 

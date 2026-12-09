@@ -29,7 +29,7 @@ description: "Index entries for the surname Vorschin in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Chana | 1880 | 204 | 215 | 413 | surname [?] given [?] | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |
-| umarla bez imienia (died unnamed) | 1880 | 214 | 272 | 413 |  | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |
+| umarla bez imienia | 1880 | 214 | 272 | 413 |  | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |
 | Seindel | 1884 | 180 | 35 | 413 |  | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |
 | Jozef | 1884 | 203 | 171 | 413 |  | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |
 | Myzisz | 1885 | 253 | 120 | 413 | given [?] | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |

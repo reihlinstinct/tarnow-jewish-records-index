@@ -25,13 +25,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Herz | Jetzel (: Jozef :) [?] | 1887 | 372 | 240 |
 | Herz | Jakob | 1887 | 373 | 247 |
 | Hollander | Szeindel | 1887 | 378 | 279 |
-| Hochhauser [?] / Hollander [overwritten] | Mendel | 1887 | 378 | 282 |
+| Hochhauser [?] / Hollander [poprawione] | Mendel | 1887 | 378 | 282 |
 | Herz | Chaja Ester | 1887 | 2 | 205 |
 | Handler | Ita | 1888 | 8 | 24 |
 | Hirsz | Rywka | 1888 | 14 | 56 |
 | Hirsz | Leib | 1888 | 14 | 58 |
 | Hirsz | Marjem Ester | 1888 | 15 | 66 |
-| Hanft | niezywo urodzone (stillborn) | 1888 | 18 | 79 |
+| Hanft | niezywo urodzone | 1888 | 18 | 79 |
 | Hirsz | Mayer | 1888 | 21 | 98 |
 | Hudes | Leib | 1888 | 22 | 108 |
 | Hofried [?] | Szymche | 1888 | 25 | 111 |
@@ -52,8 +52,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Hiesiger | Michel | 1888 | 50 | 270 |
 | Herzig | Leizer Izak | 1888 | 52 | 284 |
-| Hirsz | umarla bez imienia (died unnamed) | 1888 | 55 | 300 |
-| Hausman | umarla bez imienia (died unnamed) | 1888 | 55 | 303 |
+| Hirsz | umarla bez imienia | 1888 | 55 | 300 |
+| Hausman | umarla bez imienia | 1888 | 55 | 303 |
 | Herbst | Serl [?] | 1888 | 57 | 311 |
 | Hirsz | Salomon (: Szylem :) | 1889 | 58 | 4 |
 | Honig | Rechel | 1889 | 60 | 15 |

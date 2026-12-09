@@ -24,7 +24,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Raucher [?] | Rywka Jachwet | 1889 | 96 | 234 |
 | Reifer [?] | Ruchel Lea | 1889 | 97 | 235 |
 | Reinhold | Rywka | 1889 | 97 | 236 |
-| Rudner [?] | niezywa urodzone (stillborn) | 1889 | 97 | 239 |
+| Rudner [?] | niezywa urodzone | 1889 | 97 | 239 |
 | Rosenfeld | Chana Lea | 1889 | 98 | 242 |
 | Reiner [?] | Fajga | 1889 | 105 | 284 |
 | Raude [?] | Gibel | 1889 | 106 | 289 |
@@ -46,7 +46,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Ring | Michal | 1890 | 154 | 274 |
 | Reinhand [?] | Alba | 1891 | 164 | 32 |
 | Reich | Leali [?] | 1891 | 166 | 45 |
-| Rosenbluth | niezywa urodzone (stillborn) | 1891 | 167 | 49 |
+| Rosenbluth | niezywa urodzone | 1891 | 167 | 49 |
 | Reich | Uszer | 1891 | 169 | 61 |
 
 ## Page 315
@@ -58,9 +58,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Raider [?] | Hirm | 1891 | 129 | 87 |
 | Reich | Jozef | 1891 | 131 | 96 |
 | Rader | Mojzesz Josua [?] | 1891 | 133 | 150 |
-| Rester | niewiara bez imienia [?] (unnamed) | 1891 | 134 | 152 |
+| Rester | niewiara bez imienia [?] | 1891 | 134 | 152 |
 | Rosenblatt | Chana | 1891 | 135 | 160 |
-| Reier | niezywa urodzone (stillborn) | 1891 | 135 | 161 |
+| Reier | niezywa urodzone | 1891 | 135 | 161 |
 | Rosenberg | Abraham | 1891 | 136 | 165 |
 | Reifert [?] | Israel Debora | 1891 | 138 | 177 |
 | Rosenberg | Chana | 1891 | 191 | 193 |

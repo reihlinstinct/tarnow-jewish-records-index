@@ -29,10 +29,10 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Tepel [?] | Hene [?] | 1878 | 83 | 133 |
 | Tuchscheller [?] | Gela [?] | 1878 | 85 | 145 |
 | Teichler [?] | Leon [?] | 1878 | 87 | 159 |
-| Teitelbaum | niezywo urodzone (stillborn) | 1878 | 98 | 196 |
+| Teitelbaum | niezywo urodzone | 1878 | 98 | 196 |
 | Taudenschtug [?] | Lea [?] | 1878 | 106 | 273 |
 | Teitelbaum | Abraham Leib [?] | 1878 | 107 | 281 |
-| Tauenbaum [?] | umarla bez imienia (died unnamed) | 1878 | 112 | 317 |
+| Tauenbaum [?] | umarla bez imienia | 1878 | 112 | 317 |
 | Taunenbaum [?] | Eiga [?] | 1878 | 118 | 345 |
 | Teitelbaum | Rachel | 1878 | 120 | 356 |
 | Tulipan [?] | Rafael | 1879 | 125 | 28 |
@@ -40,7 +40,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Thier [?] | Nathan | 1879 | 157 | 219 |
 | Tanenbaum [?] | Jakob | 1879 | 165 | 266 |
 | Tieder [?] | M [?] | 1880 | 172 | 22 |
-| Teitelbaum | umarla bez imienia (died unnamed) | 1880 | 185 | 100 |
+| Teitelbaum | umarla bez imienia | 1880 | 185 | 100 |
 | Traur [?] | Debora | 1880 | 185 | 101 |
 | Tirsenfeld [?] | Rywka [?] | 1880 | 195 | 158 |
 | Tuchten [?] | Maus Dawid [?] | 1880 | 212 | 263 |

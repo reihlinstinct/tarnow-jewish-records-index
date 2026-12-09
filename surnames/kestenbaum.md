@@ -34,7 +34,7 @@ description: "Index entries for the surname Kestenbaum in the Jewish civil regis
 | Leib | 1885 | 254 | 124 | 179 |  | [scan 74](../tarnow/55222/indexes/deaths-1877-1899/scan-074) | [scan 74](https://photos.szukajwarchiwach.gov.pl/a2f6be16f3e2106619120dad20a6eeb984aeac59f650b44a38341c1ab069b105_max) |
 | Rywka | 1890 | 149 | 244 | 185 |  | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 | Rozalia (: Reizel :) | 1896 | 88 | 277 | 193 | given [?] | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
-| Juda  (checked) | 1897 | 125 | 196 | 194 | surname [?] given [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
-| Alter  (checked) | 1899 | 37 | 222 | 197 | surname [?] given [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
+| Juda  (✓) | 1897 | 125 | 196 | 194 | surname [?] given [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
+| Alter  (✓) | 1899 | 37 | 222 | 197 | surname [?] given [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
 
 [Back to the surname list](index)

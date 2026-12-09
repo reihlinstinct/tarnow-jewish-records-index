@@ -63,10 +63,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Eisenschutz | Ludwika | 1893 | 271 | 29 |
 | Eisenbach | Mojzesz Elias | 1893 | 272 | 31 |
 | Epstein | Benjamin | 1893 | 282 | 90 |
-| Eichenholz | niezywo urodzone (stillborn) | 1893 | 292 | 154 |
-| Eichenholz | umarla bez imienia (died unnamed) | 1893 | 296 | 174 |
+| Eichenholz | niezywo urodzone | 1893 | 292 | 154 |
+| Eichenholz | umarla bez imienia | 1893 | 296 | 174 |
 | Ehrlich | Jakob Kopel | 1893 | 302 | 210 |
-| Eisenschutz / Eichenholz [overwritten] | Markus | 1893 | 302 | 213 |
+| Eisenschutz / Eichenholz [poprawione] | Markus | 1893 | 302 | 213 |
 | Eisen | Abraham | 1893 | 306 | 237 |
 | Eberstark | Lezer Lipman | 1893 | 308 | 249 |
 | Ehrlich | Israel | 1894 | 330 | 65 |

@@ -28,6 +28,6 @@ description: "Index entries for the surname Stub in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1889 | 76 | 110 | 354 | surname [?] | [scan 138](../tarnow/55222/indexes/deaths-1877-1899/scan-138) | [scan 138](https://photos.szukajwarchiwach.gov.pl/8dbb6e94b7ffda75452bea0c2acd0ea21027592e18a4a764705df0fd461e11c9_max) |
+| umarla bez imienia | 1889 | 76 | 110 | 354 | surname [?] | [scan 138](../tarnow/55222/indexes/deaths-1877-1899/scan-138) | [scan 138](https://photos.szukajwarchiwach.gov.pl/8dbb6e94b7ffda75452bea0c2acd0ea21027592e18a4a764705df0fd461e11c9_max) |
 
 [Back to the surname list](index)

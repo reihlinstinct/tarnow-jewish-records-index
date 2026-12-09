@@ -28,7 +28,7 @@ description: "Index entries for the surname Kratzer in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Juda Leib (checked) | 1899 | 14 | 79 | 196 | surname [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
-| Dawid (checked) | 1899 | 34 | 202 | 197 | surname [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
+| Juda Leib (✓) | 1899 | 14 | 79 | 196 | surname [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
+| Dawid (✓) | 1899 | 34 | 202 | 197 | surname [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
 
 [Back to the surname list](index)

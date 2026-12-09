@@ -23,10 +23,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Blonder [?] | Ismel [?] | 1891 | 213 | 326 |
 | Brenner | Mojzesz | 1891 | 215 | 342 |
-| Baron | umarla bez imienia (died unnamed) | 1891 | 216 | 343 |
+| Baron | umarla bez imienia | 1891 | 216 | 343 |
 | Beller | Gusta (: Golda :) | 1891 | 216 | 347 |
 | Bloch | Michal | 1891 | 217 | 350 |
-| Bergofen | niezywo urodzone (stillborn) | 1892 | 220 | 17 |
+| Bergofen | niezywo urodzone | 1892 | 220 | 17 |
 | Baron | Sara | 1892 | 222 | 27 |
 | Bernstein | Mojzesz | 1892 | 223 | 31 |
 | Bibelman | Dawid | 1892 | 223 | 35 |
@@ -39,12 +39,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Brenner | Szymon | 1892 | 231 | 79 |
 | Ber | Chana | 1892 | 233 | 90 |
 | Blaumer | Lea | 1892 | 236 | 110 |
-| Bedist [?] | umarla bez imienia (died unnamed) | 1892 | 237 | 116 |
+| Bedist [?] | umarla bez imienia | 1892 | 237 | 116 |
 | Bromberg | Maksymilian | 1892 | 239 | 129 |
 | Butterman | Lipa | 1892 | 244 | 157 |
 | Bader | Abraham Moses | 1892 | 244 | 160 |
 | Blatt | Aron | 1892 | 245 | 163 |
-| Blutman | niezywo urodzone (stillborn) | 1892 | 247 | 174 |
+| Blutman | niezywo urodzone | 1892 | 247 | 174 |
 
 ## Page 37
 
@@ -54,7 +54,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Beer | Mates [?] | 1892 | 249 | 186 |
 | Braw | Izak | 1892 | 253 | 210 |
 | Burdach | Leib | 1892 | 253 | 211 |
-| Brandstetter | niezywo urodzone (stillborn) | 1892 | 254 | 218 |
+| Brandstetter | niezywo urodzone | 1892 | 254 | 218 |
 | Braun | Herz Leib | 1892 | 257 | 229 |
 | Bullstein [?] | Mayer | 1892 | 258 | 242 |
 | Blecheisen | Salomon (: Szulem [?] :) | 1892 | 260 | 255 |
@@ -68,7 +68,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Blatt | Leib | 1893 | 275 | 53 |
 | Bibelman | Wolf | 1893 | 276 | 58 |
 | Bau | Anna | 1893 | 279 | 74 |
-| Bierer | umarla bez imienia (died unnamed) | 1893 | 286 | 117 |
+| Bierer | umarla bez imienia | 1893 | 286 | 117 |
 | Bogen | Hersz | 1893 | 287 | 125 |
-| Bogen | niezywo urodzone (stillborn) | 1893 | 288 | 126 |
-| Bloch | umarla bez imienia (died unnamed) | 1893 | 288 | 129 |
+| Bogen | niezywo urodzone | 1893 | 288 | 126 |
+| Bloch | umarla bez imienia | 1893 | 288 | 129 |

@@ -28,6 +28,6 @@ description: "Index entries for the surname Schnyper in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1886 | 318 | 204 | 348 | surname [?] | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
+| umarla bez imienia | 1886 | 318 | 204 | 348 | surname [?] | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
 
 [Back to the surname list](index)

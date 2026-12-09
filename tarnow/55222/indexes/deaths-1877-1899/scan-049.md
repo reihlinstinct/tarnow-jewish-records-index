@@ -26,8 +26,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Gross | Chana Taube | 1888 | 23 | 114 |
 | Gehl [?] | Izak | 1888 | 24 | 117 |
 | Goldman | Matka | 1888 | 24 | 119 |
-| Grobbuch [?] | un niezywo urodzone [as written] | 1888 | 28 | 140 |
-| Goldberg | umarla bez imienia (died unnamed) | 1888 | 31 | 159 |
+| Grobbuch [?] | un niezywo urodzone [tak zapisano] | 1888 | 28 | 140 |
+| Goldberg | umarla bez imienia | 1888 | 31 | 159 |
 | Grunbaum | Szaja [?] | 1888 | 33 | 168 |
 | Gutman | Reizel | 1888 | 40 | 212 |
 | Grunfeld | Sara | 1888 | 49 | 264 |
@@ -39,10 +39,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Goldstein | Mendel | 1889 | 69 | 67 |
 | Grunspan | Mojzesz | 1889 | 70 | 74 |
 | Gewolb | Marjem Szyfra [?] | 1889 | 70 | 77 |
-| Gelb | niezywo urodzone (stillborn) | 1889 | 72 | 90 |
+| Gelb | niezywo urodzone | 1889 | 72 | 90 |
 | Grunbaum | Chaja Reizel | 1889 | 77 | 117 |
 | Gehl [?] | Wolf | 1889 | 79 | 128 |
-| Grunfeld | umarla bez imienia (died unnamed) | 1889 | 82 | 146 |
+| Grunfeld | umarla bez imienia | 1889 | 82 | 146 |
 | Goldberg | Benjamin | 1889 | 84 | 158 |
 
 ## Page 115
@@ -51,24 +51,24 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Gutenberg | Rywka | 1889 | 85 | 167 |
 | Geiger | Gitel | 1889 | 88 | 181 |
-| Grossman | umarla bez imienia (died unnamed) | 1889 | 92 | 206 |
-| Gewolb | umarla bez imienia (died unnamed) | 1889 | 93 | 212 |
+| Grossman | umarla bez imienia | 1889 | 92 | 206 |
+| Gewolb | umarla bez imienia | 1889 | 93 | 212 |
 | Gawrylewicz | Liebe | 1889 | 95 | 224 |
-| Gawrylewicz | umarla bez imienia (died unnamed) | 1889 | 98 | 241 |
+| Gawrylewicz | umarla bez imienia | 1889 | 98 | 241 |
 | Gross | Dobra | 1889 | 99 | 251 |
 | Goldfarb | Dine | 1890 | 115 | 42 |
 | Grunberg | Leib | 1890 | 119 | 61 |
 | Grunberg | Naftaly | 1890 | 121 | 77 |
-| Gutenberg | umarla bez imienia (died unnamed) | 1890 | 124 | 91 |
-| Gutenberg | umarla bez imienia (died unnamed) | 1890 | 124 | 92 |
+| Gutenberg | umarla bez imienia | 1890 | 124 | 91 |
+| Gutenberg | umarla bez imienia | 1890 | 124 | 92 |
 | Grunfeld | Beila | 1890 | 127 | 112 |
 | Gartenberg [?] | Chaja Gitel | 1890 | 131 | - |
 | Goldwasser | Salomon | 1890 | 132 | 140 |
-| Glinek [?] | niezywo urodzone (stillborn) | 1890 | 134 | 153 |
+| Glinek [?] | niezywo urodzone | 1890 | 134 | 153 |
 | Gottlieb | Dobra [?] | 1890 | 136 | 167 |
 | Grunspan | Helena | 1890 | 137 | 190 |
 | Goldblatt | Cecylia | 1890 | 140 | 189 |
-| Grzyb | umarla bez imienia (died unnamed) | 1890 | 141 | 195 |
+| Grzyb | umarla bez imienia | 1890 | 141 | 195 |
 | Gumreich [?] | Mendel | 1890 | 146 | 227 |
 | Goldberg | Chaja | 1890 | 154 | - |
 | Goldner | Leizer | 1890 | 156 | 283 |

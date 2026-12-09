@@ -22,15 +22,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Fluhr [?] | Rachel | 1895 | 7 | 159 |
-| Feit | Samuel | 1895 | 9 | 173 (margin brace: dwa razy zapisany [?]) |
-| Feit | Samuel | 1895 | 10 | 175 (margin brace: dwa razy zapisany [?]) |
+| Feit | Samuel | 1895 | 9 | 173 (nawias na marginesie: dwa razy zapisany [?]) |
+| Feit | Samuel | 1895 | 10 | 175 (nawias na marginesie: dwa razy zapisany [?]) |
 | Fisch | Mojzesz | 1895 | 10 | 177 |
-| Faust | niezywo urodzone (stillborn) | 1895 | 10 | 179 |
+| Faust | niezywo urodzone | 1895 | 10 | 179 |
 | Friedman | Kuża [?] | 1895 | 12 | 189 |
 | Finder | Leser | 1895 | 13 | 195 |
 | Fenichel | Pinkas | 1895 | 14 | 204 |
 | Feingold | Feiga | 1895 | 15 | 205 |
-| Fuhrer | umarla bez imienia (died unnamed) | 1895 | 18 | 223 |
+| Fuhrer | umarla bez imienia | 1895 | 18 | 223 |
 | Fischer | Herman (: Herz :) | 1895 | 20 | 239 |
 | Fischer | Matka Blume | 1895 | 20 | 240 |
 | Feldstein | Jakob | 1895 | 25 | 268 |
@@ -43,7 +43,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Faust | Rachel | 1896 | 43 | 11 |
 | Fries | Leon (: Leib :) | 1896 | 44 | 13 |
 | Friedlander | Juda | 1896 | 46 | 26 |
-| Feld | niezywo urodzone (stillborn) | 1896 | 51 | 57 |
+| Feld | niezywo urodzone | 1896 | 51 | 57 |
 
 ## Page 95
 
@@ -63,7 +63,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Furstenzer | Salomon | 1896 | 74 | 194 |
 | Fels | Szyje Hersz (: Hersz :) | 1896 | 74 | 198 |
 | Felber | Dawid | 1896 | 75 | 201 |
-| Fries | niezywo urodzone (stillborn) | 1896 | 80 | 234 |
+| Fries | niezywo urodzone | 1896 | 80 | 234 |
 | Friedman | Nuchem Leib | 1896 | 81 | 239 |
 | Fries | Izak | 1896 | 83 | 249 |
 | Finger | Chaja | 1896 | 83 | 251 |

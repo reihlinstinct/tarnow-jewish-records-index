@@ -28,7 +28,7 @@ description: "Index entries for the surname Blaumer in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1880 | 180 | 72 | 20 |  | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
+| umarla bez imienia | 1880 | 180 | 72 | 20 |  | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
 | Wolf Ber | 1880 | 195 | 164 | 20 | pozycyj [?] | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
 | Wolf Ber | 1880 | 204 | 216 | 21 |  | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
 | Mojzesz Wolf | 1880 | 207 | 233 | 21 |  | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |

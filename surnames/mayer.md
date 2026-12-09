@@ -28,10 +28,10 @@ description: "Index entries for the surname Mayer in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| bez imienia (unnamed) | 1878 | 79 | 110 | 229 |  | [scan 95](../tarnow/55222/indexes/deaths-1877-1899/scan-095) | [scan 95](https://photos.szukajwarchiwach.gov.pl/2665482d2bc274a97d2364a52aa674bea67b5cbe587cc0856d6667ff99cef5b4_max) |
+| bez imienia | 1878 | 79 | 110 | 229 |  | [scan 95](../tarnow/55222/indexes/deaths-1877-1899/scan-095) | [scan 95](https://photos.szukajwarchiwach.gov.pl/2665482d2bc274a97d2364a52aa674bea67b5cbe587cc0856d6667ff99cef5b4_max) |
 | Israel Aron | 1879 | 142 | 129 | 230 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 | Samuel | 1879 | 156 | 213 | 230 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
-| umarla bez imienia (died unnamed) | 1880 | 224 | 336 | 231 | surname [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
+| umarla bez imienia | 1880 | 224 | 336 | 231 | surname [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 | Maurycy | 1880 | 234 | 395 | 231 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 | Sara Rywka (Tom 9) | 1881 | 3 | 429 | 231 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 | Sara | 1881 | 7 | 453 | 231 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
@@ -46,8 +46,8 @@ description: "Index entries for the surname Mayer in the Jewish civil registry o
 | Maryan | 1889 | 67 | 59 | 237 | surname [?] given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 | Taube | 1891 | 181 | 135 | 238 | surname [?] given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
 | Salomon | 1892 | 260 | 253 | 240 |  | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
-| niezywo urodzone (stillborn) | 1895 | 386 | 75 | 241 | surname [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
-| niezywo urodzone (stillborn) | 1897 | 96 | 23 | 243 |  | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
+| niezywo urodzone | 1895 | 386 | 75 | 241 | surname [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
+| niezywo urodzone | 1897 | 96 | 23 | 243 |  | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
 | Szygnea | 1897 | 111 | 109 | 243 | given [?] | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
 | Haue | 1899 | 38 | 228 | 245 | surname [?] given [?] | [scan 103](../tarnow/55222/indexes/deaths-1877-1899/scan-103) | [scan 103](https://photos.szukajwarchiwach.gov.pl/f2e2a085749588e984f07e8ebfb1262099491a9757ddf7bcbda33c4051f6971d_max) |
 

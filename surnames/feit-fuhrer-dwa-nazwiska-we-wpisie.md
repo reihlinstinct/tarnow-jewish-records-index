@@ -1,11 +1,11 @@
 ---
-title: "Hamer cyli Kamer [as written: "Hamer czyli Kamer"] - Tarnow Jewish records index"
-description: "Index entries for the surname Hamer cyli Kamer [as written: "Hamer czyli Kamer"] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+title: "Feit / Fuhrer [dwa nazwiska we wpisie] - Tarnow Jewish records index"
+description: "Index entries for the surname Feit / Fuhrer [dwa nazwiska we wpisie] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
 ---
 
-# Hamer cyli Kamer [as written: "Hamer czyli Kamer"]
+# Feit / Fuhrer [dwa nazwiska we wpisie]
 
-1 index entry, deaths 1878-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+1 index entry, deaths 1894-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,6 @@ description: "Index entries for the surname Hamer cyli Kamer [as written: "Hamer
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Feige | 1878 | 97 | 217 | 128 |  | [scan 56](../tarnow/55222/indexes/deaths-1877-1899/scan-056) | [scan 56](https://photos.szukajwarchiwach.gov.pl/9130f9047597127e64ab98c937c89802229339c5df0782b81293c414839365a7_max) |
+| Rywka / niezywo urodzone | 1894 | 336 | 102 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
 
 [Back to the surname list](index)

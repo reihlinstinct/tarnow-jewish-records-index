@@ -30,6 +30,6 @@ description: "Index entries for the surname Rothkopf in the Jewish civil registr
 |---|---|---|---|---|---|---|---|
 | Gitel | 1891 | 145 | 219 | 315 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
 | Rachel Lea | 1894 | 324 | 59 | 317 |  | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |
-| umarla bez imienia (died unnamed) | 1895 | 39 | 350 | 319 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
+| umarla bez imienia | 1895 | 39 | 350 | 319 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
 
 [Back to the surname list](index)

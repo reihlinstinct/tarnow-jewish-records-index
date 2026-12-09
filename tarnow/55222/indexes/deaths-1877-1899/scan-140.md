@@ -21,20 +21,20 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Schiff | niezywo urodzone (stillborn) | 1890 | 144 | 210 |
+| Schiff | niezywo urodzone | 1890 | 144 | 210 |
 | Schildhaut [?] | Cypra [?] | 1890 | 145 | 216 |
 | Scheps | Sara Getel [?] | 1890 | 145 | 217 |
 | Sturm [?] | Jozef Getzel [?] | 1890 | 146 | 222 |
-| Sturm [?] | umarla bez imienia (died unnamed) | 1890 | 146 | 223 |
+| Sturm [?] | umarla bez imienia | 1890 | 146 | 223 |
 | Sieglitz | Helena f. Chana [?] | 1890 | 146 | 225 |
 | Schindel | Hirsch | 1890 | 147 | 228 |
 | Sulz [?] | Mordkan [?] | 1890 | 147 | 231 |
 | Strom [?] | Feiga | 1890 | 147 | 233 |
 | Schneider | Jakob | 1890 | 148 | 238 |
-| Seiden | umarla bez imienia (died unnamed) | 1890 | 149 | 242 |
+| Seiden | umarla bez imienia | 1890 | 149 | 242 |
 | Schreiber | Henryk | 1890 | 150 | 249 |
 | Sumer [?] | Mattheus [?] | 1890 | 150 | 250 |
-| Seiden | umarla bez imienia (died unnamed) | 1890 | 151 | 252 |
+| Seiden | umarla bez imienia | 1890 | 151 | 252 |
 | Schmitter [?] | Gela | 1890 | 151 | 255 |
 | Spiegel | Ester | 1890 | 152 | 260 |
 | Solender [?] | Chana | 1890 | 152 | 262 |
@@ -51,16 +51,16 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 |---|---|---|---|---|
 | Stiber [?] | Ansel | 1891 | 162 | 20 |
 | Sturwald [?] | Juttel [?] | 1891 | 162 | 22 |
-| Spieler [?] | niezywo urodzone (stillborn) | 1891 | 163 | 26 |
+| Spieler [?] | niezywo urodzone | 1891 | 163 | 26 |
 | Sturm [?] | Wilde [?] | 1891 | 163 | 27 |
-| Sturm [?] | niezywo urodzone (stillborn) | 1891 | 163 | 28 |
-| Sturm [?] | umarla bez imienia (died unnamed) | 1891 | 164 | 31 |
+| Sturm [?] | niezywo urodzone | 1891 | 163 | 28 |
+| Sturm [?] | umarla bez imienia | 1891 | 164 | 31 |
 | Spanier | Lea Golda [?] | 1891 | 164 | 35 |
 | Schneider | Lewi Beale [?] | 1891 | 164 | 36 |
-| Schmur [?] | umarla bez imienia (died unnamed) | 1891 | 165 | 38 |
+| Schmur [?] | umarla bez imienia | 1891 | 165 | 38 |
 | Schreibefel [?] | Israel | 1891 | 167 | 53 |
 | Schwarz | Wolf | 1891 | 168 | 60 |
-| Schneider | umarla bez imienia (died unnamed) | 1891 | 169 | 64 |
+| Schneider | umarla bez imienia | 1891 | 169 | 64 |
 | Schmerling | Isaak | 1891 | 169 | 65 |
 | Singer | Rachel | 1891 | 171 | 74 |
 | Springer | Oren [?] | 1891 | 172 | 80 |
@@ -68,5 +68,5 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Subert [?] | Chaja Ester [?] | 1891 | 174 | 91 |
 | Synag [?] | Szymon | 1891 | 174 | 92 |
 | Sebald [?] | Salomon | 1891 | 175 | 107 |
-| Schlager | niezywo urodzone (stillborn) | 1891 | 176 | 109 |
+| Schlager | niezywo urodzone | 1891 | 176 | 109 |
 | Strohbing [?] | Leonora [?] | 1891 | 177 | 109 [?] |

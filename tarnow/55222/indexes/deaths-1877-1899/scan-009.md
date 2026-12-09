@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Biegeleisen [?] | umarla bez imienia (died unnamed) | 1897 | 126 | 199 |
+| Biegeleisen [?] | umarla bez imienia | 1897 | 126 | 199 |
 | Butterman | Jenta | 1897 | 126 | 201 |
 | Bergman | Maryem [?] | 1897 | 126 | 204 |
 | Blumenkranz | Izak | 1897 | 127 | 208 |
@@ -31,17 +31,17 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Bier | Hee [?] Gidel | 1897 | 132 | 240 |
 | Broder | Szymon | 1897 | 134 | - |
 | Braun | Symche | 1897 | 134 | 247 |
-| Balsam | umarla bez imienia (died unnamed) | 1897 | 134 | 250 |
+| Balsam | umarla bez imienia | 1897 | 134 | 250 |
 | Albermann lub Aberman [?] | Mojzesz | 1897 | 136 | 263 [?] |
 | Balsam | Chaja Sura | 1897 | 141 | 290 |
-| Blumenkranz | niezywo urodzone (stillborn) | 1897 | 142 | 296 |
-| Bresla [?] | umarla bez imienia (died unnamed) | 1898 | 148 | 8 |
+| Blumenkranz | niezywo urodzone | 1897 | 142 | 296 |
+| Bresla [?] | umarla bez imienia | 1898 | 148 | 8 |
 | Beitsch | Wilhelm Wolf | 1898 | 149 | 16 |
 | Blatt | Szeindel | 1898 | 151 | 25 |
 | Bauder | Gitel | 1898 | 154 | 45 |
 | Braunstatter | Ester | 1898 | 154 | 47 |
 | Bernstein | Matke | 1898 | 154 | 48 |
-| Borgenicht | umarla bez imienia (died unnamed) | 1898 | 155 | 52 |
+| Borgenicht | umarla bez imienia | 1898 | 155 | 52 |
 
 ## Page 11
 
@@ -49,7 +49,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Bogen | Szeindel Lea | 1898 | 156 | 59 |
 | Bryl | Jeck [?] | 1898 | 158 | 70 |
-| Baron | umarla bez imienia (died unnamed) | 1898 | 161 | 86 |
+| Baron | umarla bez imienia | 1898 | 161 | 86 |
 | Baron | Rafael Hersz | 1898 | 161 | 87 |
 | Baron | Samuel | 1898 | 161 | 89 |
 | Ban | Lea | 1898 | 164 | 108 |

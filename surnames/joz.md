@@ -28,6 +28,6 @@ description: "Index entries for the surname Joz in the Jewish civil registry of 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| [no given name; numbers struck out] | 1878 | - | - | 151 | surname [?] | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
+| [bez imienia; liczby wykreślone] | 1878 | - | - | 151 | surname [?] | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
 
 [Back to the surname list](index)

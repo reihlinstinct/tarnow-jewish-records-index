@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Isall [?] | Taube (margin: Tom 8) | 1877 | 1 | 2 |
+| Isall [?] | Taube (margines: Tom 8) | 1877 | 1 | 2 |
 | Ingber | Moses | 1877 | 2 | 11 |
 | Jachimowicz | Israel | 1877 | 3 | 18 |
 | Isaak | Abe | 1877 | 10 | 60 |
@@ -29,10 +29,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Jochanowicz [?] | Taube | 1877 | 23 | 135 |
 | Joler [?] | Serl [?] | 1877 | 54 | 320 |
 | Isaak | Sara | 1878 | 100 | 236 |
-| Ingber | niezywo urodzone (stillborn) | 1878 | 114 | 246 |
+| Ingber | niezywo urodzone | 1878 | 114 | 246 |
 | Israel | Moses | 1878 | 109 [?] | 250 |
 | Jochanowicz [?] | Freude | 1878 | 119 | 291 |
-| Joz [?] | [no given name; numbers struck out] | 1878 | - | - |
+| Joz [?] | [bez imienia; liczby wykreślone] | 1878 | - | - |
 | Jakobowicz | Debora | 1878 | 119 | 353 |
 | Jakobowicz | Chaym | 1879 | 126 | 36 |
 | Iam [?] | Abe Chaym | 1879 | 132 | 72 |
@@ -40,7 +40,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Juttob [?] | Tile | 1879 | 135 | 88 |
 | Ingberg | Eidel | 1879 | 138 | 103 |
 | Jakobowicz | Abraham Markus | 1879 | 138 | 108 |
-| Israel | umarla bez imienia (died unnamed) | 1879 | 141 | 126 |
+| Israel | umarla bez imienia | 1879 | 141 | 126 |
 | Jachimowicz | Hene Rywka | 1879 | 144 | 144 |
 | Ingberg | Eidel | 1879 | 161 | 241 |
 | Joler [?] | Feige | 1879 | 161 | 247 |

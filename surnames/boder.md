@@ -28,6 +28,6 @@ description: "Index entries for the surname Boder in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1893 | 319 | 314 | 38 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
+| umarla bez imienia | 1893 | 319 | 314 | 38 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
 
 [Back to the surname list](index)

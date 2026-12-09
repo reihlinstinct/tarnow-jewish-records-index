@@ -31,7 +31,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wolf | Sara Lea [?] | 1897 | 126 | 202 |
 | Weintraub | Izak [?] | 1897 | 126 | 203 |
 | Weissman | Mattha [?] | 1897 | 127 | 210 |
-| Wassenreich | umarla bez imienia (died unnamed) | 1897 | 129 | 217 |
+| Wassenreich | umarla bez imienia | 1897 | 129 | 217 |
 | Westreich | Mazer [?] | 1897 | 129 | 220 |
 | Wassertheil [?] | Jakob Izak [?] | 1897 | 133 | 245 |
 | Weis | Pesel [?] | 1897 | 137 | 269 |
@@ -52,18 +52,18 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wolf | Leimla [?] | 1898 | 153 | 38 |
 | Weissenberg | Mattha [?] | 1898 | 153 | 41 |
 | Weinberg | Maria [?] | 1898 | 154 | 42 |
-| Wernier | umarla bez imienia (died unnamed) | 1898 | 158 | 71 |
+| Wernier | umarla bez imienia | 1898 | 158 | 71 |
 | Wassereich [?] | Hersz [?] | 1898 | 159 | 74 |
 | Wald | Jozef [?] | 1898 | 160 | 80 |
 | Weis | Ehil [?] | 1898 | 160 | 83 |
 | Wald | Hinda [?] | 1898 | 166 | 110 |
-| Weiss | umarla bez imienia (died unnamed) | 1898 | 169 | 135 |
+| Weiss | umarla bez imienia | 1898 | 169 | 135 |
 | Weiss | Rani [?] | 1898 | 169 | 138 |
 | Wandlein [?] | Alte Chaja [?] | 1898 | 170 | 143 |
 | Wolf | Elke [?] | 1898 | 173 | 159 |
 | Wolf | Hersz [?] | 1898 | 175 | 172 |
 | Weinfeld | Mayer [?] | 1898 | 177 | 181 |
-| Weinberg | niezywo urodzone (stillborn) | 1898 | 177 | 182 |
+| Weinberg | niezywo urodzone | 1898 | 177 | 182 |
 | Weinfeld | Perec [?] | 1898 | 183 | 219 |
 | Wasserman | Mayem Pessel [?] | 1898 | 187 | 257 |
 | Wind | Jozef [?] | 1898 | 190 | 259 |
@@ -71,6 +71,6 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wander | Myzisz [?] | 1899 | 1 | 4 |
 | Wasserman | Sara Ettel [?] | 1899 | 2 | 7 |
 | Weisberger | Ikai [?] | 1899 | 3 | 15 |
-| Weisstok [?] | bez imienia (unnamed) | 1899 | 5 | 26 |
+| Weisstok [?] | bez imienia | 1899 | 5 | 26 |
 | Wernier | Doba [?] | 1899 | 10 | 60 |
 | Wertheimer | Maritz [?] | 1899 | 14 | 80 |

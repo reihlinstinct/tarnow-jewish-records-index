@@ -28,7 +28,7 @@ description: "Index entries for the surname Ruda in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1886 | 301 | 100 | 311 | surname [?] given [?] pozycyj [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
+| umarla bez imienia | 1886 | 301 | 100 | 311 | surname [?] given [?] pozycyj [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
 | Mirlka | 1897 | 123 | 184 | 320 | given [?] | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
 | Feiga | 1898 | 157 | 66 | 321 |  | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
 

@@ -26,15 +26,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kurz | Olive [?] | 1881 | 25 | 94 |
 | Kaller [?] | Spryncy Naftaly [?] | 1881 | 26 | 100 |
 | Korn | Josel | 1881 | 27 | 104 |
-| Klein | niezywo urodzone (stillborn) | 1881 | 28 | 111 |
+| Klein | niezywo urodzone | 1881 | 28 | 111 |
 | Karsch [?] | Israel | 1881 | 28 | 114 |
 | Klein | Markus Dawid | 1881 | 30 | 123 |
 | Klein | Markus | 1881 | 31 | 130 |
 | Kirshberg [?] | Meche [?] | 1881 | 32 | 134 |
 | Kerber | Hirszl [?] | 1881 | 32 | 137 |
 | Krampf | Izak | 1881 | 33 | 142 |
-| Kofel [?] | niezywo urodzone (stillborn) | 1881 | 38 | 169 |
-| Kurz | umarla bez imienia (died unnamed) | 1881 | 39 | 178 |
+| Kofel [?] | niezywo urodzone | 1881 | 38 | 169 |
+| Kurz | umarla bez imienia | 1881 | 39 | 178 |
 | Kanty [?] | Betti [?] | 1881 | 39 | 179 |
 | Kitschel [?] | Chana | 1881 | 40 | 185 |
 | Kanner [?] | Izak | 1881 | 42 | 194 |
@@ -44,7 +44,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kraner [?] | Budrum [?] | 1881 | 48 | 230 |
 | Klein | Leib | 1881 | 48 | 232 |
 | Kiling [?] | Leib Mord [?] | 1881 | 52 | 253 |
-| Korn | niezywo urodzone (stillborn) | 1881 | 53 | 259 |
+| Korn | niezywo urodzone | 1881 | 53 | 259 |
 | Kleinhandler | Bruche [?] | 1881 | 56 | 277 |
 | Kanarell [?] | Heret [?] | 1881 | 56 | 278 |
 | Kranenfeld [?] | Adelcia c. Adela [?] | 1881 | 58 | 290 |
@@ -73,13 +73,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Klein | Meche [?] | 1882 | 78 | 26 |
 | Korcher [?] | Asher | 1882 | 78 | 27 |
 | Koretz [?] | Seindel [?] | 1882 | 78 | 28 |
-| Kleinzahler [?] | umarla bez imienia (died unnamed) | 1882 | 80 | 37 |
+| Kleinzahler [?] | umarla bez imienia | 1882 | 80 | 37 |
 | Kornmehl | Mindel | 1882 | 80 | 41 |
 | Klein | Rachel | 1882 | 81 | 43 |
 | Kestenbaum [?] | Bruche | 1882 | 81 | 48 |
 | Kimmel [?] | Chaim | 1882 | 82 | 51 |
-| Kranzler [?] | umarla bez imienia (died unnamed) | 1882 | 84 | 61 |
+| Kranzler [?] | umarla bez imienia | 1882 | 84 | 61 |
 | Knoblauch [?] | Chaja Sara | 1882 | 84 | 64 |
-| Kanarvogel [?] | niezywo urodzone (stillborn) | 1882 | 88 | 86 |
-| Krohane [?] | niezywo urodzone (stillborn) | 1882 | 88 | 88 |
-| Kanarvogel [?] | umarla bez imienia (died unnamed) | 1882 | 88 | 90 |
+| Kanarvogel [?] | niezywo urodzone | 1882 | 88 | 86 |
+| Krohane [?] | niezywo urodzone | 1882 | 88 | 88 |
+| Kanarvogel [?] | umarla bez imienia | 1882 | 88 | 90 |

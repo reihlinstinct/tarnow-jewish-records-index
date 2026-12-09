@@ -30,7 +30,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kornreich | Jumadel [?] | 1891 | 176 | 108 |
 | Kamer [?] | Raizel | 1891 | 178 | 119 |
 | Kurz | Mojzesz | 1891 | 180 | 132 |
-| Keck [?] | umarla bez imienia (died unnamed) | 1891 | 184 | 155 |
+| Keck [?] | umarla bez imienia | 1891 | 184 | 155 |
 | Kleinhandler | Aleksander | 1891 | 185 | 162 |
 | Kreinig [?] | Markus | 1891 | 190 | 187 |
 | Kreinig | Maryan [?] | 1891 | 190 | 190 |
@@ -61,10 +61,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Keil [?] | Borys [?] | 1892 | 227 | 56 |
 | Keil [?] | Jozef | 1892 | 228 | 61 |
 | Kaltenberg [?] | Sygneke [?] | 1892 | 231 | 78 |
-| Kanarvogel [?] | umarla bez imienia (died unnamed) | 1892 | 231 | 82 |
+| Kanarvogel [?] | umarla bez imienia | 1892 | 231 | 82 |
 | Kichler [?] | Ettel | 1892 | 232 | 86 |
-| Kohn [?] | niezywo urodzone (stillborn) | 1892 | 232 | 88 |
-| Korn [?] | niezywo urodzone (stillborn) | 1892 | 232 | 89 |
+| Kohn [?] | niezywo urodzone | 1892 | 232 | 88 |
+| Korn [?] | niezywo urodzone | 1892 | 232 | 89 |
 | Kufower [?] | Chaim | 1892 | 233 | 91 |
 | Korber [?] | Benjamin | 1892 | 233 | 93 |
 | Klein | Freude | 1892 | 234 | 100 |

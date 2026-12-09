@@ -23,19 +23,19 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 |---|---|---|---|---|
 | Schwarzfischel [?] | Joachim [?] | 1887 | 339 | 48 |
 | Spielvogel | Chaja Mattha [?] | 1887 | 341 | 57 |
-| Schneider | niezywo urodzone (stillborn) | 1887 | 342 | 61 |
+| Schneider | niezywo urodzone | 1887 | 342 | 61 |
 | Spenadel [?] | Fany | 1887 | 343 | 69 |
 | Schnegel [?] | Sallob [?] | 1887 | 343 | 71 |
 | Schiff | Samuel Elias [?] | 1887 | 344 | 78 |
 | Schincryt [?] | Chana | 1887 | 345 | 83 |
 | Sulz [?] | Herman Meilech [?] | 1887 | 345 | 84 |
 | Schipster [?] | Chana | 1887 | 347 | 91 |
-| Scheintel [?] | niezywo urodzone (stillborn) | 1887 | 348 | 100 |
-| Satal [?] | niezywe urodzone (stillborn) | 1887 | 350 | 111 |
-| Schnupflabats [?] | umarla bez imienia (died unnamed) | 1887 | 350 | 114 |
+| Scheintel [?] | niezywo urodzone | 1887 | 348 | 100 |
+| Satal [?] | niezywe urodzone | 1887 | 350 | 111 |
+| Schnupflabats [?] | umarla bez imienia | 1887 | 350 | 114 |
 | Seitlag [?] | Chana | 1887 | 351 | 118 |
-| Sturm [?] | umarla bez imienia (died unnamed) | 1887 | 351 | 119 |
-| Sperber | umarla bez imienia (died unnamed) | 1887 | 353 | 132 |
+| Sturm [?] | umarla bez imienia | 1887 | 351 | 119 |
+| Sperber | umarla bez imienia | 1887 | 353 | 132 |
 | Silber | Oren [?] | 1887 | 354 | 134 |
 | Silberman | Menase [?] | 1887 | 354 | 135 |
 | Silberman | Feindel [?] | 1887 | 354 | 136 |
@@ -52,7 +52,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Sprung | niezywo urodzone (stillborn) | 1887 | 366 [?] | 209 |
+| Sprung | niezywo urodzone | 1887 | 366 [?] | 209 |
 | Steiner [?] | Kalt [?] | 1887 | 366 | 210 |
 | Sachwald [?] | Saul [?] | 1887 | 367 | 211 |
 | Suly [?] | Helena | 1887 | 367 | 212 |
@@ -62,8 +62,8 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Steinreich [?] | Kalmen | 1887 | 372 | 245 |
 | Schreiber [?] | Leibus [?] | 1887 | 373 | 250 |
 | Silberman | Roza [?] | 1887 | 374 | 256 |
-| Sussman | niezywo urodzone (stillborn) | 1887 | 376 | 267 |
-| Strenger [?] | niezywo urodzone (stillborn) | 1887 | 377 | 272 |
+| Sussman | niezywo urodzone | 1887 | 376 | 267 |
+| Strenger [?] | niezywo urodzone | 1887 | 377 | 272 |
 | Sprung | Leizer | 1887 | 377 [?] | 273 |
 | Schein [?] | Abe Israel [?] | 1887 | 1 [?] | 296 |
 | Sturm [?] | Alta Jozef [?] | 1887 | 2 | 301 |
@@ -76,5 +76,5 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Springer | Slata [?] | 1888 | 9 | 30 |
 | Schiff | Chaim Brachje [?] | 1888 | 11 | 42 |
 | Semmel [?] | Zacharyasz [?] | 1888 | 12 | 43 |
-| Schlanger | niezywo urodzone (stillborn) | 1888 | 13 | 50 |
+| Schlanger | niezywo urodzone | 1888 | 13 | 50 |
 | Streim [?] | Ester | 1888 | 15 | 61 |

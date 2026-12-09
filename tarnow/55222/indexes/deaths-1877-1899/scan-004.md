@@ -28,7 +28,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Auker [?] | Chana | 1888 | 36 | 190 |
 | Ausenberg | Gitel | 1888 | 41 | 219 |
 | Appelbaum | Rafael | 1888 | 43 | 298 |
-| Arzt | umarla bez imienia (died unnamed) | 1888 | 48 | 260 |
+| Arzt | umarla bez imienia | 1888 | 48 | 260 |
 | Alband [?] | Meilech | 1888 | 49 | 265 |
 | Ausenberg | Feiwel | 1888 | 50 | 272 |
 | Abend | Leib | 1888 | 51 | 276 |

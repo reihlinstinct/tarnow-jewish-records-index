@@ -28,7 +28,7 @@ description: "Index entries for the surname Wachsman in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1894 | 369 | 299 | 437 | surname [?] | [scan 167](../tarnow/55222/indexes/deaths-1877-1899/scan-167) | [scan 167](https://photos.szukajwarchiwach.gov.pl/5ce6ec133f9373821672b8a6963f0d8148858c88b5355ee6bbee3cab57b968c6_max) |
+| niezywo urodzone | 1894 | 369 | 299 | 437 | surname [?] | [scan 167](../tarnow/55222/indexes/deaths-1877-1899/scan-167) | [scan 167](https://photos.szukajwarchiwach.gov.pl/5ce6ec133f9373821672b8a6963f0d8148858c88b5355ee6bbee3cab57b968c6_max) |
 | Ettel | 1896 | 44 | 16 | 438 | given [?] | [scan 168](../tarnow/55222/indexes/deaths-1877-1899/scan-168) | [scan 168](https://photos.szukajwarchiwach.gov.pl/5be74855c0a9e892f29bcbb34cb23d5f9dafc8782ad0c382e4263aa76164f7c1_max) |
 | Wolf Dawid | 1896 | 81 | 238 | 439 | given [?] | [scan 168](../tarnow/55222/indexes/deaths-1877-1899/scan-168) | [scan 168](https://photos.szukajwarchiwach.gov.pl/5be74855c0a9e892f29bcbb34cb23d5f9dafc8782ad0c382e4263aa76164f7c1_max) |
 

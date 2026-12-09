@@ -35,13 +35,13 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Teichler | Hirsch | 1890 | 109 | 3 |
 | Tauslein [?] | Sane [?] | 1890 | 123 | 16 |
 | Tafel [?] | Chaja [?] | 1890 | 124 | 44 |
-| Trachman | niezywo urodzone (stillborn) | 1890 | 130 | 132 |
+| Trachman | niezywo urodzone | 1890 | 130 | 132 |
 | Teitelbaum | Jozef David [?] | 1890 | 140 | 191 |
 | Tuchvorleber | Mathes [?] | 1890 | 147 | 241 |
 | Trauberman [?] | Laura p. Leib f. [?] | 1890 | 150 | 246 |
-| Tepfer | umarla bez imienia (died unnamed) | 1890 | 154 | 273 |
+| Tepfer | umarla bez imienia | 1890 | 154 | 273 |
 | Thorul [?] | Henryk p. Chaskel f. [?] | 1891 | 177 | 110 |
-| Trachman | niezywo urodzone (stillborn) | 1891 | 177 | 112 |
+| Trachman | niezywo urodzone | 1891 | 177 | 112 |
 | Tannenbaum | Debora | 1891 | 178 | 118 |
 | Tannenbaum | Simon p. Samson f. [?] | 1891 | 186 | 167 |
 | Thier [?] | Rafael | 1891 | 191 | 196 |
@@ -57,12 +57,12 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Taussig [?] | Taube [?] | 1891 | 211 | 316 |
 | Staffel | Lea [?] | 1892 | 219 | 9 |
 | Tannenbaum | Mindel | 1892 | 221 | 19 |
-| Teser [?] | niezywo urodzone (stillborn) | 1892 | 227 | 58 |
+| Teser [?] | niezywo urodzone | 1892 | 227 | 58 |
 | Traustein [?] | Izak | 1892 | 247 | 59 |
 | Triger [?] | Joel [?] | 1892 | 251 | 200 |
 | Taussig | Debora [?] | 1892 | 264 | 278 |
 | Tannenbaum | Myzisz | 1892 | 265 | 287 |
-| Tauslein [?] | umarla bez imienia (died unnamed) | 1893 | 274 | 47 |
+| Tauslein [?] | umarla bez imienia | 1893 | 274 | 47 |
 | Thaler | Aron | 1893 | 278 | 71 |
 | Trau [?] | Myzisz [?] | 1893 | 284 | 107 |
 | Tannenbaum | Hirsz | 1893 | 289 | 135 |

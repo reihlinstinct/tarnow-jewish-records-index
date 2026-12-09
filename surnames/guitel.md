@@ -28,6 +28,6 @@ description: "Index entries for the surname Guitel in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| bez imienia (without name) | 1899 | 25 | 147 | 124 | surname [?] | [scan 54](../tarnow/55222/indexes/deaths-1877-1899/scan-054) | [scan 54](https://photos.szukajwarchiwach.gov.pl/467c0ef96129d320968e350bfda8dbb5378cc4b545a9afae3fc1ee46f4fa81c7_max) |
+| bez imienia | 1899 | 25 | 147 | 124 | surname [?] | [scan 54](../tarnow/55222/indexes/deaths-1877-1899/scan-054) | [scan 54](https://photos.szukajwarchiwach.gov.pl/467c0ef96129d320968e350bfda8dbb5378cc4b545a9afae3fc1ee46f4fa81c7_max) |
 
 [Back to the surname list](index)

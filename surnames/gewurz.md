@@ -42,10 +42,10 @@ description: "Index entries for the surname Gewurz in the Jewish civil registry 
 | Balbina Blume | 1893 | 310 | 257 | 118 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
 | Blume | 1894 | 349 | 176 | 119 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
 | Mojzesz | 1895 | 24 | 259 | 120 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
-| umarla bez imienia (died unnamed) | 1895 | 38 | 343 | 120 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
+| umarla bez imienia | 1895 | 38 | 343 | 120 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 | Hinda | 1896 | 84 | 255 | 121 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 | Taube | 1897 | 115 | 136 | 122 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
 | Gusta (: Gitel :) | 1897 | 122 | 179 | 122 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
-| niezywo urodzone (stillborn) | 1897 | 140 | 282 | 123 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
+| niezywo urodzone | 1897 | 140 | 282 | 123 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
 
 [Back to the surname list](index)

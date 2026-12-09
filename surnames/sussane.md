@@ -28,6 +28,6 @@ description: "Index entries for the surname Sussane in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywe urodzone (stillborn) | 1885 | 247 | 50 | 346 | surname [?] | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
+| niezywe urodzone | 1885 | 247 | 50 | 346 | surname [?] | [scan 134](../tarnow/55222/indexes/deaths-1877-1899/scan-134) | [scan 134](https://photos.szukajwarchiwach.gov.pl/c30326a561696473860a3cbb921e18d7637d6d414d6ccc0f9f6e0892328fb013_max) |
 
 [Back to the surname list](index)

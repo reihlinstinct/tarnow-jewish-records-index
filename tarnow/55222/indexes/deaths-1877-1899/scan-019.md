@@ -23,28 +23,28 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Berger | Szymon | 1889 | 70 | 78 |
 | Bonat | Rachel | 1889 | 71 | 82 |
-| Bredman | niezywo urodzone (stillborn) | 1889 | 75 | 105 |
+| Bredman | niezywo urodzone | 1889 | 75 | 105 |
 | Buchholz | Rachel | 1889 | 77 | 120 |
-| Blaser | umarla bez imienia (died unnamed) | 1889 | 83 | 152 |
+| Blaser | umarla bez imienia | 1889 | 83 | 152 |
 | Braud | Herz | 1889 | 84 | 157 |
 | Butterman | Feiga | 1889 | 86 | 174 |
 | Bernstein | Taube | 1889 | 88 | 189 |
 | Blaustein | Zofia | 1889 | 91 | 203 |
 | Butterman | Abraham Leib | 1889 | 92 | 207 |
-| Baum | umarla bez imienia (died unnamed) | 1889 | 95 | 223 |
+| Baum | umarla bez imienia | 1889 | 95 | 223 |
 | Braw | Reizel | 1889 | 98 | 243 |
 | Blumner | Israel | 1889 | 98 | 246 |
 | Braud | Jakob | 1889 | 105 | 288 |
 | Bendiner | Dawid | 1889 | 106 | 291 |
-| Brandes | umarla bez imienia (died unnamed) | 1889 | 106 | 293 |
+| Brandes | umarla bez imienia | 1889 | 106 | 293 |
 | Bierer | Matka | 1889 | 107 | 296 |
 | Bibelman | Freude | 1889 | 108 | 303 |
-| Bau | umarla bez imienia (died unnamed) | 1890 | 110 | 7 |
+| Bau | umarla bez imienia | 1890 | 110 | 7 |
 | Blaugrund | Rywka | 1890 | 112 | 20 |
 | Bogen | Gitel | 1890 | 113 | 26 |
 | Basler | Sara | 1890 | 113 | 29 |
 | Blumenkranz | Chewia Chaja [?] | 1890 | 114 | 34 |
-| Brandstetter | niezywo urodzone (stillborn) | 1890 | 115 | 40 |
+| Brandstetter | niezywo urodzone | 1890 | 115 | 40 |
 
 ## Page 33
 
@@ -72,4 +72,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Bier | Lea | 1890 | 149 | 245 |
 | Bader | Samuel Jozef | 1890 | 150 | 247 |
 | Bell | Izig | 1890 | 150 | 251 |
-| Bibelman | niezywo urodzone (stillborn) | 1890 | 151 | 257 |
+| Bibelman | niezywo urodzone | 1890 | 151 | 257 |

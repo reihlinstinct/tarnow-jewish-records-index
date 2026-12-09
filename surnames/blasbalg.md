@@ -28,10 +28,10 @@ description: "Index entries for the surname Blasbalg in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Ester (margin: Tom 8) | 1877 | 5 | 26 | 17 |  | [scan 11](../tarnow/55222/indexes/deaths-1877-1899/scan-011) | [scan 11](https://photos.szukajwarchiwach.gov.pl/a9918fa3d0fafb581f91e0c4f05a64a4b58ea8c83d9dc4302399324c6ea7cc10_max) |
+| Ester (margines: Tom 8) | 1877 | 5 | 26 | 17 |  | [scan 11](../tarnow/55222/indexes/deaths-1877-1899/scan-011) | [scan 11](https://photos.szukajwarchiwach.gov.pl/a9918fa3d0fafb581f91e0c4f05a64a4b58ea8c83d9dc4302399324c6ea7cc10_max) |
 | Nute | 1877 | 5 | 27 | 17 | given [?] | [scan 11](../tarnow/55222/indexes/deaths-1877-1899/scan-011) | [scan 11](https://photos.szukajwarchiwach.gov.pl/a9918fa3d0fafb581f91e0c4f05a64a4b58ea8c83d9dc4302399324c6ea7cc10_max) |
 | Jozef | 1877 | 6 | 31 | 17 |  | [scan 11](../tarnow/55222/indexes/deaths-1877-1899/scan-011) | [scan 11](https://photos.szukajwarchiwach.gov.pl/a9918fa3d0fafb581f91e0c4f05a64a4b58ea8c83d9dc4302399324c6ea7cc10_max) |
-| umarla bez imienia (died unnamed) | 1883 | 168 | 219 | 25 |  | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
+| umarla bez imienia | 1883 | 168 | 219 | 25 |  | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
 | Chawa | 1883 | 172 | 249 | 25 |  | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
 | Samuel Dawid | 1895 | 380 | 37 | 40 |  | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
 

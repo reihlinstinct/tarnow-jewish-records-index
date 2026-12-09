@@ -29,7 +29,7 @@ description: "Index entries for the surname Wieder in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Ester | 1878 | 72 | 67 | 424 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
-| umarla bez imienia (died unnamed) | 1880 | 171 | 15 | 425 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
+| umarla bez imienia | 1880 | 171 | 15 | 425 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
 | Sara | 1880 | 204 | 214 | 425 | given [?] | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
 | Brane | 1892 | 255 | 225 | 435 | given [?] | [scan 166](../tarnow/55222/indexes/deaths-1877-1899/scan-166) | [scan 166](https://photos.szukajwarchiwach.gov.pl/0806a342085c86a4ee252ff0474a0dc139d9f4c147b6277371a4bae5a41d3d2c_max) |
 

@@ -22,9 +22,9 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Schiff | Jakob | 1882 | 78 | 25 |
-| Steiner | niezywo urodzone (stillborn) | 1882 | 79 | 32 |
+| Steiner | niezywo urodzone | 1882 | 79 | 32 |
 | Semel | Rachel | 1882 | 81 | 45 |
-| Suft [?] | niezywo urodzone (stillborn) | 1882 | 82 | 53 |
+| Suft [?] | niezywo urodzone | 1882 | 82 | 53 |
 | Satal [?] | Leie [?] | 1882 | 86 | 74 |
 | Sirgitz [?] | Abraham | 1882 | 87 | 81 |
 | Seltenwirth | Szymon | 1882 | 89 | 91 |
@@ -32,7 +32,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Suiffman [?] | Mattel Szall [?] | 1882 | 91 | 108 |
 | Schneider | Mendel | 1882 | 92 | 109 |
 | Sperber | Chana | 1882 | 93 | 119 |
-| Silberman | umarla bez imienia (died unnamed) | 1882 | 94 | 121 |
+| Silberman | umarla bez imienia | 1882 | 94 | 121 |
 | Schlein | Feiga | 1882 | 95 | 129 |
 | Steiner | Mottel Jozef [?] | 1882 | 96 | 134 |
 | Schertel [?] | Rudes Rywka [?] | 1882 | 98 | 146 |
@@ -60,7 +60,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Salzman | Mendel | 1882 | 123 | 291 [?] |
 | Schlein | Berl | 1882 | 124 | 305 |
 | Schiff | Feiga [?] | 1882 | 127 | 323 |
-| Steinreich [?] | niezywo urodzone (stillborn) | 1882 | 128 | 326 |
+| Steinreich [?] | niezywo urodzone | 1882 | 128 | 326 |
 | Steimel [?] | Serl [?] | 1882 | 128 | 327 |
 | Suttein [?] | Taube | 1882 | 128 | 329 |
 | Schmalzholz [?] | Kalmen | 1883 | 131 | 7 |
@@ -71,10 +71,10 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schall [?] | Marya | 1883 | 135 | 30 |
 | Schipster [?] | Beile | 1883 | 138 | 49 |
 | Steiner | Klonzjow [?] | 1883 | 141 | 67 |
-| Stroh [?] | umarla bez imienia (died unnamed) | 1883 | 143 | 78 |
+| Stroh [?] | umarla bez imienia | 1883 | 143 | 78 |
 | Semel | Herz | 1883 | 143 | 83 |
-| Schreier | umarla bez imienia (died unnamed) | 1883 | 146 | 100 |
-| Stochler [?] | umarla bez imienia (died unnamed) | 1883 | 148 | 109 |
+| Schreier | umarla bez imienia | 1883 | 146 | 100 |
+| Stochler [?] | umarla bez imienia | 1883 | 148 | 109 |
 | Senff [?] | Jakob Ruben | 1883 | 148 | 113 |
 | Sipkind [?] | Malka [?] | 1883 | 149 | 114 |
 | Sturm [?] | Martins [?] | 1883 | 149 | 117 |

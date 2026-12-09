@@ -32,9 +32,9 @@ description: "Index entries for the surname Tuchvorleber in the Jewish civil reg
 | Sara Gittel | 1887 | 365 | 189 | 391 | given [?] | [scan 152](../tarnow/55222/indexes/deaths-1877-1899/scan-152) | [scan 152](https://photos.szukajwarchiwach.gov.pl/5fbcebeef7eb2fad1f73a389dad00a1458a4c5d9f41414497173c18b70f1ea98_max) |
 | Mathes | 1890 | 147 | 241 | 392 | given [?] | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
 | Feiga Pesel | 1893 | 299 | 194 | 393 | given [?] | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
-| niezywo urodzone (stillborn) | 1893 | 318 | 310 | 394 |  | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
+| niezywo urodzone | 1893 | 318 | 310 | 394 |  | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
 | Beila | 1895 | 387 | 80 | 394 | given [?] | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
-| niezywo urodzone (stillborn) | 1896 | 67 | 153 | 395 |  | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
+| niezywo urodzone | 1896 | 67 | 153 | 395 |  | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
 | Chana | 1896 | 68 | 158 | 395 | given [?] | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
 
 [Back to the surname list](index)

@@ -28,6 +28,6 @@ description: "Index entries for the surname Wulwel in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1887 | 360 | 174 | 431 | surname [?] | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
+| umarla bez imienia | 1887 | 360 | 174 | 431 | surname [?] | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
 
 [Back to the surname list](index)

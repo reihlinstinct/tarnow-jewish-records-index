@@ -28,7 +28,7 @@ description: "Index entries for the surname Verstandig in the Jewish civil regis
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1891 | 163 | 29 | 413 | surname [?] | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |
-| bez imienia (unnamed) | 1899 | 31 | 181 | 414 |  | [scan 159](../tarnow/55222/indexes/deaths-1877-1899/scan-159) | [scan 159](https://photos.szukajwarchiwach.gov.pl/fb837aa33b0e75bc70df9ea65e13f06366fb1316e9b1fa567cba1add2a8e618c_max) |
+| umarla bez imienia | 1891 | 163 | 29 | 413 | surname [?] | [scan 158](../tarnow/55222/indexes/deaths-1877-1899/scan-158) | [scan 158](https://photos.szukajwarchiwach.gov.pl/71f8d60b75a9654dce1a276d7daea8f258eb6ce8692145e94d824ae2f318dbfc_max) |
+| bez imienia | 1899 | 31 | 181 | 414 |  | [scan 159](../tarnow/55222/indexes/deaths-1877-1899/scan-159) | [scan 159](https://photos.szukajwarchiwach.gov.pl/fb837aa33b0e75bc70df9ea65e13f06366fb1316e9b1fa567cba1add2a8e618c_max) |
 
 [Back to the surname list](index)

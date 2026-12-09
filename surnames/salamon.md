@@ -29,7 +29,7 @@ description: "Index entries for the surname Salamon in the Jewish civil registry
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Saal | 1877 | 55 | 330 | 330 | given [?] | [scan 126](../tarnow/55222/indexes/deaths-1877-1899/scan-126) | [scan 126](https://photos.szukajwarchiwach.gov.pl/eeaaa47b80a37fb149c32a3c759cab142091ba57097edb0af44c332bb68a9308_max) |
-| umarla bez imienia (died unnamed) | 1878 | 84 | 142 | 331 |  | [scan 126](../tarnow/55222/indexes/deaths-1877-1899/scan-126) | [scan 126](https://photos.szukajwarchiwach.gov.pl/eeaaa47b80a37fb149c32a3c759cab142091ba57097edb0af44c332bb68a9308_max) |
+| umarla bez imienia | 1878 | 84 | 142 | 331 |  | [scan 126](../tarnow/55222/indexes/deaths-1877-1899/scan-126) | [scan 126](https://photos.szukajwarchiwach.gov.pl/eeaaa47b80a37fb149c32a3c759cab142091ba57097edb0af44c332bb68a9308_max) |
 | Rywka | 1880 | 167 | 5 | 334 |  | [scan 128](../tarnow/55222/indexes/deaths-1877-1899/scan-128) | [scan 128](https://photos.szukajwarchiwach.gov.pl/e490cb0b95dde6e4c6f51667730091f9e96b4b119212cf6bca9ce55d6d2514a1_max) |
 | Sallob | 1880 | 178 | 57 | 335 | given [?] | [scan 128](../tarnow/55222/indexes/deaths-1877-1899/scan-128) | [scan 128](https://photos.szukajwarchiwach.gov.pl/e490cb0b95dde6e4c6f51667730091f9e96b4b119212cf6bca9ce55d6d2514a1_max) |
 | Chaym | 1880 | 193 | 146 | 335 |  | [scan 128](../tarnow/55222/indexes/deaths-1877-1899/scan-128) | [scan 128](https://photos.szukajwarchiwach.gov.pl/e490cb0b95dde6e4c6f51667730091f9e96b4b119212cf6bca9ce55d6d2514a1_max) |

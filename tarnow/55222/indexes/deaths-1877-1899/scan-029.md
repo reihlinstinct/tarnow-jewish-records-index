@@ -33,7 +33,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Edelstein | Moj [?] | 1881 | 70 | 261 |
 | Eisen | Abraham | 1882 | 98 | 148 |
 | Eberstark | Sewa | 1882 | 125 | 312 |
-| Eichenholz | umarla bez imienia (died unnamed) | 1883 | 141 | 110 |
+| Eichenholz | umarla bez imienia | 1883 | 141 | 110 |
 | Eder | Chaja | 1883 | 155 | 154 |
 | Ettinger | Mechme [?] | 1883 | 167 | 218 |
 | Edelstein | Jakob | 1884 | 188 | 89 |
@@ -43,7 +43,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Ehrlich | Chaja Sara | 1884 | 218 | 261 |
 | Eiland [?] | Jakob | 1884 | 222 | 283 |
 | Ettinger | Juliusz (: Joel :) | 1884 | 224 | 299 |
-| Eisner [?] | umarla bez imienia (died unnamed) | 1884 | 229 | 329 [?] |
+| Eisner [?] | umarla bez imienia | 1884 | 229 | 329 [?] |
 | Ehrenberg | Nuchem | 1884 | 230 | 331 |
 | Engelberg | Pinkas | 1884 | 233 | 350 |
 | Ehrlich | Jozef | 1885 | 234 | 3 |
@@ -54,7 +54,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Ehrlich | umarla bez imienia (died unnamed) | 1885 | 249 | 93 |
+| Ehrlich | umarla bez imienia | 1885 | 249 | 93 |
 | Ehrlich | Reizel | 1885 | 254 | 122 |
 | Ehrlich | Pinkas Jozef | 1885 | 256 | 137 |
 | Edelstein | Rywka | 1885 | 282 | 290 |

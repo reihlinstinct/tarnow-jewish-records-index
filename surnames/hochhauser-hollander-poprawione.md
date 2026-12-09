@@ -1,11 +1,11 @@
 ---
-title: "Gottlieb [margin note unreadable] - Tarnow Jewish records index"
-description: "Index entries for the surname Gottlieb [margin note unreadable] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+title: "Hochhauser  / Hollander [poprawione] - Tarnow Jewish records index"
+description: "Index entries for the surname Hochhauser  / Hollander [poprawione] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
 ---
 
-# Gottlieb [margin note unreadable]
+# Hochhauser  / Hollander [poprawione]
 
-1 index entry, deaths 1886-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+1 index entry, deaths 1887-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,6 @@ description: "Index entries for the surname Gottlieb [margin note unreadable] in
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1886 | 329 | 265 | 112 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
+| Mendel | 1887 | 378 | 282 | 134 | surname [?] | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
 
 [Back to the surname list](index)

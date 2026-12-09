@@ -33,7 +33,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Rubin | Matel | 1899 | 36 | 215 |
 | Rox [?] | Wolf | 1899 | 37 | 218 |
 | Rosenberg | Cywie [?] | 1899 | 38 | 224 |
-| Reisler | niezywo urodzone [?] (stillborn) | 1899 | 44 | 260 |
+| Reisler | niezywo urodzone [?] | 1899 | 44 | 260 |
 | Rygier [?] | Chawa | 1899 | 48 | 283 |
 | Rosner | Hinda | 1899 | 51 | 303 |
 | Rosenberg | Sprinca Itta [?] | 1899 | 53 | 316 |

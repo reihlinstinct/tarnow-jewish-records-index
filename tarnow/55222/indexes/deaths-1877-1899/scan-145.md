@@ -26,20 +26,20 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schutzer [?] | Sara [?] | 1894 | 363 | 263 |
 | Schonberg | Rosalia | 1894 | 365 | 276 |
 | Spira | Lea | 1894 | 366 | 277 |
-| Spieler | umarla bez imienia (died unnamed) | 1894 | 366 | 278 |
+| Spieler | umarla bez imienia | 1894 | 366 | 278 |
 | Schonfeld | Dawid | 1894 | 368 | 290 |
 | Schein | Abraham Salomon | 1894 | 370 | 305 |
 | Silberberg | Markus | 1894 | 371 | 308 |
 | Sittenreich | Markus Dawid | 1894 | 371 | 309 |
 | Schneir [?] | Sara | 1894 | 371 | 311 |
-| Sommer | umarla bez imienia (died unnamed) | 1895 | 375 | 10 |
+| Sommer | umarla bez imienia | 1895 | 375 | 10 |
 | Spieler | Mendel | 1895 | 378 | 26 |
 | Spirg [?] | Myzisz [?] | 1895 | 378 | 29 |
 | Schwarz | Rachel Myzisz [?] | 1895 | 378 | 30 |
 | Samuel | Herz Leib | 1895 | 379 | 33 |
 | Stein | Markus | 1895 | 382 | 49 |
 | Sachswald [?] | Menasse [?] | 1895 | 383 | 57 |
-| Scheffel [?] | umarla bez imienia (died unnamed) | 1895 | 383 | 60 |
+| Scheffel [?] | umarla bez imienia | 1895 | 383 | 60 |
 | Sperber | Leib | 1895 | 384 | 64 |
 | Silberstein | Chaim | 1895 | 384 | 65 |
 | Sachswald | Chana | 1895 | 385 | 72 |
@@ -53,7 +53,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Spanier | Sara | 1895 | 388 | 88 |
 | Spira | Estera [?] | 1895 | 389 | 91 |
 | Schutzer | Helena [?] | 1895 | 389 | 95 |
-| Spanier | niezywo urodzone (stillborn) | 1895 | 390 | 99 |
+| Spanier | niezywo urodzone | 1895 | 390 | 99 |
 | Salz | Reisel [?] | 1895 | 390 | 101 |
 | Steiglitz | Marya p. Hersz [?] | 1895 | 1 [?] | 122 |
 | Spindler | Sara | 1895 | 5 | 148 |
@@ -65,7 +65,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Stochhamer [?] | Dawid | 1895 | 12 | 192 |
 | Soldinger | Anzel [?] | 1895 | 14 | 203 |
 | Silberman | Salomon | 1895 | 15 | 208 |
-| Stern | niezywo urodzone (stillborn) | 1895 | 16 | 215 |
+| Stern | niezywo urodzone | 1895 | 16 | 215 |
 | Salat [?] | Gittel | 1895 | 17 | 217 |
 | Sturm | Chaja | 1895 | 17 | 218 |
 | Schiissler [?] | Matt | 1895 | 17 | 219 |

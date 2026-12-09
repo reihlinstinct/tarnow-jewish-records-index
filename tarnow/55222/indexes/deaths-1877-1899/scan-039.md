@@ -24,7 +24,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Felsenfeld | Izak | 1893 | 285 | 113 |
 | Feingold | Lea | 1893 | 286 | 115 |
 | Flaum | Elias | 1893 | 286 | 119 |
-| Feuerstein | niezywo urodzone (stillborn) | 1893 | 288 | 130 |
+| Feuerstein | niezywo urodzone | 1893 | 288 | 130 |
 | Frankel | Jochman [?] | 1893 | 292 | 155 |
 | Frank | Hersz | 1893 | 294 | 162 |
 | Feld | Golda | 1893 | 294 | 163 |
@@ -35,24 +35,24 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Felber | Samuel | 1893 | 307 | 239 |
 | Flussfeder | Szeindel | 1893 | 309 | 252 |
 | Forschner | Feiga | 1893 | 310 | 258 |
-| Fisch | umarla bez imienia (died unnamed) | 1893 | 314 | 265 |
+| Fisch | umarla bez imienia | 1893 | 314 | 265 |
 | Fries | Salomon | 1893 | 314 | 268 |
 | Friedlander | Chana | 1893 | 317 | 299 |
 | Fisz | Helena | 1894 | 324 | 29 |
 | Feuerstein | Meilech | 1894 | 329 | 60 |
 | Fuhrer | Beila | 1894 | 330 | 61 |
-| Frankel | umarla bez imienia (died unnamed) | 1894 | 330 | 64 |
+| Frankel | umarla bez imienia | 1894 | 330 | 64 |
 | Flaum | Israel | 1894 | 331 | 68 |
-| Fuhrer | niezywo urodzone (stillborn) | 1894 | 334 | 87 |
+| Fuhrer | niezywo urodzone | 1894 | 334 | 87 |
 | Friedman | Mincia | 1894 | 335 | 93 |
 
 ## Page 93
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Feit / Fuhrer [two surnames in entry] | Rywka / niezywo urodzone (stillborn) | 1894 | 336 | 102 |
+| Feit / Fuhrer [dwa nazwiska we wpisie] | Rywka / niezywo urodzone | 1894 | 336 | 102 |
 | Fisch | Alexa Naftaly [?] | 1894 | 338 | 118 |
-| Faust / Fries [two entries] | Mojzesz / Hendel | 1894 | 339/342 | 117/134 |
+| Faust / Fries [dwa wpisy] | Mojzesz / Hendel | 1894 | 339/342 | 117/134 |
 | Freilich | Dawid | 1894 | 343 | 140 |
 | Friedman | Israel Szymche | 1894 | 344 | 148 |
 | Flink | Ester | 1894 | 345 | 154 |
@@ -60,16 +60,16 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Ferbig [?] | Dawid | 1894 | 353 | 202 |
 | Frauendienst | Cyna | 1894 | 354 | 207 |
 | Fries | Elias | 1894 | 357 | 225 |
-| Frankel | niezywo urodzone (stillborn) | 1894 | 365 | 273 |
+| Frankel | niezywo urodzone | 1894 | 365 | 273 |
 | Freudenfeld | Mojzesz Leib | 1895 | 376 | 16 |
-| Friedman | umarla bez imienia (died unnamed) | 1895 | 377 | 23 |
+| Friedman | umarla bez imienia | 1895 | 377 | 23 |
 | Frank | Szeindel | 1895 | 383 | 58 |
 | Feld | Chana Paja | 1895 | 385 | 67 |
 | Frohlich | Ruchel | 1895 | 389 | 93 |
-| Friedman | umarla bez imienia (died unnamed) | 1895 | 391 | 108 |
+| Friedman | umarla bez imienia | 1895 | 391 | 108 |
 | Fisch | Chana | 1895 | 392 | 110 |
 | Friedman | Hinda | 1895 | 392 | 112 |
 | Frohdunst [?] | Mina | 1895 | 1 | 123 |
 | Friedman | Chaim | 1895 | 5 | 147 |
-| Fisch | niezywo urodzone (stillborn) | 1895 | 7 | 157 |
+| Fisch | niezywo urodzone | 1895 | 7 | 157 |
 | Forschner | Ozyas [?] | 1895 | 7 | 157 [?] |

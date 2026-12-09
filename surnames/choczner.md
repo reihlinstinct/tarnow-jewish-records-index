@@ -29,6 +29,6 @@ description: "Index entries for the surname Choczner in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Golda | 1895 | 23 | 258 | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
-| umarla bez imienia (died unnamed) | 1895 | 25 | 267 | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
+| umarla bez imienia | 1895 | 25 | 267 | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
 
 [Back to the surname list](index)

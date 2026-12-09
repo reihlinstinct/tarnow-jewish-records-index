@@ -29,7 +29,7 @@ description: "Index entries for the surname Porillaw in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Sara | 1878 | 120 | 337 | 281 | surname [?] given [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
-| umarla bez imienia (died unnamed) | 1882 | 94 | 122 | 282 | surname [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
+| umarla bez imienia | 1882 | 94 | 122 | 282 | surname [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 | Mojziesz Dawid | 1886 | 315 | 183 | 283 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 
 [Back to the surname list](index)

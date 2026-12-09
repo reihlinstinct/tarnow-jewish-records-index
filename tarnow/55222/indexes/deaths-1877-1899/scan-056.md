@@ -25,7 +25,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Hirsch | Sara | 1878 | 94 | 199 |
 | Hirsch | Mayer | 1878 | 94 | 200 |
 | Hirsch | Chaja | 1878 | 94 | 202 |
-| Hamer cyli Kamer [as written: "Hamer czyli Kamer"] | Feige | 1878 | 97 | 217 |
+| Hamer cyli Kamer [tak zapisano: "Hamer czyli Kamer"] | Feige | 1878 | 97 | 217 |
 | Halpern | Lea | 1878 | 100 | 238 |
 | Hirsz | Feige | 1878 | 108 | 284 |
 | Hollander | Ette [?] | 1878 | 111 | 305 |
@@ -68,14 +68,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Huttner | Jozef | 1880 | 233 | 339 |
 | Herz | Eizyk [?] | 1880 | 236 | 404 |
 | Herz | Rachel | 1880 | 237 | 413 |
-| Helfgott | Ettel Sara (margin: Tom 9) | 1880 | 4 | 436 |
-| Holzer | umarla bez imienia (died unnamed) | 1880 | 5 | 441 |
+| Helfgott | Ettel Sara (margines: Tom 9) | 1880 | 4 | 436 |
+| Holzer | umarla bez imienia | 1880 | 5 | 441 |
 | Helfgott | Cypora | 1880 | 8 | 460 |
 | Hirsz | Mendel | 1881 | 11 | 7 |
 | Hollander | Jakob | 1881 | 14 | 30 |
 | Hof | Leib | 1881 | 23 | 13 [?] |
 | Haller | Szewa | 1881 | 25 | 92 |
-| Hirsz | niezywo urodzone (stillborn) | 1881 | 26 | 98 |
+| Hirsz | niezywo urodzone | 1881 | 26 | 98 |
 | Haut [?] | Itte | 1881 | 26 | 99 |
 | Hirsch | Dawid | 1881 | 34 | 148 |
 | Hirsch | Dawid | 1881 | 43 | 202 |

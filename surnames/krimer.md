@@ -28,6 +28,6 @@ description: "Index entries for the surname Krimer in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Anifte  (margin: Tom 8) | 1877 | 1 | 6 | 167 | surname [?] given [?] | [scan 68](../tarnow/55222/indexes/deaths-1877-1899/scan-068) | [scan 68](https://photos.szukajwarchiwach.gov.pl/df97d5773f0edcba30abc0006baacbf927e7beba241e14c624711f82bc774834_max) |
+| Anifte  (margines: Tom 8) | 1877 | 1 | 6 | 167 | surname [?] given [?] | [scan 68](../tarnow/55222/indexes/deaths-1877-1899/scan-068) | [scan 68](https://photos.szukajwarchiwach.gov.pl/df97d5773f0edcba30abc0006baacbf927e7beba241e14c624711f82bc774834_max) |
 
 [Back to the surname list](index)

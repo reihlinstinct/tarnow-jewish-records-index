@@ -37,6 +37,6 @@ description: "Index entries for the surname Ettinger in the Jewish civil registr
 | Jakob | 1888 | 21 | 102 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 | Mirel | 1889 | 95 | 225 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
 | Samuel | 1891 | 211 | 315 | 63 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
-| niezywo urodzone (stillborn) | 1897 | 112 | 120 | 65 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
+| niezywo urodzone | 1897 | 112 | 120 | 65 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
 
 [Back to the surname list](index)

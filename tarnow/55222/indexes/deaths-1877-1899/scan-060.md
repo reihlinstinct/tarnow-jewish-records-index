@@ -56,7 +56,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Heller | Jozef | 1892 | 218 | 6 |
 | Hausmann | Jozef | 1892 | 222 | 28 |
 | Horowitz | Abraham | 1892 | 224 | 41 |
-| Herz | Abraham Hersch (: Abe Hersz :) [overwritten] | 1892 | 226 | 52 |
+| Herz | Abraham Hersch (: Abe Hersz :) [poprawione] | 1892 | 226 | 52 |
 | Handgriff | Debora | 1892 | 235 | 107 |
 | Halpern | Berl Meles [?] | 1892 | 243 | 155 |
 | Hollander | Uren [?] Leib | 1892 | 245 | 166 |

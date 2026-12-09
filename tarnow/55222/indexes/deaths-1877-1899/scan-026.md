@@ -26,24 +26,24 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Derschowicz | Matka | 1880 | 227 | 351 |
 | Durst | Mayer | 1880 | 234 | 396 |
 | Drucker | Kalmen | 1880 | 236 | 405 |
-| Degen | umarla bez imienia (died unnamed) (margin: Tom 9) | 1881 | 16 | 28 |
+| Degen | umarla bez imienia (margines: Tom 9) | 1881 | 16 | 28 |
 | Dankowicz | Israel Abe | 1881 | 25 | 43 |
 | Dintenfass | Markus | 1881 | 27 | 107 |
 | Derszowicz | Berl | 1881 | 37 | 163 |
 | Degen | Mayer | 1881 | 55 | 273 |
 | Dann | Pinkas | 1881 | 59 | 300 |
 | Dawid | Rachel | 1881 | 62 | 313 [?] |
-| Dankowicz | umarla bez imienia (died unnamed) | 1881 | 72 | 377 |
-| Durst | niezywo urodzone (stillborn) | 1882 | 119 | 276 |
-| Dann | umarla bez imienia (died unnamed) | 1882 | 127 | 320 |
+| Dankowicz | umarla bez imienia | 1881 | 72 | 377 |
+| Durst | niezywo urodzone | 1882 | 119 | 276 |
+| Dann | umarla bez imienia | 1882 | 127 | 320 |
 | Dankowicz | Chaja Gitel | 1882 | 127 | 322 |
-| Dankowicz | niezywo urodzone (stillborn) | 1883 | 150 | 121 |
+| Dankowicz | niezywo urodzone | 1883 | 150 | 121 |
 | Dintenfass | Michael | 1883 | 150 | 125 |
 | Degen | Pesel | 1883 | 151 | 179 |
 | Dintenfass | Lazar | 1883 | 168 | 220 |
 | Dawid | Hene Biele [?] | 1883 | 169 | 229 |
 | Dintenfass | Berthold | 1883 | 173 | 249 |
-| Dankowicz | umarla bez imienia (died unnamed) | 1883 | 173 | 252 |
+| Dankowicz | umarla bez imienia | 1883 | 173 | 252 |
 | Degen | Izyk [?] | 1884 | 175 | 2 |
 | Dintenfass | Bernard | 1884 | 209 | 163 |
 | Drucker | Reuben [?] | 1884 | 216 | 247 |
@@ -61,7 +61,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Dreifuss | Helena | 1886 | 327 | 258 |
 | Dankowicz | Leib | 1887 | 351 | 116 |
 | Degen | Berl | 1887 | 357 | 155 |
-| Dankowicz | umarla bez imienia (died unnamed) | 1887 | 361 | 176 |
+| Dankowicz | umarla bez imienia | 1887 | 361 | 176 |
 | Dekel | Chaja | 1887 | 376 | 265 |
 | Durst | Chana Pesel | 1888 | 14 | 60 |
 | Dobrze | Chawa | 1888 | 29 | 203 |

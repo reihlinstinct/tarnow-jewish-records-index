@@ -24,7 +24,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Lenzenberg | Feiga | 1893 | 274 | 46 |
 | Landau | Doba [?] | 1893 | 275 | 51 |
 | Linder [?] | Reizel | 1893 | 276 | 56 |
-| Leibel | umarla bez imienia (died unnamed) | 1893 | 277 | 60 |
+| Leibel | umarla bez imienia | 1893 | 277 | 60 |
 | Leibel | Abraham | 1893 | 279 | 73 |
 | Lustenberg [?] | Jakob [?] | 1893 | 284 | 104 |
 | Littowicz [?] | Juda Abe [?] | 1893 | 285 | 111 |
@@ -34,9 +34,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Landau | Jachman [?] | 1893 | 293 | 155 |
 | Leibel | Benjamin | 1893 | 294 | 167 |
 | Lustberg [?] | Roza | 1893 | 298 | 191 |
-| Laufer | niezywo urodzone (stillborn) | 1893 | 305 | 227 |
+| Laufer | niezywo urodzone | 1893 | 305 | 227 |
 | Loffelholz [?] | Ruben [?] | 1893 | 313 | 274 |
-| Landau | niezywo urodzone (stillborn) | 1893 | 314 | 285 |
+| Landau | niezywo urodzone | 1893 | 314 | 285 |
 | Lull [?] | Cerla [?] | 1893 | 319 | 311 |
 | Leibel | Jakob | 1894 | 320 | 3 |
 | Lautlowir [?] | Meryl (: Chaim :) [?] | 1894 | 324 | 27 |
@@ -54,7 +54,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Lentlowicz [?] | Jozef | 1894 | 341 | 132 |
 | Lenzenberg | Ester Gitel [?] | 1894 | 342 | 137 |
 | Lieberman [?] | Chana Sara [?] | 1894 | 344 | 149 |
-| Linder [?] | umarla bez imienia (died unnamed) | 1894 | 346 | 162 |
+| Linder [?] | umarla bez imienia | 1894 | 346 | 162 |
 | Leibel | Jana (: Feiga :) [?] | 1894 | 349 | 178 |
 | Leibel | Ludwik (: Leizer :) [?] | 1894 | 349 | 179 |
 | Leber [?] | Laja [?] | 1894 | 355 | 212 |

@@ -10,7 +10,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Surname | Entries | Years | Page |
 |---|---|---|---|
 |  [?] | 2 | 1887-1897 | [](unknown) |
-| [struck out] [?] | 7 | 1884-1896 | [[struck out]](struck-out) |
+| [wykreślone] [?] | 7 | 1884-1896 | [[wykreślone]](wykreslone) |
 | Abend | 5 | 1888-1899 | [Abend](abend) |
 | Ablerman [?] | 1 | 1888 | [Ablerman](ablerman) |
 | Abraham | 10 | 1887-1899 | [Abraham](abraham) |
@@ -289,7 +289,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Eisenbach | 6 | 1879-1894 | [Eisenbach](eisenbach) |
 | Eisenberg | 6 | 1877-1891 | [Eisenberg](eisenberg) |
 | Eisenschutz | 4 | 1877-1893 | [Eisenschutz](eisenschutz) |
-| Eisenschutz / Eichenholz [overwritten] | 1 | 1893 | [Eisenschutz / Eichenholz [overwritten]](eisenschutz-eichenholz-overwritten) |
+| Eisenschutz / Eichenholz [poprawione] | 1 | 1893 | [Eisenschutz / Eichenholz [poprawione]](eisenschutz-eichenholz-poprawione) |
 | Eisig | 1 | 1887 | [Eisig](eisig) |
 | Eisner [?] | 3 | 1884-1899 | [Eisner](eisner) |
 | Elias | 3 | 1889-1892 | [Elias](elias) |
@@ -318,7 +318,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Feinel [?] | 1 | 1881 | [Feinel](feinel) |
 | Feingold | 7 | 1879-1895 | [Feingold](feingold) |
 | Feit | 3 | 1877-1887 | [Feit](feit) |
-| Feit / Fuhrer [two surnames in entry] | 1 | 1894 | [Feit / Fuhrer [two surnames in entry]](feit-fuhrer-two-surnames-in-entry) |
+| Feit / Fuhrer [dwa nazwiska we wpisie] | 1 | 1894 | [Feit / Fuhrer [dwa nazwiska we wpisie]](feit-fuhrer-dwa-nazwiska-we-wpisie) |
 | Feitel | 3 | 1880-1884 | [Feitel](feitel) |
 | Feiwel | 6 | 1877-1889 | [Feiwel](feiwel) |
 | Felber | 4 | 1888-1899 | [Felber](felber) |
@@ -343,7 +343,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Fink | 7 | 1880-1898 | [Fink](fink) |
 | Finkel | 1 | 1880 | [Finkel](finkel) |
 | Finkelstein | 7 | 1878-1896 | [Finkelstein](finkelstein) |
-| Finkelstern [as written] | 1 | 1898 | [Finkelstern [as written]](finkelstern-as-written) |
+| Finkelstern [tak zapisano] | 1 | 1898 | [Finkelstern [tak zapisano]](finkelstern-tak-zapisano) |
 | Fisch | 29 | 1877-1898 | [Fisch](fisch) |
 | Fischbein | 9 | 1877-1891 | [Fischbein](fischbein) |
 | Fischel | 7 | 1878-1892 | [Fischel](fischel) |
@@ -369,7 +369,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Follman | 1 | 1877 | [Follman](follman) |
 | Fornal [?] | 1 | 1885 | [Fornal](fornal) |
 | Forschner | 5 | 1891-1897 | [Forschner](forschner) |
-| Forschner / Fortzner [as written: "Forschner lub Fortzner"] | 1 | 1891 | [Forschner / Fortzner [as written: "Forschner lub Fortzner"]](forschner-fortzner-as-written-forschner-lub-fortzner) |
+| Forschner / Fortzner [tak zapisano: "Forschner lub Fortzner"] | 1 | 1891 | [Forschner / Fortzner [tak zapisano: "Forschner lub Fortzner"]](forschner-fortzner-tak-zapisano-forschner-lub-fortzner) |
 | Foschner [?] | 1 | 1883 | [Foschner](foschner) |
 | Frank | 4 | 1891-1895 | [Frank](frank) |
 | Frankel | 24 | 1877-1896 | [Frankel](frankel) |
@@ -472,7 +472,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Goldglanz | 3 | 1878-1891 | [Goldglanz](goldglanz) |
 | Goldklang | 7 | 1881-1899 | [Goldklang](goldklang) |
 | Goldman | 14 | 1880-1895 | [Goldman](goldman) |
-| Goldman vel Wasserman [as written: "Goldman vel Wasserman"] | 1 | 1896 | [Goldman vel Wasserman [as written: "Goldman vel Wasserman"]](goldman-vel-wasserman-as-written-goldman-vel-wasserman) |
+| Goldman vel Wasserman [tak zapisano: "Goldman vel Wasserman"] | 1 | 1896 | [Goldman vel Wasserman [tak zapisano: "Goldman vel Wasserman"]](goldman-vel-wasserman-tak-zapisano-goldman-vel-wasserman) |
 | Goldmann | 1 | 1880 | [Goldmann](goldmann) |
 | Goldner | 8 | 1877-1890 | [Goldner](goldner) |
 | Goldsand [?] | 5 | 1881-1897 | [Goldsand](goldsand) |
@@ -483,7 +483,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Goldzahler | 5 | 1879-1894 | [Goldzahler](goldzahler) |
 | Gorgel [?] | 2 | 1882-1895 | [Gorgel](gorgel) |
 | Gottlieb | 20 | 1877-1899 | [Gottlieb](gottlieb) |
-| Gottlieb [margin note unreadable] | 1 | 1886 | [Gottlieb [margin note unreadable]](gottlieb-margin-note-unreadable) |
+| Gottlieb [notatka na marginesie nieczytelna] | 1 | 1886 | [Gottlieb [notatka na marginesie nieczytelna]](gottlieb-notatka-na-marginesie-nieczytelna) |
 | Gotzler | 2 | 1898-1899 | [Gotzler](gotzler) |
 | Grabarz [?] | 1 | 1880 | [Grabarz](grabarz) |
 | Grabkowicz | 6 | 1879-1887 | [Grabkowicz](grabkowicz) |
@@ -549,7 +549,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Haller | 10 | 1879-1897 | [Haller](haller) |
 | Halpern | 7 | 1877-1892 | [Halpern](halpern) |
 | Hamer | 1 | 1878 | [Hamer](hamer) |
-| Hamer cyli Kamer [as written: "Hamer czyli Kamer"] | 1 | 1878 | [Hamer cyli Kamer [as written: "Hamer czyli Kamer"]](hamer-cyli-kamer-as-written-hamer-czyli-kamer) |
+| Hamer cyli Kamer [tak zapisano: "Hamer czyli Kamer"] | 1 | 1878 | [Hamer cyli Kamer [tak zapisano: "Hamer czyli Kamer"]](hamer-cyli-kamer-tak-zapisano-hamer-czyli-kamer) |
 | Hamerle [?] | 1 | 1896 | [Hamerle](hamerle) |
 | Handgriff | 18 | 1882-1899 | [Handgriff](handgriff) |
 | Handler | 4 | 1883-1888 | [Handler](handler) |
@@ -599,7 +599,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Hochberg | 1 | 1879 | [Hochberg](hochberg) |
 | Hochfeldt [?] | 1 | 1898 | [Hochfeldt](hochfeldt) |
 | Hochhauser | 4 | 1888-1895 | [Hochhauser](hochhauser) |
-| Hochhauser  / Hollander [overwritten] [?] | 1 | 1887 | [Hochhauser  / Hollander [overwritten]](hochhauser-hollander-overwritten) |
+| Hochhauser  / Hollander [poprawione] [?] | 1 | 1887 | [Hochhauser  / Hollander [poprawione]](hochhauser-hollander-poprawione) |
 | Hochschinder [?] | 1 | 1898 | [Hochschinder](hochschinder) |
 | Hochstein | 2 | 1884-1886 | [Hochstein](hochstein) |
 | Hocner [?] | 1 | 1888 | [Hocner](hocner) |
@@ -619,7 +619,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Holzgrun | 1 | 1895 | [Holzgrun](holzgrun) |
 | Homer [?] | 1 | 1897 | [Homer](homer) |
 | Honig | 9 | 1886-1898 | [Honig](honig) |
-| Honig [preceded by struck-out word] | 1 | 1896 | [Honig [preceded by struck-out word]](honig-preceded-by-struck-out-word) |
+| Honig [poprzedzone wykreślonym słowem] | 1 | 1896 | [Honig [poprzedzone wykreślonym słowem]](honig-poprzedzone-wykreslonym-s-owem) |
 | Honigwachs | 3 | 1881-1896 | [Honigwachs](honigwachs) |
 | Horn | 15 | 1877-1897 | [Horn](horn) |
 | Horner [?] | 2 | 1884-1893 | [Horner](horner) |
@@ -929,7 +929,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Kunig [?] | 1 | 1878 | [Kunig](kunig) |
 | Kuntz [?] | 1 | 1889 | [Kuntz](kuntz) |
 | Kunz [?] | 2 | 1877-1879 | [Kunz](kunz) |
-| Kunz czyli Kortz [as written] | 1 | 1880 | [Kunz czyli Kortz [as written]](kunz-czyli-kortz-as-written) |
+| Kunz czyli Kortz [tak zapisano] | 1 | 1880 | [Kunz czyli Kortz [tak zapisano]](kunz-czyli-kortz-tak-zapisano) |
 | Kuper [?] | 3 | 1884-1891 | [Kuper](kuper) |
 | Kupfeman [?] | 1 | 1893 | [Kupfeman](kupfeman) |
 | Kupfer [?] | 1 | 1892 | [Kupfer](kupfer) |

@@ -28,6 +28,6 @@ description: "Index entries for the surname Reisler in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone  (stillborn) | 1899 | 44 | 260 | 322 | given [?] | [scan 124](../tarnow/55222/indexes/deaths-1877-1899/scan-124) | [scan 124](https://photos.szukajwarchiwach.gov.pl/225ee8cf85362ea7dc69601f4b47a15570a468b293c7c79d6abe77f7efb4fef2_max) |
+| niezywo urodzone | 1899 | 44 | 260 | 322 | given [?] | [scan 124](../tarnow/55222/indexes/deaths-1877-1899/scan-124) | [scan 124](https://photos.szukajwarchiwach.gov.pl/225ee8cf85362ea7dc69601f4b47a15570a468b293c7c79d6abe77f7efb4fef2_max) |
 
 [Back to the surname list](index)

@@ -28,7 +28,7 @@ description: "Index entries for the surname Zughaft in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1897 | 117 | 148 | 456 |  | [scan 172](../tarnow/55222/indexes/deaths-1877-1899/scan-172) | [scan 172](https://photos.szukajwarchiwach.gov.pl/a1b7f9b48e04e97100cb4d4fbda3e93b39323bd75596eb425826923c801da5ec_max) |
+| niezywo urodzone | 1897 | 117 | 148 | 456 |  | [scan 172](../tarnow/55222/indexes/deaths-1877-1899/scan-172) | [scan 172](https://photos.szukajwarchiwach.gov.pl/a1b7f9b48e04e97100cb4d4fbda3e93b39323bd75596eb425826923c801da5ec_max) |
 | Izak | 1899 | 23 | 134 | 456 | given [?] | [scan 172](../tarnow/55222/indexes/deaths-1877-1899/scan-172) | [scan 172](https://photos.szukajwarchiwach.gov.pl/a1b7f9b48e04e97100cb4d4fbda3e93b39323bd75596eb425826923c801da5ec_max) |
 
 [Back to the surname list](index)

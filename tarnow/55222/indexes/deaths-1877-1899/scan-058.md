@@ -22,7 +22,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Hollander | Jakob | 1884 | 187 | 73 |
-| Haut [?] | umarla bez imienia (died unnamed) | 1884 | 204 | 178 |
+| Haut [?] | umarla bez imienia | 1884 | 204 | 178 |
 | Huder [?] | Juda | 1884 | 205 | 182 |
 | Hoffried [?] | Reizel | 1884 | 210 | 212 |
 | Horner [?] | Ettel | 1884 | 214 | 228 |
@@ -30,7 +30,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Hirsch | Salomon | 1884 | 223 | 293 |
 | Hollander | Mojzesz | 1885 | 238 | 28 |
 | Hollander | Dyna | 1885 | 241 | 43 |
-| Holzer | niezywo urodzone (stillborn) | 1885 | 241 | 48 |
+| Holzer | niezywo urodzone | 1885 | 241 | 48 |
 | Herbach [?] | Sara | 1885 | 243 | 56 |
 | Herbach [?] | Mendel | 1885 | 248 | 86 |
 | Heller | Hudes Ester | 1885 | 248 | 88 |
@@ -43,8 +43,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Hiesiger | Chana | 1885 | 262 | 171 |
 | Heumann [?] | Lea | 1885 | 264 | 182 |
 | Hoffried [?] | Hersz | 1885 | 268 | 205 |
-| Hirsz | umarla bez imienia (died unnamed) | 1885 | 273 | 240 |
-| Horn | umarla bez imienia (died unnamed) | 1885 | 275 | 247 |
+| Hirsz | umarla bez imienia | 1885 | 273 | 240 |
+| Horn | umarla bez imienia | 1885 | 275 | 247 |
 | Hof | Leon | 1885 | 276 | 258 |
 | Helfgott | Aszer Wigel [?] | 1885 | 284 | 302 |
 
@@ -68,9 +68,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Hudes | Perl | 1886 | 322 | 293 |
 | Hirsz | Leon | 1886 | 322 | 297 |
 | Herbst | Gutman | 1886 | 329 | 264 |
-| Haber | niezywo urodzone (stillborn) | 1887 | 332 | 2 |
+| Haber | niezywo urodzone | 1887 | 332 | 2 |
 | Hirsz | Sara | 1887 | 341 | 56 |
-| Heller | niezywo urodzone (stillborn) | 1887 | 349 | 77 |
+| Heller | niezywo urodzone | 1887 | 349 | 77 |
 | Hollander | Lea | 1887 | 349 | 103 |
 | Hollander | Jozef | 1887 | 349 | 104 |
 | Honig | Jozef | 1887 | 350 | 112 |

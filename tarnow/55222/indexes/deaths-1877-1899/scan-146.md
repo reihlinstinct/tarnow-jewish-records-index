@@ -26,16 +26,16 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Steinreich | Mirel [?] | 1895 | 18 | 227 |
 | Siegelman [?] | Salomon | 1895 | 24 | 262 |
 | Schanzer [?] | Chana Gmendel [?] | 1895 | 25 | 264 |
-| Schiff | umarla bez imienia (died unnamed) | 1895 | 26 | 272 |
+| Schiff | umarla bez imienia | 1895 | 26 | 272 |
 | Spira | Regina p. Izabella f. [?] | 1895 | 27 | 277 |
 | Schonwetter [?] | Chaja | 1895 | 27 | 281 |
 | Schuester [?] | Michal [?] | 1895 | 28 | 284 |
-| Sennzipf [?] | umarla bez imienia (died unnamed) | 1895 | 29 | 292 |
+| Sennzipf [?] | umarla bez imienia | 1895 | 29 | 292 |
 | Siss | Leib | 1895 | 31 | 300 |
 | Schwab [?] | Perllus [?] | 1895 | 31 | 302 |
 | Sieru [?] | Myzisz Leib [?] | 1895 | 32 | 309 |
 | Safir | Seulem Lajer [?] | 1895 | 36 | 332 |
-| Samter [?] | niezywo urodzone (stillborn) | 1895 | 36 | 333 |
+| Samter [?] | niezywo urodzone | 1895 | 36 | 333 |
 | Schreier | Joelish [?] | 1895 | 37 | 338 |
 | Schmied | Taube [?] | 1895 | 38 | 349 |
 | Steinfeld | Hendel | 1895 | 41 | 361 |
@@ -53,23 +53,23 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Stepe [?] | Babwel [?] | 1896 | 50 | 52 [?] |
 | Serres [?] | Dawid | 1896 | 51 | 59 |
 | Schwarz | Feiga | 1896 | 52 | 64 |
-| Spieler | niezywo urodzone (stillborn) | 1896 | 52 | 66 |
-| Spiral [?] | umarla bez imienia (died unnamed) | 1896 | 54 | 73 |
+| Spieler | niezywo urodzone | 1896 | 52 | 66 |
+| Spiral [?] | umarla bez imienia | 1896 | 54 | 73 |
 | Singer | Leib | 1896 | 56 | 87 |
 | Schoffer [?] | Chaim Wolf | 1896 | 58 | 102 |
 | Schinfeld | Regina | 1896 | 56 | 88 [?] |
 | Salamon [?] | Chaja Ryfka [?] | 1896 | 61 | 116 |
 | Szydlow [?] | Mendel Mathes [?] | 1896 | 63 | 127 |
 | Schonberg | Leib | 1896 | 63 | 129 |
-| Spiel [?] | umarla bez imienia (died unnamed) | 1896 | 63 | 132 |
+| Spiel [?] | umarla bez imienia | 1896 | 63 | 132 |
 | Schiell [?] | Chana | 1896 | 65 | 142 |
 | Salomon | Perl | 1896 | 65 | 143 |
 | Spieler [?] | Chaim | 1896 | 66 | 148 |
-| Safier [?] | niezywo urodzone (stillborn) | 1896 | 66 | 149 |
+| Safier [?] | niezywo urodzone | 1896 | 66 | 149 |
 | Spindler | Israel Ber [?] | 1896 | 68 | 161 |
 | Salat [?] | Rachel | 1896 | 69 | 168 |
-| Sturm | umarla bez imienia (died unnamed) | 1896 | 70 | 171 |
+| Sturm | umarla bez imienia | 1896 | 70 | 171 |
 | Sebel | Lea | 1896 | 70 | 172 |
 | Spielholz | Ryfka | 1896 | 72 | 186 |
 | Sturm | Blume | 1896 | 74 | 193 |
-| Sternlicht | umarla bez imienia (died unnamed) | 1896 | 74 | 195 |
+| Sternlicht | umarla bez imienia | 1896 | 74 | 195 |

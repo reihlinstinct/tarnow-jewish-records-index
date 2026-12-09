@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Krimer [?] | Anifte [?] (margin: Tom 8) | 1877 | 1 | 6 |
+| Krimer [?] | Anifte [?] (margines: Tom 8) | 1877 | 1 | 6 |
 | Kramer [?] | Naftali | 1877 | 2 | 9 |
 | Klein | Feiwel | 1877 | 5 | 28 |
 | Kurz | Libe Reind [?] | 1877 | 6 | 36 |

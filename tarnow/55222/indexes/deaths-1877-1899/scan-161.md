@@ -23,12 +23,12 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 |---|---|---|---|---|
 | Wieder | Ester | 1878 | 72 | 67 |
 | Walls [?] | Hene [?] | 1878 | 74 | 79 |
-| Westreich | niezywo urodzone (stillborn) | 1878 | 75 | 89 |
-| Westreich | niezywo urodzone (stillborn) | 1878 | 75 | 90 |
+| Westreich | niezywo urodzone | 1878 | 75 | 89 |
+| Westreich | niezywo urodzone | 1878 | 75 | 90 |
 | Wapenreich [?] | Saul [?] | 1878 | 76 | 95 |
 | Watner [?] | Abraham [?] | 1878 | 81 | 125 |
 | Wildstein | Chana [?] | 1878 | 83 | 135 |
-| Wachsherz | niezywo urodzone (stillborn) | 1878 | 88 | 167 |
+| Wachsherz | niezywo urodzone | 1878 | 88 | 167 |
 | Waldstein [?] | Salomon [?] | 1878 | 89 | 171 |
 | Wolkiser [?] | Jozef Fischel [?] | 1878 | 98 | 225 |
 | Wold | Herz Leib [?] | 1878 | 99 | 231 |
@@ -43,9 +43,9 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Waperman | Golda [?] | 1879 | 149 | 171 |
 | Wolf | Anselm [?] | 1879 | 150 | 178 |
 | Wicht [?] | Chajem Anker [?] | 1879 | 151 | 181 |
-| Wald | umarla bez imienia (died unnamed) | 1879 | 151 | 185 |
+| Wald | umarla bez imienia | 1879 | 151 | 185 |
 | Wieliczker [?] | Juda Izak [?] | 1879 | 152 | 190 |
-| Wandstein | niezywo urodzone (stillborn) | 1879 | 153 | 198 |
+| Wandstein | niezywo urodzone | 1879 | 153 | 198 |
 | Weirisner [?] | Eidel [?] | 1879 | 156 | 211 |
 | Wolkis [?] | Jozef | 1879 | 160 | 237 |
 | Waperman | Aron | 1879 | 165 | 269 |
@@ -56,8 +56,8 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 |---|---|---|---|---|
 | Windling [?] | Szymon [?] | 1879 | 167 | 281 |
 | Weinman | Eidel [?] | 1880 | 88 | 12 |
-| Wieder | umarla bez imienia (died unnamed) | 1880 | 171 | 15 |
-| Wajsman [?] | niezywo urodzone (stillborn) | 1880 | 175 | 49 |
+| Wieder | umarla bez imienia | 1880 | 171 | 15 |
+| Wajsman [?] | niezywo urodzone | 1880 | 175 | 49 |
 | Weisenberg | Szyma [?] | 1880 | 180 | 71 |
 | Wald | Israel Jossel Gottgetreu [?] | 1880 | 187 | 125 |
 | Weisenberg | Kate [?] | 1880 | 190 | 149 |

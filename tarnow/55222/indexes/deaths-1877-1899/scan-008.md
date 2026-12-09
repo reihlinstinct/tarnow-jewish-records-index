@@ -30,13 +30,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Blatt | Rachel | 1896 | 72 | 185 |
 | Bresel [?] | Jakob | 1896 | 73 | 189 |
 | Bild | Awner | 1896 | 73 | 191 |
-| Burg | umarla bez imienia (died unnamed) | 1896 | 73 | 192 |
+| Burg | umarla bez imienia | 1896 | 73 | 192 |
 | Blecheisen [?] | Nuchem | 1896 | 76 | 209 |
 | Bell [?] | Hersz | 1896 | 77 | 214 |
 | Bauder [?] | Leib Zysel | 1896 | 80 | 230 |
 | Berustein [?] | Markus Dawid | 1896 | 81 | 237 |
 | Bresler | Schoel | 1896 | 82 | 241 |
-| Bauder [?] | niezywo urodzone (stillborn) | 1896 | 82 | 242 |
+| Bauder [?] | niezywo urodzone | 1896 | 82 | 242 |
 | Baron | Feiga | 1896 | 85 | 259 |
 | Berustein [?] | Leser | 1896 | 91 | 294 |
 | Braunstetter [?] | Hena | 1897 | 93 | 3 |
@@ -55,7 +55,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Buch | Jakob Wolf | 1897 | 99 | 40 |
 | Berenberg | Lea | 1897 | 102 | 59 |
 | Blumner | Feiga | 1897 | 104 | 71 |
-| Blechman [?] | umarla bez imienia (died unnamed) | 1897 | 105 | 73 |
+| Blechman [?] | umarla bez imienia | 1897 | 105 | 73 |
 | Ber | Menasse [?] | 1897 | 107 | 89 |
 | Bender | Herz | 1897 | 108 | 96 |
 | Bierer [?] | Mayer | 1897 | 110 | 105 |
@@ -68,5 +68,5 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Blumner | Wesel [?] | 1897 | 120 | 165 |
 | Braun | Dawid | 1897 | 122 | 178 |
 | Bilfeld | Ettel | 1897 | 124 | 190 |
-| Balsam | niezywo urodzone (stillborn) | 1897 | 124 | 192 |
-| Balsam | niezywo urodzone (stillborn) | 1897 | 125 | 193 |
+| Balsam | niezywo urodzone | 1897 | 124 | 192 |
+| Balsam | niezywo urodzone | 1897 | 125 | 193 |

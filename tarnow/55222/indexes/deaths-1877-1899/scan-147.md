@@ -40,7 +40,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Sturm | Braine [?] | 1897 | 94 | 9 |
 | Spielvogel | Helena | 1897 | 94 | 10 |
 | Schmarltholz [?] | Rywka Hudes [?] | 1897 | 96 | 19 |
-| Silberman | niezywo urodzone (stillborn) | 1897 | 97 | 29 |
+| Silberman | niezywo urodzone | 1897 | 97 | 29 |
 | Samet | Dwora [?] | 1897 | 98 | 33 |
 | Stechler | Salomon Zalmen [?] | 1897 | 99 | 39 |
 
@@ -54,7 +54,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Singer | Benjamin | 1897 | 104 | 67 |
 | Sturm | Seila [?] | 1897 | 104 | 72 |
 | Schneider [?] | Baltina Beila [?] | 1897 | 105 | 77 |
-| Slisserman [?] | umarla bez imienia (died unnamed) | 1897 | 106 | 84 |
+| Slisserman [?] | umarla bez imienia | 1897 | 106 | 84 |
 | Spielvogel | Franciszka Fanny [?] | 1897 | 107 | 85 |
 | Sturm | Gittel | 1897 | 107 | 87 |
 | Spiegel | Lea | 1897 | 108 | 93 |
@@ -62,7 +62,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schnissler [?] | Jozef | 1897 | 113 | 122 |
 | Singer | Sara | 1897 | 113 | 124 |
 | Schipper | Debora | 1897 | 113 | 125 |
-| Springer | niezywo urodzone (stillborn) | 1897 | 114 | 127 |
+| Springer | niezywo urodzone | 1897 | 114 | 127 |
 | Spangalet [?] | Perl | 1897 | 114 | 132 |
 | Strein [?] | Abraham | 1897 | 115 | 133 |
 | Schindel | Rachel | 1897 | 115 | 137 |

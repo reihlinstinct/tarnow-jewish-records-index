@@ -24,11 +24,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Jallob [?] | Jallob [?] | 1886 | 282 | 189 |
 | Israel | Hinde | 1886 | 241 [?] | 39 |
 | Israel | Hinde | 1886 | 292 | 46 |
-| Israel | umarla bez imienia (died unnamed) | 1886 | 298 | 79 |
+| Israel | umarla bez imienia | 1886 | 298 | 79 |
 | Jachimowicz | Matka | 1886 | 300 | 91 |
 | Jakobowicz | Rywka | 1886 | 307 | 131 |
 | Jallob [?] | Leizer | 1886 | 320 | 211 |
-| Ingber | niezywo urodzone (stillborn) | 1886 | 330 | 275 |
+| Ingber | niezywo urodzone | 1886 | 330 | 275 |
 | Isall [?] | Rachel | 1887 | 333 | 12 |
 | Jendling [?] | Chaim | 1887 | 334 | 39 |
 | Israel | Matka | 1887 | 340 | 49 |
@@ -38,15 +38,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Jager [?] | Aszer Jozef Chaim | 1887 | 359 | 163 |
 | Isall [?] | Rywka | 1887 | 359 | 167 |
 | Jallob [?] | Chaim | 1887 | 360 | 169 |
-| Jachimowicz | umarla bez imienia (died unnamed) | 1887 | 366 | 207 |
+| Jachimowicz | umarla bez imienia | 1887 | 366 | 207 |
 | Jablewer [?] | Hirsch | 1887 | 367 | 214 |
 | Jakobowicz | Chaim | 1887 | 369 | 226 |
 | Israel | Marya | 1887 | 373 | 252 |
 | Jus [?] | Berl | 1887 | 2 | 303 |
 | Irem [?] | Sosie Rywka [?] | 1888 | 9 | 26 |
 | Isariel [?] | Hena [?] | 1888 | 11 | 37 |
-| Isall [?] | Jakob (both marked "alle") | 1888 | 13 | 51 |
-| Jallob [?] | Izak (both marked "alle") | 1888 | 13 | 51 |
+| Isall [?] | Jakob (oba oznaczone "alle") | 1888 | 13 | 51 |
+| Jallob [?] | Izak (oba oznaczone "alle") | 1888 | 13 | 51 |
 | Jakobsohn [?] | Sara | 1888 | 13 | 53 |
 
 ## Page 155
@@ -56,7 +56,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Jallob [?] | Gitel | 1888 | 33 | 173 |
 | Israel | Menasche | 1888 | 41 | 215 |
 | Jollowicz [?] | Fiszel | 1888 | 46 | 250 |
-| Joler | umarla bez imienia (died unnamed) | 1888 | 54 | 293 |
+| Joler | umarla bez imienia | 1888 | 54 | 293 |
 | Jakobowicz | Szeindel | 1888 | 56 | 302 |
 | Jakobsohn [?] | Szaindel Sender [?] | 1889 | 59 | 8 |
 | Isall [?] | Feiga | 1889 | 60 | 17 |
@@ -68,7 +68,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Israel | Feiga | 1890 | 137 | 169 |
 | Iam [?] | Rachel | 1890 | 144 | 211 |
 | Ingber | Natan | 1890 | 145 | 220 |
-| Joler | umarla bez imienia (died unnamed) | 1891 | 172 | 83 |
+| Joler | umarla bez imienia | 1891 | 172 | 83 |
 | Jakobowicz | Mayer | 1891 | 179 | 125 |
 | Isall [?] | Rachel | 1891 | 216 | 344 |
 | Jachimowicz | Mendel | 1892 | 240 | 137 |

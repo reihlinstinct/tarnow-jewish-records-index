@@ -28,6 +28,6 @@ description: "Index entries for the surname Homer in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1897 | 117 | 146 | 142 | surname [?] | [scan 63](../tarnow/55222/indexes/deaths-1877-1899/scan-063) | [scan 63](https://photos.szukajwarchiwach.gov.pl/9e811b6dfcf56adfe0af699ab985fdbc78921122a23b0402a44f9b36da48c36e_max) |
+| niezywo urodzone | 1897 | 117 | 146 | 142 | surname [?] | [scan 63](../tarnow/55222/indexes/deaths-1877-1899/scan-063) | [scan 63](https://photos.szukajwarchiwach.gov.pl/9e811b6dfcf56adfe0af699ab985fdbc78921122a23b0402a44f9b36da48c36e_max) |
 
 [Back to the surname list](index)

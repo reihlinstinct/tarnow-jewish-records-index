@@ -28,6 +28,6 @@ description: "Index entries for the surname Hamer in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1878 | 87 | 162 | 127 |  | [scan 55](../tarnow/55222/indexes/deaths-1877-1899/scan-055) | [scan 55](https://photos.szukajwarchiwach.gov.pl/922b9379b171b5733e4c0ebbda60ff806847535b43ffa1fc47ae9d31ecafc31d_max) |
+| niezywo urodzone | 1878 | 87 | 162 | 127 |  | [scan 55](../tarnow/55222/indexes/deaths-1877-1899/scan-055) | [scan 55](https://photos.szukajwarchiwach.gov.pl/922b9379b171b5733e4c0ebbda60ff806847535b43ffa1fc47ae9d31ecafc31d_max) |
 
 [Back to the surname list](index)

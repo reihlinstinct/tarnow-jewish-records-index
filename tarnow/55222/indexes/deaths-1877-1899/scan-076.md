@@ -34,14 +34,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kannerlech [?] | Jochwed [?] | 1888 | 6 | 8 |
 | Katz [?] | Devota Dienel [?] | 1888 | 7 | 15 |
 | Korumer [?] | Feiga | 1888 | 8 | 19 |
-| Korbet [?] | niezywo urodzone (stillborn) | 1888 | 9 | 29 |
+| Korbet [?] | niezywo urodzone | 1888 | 9 | 29 |
 | Kuhenberg [?] | Jakob | 1888 | 14 | 55 |
-| Kanarvogel [?] | niezywo urodzone (stillborn) | 1888 | 15 | 65 |
+| Kanarvogel [?] | niezywo urodzone | 1888 | 15 | 65 |
 | Kupfli [?] | Beita Dwora [?] | 1888 | 16 | 68 |
 | Kichl [?] | Dawid | 1888 | 18 | 84 |
 | Korcher [?] | Samuel | 1888 | 19 | 89 |
 | Kornmehl | Marya | 1888 | 20 | 91 |
-| Kornman [?] | umarla bez imienia (died unnamed) | 1888 | 21 | 101 |
+| Kornman [?] | umarla bez imienia | 1888 | 21 | 101 |
 | Kolinger [?] | Molls [?] | 1888 | 22 | 103 |
 | Kichel [?] | Wolf Mayer | 1888 | 26 | 130 |
 | Klein | Ester | 1888 | 27 | 137 |
@@ -57,7 +57,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Korn | Mendel | 1888 | 35 | 183 |
 | Kleinhandler | Anna | 1888 | 37 | 196 |
 | Kelew [?] | Mundel [?] | 1888 | 43 | 231 |
-| Kalander [?] | umarla bez imienia (died unnamed) | 1888 | 46 | 246 |
+| Kalander [?] | umarla bez imienia | 1888 | 46 | 246 |
 | Keil [?] | Abe Aliwe [?] | 1888 | 49 | 266 |
 | Klein | Chaim | 1888 | 49 | 268 |
 | Klein | Chawa | 1888 | 50 | 269 |

@@ -28,6 +28,6 @@ description: "Index entries for the surname Polaschmacher in the Jewish civil re
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1896 | 71 | 179 | 286 | surname [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
+| umarla bez imienia | 1896 | 71 | 179 | 286 | surname [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
 
 [Back to the surname list](index)

@@ -39,11 +39,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Munz | Golda | 1877 | 58 | 348 |
 | Martrid [?] | Israel [?] | 1878 | 63 | 17 |
 | Markus [?] | Lea | 1878 | 64 | 21 |
-| Munz [?] | umarla bez imienia (died unnamed) | 1878 | 67 | 38 |
+| Munz [?] | umarla bez imienia | 1878 | 67 | 38 |
 | Mikolajewicz [?] | Wolf | 1878 | 71 | 63 |
 | Mohr [?] | Benjamin | 1878 | 72 | 69 |
-| Margulies [?] | bez imienia (unnamed) | 1878 | 72 | 71 |
+| Margulies [?] | bez imienia | 1878 | 72 | 71 |
 | Menasche [?] | Hersch [?] | 1878 | 77 | 100 |
 | Merel [?] | Sara | 1878 | 78 | 107 |
-| Mayer | bez imienia (unnamed) | 1878 | 79 | 110 |
+| Mayer | bez imienia | 1878 | 79 | 110 |
 | Moszkowicz [?] | Hirschel [?] | 1878 | 80 | 116 |

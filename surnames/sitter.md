@@ -28,6 +28,6 @@ description: "Index entries for the surname Sitter in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| bez imienia umarla  (died unnamed) | 1879 | 138 | 106 | 333 | surname [?] given [?] | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
+| bez imienia umarla | 1879 | 138 | 106 | 333 | surname [?] given [?] | [scan 127](../tarnow/55222/indexes/deaths-1877-1899/scan-127) | [scan 127](https://photos.szukajwarchiwach.gov.pl/e2ee45446bede1d98aff0ade9fa05ed1fc52dfa18c9589467d4786b211027444_max) |
 
 [Back to the surname list](index)

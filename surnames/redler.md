@@ -28,6 +28,6 @@ description: "Index entries for the surname Redler in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1878 | 62 | 8 | 305 | surname [?] | [scan 115](../tarnow/55222/indexes/deaths-1877-1899/scan-115) | [scan 115](https://photos.szukajwarchiwach.gov.pl/85720665bcee703822c7939a24c7373fcec744ec44bcea2914cf17c6f1d1acf5_max) |
+| niezywo urodzone | 1878 | 62 | 8 | 305 | surname [?] | [scan 115](../tarnow/55222/indexes/deaths-1877-1899/scan-115) | [scan 115](https://photos.szukajwarchiwach.gov.pl/85720665bcee703822c7939a24c7373fcec744ec44bcea2914cf17c6f1d1acf5_max) |
 
 [Back to the surname list](index)

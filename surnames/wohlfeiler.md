@@ -28,6 +28,6 @@ description: "Index entries for the surname Wohlfeiler in the Jewish civil regis
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1895 | 7 | 172 | 438 | surname [?] | [scan 168](../tarnow/55222/indexes/deaths-1877-1899/scan-168) | [scan 168](https://photos.szukajwarchiwach.gov.pl/5be74855c0a9e892f29bcbb34cb23d5f9dafc8782ad0c382e4263aa76164f7c1_max) |
+| umarla bez imienia | 1895 | 7 | 172 | 438 | surname [?] | [scan 168](../tarnow/55222/indexes/deaths-1877-1899/scan-168) | [scan 168](https://photos.szukajwarchiwach.gov.pl/5be74855c0a9e892f29bcbb34cb23d5f9dafc8782ad0c382e4263aa76164f7c1_max) |
 
 [Back to the surname list](index)

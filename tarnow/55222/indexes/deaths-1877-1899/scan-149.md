@@ -29,16 +29,16 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schwarz | Seindel | 1898 | 184 [?] | 209 |
 | Schmal [?] | Ester [?] | 1898 | 182 | 213 |
 | Schwarz Richel [?] | Curtel [?] | 1898 | 185 | 223 |
-| Schufler [?] | umarla bez imienia (died unnamed) | 1898 | 187 | 245 |
-| Sprung | umarla bez imienia (died unnamed) | 1898 | 188 | 249 |
+| Schufler [?] | umarla bez imienia | 1898 | 187 | 245 |
+| Sprung | umarla bez imienia | 1898 | 188 | 249 |
 | Sucher [?] | Becel [?] | 1898 | 189 | 258 |
 | Somer [?] | Szyma | 1898 | 190 | 260 |
 | Salomon | Aron | 1898 | 190 | 263 |
 | Staar [?] | Myzisz [?] | 1898 | 192 | 271 |
 | Steiner | Jozef | 1898 | 193 | 277 |
 | Schylay [?] | Ettel | 1898 | 194 | 284 |
-| Segler | nie zywo (stillborn) [?] | 1898 | 194 | 285 |
-| Salomon | nie zywo (stillborn) [?] | 1898 | 194 | 286 |
+| Segler | nie zywo [?] | 1898 | 194 | 285 |
+| Salomon | nie zywo [?] | 1898 | 194 | 286 |
 | Schmerling | Sara | 1898 | 195 | 291 |
 | Schein | Ester [?] | 1899 | 2 | 12 |
 | Sengler [?] | Bibe [?] | 1899 | 4 | 19 |

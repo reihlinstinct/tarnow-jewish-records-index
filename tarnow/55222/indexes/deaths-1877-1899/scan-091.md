@@ -28,10 +28,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Leiser [?] | Rywka | 1891 | 195 | 222 |
 | Langer | Aron | 1891 | 203 | 268 |
 | Lenkiewicz [?] | Rywka | 1891 | 203 | 270 |
-| Leibel | niezywo urodzone (stillborn) | 1891 | 208 | 297 |
+| Leibel | niezywo urodzone | 1891 | 208 | 297 |
 | Lerner [?] | Jozef | 1891 | 212 | 320 |
 | Lerner | Marjem | 1891 | 212 | 324 |
-| Leibel | umarla bez imienia (died unnamed) | 1891 | 214 | 336 |
+| Leibel | umarla bez imienia | 1891 | 214 | 336 |
 | Lenzenberg [?] | Perl [?] | 1892 | 218 | 3 |
 | Landau | Feifelia (: Feiule :) [?] | 1892 | 219 | 7 |
 | Linder [?] | Sara Tuma [?] | 1892 | 220 | 13 |
@@ -54,9 +54,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Lerner [?] | Wolf | 1892 | 248 | 183 |
 | Luprant [?] | Matka [?] | 1892 | 248 | 184 |
 | Landau | Szygny (: Jeutty :) [?] | 1892 | 249 | 191 |
-| Landau | niezywo urodzone (stillborn) | 1892 | 254 | 221 |
+| Landau | niezywo urodzone | 1892 | 254 | 221 |
 | Landau | Rachel | 1892 | 255 | 223 |
-| Leib | umarla bez imienia (died unnamed) | 1892 | 258 | 240 |
+| Leib | umarla bez imienia | 1892 | 258 | 240 |
 | Langer | Matka [?] | 1892 | 261 | 260 |
 | Leser [?] | Brattes [?] | 1892 | 261 | 261 |
 | Lustig | Bartek [?] | 1892 | 263 | 275 |
@@ -66,7 +66,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Lichtenberg [?] | Sara Rywka [?] | 1893 | 269 | 16 |
 | Landau | Abraham | 1893 | 269 | 17 |
 | Lasterbaum [?] | Juda [?] | 1893 | 270 | 19 |
-| Lenzenberg | niezywo urodzone (stillborn) | 1893 | 271 | 25 |
+| Lenzenberg | niezywo urodzone | 1893 | 271 | 25 |
 | Lustgarten | Chana Hinde [?] | 1893 | 271 | 30 |
 | Leser | Sygnea [?] | 1893 | 273 | 37 |
 | Lipschutz | Chaja | 1893 | 274 | 43 |

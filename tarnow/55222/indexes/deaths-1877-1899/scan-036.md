@@ -22,9 +22,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Fischhof | Salomon | 1885 | 282 | 293 |
-| Fecker [?] | niezywo urodzone (stillborn) | 1886 | 294 | 60 |
+| Fecker [?] | niezywo urodzone | 1886 | 294 | 60 |
 | Frankel | Jakob | 1886 | 295 | 66 |
-| Fisch | niezywo urodzone (stillborn) | 1886 | 301 | 101 |
+| Fisch | niezywo urodzone | 1886 | 301 | 101 |
 | Falk | Leizer | 1886 | 301 | 102 |
 | Fass [?] | Kalmen | 1886 | 302 | 107 |
 | Flammenhaft | Rina | 1886 | 305 | 125 |
@@ -60,8 +60,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Fass [?] | Chaim | 1888 | 10 | 34 |
 | Fries | Izak | 1888 | 12 | 45 |
 | Feingold | Chyel | 1888 | 14 | 59 |
-| Feuerstein | umarla bez imienia (died unnamed) | 1888 | 18 | 80 |
-| Fischman | niezywo urodzone (stillborn) | 1888 | 20 | 106 |
+| Feuerstein | umarla bez imienia | 1888 | 18 | 80 |
+| Fischman | niezywo urodzone | 1888 | 20 | 106 |
 | Fenichel | Ester | 1888 | 25 | 124 |
 | Fluhr [?] | Mojzesz | 1888 | 29 | 147 |
 | Finkelstein | Emilia | 1888 | 30 | 151 |

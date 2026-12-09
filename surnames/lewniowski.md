@@ -28,6 +28,6 @@ description: "Index entries for the surname Lewniowski in the Jewish civil regis
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Izak  (checked) | 1897 | 100 | 46 | 223 | surname [?] given [?] | [scan 93](../tarnow/55222/indexes/deaths-1877-1899/scan-093) | [scan 93](https://photos.szukajwarchiwach.gov.pl/46d6f19b2d00cc62f4cb5360deecc6d16467e2d494b0d84c28fcec2d609159b6_max) |
+| Izak  (✓) | 1897 | 100 | 46 | 223 | surname [?] given [?] | [scan 93](../tarnow/55222/indexes/deaths-1877-1899/scan-093) | [scan 93](https://photos.szukajwarchiwach.gov.pl/46d6f19b2d00cc62f4cb5360deecc6d16467e2d494b0d84c28fcec2d609159b6_max) |
 
 [Back to the surname list](index)

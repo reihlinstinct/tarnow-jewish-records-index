@@ -28,6 +28,6 @@ description: "Index entries for the surname Oflattner in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1883 | 146 | 98 | 273 | surname [?] | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
+| niezywo urodzone | 1883 | 146 | 98 | 273 | surname [?] | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
 
 [Back to the surname list](index)

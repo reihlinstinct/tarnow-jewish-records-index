@@ -31,6 +31,6 @@ description: "Index entries for the surname Rosenblum in the Jewish civil regist
 | Joref | 1877 | 36 | 215 | 305 | surname [?] given [?] | [scan 115](../tarnow/55222/indexes/deaths-1877-1899/scan-115) | [scan 115](https://photos.szukajwarchiwach.gov.pl/85720665bcee703822c7939a24c7373fcec744ec44bcea2914cf17c6f1d1acf5_max) |
 | Beile | 1879 | 123 | 18 | 306 | surname [?] given [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
 | Salomon Chajim | 1880 | 178 | 55 | 307 | surname [?] given [?] pozycyj [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
-| niezywo urodzone (stillborn) | 1898 | 163 | 100 | 321 |  | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
+| niezywo urodzone | 1898 | 163 | 100 | 321 |  | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
 
 [Back to the surname list](index)

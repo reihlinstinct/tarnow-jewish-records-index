@@ -27,7 +27,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Abraham | Ludwik (: Leizer :) | 1889 | 84 | 159 |
 | Abraham | Benjamin | 1889 | 87 | 178 |
 | Alban | Chana Rywka | 1889 | 87 | 180 |
-| Appelbaum | umarla bez imienia (died unnamed) | 1889 | 90 | 195 |
+| Appelbaum | umarla bez imienia | 1889 | 90 | 195 |
 | Adler | Rywka Marjem [?] | 1889 | 91 | 201 |
 | Apfel | Herman Leon | 1889 | 92 | 205 |
 | Ausenberg | Chaskel | 1889 | 98 | 244 |
@@ -40,11 +40,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Alban | Meilech | 1890 | 139 | 184 |
 | Apfel | Ernestyna Amalia (: Mattka [?] :) | 1890 | 151 | 253 |
 | Abrahamer | Chaskel | 1890 | 153 | 264 |
-| Appelbaum | niezywo urodzone (stillborn) | 1890 | 156 | 286 |
+| Appelbaum | niezywo urodzone | 1890 | 156 | 286 |
 | Apfler [?] | Anna (: Chaja :) | 1891 | 159 | 6 |
 | Aeber [?] | Maurycy (: Moses Leizer :) | 1891 | 171 | 78 |
-| Auker | umarla bez imienia (died unnamed) | 1891 | 175 | 98 |
-| Auber | niezywo urodzone (stillborn) | 1891 | 188 | 180 |
+| Auker | umarla bez imienia | 1891 | 175 | 98 |
+| Auber | niezywo urodzone | 1891 | 188 | 180 |
 | Atlass | Samuel Benjamin | 1891 | 191 | 195 |
 
 ## Page 3
@@ -52,18 +52,18 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Auker | Henoch | 1891 | 197 | 233 |
-| Anisfeld [?] | niezywo urodzone (stillborn) | 1892 | 224 | 40 |
+| Anisfeld [?] | niezywo urodzone | 1892 | 224 | 40 |
 | Albert | Aron | 1892 | 225 | 45 |
 | Abend | Sucher [?] | 1892 | 226 | 51 |
 | Adler | Sara | 1892 | 229 | 66 |
-| Aczer | umarla bez imienia (died unnamed) | 1892 | 229 | 68 |
+| Aczer | umarla bez imienia | 1892 | 229 | 68 |
 | Appelbaum | Abraham Jozef | 1892 | 229 | 70 |
 | Ausenberg | Lea | 1892 | 241 | 139 |
 | Amsterdam | Chaskel | 1893 | 282 | 95 |
 | Appelbaum | Aron | 1893 | 291 | 147 |
 | Ausenberg | Israel Chaim | 1893 | 299 | 195 |
 | Auger [?] | Ewa | 1893 | 300 | 200 |
-| Adler | umarla bez imienia (died unnamed) | 1893 | 302 | 214 |
+| Adler | umarla bez imienia | 1893 | 302 | 214 |
 | Aralyn [?] | Wolf | 1893 | 304 | 225 |
 | Auerbach | Roza | 1893 | 305 | 230 |
 | Adler | Juda | 1893 | 308 | 247 |

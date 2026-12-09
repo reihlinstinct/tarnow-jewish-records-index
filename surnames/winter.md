@@ -30,7 +30,7 @@ description: "Index entries for the surname Winter in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Rywka | 1881 | 59 | 298 | 427 | given [?] | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
 | Etta | 1886 | 308 | 149 | 430 | given [?] | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
-| niezywo urodzone (stillborn) | 1887 | 2 | 302 | 431 |  | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
-| umarla bez imienia (died unnamed) | 1892 | 245 | 167 | 435 |  | [scan 166](../tarnow/55222/indexes/deaths-1877-1899/scan-166) | [scan 166](https://photos.szukajwarchiwach.gov.pl/0806a342085c86a4ee252ff0474a0dc139d9f4c147b6277371a4bae5a41d3d2c_max) |
+| niezywo urodzone | 1887 | 2 | 302 | 431 |  | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
+| umarla bez imienia | 1892 | 245 | 167 | 435 |  | [scan 166](../tarnow/55222/indexes/deaths-1877-1899/scan-166) | [scan 166](https://photos.szukajwarchiwach.gov.pl/0806a342085c86a4ee252ff0474a0dc139d9f4c147b6277371a4bae5a41d3d2c_max) |
 
 [Back to the surname list](index)

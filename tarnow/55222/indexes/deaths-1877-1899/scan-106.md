@@ -53,7 +53,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Neubart [?] | Freidel [?] | 1897 | 95 | 15 |
 | Nadel [?] | Feiga Dwora [?] | 1897 | 101 | 54 |
 | Nussbaum | Ryfka [?] | 1897 | 109 | 97 |
-| Neuman [?] | Naftali [?] (checked) | 1898 | 166 | 117 |
+| Neuman [?] | Naftali [?] (✓) | 1898 | 166 | 117 |
 | Nachman [?] | Chaja [?] | 1898 | 171 | 146 |
 | Nahl [?] | Samuel [?] | 1898 | 195 | 269 |
 | Neumarkt [?] | Ryfka [?] (Tom XII) | 1899 | 23 | 138 |

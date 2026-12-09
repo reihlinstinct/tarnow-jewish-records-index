@@ -28,7 +28,7 @@ description: "Index entries for the surname Pulter in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1879 | 153 | 194 | 281 | surname [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
+| umarla bez imienia | 1879 | 153 | 194 | 281 | surname [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
 | Mojzesz Freiwel | 1880 | 195 | 161 | 281 | surname [?] given [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
 | Trube | 1882 | 104 | 166 | 282 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 

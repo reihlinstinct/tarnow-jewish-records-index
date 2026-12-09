@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Bromberg | Babeli Bronislawa (margin: Tom 9) | 1880 | 9 | 445 [?] |
+| Bromberg | Babeli Bronislawa (margines: Tom 9) | 1880 | 9 | 445 [?] |
 | Blumner | Sara | 1880 | 6 | 449 |
 | Butterman | Samuel Aron | 1880 | 6 | 450 |
 | Blasberg | Taube | 1880 | 7 | 452 [?] |
@@ -33,7 +33,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Braund | Genendel | 1881 | 26 | 97 |
 | Battist | Ettel | 1881 | 29 | 111 |
 | Buch | Abraham | 1881 | 31 | 128 |
-| Bloch | umarla bez imienia (died unnamed) | 1881 | 31 | 132 [?] |
+| Bloch | umarla bez imienia | 1881 | 31 | 132 [?] |
 | Biedermann | Ozyk [?] | 1881 | 34 | 146 |
 | Balsam | Frida [?] | 1881 | 36 | 158 |
 | Blatt | Chaym | 1881 | 37 | 164 |
@@ -46,7 +46,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Battist | Golda | 1881 | 45 | 213 |
 | Blatt | Markus Wolf | 1881 | 49 | 240 |
 | Berger | Rachel | 1881 | 50 | 24 [?] |
-| Blatt | niezywo urodzone (stillborn) | 1881 | 57 | 286 [?] |
+| Blatt | niezywo urodzone | 1881 | 57 | 286 [?] |
 | Bienenstock | Uziel [?] | 1881 | 60 | 302 |
 | Berkelhamer | Israel | 1881 | 63 | 324 [?] |
 
@@ -57,13 +57,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Beer | Berl | 1881 | 67 | 344 |
 | Balsam | Jakob | 1881 | 67 | 341 [?] |
 | Battist | Debora | 1881 | 71 | 367 |
-| Bonet [?] | umarla bez imienia (died unnamed) | 1881 | 71 | 370 |
+| Bonet [?] | umarla bez imienia | 1881 | 71 | 370 |
 | Bien [?] | Perl | 1882 | 74 | 2 |
 | Braunfeld | Hersch | 1882 | 74 | 5 |
-| Balsam | umarla bez imienia (died unnamed) | 1882 | 76 | 16 |
+| Balsam | umarla bez imienia | 1882 | 76 | 16 |
 | Berger | Ester | 1882 | 77 | 20 |
 | Balsam | Gute [?] | 1882 | 77 | 24 |
-| Baum | umarla bez imienia (died unnamed) | 1882 | 78 | 30 |
+| Baum | umarla bez imienia | 1882 | 78 | 30 |
 | Blecheisen | Mechenije [?] | 1882 | 80 | 39 |
 | Brenner | Ber | 1882 | 83 | 55 |
 | Berger | Gitel | 1882 | 83 | 57 |

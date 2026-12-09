@@ -22,7 +22,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Grobschrift [?] | Dawid | 1878 | 73 | 73 |
-| Goldstein | bez imienia (without name) | 1878 | 74 | 84 |
+| Goldstein | bez imienia | 1878 | 74 | 84 |
 | Greissmann | Schewa Brucha [?] | 1878 | 76 | 96 |
 | Grunfeld [?] | Markus Dawid | 1878 | 77 | 97 |
 | Grun | Scheindel | 1878 | 77 | 99 |
@@ -37,7 +37,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Grablich [?] | Sara Rysel [?] | 1878 | 96 | 211 |
 | Grun | Hermen | 1878 | 98 | 223 |
 | Gottlieb | Wolf Ber | 1878 | 99 | 232 |
-| Gluck | niezywo urodzone (stillborn) | 1878 | 101 | 245 |
+| Gluck | niezywo urodzone | 1878 | 101 | 245 |
 | Gottlieb | Cotte [?] | 1878 | 102 | 248 |
 | Grunfeld | Debora | 1878 | 105 | 265 |
 | Grunspan | Chaja | 1878 | 105 | 270 |
@@ -57,12 +57,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Gasper [?] | Moses | 1879 | 132 | 57 |
 | Goldfarb | Laje | 1879 | 132 | 67 |
 | Gutwirth | Golda | 1879 | 139 | 113 |
-| Goldstein | niezywo urodzone (stillborn) | 1879 | 139 | 114 |
+| Goldstein | niezywo urodzone | 1879 | 139 | 114 |
 | Gewelber [?] | Dache [?] | 1879 | 140 | 116 |
 | Gehl [?] | Nuchem | 1879 | 140 | 117 |
 | Gewolb | Jochwet | 1879 | 141 | 124 |
 | Glassberg | Alte Hadese [?] | 1879 | 143 | 137 |
-| Gerstner [?] | umarla bez imienia (died unnamed) | 1879 | 145 | 141 |
+| Gerstner [?] | umarla bez imienia | 1879 | 145 | 141 |
 | Gewolb | Jochwet | 1879 | 145 | 149 |
 | Gottlieb | Dawid | 1879 | 148 | 163 |
 | Grunfeld | Mindel | 1879 | 149 | 172 |
@@ -73,10 +73,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Gerst [?] | Samuel Jozef | 1879 | 156 | 216 |
 | Grzyb | Chaja | 1879 | 157 | 217 |
 | Greismann | Mirl Rachel | 1879 | 159 | 230 |
-| Goldner | niezywo urodzone (stillborn) | 1879 | 159 | 231 |
-| Goldner | niezywo urodzone (stillborn) | 1879 | 159 | 232 |
+| Goldner | niezywo urodzone | 1879 | 159 | 231 |
+| Goldner | niezywo urodzone | 1879 | 159 | 232 |
 | Grunbaum | Mojzesz | 1879 | 164 | 263 |
-| Grabkowicz | umarla bez imienia (died unnamed) | 1879 | 164 | 264 |
+| Grabkowicz | umarla bez imienia | 1879 | 164 | 264 |
 | Goldberg | Gitel Debora | 1879 | 168 | 283 |
 | Grabkowicz | Lea | 1880 | 169 | 4 |
 | Gleich [?] | Gedalie Elias | 1880 | 173 | 28 |

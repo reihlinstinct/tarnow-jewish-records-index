@@ -22,21 +22,21 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Springer | Debora Riega [?] | 1880 | 204 | 204 |
-| Sperber | niezywo urodzone (stillborn) | 1880 | 208 | 206 |
+| Sperber | niezywo urodzone | 1880 | 208 | 206 |
 | Strum [?] | Lea | 1880 | 208 | 207 |
 | Scheps [?] | Sura [?] | 1880 | 205 [?] | 219 |
 | Sulz | Chaja | 1880 | 207 | 221 |
 | Suchetter [?] | Susya [?] | 1880 | 208 [?] | 235 |
 | Schonbach | Feiga | 1880 | 209 | 244 |
-| Stoch [?] | umarla bez imienia (died unnamed) | 1880 | 209 | 246 |
+| Stoch [?] | umarla bez imienia | 1880 | 209 | 246 |
 | Spanier | Naftuly | 1880 | 211 | 256 |
-| Silberman | umarla bez imienia (died unnamed) | 1880 | 216 | 280 |
+| Silberman | umarla bez imienia | 1880 | 216 | 280 |
 | Silberman | Mirl [?] | 1880 | 216 | 284 |
 | Strum [?] | Nathan | 1880 | 218 | 295 |
 | Schrott [?] | Chaym Leib | 1880 | 219 | 300 |
 | Scheintel [?] | Mayer | 1880 | 221 | 314 |
 | Singer | Samuel | 1880 | 221 | 315 |
-| Sobenader [?] | niezywo urodzone (stillborn) | 1880 | 221 | 317 |
+| Sobenader [?] | niezywo urodzone | 1880 | 221 | 317 |
 | Seltenwirth | Chaym Tobias [?] | 1880 | 222 | 320 |
 | Schein [?] | Morka Leser [?] | 1880 | 224 | 331 |
 | Silberman | Cer [?] | 1880 | 225 | 340 |
@@ -44,7 +44,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Seiden [?] | Stuer [?] | 1880 | 226 | 344 |
 | Salomon | Majzor Chaym [?] | 1880 | 230 | 261 [?] |
 | Salomon | Abraham Bner [?] | 1880 | 231 | 372 |
-| Schlanger | niezywo urodzone (stillborn) | 1880 | 231 | 374 |
+| Schlanger | niezywo urodzone | 1880 | 231 | 374 |
 | Seiden [?] | Nicke [?] | 1880 | 231 | 378 |
 | Senft | Jozef Baruch | 1880 | 232 | 379 |
 
@@ -60,7 +60,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Sommer | Leiser Mayer | 1880 | 241 [?] | 419 |
 | Stepal [?] | Mirl | 1880 | 242 [?] | 421 |
 | Subel [?] | Salomon | 1880 | 243 [?] | 422 |
-| Satal [?] | bez imienia (unnamed) | 1880 | 244 [?] | 437 |
+| Satal [?] | bez imienia | 1880 | 244 [?] | 437 |
 | Summer | Swinad Reizel [?] | 1880 | 246 [?] | 446 |
 | Spielholz | Leizer | 1880 | 248 [?] | 457 |
 | Schweiger | Chaym | 1880 | 248 [?] | 458 |
@@ -73,7 +73,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Solander [?] | Rachel | 1881 | 16 | 37 |
 | Salomon | Salmon [?] | 1881 | 17 | 44 |
 | Salomon | Sifel [?] | 1881 | 17 | 45 |
-| Schiff | umarla bez imienia (died unnamed) | 1881 | 18 | 47 |
+| Schiff | umarla bez imienia | 1881 | 18 | 47 |
 | Sulz | Sara Rebeka [?] | 1881 | 19 | 55 |
 | Stumdorf [?] | Ettel | 1881 | 19 | 60 |
 | Schiff | Lewi | 1881 | 20 | 63 |

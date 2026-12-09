@@ -26,15 +26,15 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wachs | Samuel [?] | 1890 | 157 | 289 |
 | Weinfeld | Perl [?] | 1891 | 159 | 4 |
 | Weinberg | Marceli [?] | 1891 | 161 | 15 |
-| Wagner | umarla bez imienia (died unnamed) | 1891 | 167 | 50 |
+| Wagner | umarla bez imienia | 1891 | 167 | 50 |
 | Weinreb | Meche [?] | 1891 | 172 | 82 |
-| Wermuth [?] | niezywo urodzone (stillborn) | 1891 | 174 | 95 |
+| Wermuth [?] | niezywo urodzone | 1891 | 174 | 95 |
 | Walner | Abraham p. Adolf [?] | 1891 | 180 | 128 |
 | Welsch | Jakob [?] | 1891 | 183 | 148 |
-| Wulchin [?] | umarla bez imienia (died unnamed) | 1891 | 184 | 156 |
+| Wulchin [?] | umarla bez imienia | 1891 | 184 | 156 |
 | Weiden | Jozef [?] | 1891 | 185 | 159 |
 | Wettich [?] | Chaim [?] | 1891 | 190 | 188 |
-| Weber | niezywo urodzone (stillborn) | 1891 | 194 | 246 |
+| Weber | niezywo urodzone | 1891 | 194 | 246 |
 | Weisfeld | Chana [?] | 1891 | 202 | 262 |
 | Wand | Doba [?] | 1891 | 203 | 266 |
 | Wildstein | Ester [?] | 1891 | 205 | 277 |
@@ -52,7 +52,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Weitz | Myzisz [?] | 1892 | 230 | 77 |
 | Wexler [?] | Pol [?] | 1892 | 234 | 98 |
 | Weisziges [?] | Dreizges Gotfzel [?] | 1892 | 245 | 169 |
-| Winter | umarla bez imienia (died unnamed) | 1892 | 245 | 167 |
+| Winter | umarla bez imienia | 1892 | 245 | 167 |
 | Weissenberg | Chawa [?] | 1892 | 246 | 171 |
 | Wasserman | Rachel [?] | 1892 | 250 | 197 |
 | Weissenberg | Lea [?] | 1892 | 252 | 204 |

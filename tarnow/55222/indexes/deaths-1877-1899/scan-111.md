@@ -21,9 +21,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Porillaw [?] | umarla bez imienia (died unnamed) | 1882 | 94 | 122 |
+| Porillaw [?] | umarla bez imienia | 1882 | 94 | 122 |
 | Polesler [?] | Chaja Ceder [?] | 1882 | 98 | 146 |
-| Pohashmach [?] | umarla bez imienia (died unnamed) | 1882 | 99 | 156 |
+| Pohashmach [?] | umarla bez imienia | 1882 | 99 | 156 |
 | Pulter [?] | Trube [?] | 1882 | 104 | 166 |
 | Pusierman [?] | Rauniel Mendel [?] | 1882 | 106 | 147 [?] |
 | Polder [?] | Freude [?] | 1882 | 110 | 221 |
@@ -33,7 +33,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Pajiel [?] | Lea [?] | 1882 | 123 | 276 [?] |
 | Posierman [?] | Chana [?] | 1882 | 128 | 328 [?] |
 | Plaum [?] | Chane [?] | 1883 | 137 | 45 |
-| Plattner | niezywo urodzone (stillborn) | 1883 | 146 | 98 |
+| Plattner | niezywo urodzone | 1883 | 146 | 98 |
 | Pomeranz | Ignotte [?] | 1883 | 153 | 131 [?] |
 | Pulstein [?] | Cypra [?] | 1883 | 164 | 201 |
 | Piuterbeutel [?] | Szymon [?] | 1883 | 168 | 293 |
@@ -44,8 +44,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Pangu [?] | Chaja Sura [?] | 1884 | 214 | 255 [?] |
 | Pomeranz | Orese [?] | 1884 | 226 | 367 |
 | Piulko [?] | Helena [?] | 1884 | 228 | 321 |
-| Pajiel [?] | umarla bez imienia (died unnamed) | 1884 | 230 | 333 |
-| Polter [?] | umarla bez imienia (died unnamed) | 1885 | 249 | 91 |
+| Pajiel [?] | umarla bez imienia | 1884 | 230 | 333 |
+| Polter [?] | umarla bez imienia | 1885 | 249 | 91 |
 | Prenberg [?] | Samuel [?] | 1885 | 263 | 178 |
 | Pasierman [?] | Chaim [?] | 1885 | 267 | 200 |
 | Pofper [?] | Kinole [?] | 1885 | 268 | 210 |
@@ -59,7 +59,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Polder [?] | Rijutka [?] | 1886 | 286 | 11 |
 | Poltox [?] | Marjam Fejl [?] | 1886 | 298 | 80 |
 | Piegler [?] | Menasse [?] | 1886 | 302 | 106 |
-| Pongrer [?] | niezywo urodzone (stillborn) | 1886 | 307 | 137 |
+| Pongrer [?] | niezywo urodzone | 1886 | 307 | 137 |
 | Pottex [?] | Joandel [?] | 1886 | 308 | 140 |
 | Polot [?] | Scheindel [?] | 1886 | 310 | 151 |
 | Pajiel [?] | Rachel [?] | 1886 | 314 | 176 |
@@ -73,11 +73,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Piegler [?] | Huma [?] | 1887 | 367 | 131 [?] |
 | Plutmann [?] | Mojziesz Leje [?] | 1887 | 367 | 216 |
 | Polder [?] | Israel [?] | 1887 | 370 | 251 |
-| Pfeffer | niezywo urodzone (stillborn) | 1887 | 375 | 262 |
+| Pfeffer | niezywo urodzone | 1887 | 375 | 262 |
 | Pusternath [?] | Sura [?] | 1887 | 376 | 269 |
 | Pfeffer | Chaja [?] | 1888 | 11 | 38 |
 | Piecher [?] | Dawid [?] | 1888 | 15 | 64 |
-| Podolski [?] | umarla bez imienia (died unnamed) | 1888 | 24 | 118 |
+| Podolski [?] | umarla bez imienia | 1888 | 24 | 118 |
 | Popower [?] | Falek [?] | 1888 | 36 | 147 |
 | Pfeffer | Lezer [?] | 1888 | 40 | 210 |
 | Plachner [?] | Abraham [?] | 1888 | 48 | 262 |

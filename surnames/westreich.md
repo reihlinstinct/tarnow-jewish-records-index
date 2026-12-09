@@ -28,8 +28,8 @@ description: "Index entries for the surname Westreich in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1878 | 75 | 89 | 424 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
-| niezywo urodzone (stillborn) | 1878 | 75 | 90 | 424 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
+| niezywo urodzone | 1878 | 75 | 89 | 424 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
+| niezywo urodzone | 1878 | 75 | 90 | 424 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
 | Eudel | 1887 | 368 | 201 | 431 | given [?] | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
 | Ber Leib | 1889 | 76 | 112 | 432 | given [?] | [scan 165](../tarnow/55222/indexes/deaths-1877-1899/scan-165) | [scan 165](https://photos.szukajwarchiwach.gov.pl/4734e5a095f8707fe55a9e058ffaa8684ecfc3f0813e1f5c168cab175b45215b_max) |
 | Mendel | 1894 | 328 | 51 | 436 | given [?] | [scan 167](../tarnow/55222/indexes/deaths-1877-1899/scan-167) | [scan 167](https://photos.szukajwarchiwach.gov.pl/5ce6ec133f9373821672b8a6963f0d8148858c88b5355ee6bbee3cab57b968c6_max) |

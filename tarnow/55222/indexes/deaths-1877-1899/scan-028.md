@@ -21,12 +21,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Eisenberg | Jozef (margin: Tom 8) | 1877 | 22 | 131 |
+| Eisenberg | Jozef (margines: Tom 8) | 1877 | 22 | 131 |
 | Eisenschutz | Eleonore | 1877 | 29 | 169 |
 | Eisenberg | Herz | 1877 | 41 | 244 |
 | Eberstark | Basia | 1877 | 42 | 249 |
 | Ehrlich | Feiwel | 1878 | 89 | 169 |
-| Ehrman | umarla bez imienia (died unnamed) | 1879 | 120 | 12 |
+| Ehrman | umarla bez imienia | 1879 | 120 | 12 |
 | Ettinger | Feiga | 1879 | 123 | 14 |
 | Ettinger | Salomon | 1879 | 124 | 21 |
 | Eisen | Ozerne [?] | 1879 | 124 | 23 |
@@ -34,7 +34,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Ehrlich | Chaja Jutte | 1879 | 141 | 122 |
 | Eisenbach | Lea | 1879 | 143 | 134 |
 | Ehrlich | Mojzesz | 1879 | 143 | 135 |
-| Eisenbach | umarla bez imienia (died unnamed) | 1879 | 148 | 166 |
+| Eisenbach | umarla bez imienia | 1879 | 148 | 166 |
 | Eilband | Abraham Israel | 1879 | 155 | 210 |
 | Ehrman | Laje | 1879 | 160 | 240 |
 | Ehrlich | Hene | 1879 | 164 | 259 |

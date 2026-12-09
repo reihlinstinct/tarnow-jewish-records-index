@@ -1,11 +1,11 @@
 ---
-title: "Feit / Fuhrer [two surnames in entry] - Tarnow Jewish records index"
-description: "Index entries for the surname Feit / Fuhrer [two surnames in entry] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+title: "Finkelstern [tak zapisano] - Tarnow Jewish records index"
+description: "Index entries for the surname Finkelstern [tak zapisano] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
 ---
 
-# Feit / Fuhrer [two surnames in entry]
+# Finkelstern [tak zapisano]
 
-1 index entry, deaths 1894-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+1 index entry, deaths 1898-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,6 @@ description: "Index entries for the surname Feit / Fuhrer [two surnames in entry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Rywka / niezywo urodzone (stillborn) | 1894 | 336 | 102 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
+| Perla | 1898 | 159 | 75 | 97 |  | [scan 41](../tarnow/55222/indexes/deaths-1877-1899/scan-041) | [scan 41](https://photos.szukajwarchiwach.gov.pl/efdc43885f108192315b8f44420853db35b3b0d65a115e60d3348d2c4c0fc235_max) |
 
 [Back to the surname list](index)

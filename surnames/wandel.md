@@ -28,7 +28,7 @@ description: "Index entries for the surname Wandel in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1887 | 357 | 151 | 431 |  | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
+| niezywo urodzone | 1887 | 357 | 151 | 431 |  | [scan 164](../tarnow/55222/indexes/deaths-1877-1899/scan-164) | [scan 164](https://photos.szukajwarchiwach.gov.pl/9fff729a9535dea2a0a088eba0abb66939eca976f65a65a4049389e61ad22238_max) |
 | Malka | 1889 | 84 | 162 | 433 | surname [?] given [?] | [scan 165](../tarnow/55222/indexes/deaths-1877-1899/scan-165) | [scan 165](https://photos.szukajwarchiwach.gov.pl/4734e5a095f8707fe55a9e058ffaa8684ecfc3f0813e1f5c168cab175b45215b_max) |
 
 [Back to the surname list](index)

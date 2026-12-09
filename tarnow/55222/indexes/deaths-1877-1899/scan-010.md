@@ -25,7 +25,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Braund | Hersch | 1899 | 8 | 45 |
 | Braw | Ester | 1899 | 9 | 61 |
 | Berenhirsch | Chaskel | 1899 | 11 | 65 |
-| Borgenicht | umarla bez imienia (died unnamed) | 1899 | 12 | 69 |
+| Borgenicht | umarla bez imienia | 1899 | 12 | 69 |
 | Brenner | Abraham | 1899 | 13 | 77 |
 | Betrubnis [?] | Ester | 1899 | 14 | 81 |
 | Berkelhamer | Szya [?] | 1899 | 15 | 86 |
@@ -39,7 +39,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Brandstatter | Asher | 1899 | 31 | 182 |
 | Brenner | Chana Liebe | 1899 | 31 | 184 |
 | Bernstein | Ala [?] | 1899 | 33 | 198 |
-| Bion [?] | umarla bez imienia (died unnamed) | 1899 | 35 | 210 [?] |
+| Bion [?] | umarla bez imienia | 1899 | 35 | 210 [?] |
 | Bank [?] | Chaim | 1899 | 36 | 212 |
 | Berkelhamer | Pinkas | 1899 | 37 | 221 [?] |
 | Bender | Berl | 1899 | 33 | 193 |
@@ -49,7 +49,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Bleiweiss | niezywo urodzone (stillborn) | 1899 | 43 | 255 |
+| Bleiweiss | niezywo urodzone | 1899 | 43 | 255 |
 | Bender | Rywka | 1899 | 43 | 257 |
 | Baumfeld | Jakob | 1899 | 43 | 258 |
 | Balsam | Necha [?] | 1899 | 48 | 288 |

@@ -28,31 +28,31 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Scheintel [?] | Lib Zyvel [?] | 1886 | 296 | 70 |
 | Schlithaut [?] | Feiga | 1886 | 299 | 90 |
 | Sengloty [?] | Andragusta [?] | 1886 | 300 | 95 |
-| Sulz [?] | umarla bez imienia (died unnamed) | 1886 | 302 | 108 |
-| Schiebl [?] | umarla bez imienia (died unnamed) | 1886 | 303 | 110 |
-| Schrell [?] | umarla bez imienia (died unnamed) | 1886 | 305 | 112 |
+| Sulz [?] | umarla bez imienia | 1886 | 302 | 108 |
+| Schiebl [?] | umarla bez imienia | 1886 | 303 | 110 |
+| Schrell [?] | umarla bez imienia | 1886 | 305 | 112 |
 | Steinlauf [?] | Sault [?] | 1886 | 305 | 113 |
 | Somer [?] | Sara | 1886 | 304 [?] | 119 |
-| Spray [?] | umarla bez imienia (died unnamed) | 1886 | 305 | 122 |
+| Spray [?] | umarla bez imienia | 1886 | 305 | 122 |
 | Solat [?] | Rista [?] | 1886 | 305 | 126 |
-| Schwarz | umarla bez imienia (died unnamed) | 1886 | 306 | 129 [?] |
+| Schwarz | umarla bez imienia | 1886 | 306 | 129 [?] |
 | Schneider | Rosa | 1886 | 306 | 132 |
 | Salomon | Ester | 1886 | 307 | 133 |
 | Spielholz | Dresel [?] | 1886 | 307 | 134 |
-| Stoler [?] | niezywe urodzone (stillborn) | 1886 | 307 | 135 |
+| Stoler [?] | niezywe urodzone | 1886 | 307 | 135 |
 | Schlinger | Sallob [?] | 1886 | 309 | 148 |
 | Synucho [?] | Brita Bl [?] | 1886 | 310 | 156 |
 | Sapirot [?] | Gittel Golda [?] | 1886 | 313 [?] | 181 |
-| Sandig [?] | niezywe urodzone (stillborn) | 1886 | 317 | 198 |
+| Sandig [?] | niezywe urodzone | 1886 | 317 | 198 |
 | Sprung | Fraindel [?] | 1886 | 318 | 202 |
-| Schnyper [?] | umarla bez imienia (died unnamed) | 1886 | 318 | 204 |
+| Schnyper [?] | umarla bez imienia | 1886 | 318 | 204 |
 
 ## Page 349
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Singer | niezywe urodzone (stillborn) | 1886 | 320 | 214 |
-| Schiff | niezywe urodzone (stillborn) | 1886 | 321 | 219 |
+| Singer | niezywe urodzone | 1886 | 320 | 214 |
+| Schiff | niezywe urodzone | 1886 | 321 | 219 |
 | Spol [?] | Sallob [?] | 1886 | 322 | 225 |
 | Strafsberg [?] | Salomon Chaim [?] | 1886 | 323 | 230 |
 | Schwanenfeld [?] | Jakob | 1886 | 325 | 241 |
@@ -61,14 +61,14 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Suss [?] | Chaja | 1886 | 328 | 260 |
 | Seller [?] | Chana | 1886 | 328 | 262 |
 | Saly [?] | Malech Suda [?] | 1886 | 328 | 263 |
-| Seiden | umarla bez imienia (died unnamed) | 1886 | 329 | 266 |
+| Seiden | umarla bez imienia | 1886 | 329 | 266 |
 | Spol [?] | Hinde | 1886 | 329 | 269 |
 | Sciemder [?] | Rywka Gitel [?] | 1886 | 330 | 270 |
-| Sturm [?] | umarla bez imienia (died unnamed) | 1886 | 330 | 274 [?] |
+| Sturm [?] | umarla bez imienia | 1886 | 330 | 274 [?] |
 | Sufts [?] | Ester Matla [?] | 1886 | 330 [?] | 277 |
 | Spitzer [?] | Schamch Wolf [?] | 1887 | 333 | 7 |
-| Silberman | umarla bez imienia (died unnamed) | 1887 | 334 | 14 |
-| Schneider | niezywe urodzone (stillborn) | 1887 | 335 | 15 |
+| Silberman | umarla bez imienia | 1887 | 334 | 14 |
+| Schneider | niezywe urodzone | 1887 | 335 | 15 |
 | Straum [?] | Rachel | 1887 | 335 | 22 |
 | Steiner | Sourhind [?] | 1887 | 336 | 27 |
 | Saunwald [?] | Salomon | 1887 | 336 | 28 |

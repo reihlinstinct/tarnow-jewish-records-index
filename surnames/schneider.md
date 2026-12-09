@@ -37,11 +37,11 @@ description: "Index entries for the surname Schneider in the Jewish civil regist
 | Heinrich Evyss | 1882 | 122 | 291 | 341 | given [?] | [scan 131](../tarnow/55222/indexes/deaths-1877-1899/scan-131) | [scan 131](https://photos.szukajwarchiwach.gov.pl/efbddbb17caef8f5ea00a76d82379afac80f7c9361247efd902da3f8de28b1e4_max) |
 | Adolf | 1884 | 225 | 303 | 345 |  | [scan 133](../tarnow/55222/indexes/deaths-1877-1899/scan-133) | [scan 133](https://photos.szukajwarchiwach.gov.pl/f0ba1aab29f7469a1e47bed7c69e18279174dca5d998df111175e46ba787436b_max) |
 | Rosa | 1886 | 306 | 132 | 348 |  | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
-| niezywe urodzone (stillborn) | 1887 | 335 | 15 | 349 |  | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
-| niezywo urodzone (stillborn) | 1887 | 342 | 61 | 350 |  | [scan 136](../tarnow/55222/indexes/deaths-1877-1899/scan-136) | [scan 136](https://photos.szukajwarchiwach.gov.pl/b01b2d01300fd250fec9728e49a048a3224cdd40f02bc3175a40b6c4a9fef326_max) |
+| niezywe urodzone | 1887 | 335 | 15 | 349 |  | [scan 135](../tarnow/55222/indexes/deaths-1877-1899/scan-135) | [scan 135](https://photos.szukajwarchiwach.gov.pl/60efd4d3108bca607dae1fef9d467e0e991dc0067b23aad7fff334fccd240c0f_max) |
+| niezywo urodzone | 1887 | 342 | 61 | 350 |  | [scan 136](../tarnow/55222/indexes/deaths-1877-1899/scan-136) | [scan 136](https://photos.szukajwarchiwach.gov.pl/b01b2d01300fd250fec9728e49a048a3224cdd40f02bc3175a40b6c4a9fef326_max) |
 | Jakob | 1890 | 148 | 238 | 358 |  | [scan 140](../tarnow/55222/indexes/deaths-1877-1899/scan-140) | [scan 140](https://photos.szukajwarchiwach.gov.pl/91089ded03ec10841dfd3f41776f452a71da36c4578ed135ac5a9c9eaad36f8b_max) |
 | Lewi Beale | 1891 | 164 | 36 | 359 | given [?] | [scan 140](../tarnow/55222/indexes/deaths-1877-1899/scan-140) | [scan 140](https://photos.szukajwarchiwach.gov.pl/91089ded03ec10841dfd3f41776f452a71da36c4578ed135ac5a9c9eaad36f8b_max) |
-| umarla bez imienia (died unnamed) | 1891 | 169 | 64 | 359 |  | [scan 140](../tarnow/55222/indexes/deaths-1877-1899/scan-140) | [scan 140](https://photos.szukajwarchiwach.gov.pl/91089ded03ec10841dfd3f41776f452a71da36c4578ed135ac5a9c9eaad36f8b_max) |
+| umarla bez imienia | 1891 | 169 | 64 | 359 |  | [scan 140](../tarnow/55222/indexes/deaths-1877-1899/scan-140) | [scan 140](https://photos.szukajwarchiwach.gov.pl/91089ded03ec10841dfd3f41776f452a71da36c4578ed135ac5a9c9eaad36f8b_max) |
 | Baltina Beila | 1897 | 105 | 77 | 373 | surname [?] given [?] | [scan 147](../tarnow/55222/indexes/deaths-1877-1899/scan-147) | [scan 147](https://photos.szukajwarchiwach.gov.pl/4cd1a13868a2d5a642f5fbe232743b0dc70d66f89741cc4f9fba790118bf24ee_max) |
 
 [Back to the surname list](index)

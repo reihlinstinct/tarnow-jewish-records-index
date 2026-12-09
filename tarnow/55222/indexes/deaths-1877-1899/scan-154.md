@@ -21,19 +21,19 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Tannenbaum | umarla bez imienia (died unnamed) | 1893 | 309 | 256 |
+| Tannenbaum | umarla bez imienia | 1893 | 309 | 256 |
 | Tuchschehrer | Menachem [?] | 1893 | 313 | 280 |
 | Tuchschehrer | Mala [?] | 1893 | 315 | 287 |
 | Tiefenbrun | Perl [?] | 1893 | 315 | 292 |
 | Tannenbaum | Brane [?] | 1893 | 317 | 301 |
-| Tuchvorleber | niezywo urodzone (stillborn) | 1893 | 318 | 310 |
+| Tuchvorleber | niezywo urodzone | 1893 | 318 | 310 |
 | Thon [?] | Chana [?] | 1894 | 327 | 46 |
 | Tannenbaum | Brane [?] | 1894 | 334 | 88 |
 | Trenkner [?] | Brane [?] | 1894 | 334 | 5 [?] |
 | Tisch | Malka | 1894 | 338 | 110 |
 | Tauber | Debora [?] | 1894 | 340 | 122 |
 | Tepfer | Chaskel | 1894 | 344 | 147 |
-| Teitelbaum | umarla bez imienia (died unnamed) | 1894 | 348 | 192 |
+| Teitelbaum | umarla bez imienia | 1894 | 348 | 192 |
 | Trieger [?] | Jakob | 1894 | 354 | 210 |
 | Taffel [?] | Joel | 1894 | 368 | 289 |
 | Tieder | Israel | 1894 | 369 | 296 |
@@ -51,23 +51,23 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Thorer [?] | Saly [?] | 1895 | 28 | 282 |
-| Trachman | niezywo urodzone (stillborn) | 1895 | 30 | 295 |
-| Tiefenbrun | niezywo urodzone (stillborn) | 1895 | 36 | 330 |
+| Trachman | niezywo urodzone | 1895 | 30 | 295 |
+| Tiefenbrun | niezywo urodzone | 1895 | 36 | 330 |
 | Thail [?] | Abraham Leib [?] | 1895 | 40 | 356 |
 | Teichtthal [?] | Mindel | 1896 | 63 | 131 |
 | Teichtthal | Hinda [?] | 1896 | 64 | 136 |
-| Tuchvorleber | niezywo urodzone (stillborn) | 1896 | 67 | 153 |
+| Tuchvorleber | niezywo urodzone | 1896 | 67 | 153 |
 | Tuchvorleber | Chana [?] | 1896 | 68 | 158 |
 | Teichler | Markus | 1896 | 69 | 164 |
 | Tiefenbrun | Aron [?] | 1896 | 88 | 281 |
 | Tellerman [?] | Gittel | 1896 | 108 | 95 |
 | Tisch | Aron [?] | 1896 | 109 | 98 |
-| Tiefenbrun | niezywo urodzone (stillborn) | 1897 | 114 | 128 |
+| Tiefenbrun | niezywo urodzone | 1897 | 114 | 128 |
 | Tesse [?] | Reisel Natan f. [?] | 1897 | 118 | 151 |
 | Teitelbaum | Chana Gittel [?] | 1897 | 132 | 237 |
 | Trieger | Rywka [?] | 1897 | 138 | 275 |
 | Tannenbaum | Feiga | 1897 | 142 | 294 |
-| Tiefenbrun | umarla bez imienia (died unnamed) | 1897 | 145 | 312 |
+| Tiefenbrun | umarla bez imienia | 1897 | 145 | 312 |
 | Tannenbaum | Abe [?] | 1898 | 162 | 96 |
 | Tellerman [?] | Sara [?] | 1898 | 174 | 165 |
 | Tuchschehrer | Moses [?] | 1898 | 180 | 203 |

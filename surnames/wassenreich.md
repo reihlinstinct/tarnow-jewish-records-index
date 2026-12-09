@@ -29,6 +29,6 @@ description: "Index entries for the surname Wassenreich in the Jewish civil regi
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Seulem | 1897 | 100 | 45 | 439 | surname [?] given [?] | [scan 168](../tarnow/55222/indexes/deaths-1877-1899/scan-168) | [scan 168](https://photos.szukajwarchiwach.gov.pl/5be74855c0a9e892f29bcbb34cb23d5f9dafc8782ad0c382e4263aa76164f7c1_max) |
-| umarla bez imienia (died unnamed) | 1897 | 129 | 217 | 440 |  | [scan 169](../tarnow/55222/indexes/deaths-1877-1899/scan-169) | [scan 169](https://photos.szukajwarchiwach.gov.pl/e0c810e430adbef865f2560e7bdcfd897a9bbd95eb8f770e39cd4f1d8cce1ac8_max) |
+| umarla bez imienia | 1897 | 129 | 217 | 440 |  | [scan 169](../tarnow/55222/indexes/deaths-1877-1899/scan-169) | [scan 169](https://photos.szukajwarchiwach.gov.pl/e0c810e430adbef865f2560e7bdcfd897a9bbd95eb8f770e39cd4f1d8cce1ac8_max) |
 
 [Back to the surname list](index)

@@ -28,6 +28,6 @@ description: "Index entries for the surname Spel in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1894 | 358 | 230 | 367 |  | [scan 144](../tarnow/55222/indexes/deaths-1877-1899/scan-144) | [scan 144](https://photos.szukajwarchiwach.gov.pl/6fe735131429de1e204081ec1f1eac2d75a725039ddbedb1c1ace3bc5c5d8236_max) |
+| umarla bez imienia | 1894 | 358 | 230 | 367 |  | [scan 144](../tarnow/55222/indexes/deaths-1877-1899/scan-144) | [scan 144](https://photos.szukajwarchiwach.gov.pl/6fe735131429de1e204081ec1f1eac2d75a725039ddbedb1c1ace3bc5c5d8236_max) |
 
 [Back to the surname list](index)

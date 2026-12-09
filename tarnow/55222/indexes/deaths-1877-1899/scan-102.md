@@ -21,12 +21,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Mungelgrun [?] | umarla bez imienia (died unnamed) | 1895 | 1 | 101 |
+| Mungelgrun [?] | umarla bez imienia | 1895 | 1 | 101 |
 | Metzger | Berl [?] | 1895 | 3 | 128 |
 | Mechlowicz [?] | Chunowa Blia [?] | 1895 | 4 | 193 |
 | Muller | Israel Chaim [?] | 1895 | 7 | 158 |
 | Mendler [?] | Feiga Beila [?] | 1895 | 7 | 161 |
-| Muller | niezywo urodzone (stillborn) | 1895 | 8 | 168 |
+| Muller | niezywo urodzone | 1895 | 8 | 168 |
 | Messinger [?] | Zacharye Mendel [?] | 1895 | 11 | 184 |
 | Mungelgrun [?] | Beila | 1895 | 15 | 210 |
 | Munz [?] | Abraham | 1895 | 16 | 213 |
@@ -52,21 +52,21 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Maurer rech [?] | Mehr Menel [?] | 1896 | 89 | 286 |
 | Mahler [?] | Lea | 1896 | 91 | 298 |
 | Mulle [?] | Herz [?] | 1896 | 92 | 303 |
-| Mayer | niezywo urodzone (stillborn) | 1897 | 96 | 23 |
-| Mendlinger | Szymon [?] (checked) | 1897 | 102 | 58 |
-| Metzger | Chaim (checked) | 1897 | 103 | 62 |
+| Mayer | niezywo urodzone | 1897 | 96 | 23 |
+| Mendlinger | Szymon [?] (✓) | 1897 | 102 | 58 |
+| Metzger | Chaim (✓) | 1897 | 103 | 62 |
 | Muller | Brandel [?] | 1897 | 105 | 74 |
-| Muntz [?] | niezywo urodzone (stillborn) | 1897 | 107 | 86 |
+| Muntz [?] | niezywo urodzone | 1897 | 107 | 86 |
 | Mindeldorf [?] | Mirl [?] | 1897 | 108 | 92 |
-| Mohr [?] | Brak [?] (checked) | 1897 | 109 | 102 |
+| Mohr [?] | Brak [?] (✓) | 1897 | 109 | 102 |
 | Mayer | Szygnea [?] | 1897 | 111 | 109 |
-| Menasse [?] | Israel (checked) | 1897 | 112 | 116 |
-| Mire [?] | Ruchem [?] (checked) | 1897 | 119 | 159 |
-| Mendlinger | niezywo urodzone (stillborn) | 1897 | 120 | 168 |
-| Mire [?] | Moses Ser [?] (checked) | 1897 | 121 | 170 |
-| Metzger | Jaros [?] (checked) | 1897 | 121 | 173 |
+| Menasse [?] | Israel (✓) | 1897 | 112 | 116 |
+| Mire [?] | Ruchem [?] (✓) | 1897 | 119 | 159 |
+| Mendlinger | niezywo urodzone | 1897 | 120 | 168 |
+| Mire [?] | Moses Ser [?] (✓) | 1897 | 121 | 170 |
+| Metzger | Jaros [?] (✓) | 1897 | 121 | 173 |
 | Muntz [?] | Hendel [?] | 1897 | 129 | 218 |
-| Mantel [?] | Abraham (checked) | 1897 | 129 | 222 |
+| Mantel [?] | Abraham (✓) | 1897 | 129 | 222 |
 | Muller | Chana Kysel [?] | 1897 | 139 | 278 |
-| Muller | Michal [?] (checked) | 1897 | 140 | 283 |
-| Mandel | Abraham (checked) | 1897 | 145 | 313 |
+| Muller | Michal [?] (✓) | 1897 | 140 | 283 |
+| Mandel | Abraham (✓) | 1897 | 145 | 313 |

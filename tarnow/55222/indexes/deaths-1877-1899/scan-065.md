@@ -26,7 +26,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Iani [?] | Lea | 1880 | 209 | 204 |
 | Isaak | Elias | 1880 | 213 | 268 |
 | Ingberg | Mayer | 1880 | 213 | 230 |
-| Iszrik [?] | umarla bez imienia (died unnamed) | 1880 | 227 | 322 |
+| Iszrik [?] | umarla bez imienia | 1880 | 227 | 322 |
 | Jaul [?] | Mojzesz | 1880 | 231 | 375 |
 | Joler | Chaskel Chaja Sara Konig [?] | 1881 | 1 | 315 |
 | Jattob [?] | Rysen [?] | 1881 | 17 | 16 |
@@ -51,7 +51,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Joler | Jetty Ettel | 1882 | 114 | 293 |
-| Jakobowicz | umarla bez imienia (died unnamed) | 1882 | 129 | 304 |
+| Jakobowicz | umarla bez imienia | 1882 | 129 | 304 |
 | Jallob [?] | Ruben | 1883 | 131 | 1 |
 | Jakobowicz | Lea | 1883 | 132 | 13 |
 | Joler | Szymon | 1883 | 139 | 54 |
@@ -66,7 +66,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Jallob [?] | Berl | 1883 | 173 | 250 |
 | Jaskel [?] | Oler [?] | 1884 | 179 | 145 |
 | Ingber | Wolf Ber | 1884 | 208 | 202 |
-| Jachimowicz | niezywo urodzone (stillborn) | 1884 | 208 | 203 |
+| Jachimowicz | niezywo urodzone | 1884 | 208 | 203 |
 | Iam [?] | Ruben | 1884 | 220 | 243 |
 | Jallob [?] | Niche [?] | 1884 | 232 | 296 |
 | Israel | Rachel | 1885 | 234 | 1 |

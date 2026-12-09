@@ -22,11 +22,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Kranzpisel [?] | Bruche [?] | 1879 | 123 | 13 |
-| Krampfer [?] | niezywo urodzone (stillborn) | 1879 | 130 | 58 |
+| Krampfer [?] | niezywo urodzone | 1879 | 130 | 58 |
 | Kornmehl [?] | Mindel | 1879 | 133 | 76 |
-| Koffel [?] | bez imienia umarle [as written] | 1879 | 133 | 78 |
+| Koffel [?] | bez imienia umarle [tak zapisano] | 1879 | 133 | 78 |
 | Klein | Eizyk [?] | 1879 | 134 | 84 |
-| Kornmehl | umarla bez imienia (died unnamed) | 1879 | 135 | 89 |
+| Kornmehl | umarla bez imienia | 1879 | 135 | 89 |
 | Klein | Taube | 1879 | 136 | 96 |
 | Kestelman [?] | Chaym | 1879 | 138 | 98 |
 | Kleinman | Samuel Mayer | 1879 | 139 | 109 |
@@ -35,15 +35,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Krampfer | Marjem Debora | 1879 | 142 | 128 |
 | Kunz [?] | Samuel David | 1879 | 149 | 140 |
 | Keller [?] | Marjem | 1879 | 151 | 142 |
-| Korn | umarla bez imienia (died unnamed) | 1879 | 152 | 147 |
+| Korn | umarla bez imienia | 1879 | 152 | 147 |
 | Kalb | Wolf | 1879 | 153 | 156 |
 | Kindersfreund [?] | Marjem Schaja [?] | 1879 | 154 | 161 |
 | Kapelner [?] | Lea | 1879 | 155 | 163 |
 | Kurz | Leibche [?] | 1879 | 158 | 203 |
-| Kornmehl | umarla bez imienia (died unnamed) | 1879 | 158 | 227 |
+| Kornmehl | umarla bez imienia | 1879 | 158 | 227 |
 | Koban [?] | Rywka | 1879 | 160 | 235 |
 | Kleinzahler [?] | Elias | 1879 | 160 | 238 |
-| Kerber | umarla bez imienia (died unnamed) | 1879 | 166 | 275 |
+| Kerber | umarla bez imienia | 1879 | 166 | 275 |
 | Kopf | Leja [?] | 1879 | 167 | 278 |
 | Kinslinger [?] | Asher | 1879 | 167 | 280 |
 | Keil [?] | Hinde | 1880 | 169 | 1 |
@@ -52,7 +52,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Krampf | umarla bez imienia (died unnamed) | 1880 | 169 | 7 |
+| Krampf | umarla bez imienia | 1880 | 169 | 7 |
 | Kremer [?] | Hani [?] | 1880 | 172 | 19 |
 | Keil [?] | Motel | 1880 | 174 | 34 |
 | Kalenner [?] | Bramsel [?] | 1880 | 175 | 38 |
@@ -72,9 +72,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kock [?] | Chaym | 1880 | 193 | 147 |
 | Kichel [?] | Jozef | 1880 | 199 | 184 |
 | Kurz | Israel | 1880 | 199 | 186 |
-| Kunz czyli Kortz [as written] | Selig | 1880 | 205 | 217 |
+| Kunz czyli Kortz [tak zapisano] | Selig | 1880 | 205 | 217 |
 | Krampf | Freude | 1880 | 205 | 220 |
 | Kleinhandler | Sara Feile [?] | 1880 | 205 | 242 |
 | Klein | Mojzesz | 1880 | 207 | 229 |
 | Kronengold [?] | Rachel | 1880 | 207 | 237 |
-| Kleinhandler | niezywo urodzone (stillborn) | 1880 | 207 | 234 |
+| Kleinhandler | niezywo urodzone | 1880 | 207 | 234 |

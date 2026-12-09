@@ -26,14 +26,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Krampf [?] | Szygnca [?] | 1889 | 74 | 98 |
 | Klein | Sara | 1889 | 80 | 133 |
 | Klein | Rachel | 1889 | 80 | 137 |
-| Kraus [?] | umarla bez imienia (died unnamed) | 1889 | 82 | 150 |
+| Kraus [?] | umarla bez imienia | 1889 | 82 | 150 |
 | Kurmel [?] | Sara | 1889 | 83 | 156 |
-| Kurstenbaum [?] | niezywo urodzone (stillborn) | 1889 | 84 | 161 |
+| Kurstenbaum [?] | niezywo urodzone | 1889 | 84 | 161 |
 | Kleinman | Abraham | 1889 | 86 | 169 |
 | Krohane | Ester | 1889 | 93 | 215 |
 | Kornmehl | Mina | 1889 | 94 | 222 |
 | Klausner | Wolf | 1889 | 96 | 233 |
-| Kornmehl | umarla bez imienia (died unnamed) | 1889 | 97 | 237 |
+| Kornmehl | umarla bez imienia | 1889 | 97 | 237 |
 | Kuntz [?] | Rozalia | 1889 | 99 | 252 |
 | Keil [?] | Jochwed [?] | 1889 | 101 | 262 |
 | Kuhenberg | Szygnd [?] | 1889 | 102 | 265 |
@@ -42,7 +42,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kiercyn [?] | Jozef | 1890 | 109 | 2 |
 | Kurz | Chaja Szmuel [?] | 1890 | 113 | 25 |
 | Kurz | Benjamin | 1890 | 113 | 30 |
-| Korn | umarla bez imienia (died unnamed) | 1890 | 117 | 49 |
+| Korn | umarla bez imienia | 1890 | 117 | 49 |
 | Kurz | Schnetie Markus [?] | 1890 | 120 | 72 |
 | Kerstenbaum [?] | Reizel Debora [?] | 1890 | 124 | 93 |
 | Keller | Jozef | 1890 | 127 | 113 |
@@ -58,19 +58,19 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kuhenberg [?] | Chana | 1890 | 134 | 154 |
 | Krohane | Reizel | 1890 | 138 | 175 |
 | Kaitz [?] | Benchew [?] | 1890 | 138 | 179 |
-| Keller | niezywo urodzone (stillborn) | 1890 | 141 | 196 |
+| Keller | niezywo urodzone | 1890 | 141 | 196 |
 | Korn | Meche [?] | 1890 | 142 | 198 |
 | Klein | Meche | 1890 | 142 | 199 |
 | Korn | Lea | 1890 | 143 | 204 |
 | Krohane | Salomon Lulman [?] | 1890 | 143 | 206 |
-| Keller | umarla bez imienia (died unnamed) | 1890 | 143 | 207 |
+| Keller | umarla bez imienia | 1890 | 143 | 207 |
 | Keller | Mojzesz | 1890 | 149 | 240 |
 | Kestenbaum | Rywka | 1890 | 149 | 244 |
 | Klar [?] | Zelda [?] | 1890 | 151 | 256 |
 | Kleinhandler | Jozef | 1890 | 153 | 269 |
 | Kohn [?] | Keile [?] | 1890 | 154 | 271 |
-| Kaufthal [?] | umarla bez imienia (died unnamed) | 1890 | 155 | 278 |
-| Kleinhandler | umarla bez imienia (died unnamed) | 1890 | 156 | 281 |
+| Kaufthal [?] | umarla bez imienia | 1890 | 155 | 278 |
+| Kleinhandler | umarla bez imienia | 1890 | 156 | 281 |
 | Keller | Abraham Joel | 1890 | 157 | 290 |
 | Kuhenberg | Jakob | 1891 | 160 | 7 |
 | Kornmehl | Firtan [?] | 1891 | 160 | 8 |

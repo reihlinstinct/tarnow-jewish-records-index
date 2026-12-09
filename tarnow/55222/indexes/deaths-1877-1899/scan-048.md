@@ -27,21 +27,21 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Goldstein | Samuel | 1886 | 289 | 30 |
 | Getz | Nuchem | 1886 | 290 | 35 |
 | Greismann | Perl Cyrna [?] | 1886 | 292 | 44 |
-| Gluck | umarla bez imienia (died unnamed) | 1886 | 295 | 64 |
+| Gluck | umarla bez imienia | 1886 | 295 | 64 |
 | Gewolb | Benzion | 1886 | 297 | 75 |
 | Grunhut | Gnoga [?] | 1886 | 300 | 93 |
 | Grunfeld | Syma | 1886 | 303 | 111 |
 | Gelcrut [?] | Israel | 1886 | 304 | 118 |
 | Grabschrift [?] | Chana | 1886 | 305 | 123 |
 | Goldstein | Mojzesz | 1886 | 308 | 141 |
-| Gimpel | niezywo urodzone (stillborn) | 1886 | 314 | 180 |
+| Gimpel | niezywo urodzone | 1886 | 314 | 180 |
 | Gutenberg | Hinde | 1886 | 319 | 206 |
 | Gutman | Markus Fiszel | 1886 | 320 | 213 |
-| Gimpel | niezywo urodzone (stillborn) | 1886 | 323 | 233 |
+| Gimpel | niezywo urodzone | 1886 | 323 | 233 |
 | Ginger [?] | Reizel | 1886 | 324 | 238 |
-| Gottlieb [margin note unreadable] | niezywo urodzone (stillborn) | 1886 | 329 | 265 |
-| Goldman | umarla bez imienia (died unnamed) | 1887 | 332 | 4 |
-| Grunstein | niezywo urodzone (stillborn) | 1887 | 332 | 5 |
+| Gottlieb [notatka na marginesie nieczytelna] | niezywo urodzone | 1886 | 329 | 265 |
+| Goldman | umarla bez imienia | 1887 | 332 | 4 |
+| Grunstein | niezywo urodzone | 1887 | 332 | 5 |
 | Grunfeld | Ruchel | 1887 | 335 | 19 |
 | Gross | Ita | 1887 | 335 | 21 |
 | Gelb | Hinda Lea | 1887 | 337 | 35 |
@@ -54,7 +54,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Granicer | Ester | 1887 | 339 | 44 |
 | Grunbaum | Izak | 1887 | 340 | 54 |
-| Goldsand [?] | niezywo urodzone (stillborn) | 1887 | 343 | 68 |
+| Goldsand [?] | niezywo urodzone | 1887 | 343 | 68 |
 | Gartner | Moses | 1887 | 352 | 123 |
 | Glasscheib | Ester | 1887 | 353 | 127 |
 | Gies [?] Gieser [?] | Feiga | 1887 | 353 | 130 |
@@ -76,4 +76,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Grun | Mojzesz | 1888 | 11 | 41 |
 | Gross | Mirl | 1888 | 16 | 70 |
 | Grunwald | Feiga | 1888 | 16 | 71 |
-| Gelb | umarla bez imienia (died unnamed) | 1888 | 17 | 78 |
+| Gelb | umarla bez imienia | 1888 | 17 | 78 |

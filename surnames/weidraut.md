@@ -28,6 +28,6 @@ description: "Index entries for the surname Weidraut in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1881 | 66 | 339 | 427 | surname [?] | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
+| niezywo urodzone | 1881 | 66 | 339 | 427 | surname [?] | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
 
 [Back to the surname list](index)

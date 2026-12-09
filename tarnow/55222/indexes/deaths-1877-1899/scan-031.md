@@ -21,9 +21,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Eisenbach | umarla bez imienia (died unnamed) | 1894 | 368 | 291 |
+| Eisenbach | umarla bez imienia | 1894 | 368 | 291 |
 | Eilend [?] | Chaschel [?] | 1894 | 369 | 300 |
-| Eisenbach | umarla bez imienia (died unnamed) | 1894 | 370 | 301 |
+| Eisenbach | umarla bez imienia | 1894 | 370 | 301 |
 | Einhorn | Samuel Hersz | 1895 | 374 | 2 |
 | Eder | Rywka | 1895 | 380 | 41 |
 | Ehrlich | Beila | 1895 | 386 | 76 |
@@ -31,7 +31,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Ehrlich | Rachel | 1895 | 7 | 162 |
 | Eilend [?] | Samuel | 1895 | 11 | 181 |
 | Ezryl | Salomon | 1895 | 21 | 245 |
-| Eichenholz | niezywo urodzone (stillborn) | 1895 | 25 | 265 |
+| Eichenholz | niezywo urodzone | 1895 | 25 | 265 |
 | Eberstark | Beila | 1895 | 30 | 299 |
 | Engel | Juda | 1895 | 39 | 348 |
 | Eisen | Isze [?] | 1895 | 40 | 358 |
@@ -39,10 +39,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Edelstein | Golda | 1896 | 43 | 8 |
 | Eisen | Feiga | 1896 | 48 | 41 |
 | Emer | Lea | 1896 | 49 | 47 |
-| Ebendorf [?] | niezywo urodzone (stillborn) | 1896 | 57 | 93 |
+| Ebendorf [?] | niezywo urodzone | 1896 | 57 | 93 |
 | Eilbaum | Naftali | 1896 | 59 | 103 |
 | Eichenholz | Aron Samuel | 1896 | 59 | 107 |
-| Eppel [?] | niezywo urodzone (stillborn) | 1896 | 66 | 145 |
+| Eppel [?] | niezywo urodzone | 1896 | 66 | 145 |
 | Eberholz [?] | Hersz | 1896 | 71 | 180 |
 | Eichenholz | Israel Aron | 1896 | 90 | 289 |
 
@@ -50,22 +50,22 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Eilweiss | Herzlke [?] | 1897 | 101 | 52 (check mark in margin) |
-| Emer | Elias Benjamin | 1897 | 103 | 64 (check mark in margin) |
-| Einspruch | Mayer | 1897 | 105 | 75 (check mark in margin) |
-| Ettinger | niezywo urodzone (stillborn) | 1897 | 112 | 120 |
+| Eilweiss | Herzlke [?] | 1897 | 101 | 52 (✓ na marginesie) |
+| Emer | Elias Benjamin | 1897 | 103 | 64 (✓ na marginesie) |
+| Einspruch | Mayer | 1897 | 105 | 75 (✓ na marginesie) |
+| Ettinger | niezywo urodzone | 1897 | 112 | 120 |
 | Eberholz [?] | Chana | 1897 | 113 | 121 |
 | Epstein | Feiga | 1897 | 135 | 256 |
-| Eberholz [?] | Mendel | 1898 | 158 | 69 (check mark in margin) |
+| Eberholz [?] | Mendel | 1898 | 158 | 69 (✓ na marginesie) |
 | Epstein | nie zyjaco urodzone [?] | 1898 | 167 | 124 |
 | Engel | Ester | 1898 | 171 | 157 |
-| Eisenberg | Israel | 1898 | 174 | 168 (check mark in margin) |
-| Eisen | Paul | 1898 | 189 | 254 (check mark in margin) |
-| Ehrman | Alline [?] | 1899 | 23 | 137 (check mark in margin) |
-| Eder | Tomasz [?] | 1899 | 24 | 143 (check mark in margin) |
+| Eisenberg | Israel | 1898 | 174 | 168 (✓ na marginesie) |
+| Eisen | Paul | 1898 | 189 | 254 (✓ na marginesie) |
+| Ehrman | Alline [?] | 1899 | 23 | 137 (✓ na marginesie) |
+| Eder | Tomasz [?] | 1899 | 24 | 143 (✓ na marginesie) |
 | Eisen | Beile | 1899 | 28 | 166 |
-| Engel | Juda | 1899 | 43 | 253 (check mark and 4 in margin) |
-| Epstein | Dawid Salomon | 1899 | 46 | 272 (check mark in margin) |
+| Engel | Juda | 1899 | 43 | 253 (✓ i 4 na marginesie) |
+| Epstein | Dawid Salomon | 1899 | 46 | 272 (✓ na marginesie) |
 | Ehrman | Helena Sara | 1899 | 48 | 284 |
 | Eisner | Golde | 1899 | 50 | 298 |
 | Engelberg | Feiga Sara | 1899 | 56 | 332 |

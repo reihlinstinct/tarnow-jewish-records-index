@@ -28,6 +28,6 @@ description: "Index entries for the surname Tirschfeld in the Jewish civil regis
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| bez imienia (unnamed) | 1899 | 46 | 273 | 396 |  | [scan 155](../tarnow/55222/indexes/deaths-1877-1899/scan-155) | [scan 155](https://photos.szukajwarchiwach.gov.pl/1c21ad6aef22e075e6ac2e2ca9f4301facbedbe744653c7980972b43efe1eba9_max) |
+| bez imienia | 1899 | 46 | 273 | 396 |  | [scan 155](../tarnow/55222/indexes/deaths-1877-1899/scan-155) | [scan 155](https://photos.szukajwarchiwach.gov.pl/1c21ad6aef22e075e6ac2e2ca9f4301facbedbe744653c7980972b43efe1eba9_max) |
 
 [Back to the surname list](index)

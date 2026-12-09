@@ -28,7 +28,7 @@ description: "Index entries for the surname Tepfer in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1890 | 154 | 273 | 392 |  | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
+| umarla bez imienia | 1890 | 154 | 273 | 392 |  | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
 | Chaskel | 1894 | 344 | 147 | 394 |  | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
 | Leib | 1895 | 375 | 7 | 394 |  | [scan 154](../tarnow/55222/indexes/deaths-1877-1899/scan-154) | [scan 154](https://photos.szukajwarchiwach.gov.pl/b0da29643842c46c3d2580c53065ef352a9c122f130520b2f2100f5de2452d53_max) |
 

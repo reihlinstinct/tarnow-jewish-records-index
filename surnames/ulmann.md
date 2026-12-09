@@ -28,7 +28,7 @@ description: "Index entries for the surname Ulmann in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1882 | 78 | 29 | 409 | surname [?] | [scan 156](../tarnow/55222/indexes/deaths-1877-1899/scan-156) | [scan 156](https://photos.szukajwarchiwach.gov.pl/561fa4795e2b90d4966d66bf6ec34482910e6939578d9874d053bad3448a5e2c_max) |
+| umarla bez imienia | 1882 | 78 | 29 | 409 | surname [?] | [scan 156](../tarnow/55222/indexes/deaths-1877-1899/scan-156) | [scan 156](https://photos.szukajwarchiwach.gov.pl/561fa4795e2b90d4966d66bf6ec34482910e6939578d9874d053bad3448a5e2c_max) |
 | Michal | 1882 | 127 | 319 | 409 | given [?] | [scan 156](../tarnow/55222/indexes/deaths-1877-1899/scan-156) | [scan 156](https://photos.szukajwarchiwach.gov.pl/561fa4795e2b90d4966d66bf6ec34482910e6939578d9874d053bad3448a5e2c_max) |
 
 [Back to the surname list](index)

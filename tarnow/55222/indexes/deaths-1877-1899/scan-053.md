@@ -25,26 +25,26 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Goldfinger | Alter | 1896 | 91 | 296 |
 | Gross | Szeindel Dwora | 1896 | 91 | 297 |
 | Grunfeld | Jakob Mojzesz | 1896 | 92 | 302 |
-| Grunhut | Bernard | 1897 | 93 | 6 (check mark) |
+| Grunhut | Bernard | 1897 | 93 | 6 (✓) |
 | Grobluch [?] | Rachel (: Rozia [?] :) | 1897 | 95 | 16 |
-| Gutwirth | umarla bez imienia (died unnamed) | 1897 | 96 | 22 |
-| Gans | Jozefa | 1897 | 97 | 30 (check mark) |
-| Glinek [?] | Mayer Leib | 1897 | 98 | 32 (check mark) |
-| Gebel | Mete [?] | 1897 | 99 | 38 (check mark) |
-| Goldberg | Szye | 1897 | 100 | 44 (check mark) |
+| Gutwirth | umarla bez imienia | 1897 | 96 | 22 |
+| Gans | Jozefa | 1897 | 97 | 30 (✓) |
+| Glinek [?] | Mayer Leib | 1897 | 98 | 32 (✓) |
+| Gebel | Mete [?] | 1897 | 99 | 38 (✓) |
+| Goldberg | Szye | 1897 | 100 | 44 (✓) |
 | Gans | Rachel | 1897 | 101 | 50 |
 | Grunstein | Dobra | 1897 | 101 | 51 |
-| Grobbuch [?] | Herman | 1897 | 103 | 66 (check mark) |
+| Grobbuch [?] | Herman | 1897 | 103 | 66 (✓) |
 | Goldsand [?] | Sara Rachel | 1897 | 107 | 88 |
 | Grobbuch [?] | Rachel | 1897 | 108 | 94 |
-| Ganger [?] | Abraham | 1897 | 111 | 110 (check mark) |
+| Ganger [?] | Abraham | 1897 | 111 | 110 (✓) |
 | Grun | Hena (: Chana Grun :) | 1897 | 111 | 111 |
 | Goldklang | Helena | 1897 | 113 | 126 |
 | Gewurz | Taube | 1897 | 115 | 136 |
 | Goldstein | Perl | 1897 | 122 | 176 |
 | Gewurz | Gusta (: Gitel :) | 1897 | 122 | 179 |
 | Gast | Wita [?] | 1897 | 127 | 207 |
-| Grun | Josef | 1897 | 129 | 221 (check mark) |
+| Grun | Josef | 1897 | 129 | 221 (✓) |
 
 ## Page 123
 
@@ -52,24 +52,24 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Goldwerth | Hany [?] (: Feiga Rechel :) | 1897 | 132 | 238 |
 | Gross | Lea | 1897 | 133 | 244 |
-| Gertler | niezywo urodzone (stillborn) | 1897 | 135 | 252 |
+| Gertler | niezywo urodzone | 1897 | 135 | 252 |
 | Galler | Ester Matka | 1897 | 137 | 264 |
 | Galicer | Frymet | 1897 | 137 | 268 |
 | Gehl [?] | Taube | 1897 | 138 | 275 |
-| Galler | Baruch Kopel | 1897 | 139 | 276 (check mark) |
+| Galler | Baruch Kopel | 1897 | 139 | 276 (✓) |
 | Gross | Blume | 1897 | 139 | 281 |
-| Gewurz | niezywo urodzone (stillborn) | 1897 | 140 | 282 |
+| Gewurz | niezywo urodzone | 1897 | 140 | 282 |
 | Grunstein | Rachela | 1897 | 142 | - |
 | Goldberg | Fradel | 1897 | 143 | 300 |
-| Gelia [?] | umarla bez imienia (died unnamed) | 1897 | 145 | 311 |
-| Gunter [?] | Dawid | 1898 | 147 | 6 (check mark) |
-| Goldstein | Abraham | 1898 | 148 | 12 (check mark) |
+| Gelia [?] | umarla bez imienia | 1897 | 145 | 311 |
+| Gunter [?] | Dawid | 1898 | 147 | 6 (✓) |
+| Goldstein | Abraham | 1898 | 148 | 12 (✓) |
 | Gehl [?] | Itte | 1898 | 153 | 40 |
-| Grunhut | Abe | 1898 | 156 | 60 (check mark) |
+| Grunhut | Abe | 1898 | 156 | 60 (✓) |
 | Gerslonowicz [?] | Rachel | 1898 | 161 | 90 |
-| Granicer | bez imienia (without name) | 1898 | 162 | 94 |
+| Granicer | bez imienia | 1898 | 162 | 94 |
 | Gross | Necha | 1898 | 164 | 106 |
 | Grobbuch [?] | Rachel | 1898 | 166 | 115 |
 | Gotzler | Hersz | 1898 | 176 | 175 |
-| Garfunkel | Samuel Markus | 1898 | 179 | 193 (check mark) |
+| Garfunkel | Samuel Markus | 1898 | 179 | 193 (✓) |
 | Guttenberg | Elle Cywie [?] | 1898 | 179 | 197 |

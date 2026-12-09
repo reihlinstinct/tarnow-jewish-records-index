@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Horn | Feiwel (margin: Tom 8) | 1877 | 6 | 35 |
+| Horn | Feiwel (margines: Tom 8) | 1877 | 6 | 35 |
 | Hutmacher | Hersz | 1877 | 11 | 63 |
 | Hartman | Rywka Rachel | 1877 | 20 | 115 |
 | Herz | Abraham Izak | 1877 | 20 | 119 |
@@ -43,7 +43,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Hollander | Rachel | 1878 | 74 | 83 |
 | Hirsch | Perl Lea | 1878 | 80 | 118 |
 | Hollander | Feiga | 1878 | 85 | 146 |
-| Hamer | niezywo urodzone (stillborn) | 1878 | 87 | 162 |
+| Hamer | niezywo urodzone | 1878 | 87 | 162 |
 | Hofried [?] | Sara | 1878 | 89 | 172 |
 | Horn | Aszer Selig | 1878 | 89 | 174 |
 | Hollander | Chaym | 1878 | 91 | 184 |

@@ -28,7 +28,7 @@ description: "Index entries for the surname Wandstein in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1879 | 153 | 198 | 424 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
+| niezywo urodzone | 1879 | 153 | 198 | 424 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
 | Paulina p. Pesl f. | 1891 | 210 | 307 | 434 | given [?] | [scan 166](../tarnow/55222/indexes/deaths-1877-1899/scan-166) | [scan 166](https://photos.szukajwarchiwach.gov.pl/0806a342085c86a4ee252ff0474a0dc139d9f4c147b6277371a4bae5a41d3d2c_max) |
 
 [Back to the surname list](index)

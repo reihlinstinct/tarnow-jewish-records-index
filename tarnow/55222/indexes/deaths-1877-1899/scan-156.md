@@ -27,8 +27,8 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Unterberger | Markus [?] | 1878 | 16 | 154 |
 | Ungar | Gittel | 1879 | 134 | 81 |
 | Unterberger | Chaym [?] | 1879 | 142 | 131 |
-| Unterberger | niezywo urodzone (stillborn) | 1880 | 169 | 6 |
-| Unterberger | umarla bez imienia (died unnamed) | 1880 | 171 | 18 |
+| Unterberger | niezywo urodzone | 1880 | 169 | 6 |
+| Unterberger | umarla bez imienia | 1880 | 171 | 18 |
 | Ungar | Dawid | 1880 | 193 | 148 |
 | Unterberger | Sara Feymet [?] | 1880 | 219 | 306 |
 | Unterberger | Basia [?] | 1880 | 221 | 313 |
@@ -41,7 +41,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Unterberger | Basia | 1881 | 59 | 297 |
 | Unterberger | Rachel | 1881 | 63 | 377 |
 | Unterberger | Mendel | 1882 | 34 | 4 |
-| Ulmann [?] | umarla bez imienia (died unnamed) | 1882 | 78 | 29 |
+| Ulmann [?] | umarla bez imienia | 1882 | 78 | 29 |
 | Unterberger | Rebekka [?] | 1882 | 81 | 44 |
 | Ulmann | Michal [?] | 1882 | 127 | 319 |
 | Ury | Sara | 1883 | 130 | 5 |

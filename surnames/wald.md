@@ -28,13 +28,13 @@ description: "Index entries for the surname Wald in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1879 | 151 | 185 | 424 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
-| niezywo urodzone (stillborn) | 1880 | 1 | 418 | 426 |  | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
+| umarla bez imienia | 1879 | 151 | 185 | 424 |  | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
+| niezywo urodzone | 1880 | 1 | 418 | 426 |  | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
 | Israel Jossel Gottgetreu | 1880 | 187 | 125 | 425 | given [?] | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
 | Baruch Moses | 1880 | 196 | 163 | 425 | given [?] | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
 | Moses | 1880 | 208 | 239 | 425 | given [?] | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
 | Israel Mendel | 1883 | 143 | 81 | 428 | given [?] | [scan 163](../tarnow/55222/indexes/deaths-1877-1899/scan-163) | [scan 163](https://photos.szukajwarchiwach.gov.pl/7b4d58641580b44d83edcbecc6de7c8898f56dcb8175dfb12b2c036f5500cd1f_max) |
-| niezywo urodzone (stillborn) | 1884 | 226 | 312 | 429 |  | [scan 163](../tarnow/55222/indexes/deaths-1877-1899/scan-163) | [scan 163](https://photos.szukajwarchiwach.gov.pl/7b4d58641580b44d83edcbecc6de7c8898f56dcb8175dfb12b2c036f5500cd1f_max) |
+| niezywo urodzone | 1884 | 226 | 312 | 429 |  | [scan 163](../tarnow/55222/indexes/deaths-1877-1899/scan-163) | [scan 163](https://photos.szukajwarchiwach.gov.pl/7b4d58641580b44d83edcbecc6de7c8898f56dcb8175dfb12b2c036f5500cd1f_max) |
 | Rywka | 1885 | 250 | 99 | 429 | given [?] | [scan 163](../tarnow/55222/indexes/deaths-1877-1899/scan-163) | [scan 163](https://photos.szukajwarchiwach.gov.pl/7b4d58641580b44d83edcbecc6de7c8898f56dcb8175dfb12b2c036f5500cd1f_max) |
 | Rela | 1889 | 59 | 11 | 432 | given [?] | [scan 165](../tarnow/55222/indexes/deaths-1877-1899/scan-165) | [scan 165](https://photos.szukajwarchiwach.gov.pl/4734e5a095f8707fe55a9e058ffaa8684ecfc3f0813e1f5c168cab175b45215b_max) |
 | Herz | 1889 | 96 | 231 | 433 | given [?] | [scan 165](../tarnow/55222/indexes/deaths-1877-1899/scan-165) | [scan 165](https://photos.szukajwarchiwach.gov.pl/4734e5a095f8707fe55a9e058ffaa8684ecfc3f0813e1f5c168cab175b45215b_max) |

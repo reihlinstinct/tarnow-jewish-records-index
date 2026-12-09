@@ -22,7 +22,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Grau [?] | Berl | 1893 | 276 | 54 |
-| Galicer | niezywo urodzone (stillborn) | 1893 | 280 | 78 |
+| Galicer | niezywo urodzone | 1893 | 280 | 78 |
 | Glaser [?] | Jakob | 1893 | 283 | 99 |
 | Gutenberg | Berl | 1893 | 284 | 103 |
 | Gintel | Salomon | 1893 | 286 | 118 |
@@ -32,7 +32,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Geiger | Sabina | 1893 | 303 | - |
 | Gewurz | Mendel | 1893 | 309 | 254 |
 | Gewurz | Balbina Blume | 1893 | 310 | 257 |
-| Goldberg | niezywo urodzone (stillborn) | 1893 | 310 | 260 |
+| Goldberg | niezywo urodzone | 1893 | 310 | 260 |
 | Gehl [?] | Israel Wolf | 1893 | 311 | 266 |
 | Gelb | Marya | 1893 | 311 | 267 |
 | Goldberg | Mojzesz | 1893 | 314 | 282 |
@@ -55,7 +55,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Gewurz | Blume | 1894 | 349 | 176 |
 | Grunspan | Ruchel | 1894 | 349 | 180 |
 | Grunfeld | Chana | 1894 | 351 | 192 |
-| Goldzahler | umarla bez imienia (died unnamed) | 1894 | 352 | 198 |
+| Goldzahler | umarla bez imienia | 1894 | 352 | 198 |
 | Grunfeld | Leib | 1894 | 353 | 199 |
 | Grunfeld | Izak | 1894 | 353 | 200 |
 | Goldman | Israel Ber | 1894 | 361 | 252 |

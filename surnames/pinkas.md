@@ -28,7 +28,7 @@ description: "Index entries for the surname Pinkas in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1898 | 151 | 27 | 286 | surname [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
-| niezywo urodzone (stillborn) | 1898 | 151 | 27 | 286 | surname [?] pozycyj [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
+| niezywo urodzone | 1898 | 151 | 27 | 286 | surname [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
+| niezywo urodzone | 1898 | 151 | 27 | 286 | surname [?] pozycyj [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
 
 [Back to the surname list](index)

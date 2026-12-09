@@ -34,26 +34,26 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kulsberg [?] | Beile [?] | 1882 | 108 | 209 |
 | Knadrachstein [?] | Jozef | 1882 | 108 | 210 |
 | Klein | Blume | 1882 | 111 | 224 |
-| Kestelman [?] | niezywo urodzone (stillborn) | 1882 | 113 | 231 |
+| Kestelman [?] | niezywo urodzone | 1882 | 113 | 231 |
 | Kleinhandler | Hene [?] | 1882 | 121 | 234 |
-| Kahil [?] | niezywo urodzone (stillborn) | 1882 | 126 | 317 |
+| Kahil [?] | niezywo urodzone | 1882 | 126 | 317 |
 | Kalender | Abraham | 1882 | 128 | 325 |
 | Kurz | Chana Rachel | 1882 | 129 | 331 |
-| Knoblauch | umarla bez imienia (died unnamed) | 1883 | 131 | 8 |
+| Knoblauch | umarla bez imienia | 1883 | 131 | 8 |
 | Kornmehl | Eliazar Mayer [?] | 1883 | 131 | 9 |
 | Korn | Sara Pesel | 1883 | 132 | 16 |
 | Kleinman | Seim [?] | 1883 | 133 | 27 |
-| Kleinman | umarla bez imienia (died unnamed) | 1883 | 136 | 37 |
+| Kleinman | umarla bez imienia | 1883 | 136 | 37 |
 | Klein | Markus Dawid | 1883 | 136 | 39 |
-| Kupschier [?] | umarla bez imienia (died unnamed) | 1883 | 138 | 48 |
-| Korn | umarla bez imienia (died unnamed) | 1883 | 141 | 68 |
+| Kupschier [?] | umarla bez imienia | 1883 | 138 | 48 |
+| Korn | umarla bez imienia | 1883 | 141 | 68 |
 
 ## Page 177
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Kannerlech [?] | Hinde [?] | 1883 | 141 | 70 |
-| Kurz | niezywo urodzone (stillborn) | 1883 | 147 | 76 |
+| Kurz | niezywo urodzone | 1883 | 147 | 76 |
 | Kryfferman [?] | Martin Benjamin [?] | 1883 | 144 [?] | 79 |
 | Kuffer [?] | Dawid Michal [?] | 1883 | 147 | 105 |
 | Krohane | Hene Wolf [?] | 1883 | 151 | 120 |
@@ -67,7 +67,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kleinhandler | Matka Dwora | 1883 | 169 | 217 |
 | Katz [?] | Feiwel | 1883 | 171 | 233 |
 | Katz [?] | Mehenye [?] | 1883 | 172 | 243 |
-| Konigsdorf [?] | umarla bez imienia (died unnamed) | 1883 | 174 | 255 |
+| Konigsdorf [?] | umarla bez imienia | 1883 | 174 | 255 |
 | Kadem [?] | Abraham | 1884 | 175 | 1 |
 | Krohane | Wolf | 1884 | 176 | 5 |
 | Kufenberg [?] | Rywka | 1884 | 177 | 13 |
@@ -75,5 +75,5 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Krohane | Feiga Rachel [?] | 1884 | 180 | 31 |
 | Kugel [?] | Myna [?] | 1884 | 180 | 32 |
 | Kuhmer [?] | Chana | 1884 | 180 | 34 |
-| Korn | niezywo urodzone (stillborn) | 1884 | 181 | 38 |
+| Korn | niezywo urodzone | 1884 | 181 | 38 |
 | Korn | Hersz | 1884 | 181 | 39 |

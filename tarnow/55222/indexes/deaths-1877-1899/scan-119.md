@@ -25,7 +25,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Ronnet [?] | Dawid [?] | 1886 | 310 | 157 [?] |
 | Rafkin [?] | Israel Mojzesz [?] | 1886 | 312 | 164 [?] |
 | Riemer [?] | Rijutka Lea [?] | 1886 | 315 | 186 |
-| Rubin [?] | niezywo urodzone (stillborn) [?] | 1886 | 319 | 208 [?] |
+| Rubin [?] | niezywo urodzone [?] | 1886 | 319 | 208 [?] |
 | Rubin [?] | Rifra [?] | 1886 | 319 | 209 [?] |
 | Rubin [?] | Sara [?] | 1886 | 324 | 235 [?] |
 | Rittler [?] | Matthus [?] | 1886 | 325 | 242 |
@@ -37,7 +37,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Rester [?] | Salomon (: Joulem :) [?] | 1887 | 340 | 63 |
 | Rottenberg | Gerson Rathis [?] | 1887 | 346 | 87 [?] |
 | Rapaport | Jakob [?] | 1887 | 348 | 98 [?] |
-| Rudner [?] | umarla bez imienia (died unnamed) [?] | 1887 | 356 | 149 [?] |
+| Rudner [?] | umarla bez imienia [?] | 1887 | 356 | 149 [?] |
 | Ressler [?] | Chana [?] | 1887 | 358 | 162 [?] |
 | Ryll [?] | Salomon [?] | 1887 | 360 | 170 [?] |
 | Roth [?] | Jochwel [?] | 1887 | 366 | 205 [?] |
@@ -56,10 +56,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Rottenberg | Salomon Leib [?] | 1888 | 17 | 88 [?] |
 | Rosenfeld [?] | Rivel Blume [?] | 1888 | 21 | 99 [?] |
 | Reizes [?] | Adolf [?] | 1888 | 28 | 147 [?] |
-| Rester [?] | umarla bez imienia (died unnamed) [?] | 1888 | 30 | 157 [?] |
+| Rester [?] | umarla bez imienia [?] | 1888 | 30 | 157 [?] |
 | Reich [?] | Marjem [?] | 1888 | 34 | 177 [?] |
 | Riemer [?] | Cypra [?] | 1888 | 36 | 186 [?] |
-| Rudner [?] | umarla bez imienia (died unnamed) [?] | 1888 | 37 | 191 [?] |
+| Rudner [?] | umarla bez imienia [?] | 1888 | 37 | 191 [?] |
 | Rosenberg | Fischel [?] | 1888 | 42 | 224 [?] |
 | Ringelheim [?] | Anna Friederica [?] | 1888 | 47 | 225 [?] |
 | Rauschwald [?] | Feiga [?] | 1888 | 48 | 257 [?] |
@@ -67,16 +67,16 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Roth [?] | Wolf [?] | 1889 | 63 | 35 [?] |
 | Reichwald [?] | Beile [?] | 1889 | 68 | 62 [?] |
 | Reiber [?] | Dawid Roja [?] | 1889 | 70 | 85 [?] |
-| Rosenberg | niezywo urodzone (stillborn) [?] | 1889 | 72 | 88 [?] |
+| Rosenberg | niezywo urodzone [?] | 1889 | 72 | 88 [?] |
 | Reifen [?] | Wolf [?] | 1889 | 78 | 124 [?] |
 | Richter [?] | Chaja Dile [?] | 1889 | 81 | 140 [?] |
 | Reimer [?] | Mayer [?] | 1889 | 84 | 160 [?] |
 | Richter [?] | Jokiu Gitel [?] | 1889 | 85 | 168 [?] |
 | Rausch [?] | Racu [?] | 1889 | 87 | 177 [?] |
 | Reichard [?] | Irene [?] | 1889 | 88 | 182 [?] |
-| Rosenblau [?] | umarla bez imienia (died unnamed) [?] | 1889 | 89 | 192 [?] |
+| Rosenblau [?] | umarla bez imienia [?] | 1889 | 89 | 192 [?] |
 | Reinhold [?] | Chana Brana [?] | 1889 | 91 | 200 [?] |
-| Reiter [?] | niezywo urodzone (stillborn) [?] | 1889 | 94 | 220 [?] |
-| Rauwer [?] | niezywo urodzone (stillborn) [?] | 1889 | 96 | 239 [?] |
+| Reiter [?] | niezywo urodzone [?] | 1889 | 94 | 220 [?] |
+| Rauwer [?] | niezywo urodzone [?] | 1889 | 96 | 239 [?] |
 | Riemer [?] | Sare [?] | 1889 | 96 | 250 [?] |
-| Reider [?] | niezywo urodzone (stillborn) [?] | 1889 | 96 | 250 [?] |
+| Reider [?] | niezywo urodzone [?] | 1889 | 96 | 250 [?] |

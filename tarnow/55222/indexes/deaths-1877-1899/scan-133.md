@@ -36,7 +36,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schindel | Rosa | 1884 | 203 | 172 [?] |
 | Schmuel [?] | Ernestyna Ester [?] | 1884 | 203 | 173 |
 | Sturm [?] | Naf [?] | 1884 | 204 | 176 |
-| Spiegel | umarla bez imienia (died unnamed) | 1884 | 205 | 182 |
+| Spiegel | umarla bez imienia | 1884 | 205 | 182 |
 | Schein [?] | Hirsch Abraham | 1884 | 205 | 185 |
 | Sturm [?] | Chaja | 1884 | 206 | 189 |
 | Syna [?] | Lea | 1884 | 206 | 190 |

@@ -1,11 +1,11 @@
 ---
-title: "Hochhauser  / Hollander [overwritten] - Tarnow Jewish records index"
-description: "Index entries for the surname Hochhauser  / Hollander [overwritten] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+title: "Hamer cyli Kamer [tak zapisano: "Hamer czyli Kamer"] - Tarnow Jewish records index"
+description: "Index entries for the surname Hamer cyli Kamer [tak zapisano: "Hamer czyli Kamer"] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
 ---
 
-# Hochhauser  / Hollander [overwritten]
+# Hamer cyli Kamer [tak zapisano: "Hamer czyli Kamer"]
 
-1 index entry, deaths 1887-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+1 index entry, deaths 1878-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,6 @@ description: "Index entries for the surname Hochhauser  / Hollander [overwritten
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Mendel | 1887 | 378 | 282 | 134 | surname [?] | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
+| Feige | 1878 | 97 | 217 | 128 |  | [scan 56](../tarnow/55222/indexes/deaths-1877-1899/scan-056) | [scan 56](https://photos.szukajwarchiwach.gov.pl/9130f9047597127e64ab98c937c89802229339c5df0782b81293c414839365a7_max) |
 
 [Back to the surname list](index)

@@ -28,7 +28,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Zangen | Perl [?] | 1878 | 92 | 187 |
 | Zanger | Dwora [?] | 1878 | 99 | 234 |
 | Zieger | Justman [?] | 1878 | 114 | 319 |
-| Zymet | umarla bez imienia (died unnamed) | 1878 | 115 | 326 |
+| Zymet | umarla bez imienia | 1878 | 115 | 326 |
 | Zieger | Salomon Getzel [?] | 1880 | 147 | 82 |
 | Zweifach | Salomon Mayer [?] | 1881 | 35 | 151 |
 | Zimmerman | Dawid | 1882 | 94 | 151 |
@@ -43,7 +43,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Zangen | Leib [?] | 1887 | 358 | 158 |
 | Zimetbaum [?] | Chaim Samuel [?] | 1887 | 361 | 178 |
 | Zimer [?] | Feiga [?] | 1887 | 2 | 304 |
-| Zimerman | niezywo urodzone (stillborn) | 1889 | 78 | 121 |
+| Zimerman | niezywo urodzone | 1889 | 78 | 121 |
 | Zweckschenbaum [?] | Salomon Jakob [?] | 1889 | 82 | 149 |
 | Zukerman | Myzisz [?] | 1891 | 160 | 12 |
 | Zukerman | Chana [?] | 1891 | 176 | 105 |

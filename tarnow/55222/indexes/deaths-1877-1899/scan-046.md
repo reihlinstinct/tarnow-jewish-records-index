@@ -23,14 +23,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Granicer | Samuel Zanwel [?] | 1881 | 42 | 198 |
 | Gestring | Juda Leib | 1881 | 44 | 205 |
-| Grosbart [?] | niezywo urodzone (stillborn) | 1881 | 46 | 219 |
+| Grosbart [?] | niezywo urodzone | 1881 | 46 | 219 |
 | Goldfarb | Eliezer | 1881 | 47 | 224 |
 | Grun | Chaym | 1881 | 47 | 226 |
 | Goldfarb | Rachel | 1881 | 48 | 229 |
-| Goldberg | umarla bez imienia (died unnamed) | 1881 | 49 | 237 |
+| Goldberg | umarla bez imienia | 1881 | 49 | 237 |
 | Gutman | Chana | 1881 | 53 | 263 |
-| Grobbuch [?] | niezywo urodzone (stillborn) | 1881 | 58 | 292 |
-| Gutenberg | niezywo urodzone (stillborn) | 1881 | 62 | 314 |
+| Grobbuch [?] | niezywo urodzone | 1881 | 58 | 292 |
+| Gutenberg | niezywo urodzone | 1881 | 62 | 314 |
 | Grunspan | Benjamin | 1881 | 65 | 332 |
 | Gepfler [?] | Sara | 1881 | 65 | 333 |
 | Grossbart | Chaym Schye [?] | 1881 | 67 | 357 |
@@ -47,7 +47,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Geller | Jety [?] | 1882 | 90 | 102 |
 | Grunhut | Jakob | 1882 | 93 | 120 |
 | Garfunkel | Urysz [?] | 1882 | 96 | 138 |
-| Granicer | umarla bez imienia (died unnamed) | 1882 | 107 | 170 |
+| Granicer | umarla bez imienia | 1882 | 107 | 170 |
 | Goldfarb | Israel | 1882 | 105 | 188 |
 
 ## Page 109
@@ -62,13 +62,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Grunfeld | Jol [?] | 1882 | 116 | 256 |
 | Gutenberg | Berta | 1882 | 117 | 259 |
 | Gutenberg | Ola Cyje [?] | 1882 | 118 | 265 |
-| Grunberg | umarla bez imienia (died unnamed) | 1882 | 123 | 295 |
+| Grunberg | umarla bez imienia | 1882 | 123 | 295 |
 | Gutel [?] | Hersz | 1882 | 123 | 299 |
 | Gross | Rywka Rachel | 1882 | 124 | 303 |
-| Goldwerth | umarla bez imienia (died unnamed) | 1882 | 125 | 309 |
-| Grobbuch [?] | niezywo urodzone (stillborn) | 1882 | 125 | 310 |
-| Grobbuch [?] | niezywo urodzone (stillborn) | 1882 | 125 | 311 |
-| Grunhut | umarla bez imienia (died unnamed) | 1882 | 126 | 315 |
+| Goldwerth | umarla bez imienia | 1882 | 125 | 309 |
+| Grobbuch [?] | niezywo urodzone | 1882 | 125 | 310 |
+| Grobbuch [?] | niezywo urodzone | 1882 | 125 | 311 |
+| Grunhut | umarla bez imienia | 1882 | 126 | 315 |
 | Gumprecht | Jakob Joel | 1883 | 134 | 25 |
 | Gruszwer [?] | Rywka | 1883 | 139 | 59 |
 | Gross | Elias Chaim | 1883 | 140 | 60 |
@@ -79,7 +79,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Granicer | Marjem | 1883 | 150 | 120 |
 | Goldsand [?] | Matka | 1883 | 150 | 124 |
 | Goldstein | Sosia | 1883 | 151 | 127 |
-| Grunbaum | umarla bez imienia (died unnamed) | 1883 | 152 | 135 |
+| Grunbaum | umarla bez imienia | 1883 | 152 | 135 |
 | Grun | Hersz | 1883 | 154 | 141 |
 | Goldman | Izak | 1883 | 155 | 150 |
 | Glasscheib | Chana | 1883 | 157 | 155 |

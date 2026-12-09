@@ -62,12 +62,12 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wolf | Rachel [?] | 1894 | 359 | 240 |
 | Wagner | Leib [?] | 1894 | 366 | 282 |
 | Winder | Rachel [?] | 1894 | 369 | 297 |
-| Wachsman [?] | niezywo urodzone (stillborn) | 1894 | 369 | 299 |
+| Wachsman [?] | niezywo urodzone | 1894 | 369 | 299 |
 | Wadler [?] | Maryem [?] | 1895 | 374 | 4 |
 | Wildstein | Ernestyna [?] | 1895 | 376 | 15 |
 | Wasserman | Hinde [?] | 1895 | 377 | 21 |
 | Weintraub | Maryem [?] | 1895 | 380 | 40 |
-| Weinig [?] | niezywo urodzone (stillborn) | 1895 | 385 | 69 |
+| Weinig [?] | niezywo urodzone | 1895 | 385 | 69 |
 | Weindler [?] | Izak Uninu [?] | 1895 | 386 | 73 |
 | Weinfeld | Samuel [?] | 1895 | 390 | 98 |
 | Weinberger | Rywka [?] | 1895 | 3 | 136 |

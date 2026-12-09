@@ -35,6 +35,6 @@ description: "Index entries for the surname Horowitz in the Jewish civil registr
 | Abraham | 1892 | 224 | 41 | 137 |  | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
 | Reizel Rachel | 1895 | 24 | 264 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
 | Ruchel | 1895 | 29 | 288 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
-| bez imienia (without name) | 1898 | 163 | 99 | 142 |  | [scan 63](../tarnow/55222/indexes/deaths-1877-1899/scan-063) | [scan 63](https://photos.szukajwarchiwach.gov.pl/9e811b6dfcf56adfe0af699ab985fdbc78921122a23b0402a44f9b36da48c36e_max) |
+| bez imienia | 1898 | 163 | 99 | 142 |  | [scan 63](../tarnow/55222/indexes/deaths-1877-1899/scan-063) | [scan 63](https://photos.szukajwarchiwach.gov.pl/9e811b6dfcf56adfe0af699ab985fdbc78921122a23b0402a44f9b36da48c36e_max) |
 
 [Back to the surname list](index)

@@ -23,7 +23,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Liftant [?] | Dawid | 1880 | 193 | 150 |
 | Linzer [?] | Wolf Mayer | 1880 | 194 | 151 |
-| Liebel [?] | umarla bez imienia (died unnamed) | 1880 | 194 | 154 |
+| Liebel [?] | umarla bez imienia | 1880 | 194 | 154 |
 | Landman [?] | Brattes [?] | 1880 | 194 | 156 |
 | Landau | Elies [?] | 1880 | 198 | 177 |
 | Leber [?] | Rijotta [?] | 1880 | 204 | 213 |
@@ -71,11 +71,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Leichter [?] | Brattes [?] | 1881 | 44 | 208 |
 | Laufer | Perl [?] | 1881 | 48 | 234 |
 | Lanzenberg [?] | Jozef | 1881 | 50 | 242 |
-| Landau [?] | umarla bez imienia (died unnamed) | 1881 | 50 | 243 |
+| Landau [?] | umarla bez imienia | 1881 | 50 | 243 |
 | Lauber [?] | Freude | 1881 | 57 | 256 |
 | Lewy [?] | Reirel [?] | 1881 | 55 | 274 [?] |
 | Lichtenberg | Naftali Eisow [?] | 1881 | 57 | 284 [?] |
 | Landman [?] | Scheindel | 1881 | 64 | 316 |
 | Leinwand [?] | Sara [?] | 1881 | 65 | 331 |
-| Lupel [?] | umarla bez imienia (died unnamed) | 1881 | 65 | 335 |
+| Lupel [?] | umarla bez imienia | 1881 | 65 | 335 |
 | Loffelholz [?] | Benjamin | 1881 | 66 | 337 |

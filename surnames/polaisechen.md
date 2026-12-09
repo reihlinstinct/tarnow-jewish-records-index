@@ -28,6 +28,6 @@ description: "Index entries for the surname Polaisechen in the Jewish civil regi
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1891 | 201 | 257 | 285 | surname [?] | [scan 112](../tarnow/55222/indexes/deaths-1877-1899/scan-112) | [scan 112](https://photos.szukajwarchiwach.gov.pl/0e42450820c197d561dae12c6c17eebdf1ec48f6fc7cce8bab08ebf25864faa4_max) |
+| niezywo urodzone | 1891 | 201 | 257 | 285 | surname [?] | [scan 112](../tarnow/55222/indexes/deaths-1877-1899/scan-112) | [scan 112](https://photos.szukajwarchiwach.gov.pl/0e42450820c197d561dae12c6c17eebdf1ec48f6fc7cce8bab08ebf25864faa4_max) |
 
 [Back to the surname list](index)

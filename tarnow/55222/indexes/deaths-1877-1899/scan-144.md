@@ -22,7 +22,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Sturiel [?] | Myzisz [?] | 1894 | 323 | 20 |
-| Steinreich | niezywo urodzone (stillborn) | 1894 | 323 | 24 |
+| Steinreich | niezywo urodzone | 1894 | 323 | 24 |
 | Schwarz | Perl | 1894 | 325 | 31 |
 | Safir | Meister [?] | 1894 | 325 | 32 |
 | Schleger [?] | Chaskel Berta [?] | 1894 | 325 | 34 |
@@ -42,7 +42,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schilley [?] | Mathes [?] | 1894 | 340 | 125 |
 | Seidman | Michal | 1894 | 341 | 129 |
 | Safir | Eryk Kirsch [?] | 1894 | 341 | 131 |
-| Safir | umarla bez imienia (died unnamed) | 1894 | 342 | 135 |
+| Safir | umarla bez imienia | 1894 | 342 | 135 |
 | Singer | Ryfka | 1894 | 343 | 142 |
 
 ## Page 367
@@ -61,14 +61,14 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Sturm [?] | Rywka [?] | 1894 | 353 | 204 |
 | Spiegel | Leib | 1894 | 355 | 211 |
 | Schlager | Aron | 1894 | 355 | 213 |
-| Schinfeld | umarla bez imienia (died unnamed) | 1894 | 355 | 215 |
+| Schinfeld | umarla bez imienia | 1894 | 355 | 215 |
 | Sauret [?] | Amelia p. Markus [?] | 1894 | 355 | 216 |
 | Steinberg | Dyoss Hirsz [?] | 1894 | 356 | 220 |
 | Sperber | Lea | 1894 | 356 | 222 |
 | Salz | Rachel | 1894 | 357 | 223 |
 | Scheps | Khala [?] | 1894 | 357 | 223 [?] |
-| Spel | umarla bez imienia (died unnamed) | 1894 | 358 | 230 |
+| Spel | umarla bez imienia | 1894 | 358 | 230 |
 | Synuchowicz [?] | Rachel Lea [?] | 1894 | 358 | 233 |
 | Spenadel | Sara Leib [?] | 1894 | 359 | 239 |
-| Salpeter | umarla bez imienia (died unnamed) | 1894 | 360 | 242 |
+| Salpeter | umarla bez imienia | 1894 | 360 | 242 |
 | Steinreich [?] | Sara | 1894 | 360 | 245 |

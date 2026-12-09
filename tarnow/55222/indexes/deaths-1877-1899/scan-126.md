@@ -55,23 +55,23 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schiffer | Salomon | 1878 | 61 | 5 |
 | Straus [?] | Andreas czyli Simon Minis [?] | 1878 | 63 | 13 |
 | Spielman | Benjamin | 1878 | 65 | 25 |
-| Schonwald | umarla bez imienia (died unnamed) | 1878 | 65 | 30 |
+| Schonwald | umarla bez imienia | 1878 | 65 | 30 |
 | Scheiner | Lea | 1878 | 66 | 31 |
 | Schwarz | Maurycy | 1878 | 68 | 44 |
-| Skohudisch [?] | niezywo urodzone (stillborn) | 1878 | 72 | 70 |
+| Skohudisch [?] | niezywo urodzone | 1878 | 72 | 70 |
 | Schreier | Gitle [?] | 1878 | 73 | 76 |
 | Sonnabend | Markus | 1878 | 73 | 78 |
 | Schuleid [?] | Liebe | 1878 | 74 | 80 |
 | Schneider | Samuel | 1878 | 78 | 104 |
 | Scheintel [?] | Rachel | 1878 | 79 | 112 |
-| Silberman | niezywo urodzone (stillborn) | 1878 | 79 | 118 |
+| Silberman | niezywo urodzone | 1878 | 79 | 118 |
 | Spira | Mendel Hillel | 1878 | 80 | 115 |
 | Sporn [?] | Israel | 1878 | 81 | 122 |
 | Schnur | Salomon Wolf | 1878 | 81 | 123 |
 | Schneider | Rachel | 1878 | 82 | 129 |
 | Sauerstrom [?] | Chaotil [?] | 1878 | 82 | 130 |
 | Stolz [?] | Maryem | 1878 | 83 | 138 |
-| Salamon | umarla bez imienia (died unnamed) | 1878 | 84 | 142 |
+| Salamon | umarla bez imienia | 1878 | 84 | 142 |
 | Sprung | Chana Feiga | 1878 | 85 | 149 |
 | Schirtaj [?] | Pinkas | 1878 | 86 | 152 |
 | Sulz | Hirsch Dawid | 1878 | 86 | 155 |

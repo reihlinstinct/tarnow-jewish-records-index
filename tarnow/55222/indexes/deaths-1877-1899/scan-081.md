@@ -28,18 +28,18 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Klausner [?] | Sara | 1895 | 30 | 294 |
 | Kupferman | Chuela Rachel [?] | 1895 | 33 | 312 |
 | Korn | Lea | 1895 | 35 | 326 |
-| Korn | umarla bez imienia (died unnamed) | 1895 | 37 | 341 |
+| Korn | umarla bez imienia | 1895 | 37 | 341 |
 | Kleinman | Sara | 1895 | 38 | 347 |
 | Keller | Joje [?] | 1896 | 48 | 39 |
-| Konig [?] | niezywo urodzone (stillborn) | 1896 | 53 | 70 |
+| Konig [?] | niezywo urodzone | 1896 | 53 | 70 |
 | Krampf | Rachel | 1896 | 54 | 74 |
 | Kornmehl | Baruch | 1896 | 54 | 76 |
 | Klein | Jonas | 1896 | 54 | 77 |
 | Kuhlenberg [?] | Mojzesz | 1896 | 57 | 91 |
 | Kurz | Lea | 1896 | 57 | 95 |
 | Kornreich | Zwelet [?] | 1896 | 58 | 98 |
-| Klein | niezywo urodzone (stillborn) | 1896 | 58 | 99 |
-| Klein | umarla bez imienia (died unnamed) | 1896 | 58 | 100 |
+| Klein | niezywo urodzone | 1896 | 58 | 99 |
+| Klein | umarla bez imienia | 1896 | 58 | 100 |
 | Kelman [?] | Lea | 1896 | 59 | 108 |
 | Knobler [?] | Bert [?] | 1896 | 61 | 120 |
 | Kranz | Mendel | 1896 | 62 | 125 |
@@ -59,16 +59,16 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Keiner [?] | Abraham | 1896 | 88 | 278 |
 | Korn | Jozef Kalman [?] | 1896 | 90 | 290 |
 | Kulenberg [?] | Resser [?] | 1896 | 91 | 295 |
-| Kam [?] | Jakob Aleksander (checked) | 1897 | 93 | 4 |
-| Korn [?] | Herz [?] (checked) | 1897 | 99 | 37 |
-| Krohane | Salomon Kalmen [?] (checked) | 1897 | 102 | 55 |
-| Krohane | Keithe [?] (checked) | 1897 | 104 | 69 |
+| Kam [?] | Jakob Aleksander (✓) | 1897 | 93 | 4 |
+| Korn [?] | Herz [?] (✓) | 1897 | 99 | 37 |
+| Krohane | Salomon Kalmen [?] (✓) | 1897 | 102 | 55 |
+| Krohane | Keithe [?] (✓) | 1897 | 104 | 69 |
 | Kohl [?] | Beila | 1897 | 106 | 82 |
-| Kindesfreund [?] | Salomon Jozef [?] (checked) | 1897 | 106 | 83 |
-| Kraus | Chaim Leib [?] (checked) | 1897 | 111 | 113 |
+| Kindesfreund [?] | Salomon Jozef [?] (✓) | 1897 | 106 | 83 |
+| Kraus | Chaim Leib [?] (✓) | 1897 | 111 | 113 |
 | Kornmull [?] | Lea [?] | 1897 | 112 | 118 |
-| Klein | umarla bez imienia (died unnamed) | 1897 | 114 | 130 |
+| Klein | umarla bez imienia | 1897 | 114 | 130 |
 | Klein | Mindel | 1897 | 116 | 143 |
 | Knobler [?] | Ester | 1897 | 117 | 149 |
-| Kirsch [?] | Manes [?] (checked) | 1897 | 118 | 156 |
-| Kurz | Wilhelm Blonder [?] (checked) | 1897 | 120 | 163 |
+| Kirsch [?] | Manes [?] (✓) | 1897 | 118 | 156 |
+| Kurz | Wilhelm Blonder [?] (✓) | 1897 | 120 | 163 |

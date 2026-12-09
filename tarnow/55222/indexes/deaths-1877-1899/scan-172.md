@@ -22,7 +22,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Zimetbaum | Reisel Racaj [?] | 1891 | 206 | 283 |
-| Zieger | umarla bez imienia (died unnamed) | 1891 | 209 | 302 |
+| Zieger | umarla bez imienia | 1891 | 209 | 302 |
 | Zelt | Rafael | 1893 | 292 | 153 |
 | Zweckschenbaum [?] | Markus | 1893 | 316 | 295 |
 | Zins | Salomon | 1894 | 325 | 35 |
@@ -33,15 +33,15 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Zangen | Israel | 1896 | 79 | 212 |
 | Zywi [?] | Ryzka Dwora [?] | 1896 | 84 | 254 |
 | Zwill | Dawid [?] | 1897 | 116 | 139 |
-| Zughaft | niezywo urodzone (stillborn) | 1897 | 117 | 148 |
+| Zughaft | niezywo urodzone | 1897 | 117 | 148 |
 | Zieger | Samuel | 1897 | 143 | 302 |
-| Zimetbaum | umarla bez imienia (died unnamed) | 1898 | 182 | 212 |
+| Zimetbaum | umarla bez imienia | 1898 | 182 | 212 |
 | Zehnik [?] | Jente [?] | 1898 | 183 | 221 |
 | Zinnenz [?] | Leon Izak [?] | 1898 | 185 | 229 |
 | Zieger | Reisel Cyzel [?] | 1898 | 195 | 230 |
 | Zelt | Ber [?] Heua [?] | 1898 | 196 | 234 |
 | Zughaft | Izak [?] | 1899 | 23 | 134 |
 | Zierlich | Gitel | 1899 | 27 | 162 |
-| Zimetbaum | niezywo (stillborn) [?] | 1899 | 35 | 209 |
+| Zimetbaum | niezywo [?] | 1899 | 35 | 209 |
 | Zieger | Leib | 1899 | 50 | 296 |
 | Zehngut | Chaskel [?] | 1899 | 53 | 315 |

@@ -25,19 +25,19 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Rubin | Jonas [?] | 1894 | 362 | 158 |
 | Rais [?] | Samuel | 1894 | 364 | 167 |
 | Rais [?] | Calel | 1894 | 369 | 288 |
-| Roth [?] | umarla niezywa urodzone (stillborn) | 1894 | 370 | 302 |
+| Roth [?] | umarla niezywa urodzone | 1894 | 370 | 302 |
 | Rossner | Chana Szajndel | 1894 | 371 | 310 |
 | Rossner | Maryen [?] | 1894 | 372 | 317 |
 | Rauch | Jost Rysel [?] | 1895 | 379 | 34 |
 | Riegel | Baruch | 1895 | 380 | 38 |
 | Rubin | Rywka | 1895 | 380 | 41 |
 | Rauchwerth | Rauel [?] | 1895 | 385 | 68 |
-| Rose | umarla bez imienia (died unnamed) | 1895 | 385 | 69 |
+| Rose | umarla bez imienia | 1895 | 385 | 69 |
 | Reichberg | Mojzesz | 1895 | 385 | 70 |
 | Rother [?] | Chaja | 1895 | 390 | 102 |
-| Reis | umarla bez imienia (died unnamed) | 1895 | 2 | 132 |
+| Reis | umarla bez imienia | 1895 | 2 | 132 |
 | Rosenzweig | Jakub Herz | 1895 | 3 | 138 |
-| Rossner | niezywa urodzone (stillborn) | 1895 | 4 | 141 |
+| Rossner | niezywa urodzone | 1895 | 4 | 141 |
 | Riegel | Mendel | 1895 | 12 | 187 |
 | Rosenstrauch | Rywka | 1895 | 13 | 196 |
 | Reich | Jonas [?] | 1895 | 13 | 197 |
@@ -53,9 +53,9 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Rother | Egyel [?] | 1895 | 27 | 279 |
 | Roth | Jakob | 1895 | 34 | 319 |
 | Rauchwerth | Anna | 1895 | 35 | 324 |
-| Rothkopf | umarla bez imienia (died unnamed) | 1895 | 39 | 350 |
+| Rothkopf | umarla bez imienia | 1895 | 39 | 350 |
 | Rother | Ernestyna | 1895 | 40 | 355 |
-| Rosenblath | niezywa urodzone (stillborn) | 1896 | 43 | 12 |
+| Rosenblath | niezywa urodzone | 1896 | 43 | 12 |
 | Rettich | Markus Dev [?] | 1896 | 47 | 33 |
 | Rosenfeld | Chana Paula | 1896 | 48 | 37 |
 | Rossner | Ites | 1896 | 49 | 44 |

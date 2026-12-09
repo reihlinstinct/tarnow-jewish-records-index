@@ -32,7 +32,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Mersel [?] | Sara Feiga [?] | 1890 | 142 | 201 |
 | Muller [?] | Abraham | 1890 | 142 | 203 |
 | Muller | Israel Wolf [?] | 1890 | 146 | 216 |
-| Mahler [?] | niezywo urodzone (stillborn) | 1890 | 147 | 232 |
+| Mahler [?] | niezywo urodzone | 1890 | 147 | 232 |
 | Metzger | Mindel | 1890 | 148 | 236 |
 | Maschler [?] | Fradel [?] | 1890 | 148 | 237 |
 | Mire [?] | Anna [?] | 1891 | 167 | 54 |
@@ -48,12 +48,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Merel [?] | umarla bez imienia (died unnamed) | 1891 | 194 | 216 |
+| Merel [?] | umarla bez imienia | 1891 | 194 | 216 |
 | Maller [?] | Golda [?] | 1891 | 200 | 247 |
 | Man [?] | Abraham | 1891 | 202 | 260 |
 | Menasse [?] | Rachel | 1891 | 203 | 265 |
 | Maurer [?] | Lea | 1891 | 208 | 296 |
-| Munz [?] | umarla bez imienia (died unnamed) | 1891 | 209 | 304 |
+| Munz [?] | umarla bez imienia | 1891 | 209 | 304 |
 | Mechlowicz [?] | Mendel | 1891 | 210 | 311 |
 | Mannel [?] | Mandel [?] | 1891 | 213 | 328 |
 | Maschler [?] | Mendel | 1891 | 217 | 351 |
@@ -66,6 +66,6 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Mikolajewicz | Izak [?] | 1892 | 240 | 134 |
 | Mantel [?] | Chaja [?] | 1892 | 240 | 136 |
 | Mollner [?] | Beila [?] | 1892 | 241 | 141 |
-| Muteles [?] | niezywo urodzone (stillborn) | 1892 | 244 | 161 |
-| Muntz [?] | umarla bez imienia (died unnamed) | 1892 | 246 | 170 |
+| Muteles [?] | niezywo urodzone | 1892 | 244 | 161 |
+| Muntz [?] | umarla bez imienia | 1892 | 246 | 170 |
 | Mire [?] | Chaim [?] | 1892 | 247 | 187 |

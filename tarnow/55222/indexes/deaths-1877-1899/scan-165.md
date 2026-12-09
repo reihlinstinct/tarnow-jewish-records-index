@@ -43,7 +43,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Werker [?] | Roza [?] | 1889 | 60 | 19 |
 | Wenger | Mire [?] | 1889 | 62 | 27 |
 | Wachsherz | Jozef Ascher [?] | 1889 | 64 | 40 |
-| Wolf | niezywo urodzone (stillborn) | 1889 | 74 | 99 |
+| Wolf | niezywo urodzone | 1889 | 74 | 99 |
 | Westreich | Ber Leib [?] | 1889 | 76 | 112 |
 | Weis | Salomon [?] | 1889 | 79 | 131 |
 | Wejsman | Reisel [?] | 1889 | 80 | 135 |
@@ -54,12 +54,12 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 |---|---|---|---|---|
 | Wolf | Ida [?] | 1889 | 82 | 147 |
 | Wandel [?] | Malka [?] | 1889 | 84 | 162 |
-| Wechsler | umarla bez imienia (died unnamed) | 1889 | 85 | 164 |
+| Wechsler | umarla bez imienia | 1889 | 85 | 164 |
 | Wechsler | Chaja Lea [?] | 1889 | 85 | 166 |
-| Weinberg | umarla bez imienia (died unnamed) | 1889 | 92 | 208 |
+| Weinberg | umarla bez imienia | 1889 | 92 | 208 |
 | Walner [?] | Seulem Leib [?] | 1889 | 93 | 214 |
 | Wald | Herz [?] | 1889 | 96 | 231 |
-| Waperman | umarla bez imienia (died unnamed) | 1889 | 100 | 256 |
+| Waperman | umarla bez imienia | 1889 | 100 | 256 |
 | Wenger | Jozef Szyja [?] | 1889 | 100 | 258 |
 | Weizel [?] | Aron | 1889 | 103 | 272 |
 | Wejsman | Aron [?] | 1889 | 104 | 277 |

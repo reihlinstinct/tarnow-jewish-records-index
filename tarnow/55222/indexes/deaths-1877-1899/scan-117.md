@@ -39,14 +39,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Ritter [?] | Samuel [?] | 1880 | 229 | 361 |
 | Rubin [?] | Mendel Rachel [?] | 1880 | 229 | 364 [?] |
 | Rudner [?] | Sura [?] | 1880 | 233 | 388 [?] |
-| Rosenberg [?] | umarla bez imienia (died unnamed) (Tom 9) [?] | 1880 | 5 | 443 [?] |
-| Rubin [?] | umarla bez imienia (died unnamed) | 1881 | 10 | 3 |
+| Rosenberg [?] | umarla bez imienia (Tom 9) [?] | 1880 | 5 | 443 [?] |
+| Rubin [?] | umarla bez imienia | 1881 | 10 | 3 |
 | Riemer [?] | Mojzesz [?] | 1881 | 12 | 15 |
 | Rojtler [?] | Rojzel [?] | 1881 | 13 | 25 [?] |
 | Rosenbrauch [?] | Abraham [?] | 1881 | 28 | 173 [?] |
 | Rapaport | Israel | 1881 | 41 | 187 [?] |
 | Reder [?] | Mattta [?] | 1881 | 41 | 192 [?] |
-| Rester [?] | umarla bez imienia (died unnamed) | 1881 | 47 | 225 [?] |
+| Rester [?] | umarla bez imienia | 1881 | 47 | 225 [?] |
 
 ## Page 309
 
@@ -69,14 +69,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Rapaport | Alter Joref Chajim [?] | 1882 | 96 | 135 [?] |
 | Reis [?] | Rijutka [?] | 1882 | 97 | 142 [?] |
 | Rupin [?] | Jechet [?] | 1882 | 99 | 154 [?] |
-| Rudner [?] | umarla bez imienia (died unnamed) | 1882 | 99 | 155 |
+| Rudner [?] | umarla bez imienia | 1882 | 99 | 155 |
 | Ratz [?] | Rachel Lea [?] | 1882 | 103 | 140 [?] |
 | Rosenberg | Abraham Chajim [?] | 1882 | 104 | 112 [?] |
 | Rosenblith [?] | Emanuel [?] | 1882 | 105 | 139 [?] |
 | Rosenfeld [?] | Jakob [?] | 1882 | 110 | 219 [?] |
 | Rosenberg | Lea [?] | 1882 | 115 | 232 [?] |
 | Rapaport | Gidel Gerela [?] | 1882 | 116 | 237 [?] |
-| Ruster [?] | niezywo urodzone (stillborn) | 1882 | 116 | 258 [?] |
+| Ruster [?] | niezywo urodzone | 1882 | 116 | 258 [?] |
 | Rygelhaupt [?] | Leizer [?] | 1882 | 117 | 260 [?] |
 | Rapaport | Razel vel Rozy [?] | 1883 | 123 | 31 |
 | Raki [?] | Juda [?] | 1883 | 137 | 46 [?] |

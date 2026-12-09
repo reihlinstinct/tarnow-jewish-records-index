@@ -34,15 +34,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Neugut [?] | Abraham | 1880 | 186 | 107 |
 | Nebenzahl | Mayer Hirsch | 1880 | 188 | 119 |
 | Neuman | Channa [?] | 1880 | 210 | 251 |
-| Neugeworn [?] | niezywo urodzone (stillborn) (Tom 9) | 1881 | 1 | 417 |
+| Neugeworn [?] | niezywo urodzone (Tom 9) | 1881 | 1 | 417 |
 | Neustadl [?] | Mojzesz | 1881 | 6 | 448 |
 | Nichtern [?] | Matkew [?] | 1881 | 7 | 454 |
 | Neselroth | Chiel [?] | 1881 | 15 | 32 |
 | Nierenfeld [?] | Leib | 1881 | 16 | 41 |
 | Natowicz | Feiga | 1881 | 29 | 116 |
 | Noth [?] | Chana [?] | 1881 | 36 | 160 |
-| Nebenzahl | niezywo urodzone (stillborn) | 1881 | 49 | 239 |
-| Noth | niezywo urodzone (stillborn) | 1882 | 93 | 116 |
+| Nebenzahl | niezywo urodzone | 1881 | 49 | 239 |
+| Noth | niezywo urodzone | 1882 | 93 | 116 |
 | Notowicz [?] | Gemendel [?] | 1882 | 96 | 136 |
 | Neumark [?] | Freude [?] | 1882 | 97 | 139 |
 | Nichtau [?] | Jute [?] | 1882 | 102 | 171 |

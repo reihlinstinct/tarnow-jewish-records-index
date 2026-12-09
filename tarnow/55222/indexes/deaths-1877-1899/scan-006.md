@@ -32,8 +32,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Adler | Abraham Abe | 1895 | 384 | 63 |
 | Ausenberg | Rywka | 1895 | 387 | 83 |
 | Abraham | Sara Hinda [?] | 1895 | 388 | 85 |
-| Auker | umarla bez imienia (died unnamed) | 1895 | 2 | 131 |
-| Adler | niezywo urodzone (stillborn) | 1895 | 3 | 137 |
+| Auker | umarla bez imienia | 1895 | 2 | 131 |
+| Adler | niezywo urodzone | 1895 | 3 | 137 |
 | Ausenberg | Chana | 1895 | 26 | 275 |
 | Apfel | Chana | 1895 | 30 | 297 |
 | Auber | Irena | 1895 | 34 | 322 |
@@ -43,7 +43,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Anisfeld [?] | Jozef | 1896 | 46 | 27 |
 | Abend | Feiga | 1896 | 70 | 174 |
 | Auker | Rywka | 1896 | 77 | 211 |
-| Apfelroth [?] | umarla bez imienia (died unnamed) | 1896 | 80 | 229 |
+| Apfelroth [?] | umarla bez imienia | 1896 | 80 | 229 |
 | Arymowicz [?] | Sachje [?] | 1897 | 98 | 35 |
 
 ## Page 5
@@ -51,12 +51,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Abraham | Meilech | 1897 | 110 | 108 |
-| Abraham | umarla bez imienia (died unnamed) | 1897 | 128 | 215 |
+| Abraham | umarla bez imienia | 1897 | 128 | 215 |
 | Alban | Mojzesz | 1897 | 139 | 277 |
 | Alberman lub Aberman [?] | Mojzesz | 1897 | 136 | 238 [?] |
 | Ausenberg | Elias | 1897 | 143 | 299 |
 | Auker | Chaja Sara | 1898 | 150 | 21 |
-| Auber | umarla bez imienia (died unnamed) | 1898 | 163 | 97 |
+| Auber | umarla bez imienia | 1898 | 163 | 97 |
 | Auerbach | Rosa | 1898 | 168 | 130 |
 | Auker | Chaja | 1898 | 187 | 241 |
 | Adler | Emanuel | 1898 | 189 | 256 |
@@ -64,7 +64,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Alban | Feiga | 1898 | 191 | 265 |
 | Auster [?] | Jakob Sucher | 1898 | 194 | 287 |
 | Adler | Henryk | 1899 | 5 | 25 |
-| Auber [?] | umarla bez imienia (died unnamed) | 1899 | 6 | 33 |
+| Auber [?] | umarla bez imienia | 1899 | 6 | 33 |
 | Anhold [?] | Pinkas | 1899 | 10 | 56 |
 | Adler | Jozef | 1899 | 18 | 104 |
 | Auskraut [?] | Golda | 1899 | 27 | 157 |
@@ -72,4 +72,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Auker | Feiwel | 1899 | 33 | 195 |
 | Auker | Chane | 1899 | 44 | 263 |
 | Abraham | Chane | 1899 | 45 | 268 |
-| Abend | umarla bez imienia (died unnamed) | 1899 | 54 | 323 |
+| Abend | umarla bez imienia | 1899 | 54 | 323 |

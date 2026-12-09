@@ -28,6 +28,6 @@ description: "Index entries for the surname Uhrmacher in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1888 | 11 | 40 | 410 |  | [scan 157](../tarnow/55222/indexes/deaths-1877-1899/scan-157) | [scan 157](https://photos.szukajwarchiwach.gov.pl/ca1f822bc501f82cf28e16238ba8d81a7f0bd4141a08a3b470b374a540f50890_max) |
+| niezywo urodzone | 1888 | 11 | 40 | 410 |  | [scan 157](../tarnow/55222/indexes/deaths-1877-1899/scan-157) | [scan 157](https://photos.szukajwarchiwach.gov.pl/ca1f822bc501f82cf28e16238ba8d81a7f0bd4141a08a3b470b374a540f50890_max) |
 
 [Back to the surname list](index)

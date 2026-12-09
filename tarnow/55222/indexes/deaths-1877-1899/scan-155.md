@@ -26,8 +26,8 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Thaler | Izak | 1899 | 16 | 96 |
 | Thir [?] | Samuel Hersch [?] | 1899 | 20 | 119 |
 | Tabak | Viktor | 1899 | 35 | 206 |
-| Tulipan | bez imienia (unnamed) | 1899 | 41 | 243 |
+| Tulipan | bez imienia | 1899 | 41 | 243 |
 | Tulipan | Dwora | 1899 | 44 | 261 |
-| Tirschfeld | bez imienia (unnamed) | 1899 | 46 | 273 |
+| Tirschfeld | bez imienia | 1899 | 46 | 273 |
 | Trabner [?] | Rachel [?] | 1899 | 53 | 326 |
 | Taffet | Abraham Joel [?] | 1899 | 55 | 330 |

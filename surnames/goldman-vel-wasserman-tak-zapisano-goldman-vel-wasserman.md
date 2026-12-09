@@ -1,9 +1,9 @@
 ---
-title: "Goldman vel Wasserman [as written: "Goldman vel Wasserman"] - Tarnow Jewish records index"
-description: "Index entries for the surname Goldman vel Wasserman [as written: "Goldman vel Wasserman"] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+title: "Goldman vel Wasserman [tak zapisano: "Goldman vel Wasserman"] - Tarnow Jewish records index"
+description: "Index entries for the surname Goldman vel Wasserman [tak zapisano: "Goldman vel Wasserman"] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
 ---
 
-# Goldman vel Wasserman [as written: "Goldman vel Wasserman"]
+# Goldman vel Wasserman [tak zapisano: "Goldman vel Wasserman"]
 
 1 index entry, deaths 1896-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 

@@ -21,8 +21,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Krohane | niezywo urodzone (stillborn) | 1884 | 181 | 41 |
-| Kalender | umarla bez imienia (died unnamed) | 1884 | 182 | 44 |
+| Krohane | niezywo urodzone | 1884 | 181 | 41 |
+| Kalender | umarla bez imienia | 1884 | 182 | 44 |
 | Krohane | Rywka | 1884 | 183 | 51 |
 | Krohane | Rywka | 1884 | 185 | 64 |
 | Kallender [?] | Dawid | 1884 | 186 | 71 |
@@ -35,13 +35,13 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Klotz [?] | Freude | 1884 | 209 | 206 |
 | Kurz | Mendel | 1884 | 210 | 220 |
 | Krampfer | Ozyas [?] | 1884 | 218 | 263 |
-| Kleinhandler | niezywo urodzone (stillborn) | 1884 | 219 | 267 |
-| Kamerstuck [?] | umarla bez imienia (died unnamed) | 1884 | 221 | 277 |
+| Kleinhandler | niezywo urodzone | 1884 | 219 | 267 |
+| Kamerstuck [?] | umarla bez imienia | 1884 | 221 | 277 |
 | Klein | Chaja | 1884 | 221 | 279 |
-| Kanarvogel [?] | niezywo urodzone (stillborn) | 1884 | 221 | 282 |
+| Kanarvogel [?] | niezywo urodzone | 1884 | 221 | 282 |
 | Kanner [?] | Ettel | 1884 | 224 | 295 |
 | Korn | Beila | 1884 | 224 | 298 |
-| Kuller [?] | umarla bez imienia (died unnamed) | 1884 | 226 | 308 |
+| Kuller [?] | umarla bez imienia | 1884 | 226 | 308 |
 | Korb [?] | Helena | 1884 | 228 | 320 |
 | Krohane | Getzel | 1884 | 230 | 336 |
 | Kurz | Gitte [?] | 1884 | 231 | 341 |
@@ -58,14 +58,14 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Klein | Rachel | 1885 | 236 | 17 |
 | Klausner [?] | Leib | 1885 | 240 | 38 |
 | Klein | Berl | 1885 | 240 | 41 |
-| Kreis [?] | umarla bez imienia (died unnamed) | 1885 | 243 | 55 |
+| Kreis [?] | umarla bez imienia | 1885 | 243 | 55 |
 | Korbel [?] | Markus (: Mardochej :) [?] | 1885 | 246 | 74 |
 | Klein | Rachel | 1885 | 247 | 81 |
 | Kurnberg [?] | Herz | 1885 | 247 | 83 |
 | Klausner [?] | Rifke [?] | 1885 | 248 | 89 |
 | Kalem [?] | Chana | 1885 | 249 | 96 |
 | Kuhlenberg [?] | Feiwel | 1885 | 252 | 114 |
-| Kastelman [?] | umarla bez imienia (died unnamed) | 1885 | 253 | 117 |
+| Kastelman [?] | umarla bez imienia | 1885 | 253 | 117 |
 | Kestenbaum | Leib | 1885 | 254 | 124 |
 | Knoller [?] | Eugenia Beila | 1885 | 255 | 131 |
 | Klein | Meche [?] | 1885 | 257 | 139 |
@@ -79,4 +79,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Klotzer [?] | Hersz | 1885 | 271 | 224 |
 | Klein | Taube | 1885 | 274 | 245 |
 | Klein | Szymon | 1885 | 275 | 249 |
-| Klein | niezywo urodzone (stillborn) | 1885 | 275 | 252 |
+| Klein | niezywo urodzone | 1885 | 275 | 252 |

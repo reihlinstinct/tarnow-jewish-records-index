@@ -35,7 +35,7 @@ description: "Index entries for the surname Ungar in the Jewish civil registry o
 | Chana | 1888 | 33 | 172 | 410 | given [?] | [scan 157](../tarnow/55222/indexes/deaths-1877-1899/scan-157) | [scan 157](https://photos.szukajwarchiwach.gov.pl/ca1f822bc501f82cf28e16238ba8d81a7f0bd4141a08a3b470b374a540f50890_max) |
 | Lea | 1891 | 188 | 176 | 410 |  | [scan 157](../tarnow/55222/indexes/deaths-1877-1899/scan-157) | [scan 157](https://photos.szukajwarchiwach.gov.pl/ca1f822bc501f82cf28e16238ba8d81a7f0bd4141a08a3b470b374a540f50890_max) |
 | Jakob Izak | 1891 | 214 | 335 | 410 | given [?] | [scan 157](../tarnow/55222/indexes/deaths-1877-1899/scan-157) | [scan 157](https://photos.szukajwarchiwach.gov.pl/ca1f822bc501f82cf28e16238ba8d81a7f0bd4141a08a3b470b374a540f50890_max) |
-| umarla bez imienia (died unnamed) | 1894 | 322 | 15 | 410 |  | [scan 157](../tarnow/55222/indexes/deaths-1877-1899/scan-157) | [scan 157](https://photos.szukajwarchiwach.gov.pl/ca1f822bc501f82cf28e16238ba8d81a7f0bd4141a08a3b470b374a540f50890_max) |
+| umarla bez imienia | 1894 | 322 | 15 | 410 |  | [scan 157](../tarnow/55222/indexes/deaths-1877-1899/scan-157) | [scan 157](https://photos.szukajwarchiwach.gov.pl/ca1f822bc501f82cf28e16238ba8d81a7f0bd4141a08a3b470b374a540f50890_max) |
 | Seindel | 1898 | 153 | 172 | 410 | given [?] | [scan 157](../tarnow/55222/indexes/deaths-1877-1899/scan-157) | [scan 157](https://photos.szukajwarchiwach.gov.pl/ca1f822bc501f82cf28e16238ba8d81a7f0bd4141a08a3b470b374a540f50890_max) |
 | Jakob Dawid | 1899 | 27 | 109 | 410 | given [?] | [scan 157](../tarnow/55222/indexes/deaths-1877-1899/scan-157) | [scan 157](https://photos.szukajwarchiwach.gov.pl/ca1f822bc501f82cf28e16238ba8d81a7f0bd4141a08a3b470b374a540f50890_max) |
 

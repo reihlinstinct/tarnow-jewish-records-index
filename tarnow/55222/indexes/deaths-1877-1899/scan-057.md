@@ -31,11 +31,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Hirsz | Hersz | 1881 | 67 | 347 |
 | Herszkowicz | Rachel | 1881 | 72 | 310 |
 | Haber | Matka Amalia | 1882 | 75 | 7 |
-| Handgriff | umarla bez imienia (died unnamed) | 1882 | 79 | 34 |
+| Handgriff | umarla bez imienia | 1882 | 79 | 34 |
 | Hirsz | Eliasz | 1882 | 80 | 42 |
 | Haber | Markus | 1882 | 85 | 70 |
 | Herzig | Sara Brandel | 1882 | 86 | 76 |
-| Herbst | niezywo urodzone (stillborn) | 1882 | 87 | 80 |
+| Herbst | niezywo urodzone | 1882 | 87 | 80 |
 | Heller | Zysel czyli Sydonia | 1882 | 87 | 83 |
 | Haber | Dawid | 1882 | 87 | 84 |
 | Herbst | Perl | 1882 | 89 | 95 |
@@ -65,12 +65,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Henig | Sara Gitel | 1883 | 149 | 116 |
 | Huttner | Rase [?] | 1883 | 150 | 193 |
 | Handler | Dyna | 1883 | 154 | 134 |
-| Helfgott | umarla bez imienia (died unnamed) | 1883 | 167 | 214 |
+| Helfgott | umarla bez imienia | 1883 | 167 | 214 |
 | Henig | Rachel | 1883 | 169 | 225 |
 | Herbst | Salomon | 1883 | 170 | 231 |
 | Handgriff | Dawid | 1883 | 170 | 232 |
 | Handgriff | Wigdor | 1883 | 172 | 243 |
-| Haber | umarla bez imienia (died unnamed) | 1883 | 173 | 261 |
+| Haber | umarla bez imienia | 1883 | 173 | 261 |
 | Hecner [?] | Ester | 1883 | 174 | 255 |
 | Hirsz | Mendel Ber | 1884 | 175 | 4 |
 | Honigwachs | Blume | 1884 | 179 | 27 |

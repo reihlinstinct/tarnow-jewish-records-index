@@ -21,9 +21,9 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Blumenfeld | bez imienia (without name) | 1878 | 63 | 13 |
-| Blumenfeld | bez imienia (without name) | 1878 | 63 | 14 |
-| Bareleck [?] | niezywo urodzone (stillborn) | 1878 | 66 | 34 |
+| Blumenfeld | bez imienia | 1878 | 63 | 13 |
+| Blumenfeld | bez imienia | 1878 | 63 | 14 |
+| Bareleck [?] | niezywo urodzone | 1878 | 66 | 34 |
 | Blecheisen | Tobias | 1878 | 68 | 45 |
 | Blitz [?] | Marya | 1878 | 71 | 64 |
 | Brytl [?] | Beile | 1878 | 72 | 68 |
@@ -37,11 +37,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Beer | Markus | 1878 | 90 | 179 |
 | Baum | Abe | 1878 | 92 | 190 |
 | Basler | Rebekka | 1878 | 92 | 191 |
-| Braw | niezywo urodzone (stillborn) | 1878 | 95 | 208 |
+| Braw | niezywo urodzone | 1878 | 95 | 208 |
 | Blecheisen | Abe | 1878 | 98 | 228 |
 | Blutman | Chaym | 1878 | 101 | 242 |
 | Blaugrund | Samuel | 1878 | 102 | 249 |
-| Battist | niezywo urodzone (stillborn) | 1878 | 103 | 258 |
+| Battist | niezywo urodzone | 1878 | 103 | 258 |
 | Birnbaum | Jozef | 1878 | 104 | 259 |
 | Brandstatter | Hersch | 1878 | 105 | 266 |
 | Bonat [?] | Jozef | 1878 | 106 | 271 |
@@ -53,11 +53,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Bun [?] | niezywo urodzone (stillborn) | 1878 | 111 | 306 |
+| Bun [?] | niezywo urodzone | 1878 | 111 | 306 |
 | Blaugrund | Judes [?] | 1878 | 112 | 308 |
 | Blecheisen | Ejga [?] | 1878 | 113 | 316 |
 | Borsahn [?] | Eidel [?] | 1878 | 113 | 318 |
-| Bloch | umarla bez imienia (died unnamed) | 1878 | 115 | 330 |
+| Bloch | umarla bez imienia | 1878 | 115 | 330 |
 | Braud [?] | Sara | 1878 | 116 | 333 |
 | Baum | Jakob | 1878 | 118 | 344 |
 | Balamut | Naftaly | 1879 | 120 [?] | 11 |
@@ -66,7 +66,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Blatt | Rywka | 1879 | 128 | 46 |
 | Bloch | Jozef | 1879 | 133 | 76 |
 | Braw | Israel Mayer | 1879 | 134 | 79 |
-| Biber | umarla bez imienia (died unnamed) | 1879 | 135 | 86 |
+| Biber | umarla bez imienia | 1879 | 135 | 86 |
 | Biedermann | Pinkas | 1879 | 140 | 115 |
 | Blecheisen | Marjem Ejga [?] | 1879 | 143 | 123 |
 | Bertkowicz [?] | Rachel | 1879 | 143 | 136 |

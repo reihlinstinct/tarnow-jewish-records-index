@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Orning [?] | Rijotta [?] | 1882 | - | - [struck out] |
+| Orning [?] | Rijotta [?] | 1882 | - | - [wykreślone] |
 | Osterweil | Joref [?] | 1883 | 149 | 79 |
 | Ofen [?] | Joref [?] | 1883 | 148 | 95 [?] |
 | Ostersetzer [?] | Samuel [?] | 1883 | 151 | - [?] |
@@ -43,7 +43,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Oberleder | Anna [?] | 1887 | 364 | 196 |
 | Osterweil | Rijutkin Mattha [?] | 1887 | 369 | 228 |
 | Olbaum [?] | Salomon | 1887 | 3 | 309 [?] |
-| Osterweil | niezywo urodzone (stillborn) | 1888 | 23 | 110 |
+| Osterweil | niezywo urodzone | 1888 | 23 | 110 |
 | Ofenberg [?] | Freude [?] | 1888 | 24 | 120 |
 | Ostrowka [?] | Sara [?] | 1888 | 25 | 123 |
 
@@ -53,7 +53,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Owiele [?] | Roza Ma [?] | 1888 | 29 | 196 |
 | Osterweil | Samuel | 1888 | 34 | 194 [?] |
-| Oorschutzer [?] | niezywo urodzone (stillborn) | 1889 | 60 | 34 |
+| Oorschutzer [?] | niezywo urodzone | 1889 | 60 | 34 |
 | Osterweil | Izak [?] | 1889 | 71 | 80 |
 | Osterman [?] | Chaja Sygnele [?] | 1890 | 121 | 74 |
 | Osnowicz [?] | Sara Rijotka [?] | 1890 | 145 | 111 |
@@ -68,10 +68,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Owide [?] | Chaim [?] | 1893 | 287 | 121 |
 | Osterweil | Lew [?] | 1894 | 328 | 52 |
 | Orgiel [?] | Chaja [?] | 1894 | 335 | 92 |
-| Oppenheim [?] | umarla bez imienia (died unnamed) | 1894 | 342 | 136 |
+| Oppenheim [?] | umarla bez imienia | 1894 | 342 | 136 |
 | Orgel [?] | Marjem [?] | 1895 | 375 | 11 |
 | Owide [?] | Joref [?] | 1895 | 378 | 27 |
 | Ornstein | Pinkas [?] | 1895 | 19 | 233 [?] |
 | Oberlander [?] | Pisel [?] | 1895 | 28 | 283 [?] |
 | Orlaman [?] | Chana [?] | 1895 | 32 | 311 [?] |
-| Orlaman [?] | niezywo urodzone (stillborn) | 1896 | 78 | 218 |
+| Orlaman [?] | niezywo urodzone | 1896 | 78 | 218 |

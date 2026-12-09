@@ -50,10 +50,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Polaisechen [?] | niezywo urodzone (stillborn) | 1891 | 201 | 257 |
+| Polaisechen [?] | niezywo urodzone | 1891 | 201 | 257 |
 | Plattner | Matilda [?] | 1891 | 204 | 275 |
 | Platzman [?] | Ita [?] | 1891 | 208 | 299 |
-| Pasternall [?] | umarla bez imienia (died unnamed) | 1891 | 212 | 319 |
+| Pasternall [?] | umarla bez imienia | 1891 | 212 | 319 |
 | Polunies [?] | Henche [?] | 1892 | 234 | 101 |
 | Piperberg [?] | Feiga [?] | 1892 | 251 | 203 |
 | Pilger [?] | Hustan Reak [?] | 1892 | 252 | 205 |
@@ -71,4 +71,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Paskernall [?] | Chaim [?] | 1894 | 353 | 203 |
 | Plachle [?] | Rachel [?] | 1894 | 360 | 244 |
 | Pajiel [?] | Szymon [?] | 1895 | 374 | 3 |
-| Pasternall [?] | umarla bez imienia (died unnamed) | 1895 | 377 | 20 |
+| Pasternall [?] | umarla bez imienia | 1895 | 377 | 20 |

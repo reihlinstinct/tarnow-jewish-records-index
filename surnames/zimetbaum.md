@@ -30,7 +30,7 @@ description: "Index entries for the surname Zimetbaum in the Jewish civil regist
 |---|---|---|---|---|---|---|---|
 | Chaim Samuel | 1887 | 361 | 178 | 455 | surname [?] given [?] | [scan 171](../tarnow/55222/indexes/deaths-1877-1899/scan-171) | [scan 171](https://photos.szukajwarchiwach.gov.pl/2bd38c9d69d4adfa372943dd6a813806230adb053185d3fa1e0dd8468f76f02a_max) |
 | Reisel Racaj | 1891 | 206 | 283 | 456 | given [?] | [scan 172](../tarnow/55222/indexes/deaths-1877-1899/scan-172) | [scan 172](https://photos.szukajwarchiwach.gov.pl/a1b7f9b48e04e97100cb4d4fbda3e93b39323bd75596eb425826923c801da5ec_max) |
-| umarla bez imienia (died unnamed) | 1898 | 182 | 212 | 456 |  | [scan 172](../tarnow/55222/indexes/deaths-1877-1899/scan-172) | [scan 172](https://photos.szukajwarchiwach.gov.pl/a1b7f9b48e04e97100cb4d4fbda3e93b39323bd75596eb425826923c801da5ec_max) |
-| niezywo (stillborn) | 1899 | 35 | 209 | 456 | given [?] | [scan 172](../tarnow/55222/indexes/deaths-1877-1899/scan-172) | [scan 172](https://photos.szukajwarchiwach.gov.pl/a1b7f9b48e04e97100cb4d4fbda3e93b39323bd75596eb425826923c801da5ec_max) |
+| umarla bez imienia | 1898 | 182 | 212 | 456 |  | [scan 172](../tarnow/55222/indexes/deaths-1877-1899/scan-172) | [scan 172](https://photos.szukajwarchiwach.gov.pl/a1b7f9b48e04e97100cb4d4fbda3e93b39323bd75596eb425826923c801da5ec_max) |
+| niezywo | 1899 | 35 | 209 | 456 | given [?] | [scan 172](../tarnow/55222/indexes/deaths-1877-1899/scan-172) | [scan 172](https://photos.szukajwarchiwach.gov.pl/a1b7f9b48e04e97100cb4d4fbda3e93b39323bd75596eb425826923c801da5ec_max) |
 
 [Back to the surname list](index)

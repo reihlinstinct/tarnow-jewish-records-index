@@ -29,7 +29,7 @@ description: "Index entries for the surname Wolkiser in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Jozef Fischel | 1878 | 98 | 225 | 424 | surname [?] given [?] | [scan 161](../tarnow/55222/indexes/deaths-1877-1899/scan-161) | [scan 161](https://photos.szukajwarchiwach.gov.pl/9f7ba9a292186ed27a94ef6a6dd1554a06ca20c3b1717988bc0b0c2eb2c81b3a_max) |
-| umarla bez imienia (died unnamed) | 1881 | 14 | 26 | 426 |  | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
+| umarla bez imienia | 1881 | 14 | 26 | 426 |  | [scan 162](../tarnow/55222/indexes/deaths-1877-1899/scan-162) | [scan 162](https://photos.szukajwarchiwach.gov.pl/b19fb3b4e71be262abe74be3f936188ad405af44f83f5ed626433841b3e5e220_max) |
 | Jakob | 1894 | 329 | 57 | 436 | given [?] | [scan 167](../tarnow/55222/indexes/deaths-1877-1899/scan-167) | [scan 167](https://photos.szukajwarchiwach.gov.pl/5ce6ec133f9373821672b8a6963f0d8148858c88b5355ee6bbee3cab57b968c6_max) |
 
 [Back to the surname list](index)

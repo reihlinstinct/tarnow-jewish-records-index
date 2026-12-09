@@ -32,27 +32,27 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kluger | Maurycy | 1886 | 287 | 14 |
 | Kleinman | Mendel | 1886 | 288 | 19 |
 | Korn | Dobre [?] | 1886 | 290 | 47 |
-| Kohn [?] | umarla bez imienia (died unnamed) | 1886 | 294 | 58 |
+| Kohn [?] | umarla bez imienia | 1886 | 294 | 58 |
 | Kohn [?] | Amalia | 1886 | 295 | 63 |
 | Klausner | Nachme [?] | 1886 | 296 | 71 |
-| Koci [?] | Benjaminie [?] | 1886 | 297 | 74 [overwritten] |
+| Koci [?] | Benjaminie [?] | 1886 | 297 | 74 [poprawione] |
 | Kornmehl | Altes Jozef [?] | 1886 | 303 | 127 |
 | Kichenberg [?] | Ewa | 1886 | 309 | 149 |
 | Kleinzahler | Chana | 1886 | 311 | 159 |
-| Kupferman [?] | umarla bez imienia (died unnamed) | 1886 | 311 | 161 |
+| Kupferman [?] | umarla bez imienia | 1886 | 311 | 161 |
 | Krohane | Rywka | 1886 | 312 | 166 |
 | Kogel [?] | Jozy [?] | 1886 | 314 | 175 |
 | Kirszen [?] | Lea | 1886 | 316 | 187 |
 | Kunetz [?] | Dwora | 1886 | 317 | 194 |
 | Kurnberg [?] | Jacob | 1886 | 318 | 201 |
-| Klein | umarla bez imienia (died unnamed) | 1886 | 324 | 237 |
+| Klein | umarla bez imienia | 1886 | 324 | 237 |
 | Kuhfell [?] | Abraham | 1886 | 325 | 243 |
 
 ## Page 181
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Kraus [?] | niezywo urodzone (stillborn) | 1886 | 327 | 256 |
+| Kraus [?] | niezywo urodzone | 1886 | 327 | 256 |
 | Kamm [?] | Naftaly Mojzesz [?] | 1886 | 328 | 261 |
 | Klein | Hena | 1887 | 334 | 6 |
 | Kircher [?] | Taube | 1887 | 334 | 18 |
@@ -65,7 +65,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Knoblauch | Chana | 1887 | 343 | 79 |
 | Kornmehl | Emanuel [?] | 1887 | 343 | 80 |
 | Karcher [?] | Samuel | 1887 | 345 | 82 |
-| Kornreich [?] | niezywo urodzone (stillborn) | 1887 | 349 | 108 |
+| Kornreich [?] | niezywo urodzone | 1887 | 349 | 108 |
 | Krohane | Samuel | 1887 | 350 | 110 |
 | Krohane | Froyer [?] | 1887 | 352 | 125 |
 | Kelner [?] | Dwora | 1887 | 353 | 126 |

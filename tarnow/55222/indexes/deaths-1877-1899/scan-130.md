@@ -23,13 +23,13 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 |---|---|---|---|---|
 | Saudaufrey [?] | Abraham | 1881 | 22 | 73 |
 | Schneider | Biele [?] | 1881 | 22 | 78 |
-| Samuel | niezywo urodzone (stillborn) | 1881 | 23 | 82 |
+| Samuel | niezywo urodzone | 1881 | 23 | 82 |
 | Spus [?] | Jakob | 1881 | 23 | 84 |
 | Sulz | Chana | 1881 | 24 | 88 |
 | Straus | Chaym Leib | 1881 | 25 | 95 |
 | Spinad | Breindel | 1881 | 27 | 103 |
-| Sifstein [?] | umarla bez imienia (died unnamed) | 1881 | 28 | 110 |
-| Stolz | umarla bez imienia (died unnamed) | 1881 | 28 | 112 |
+| Sifstein [?] | umarla bez imienia | 1881 | 28 | 110 |
+| Stolz | umarla bez imienia | 1881 | 28 | 112 |
 | Schein | Gittel | 1881 | 29 | 119 |
 | Stern | Rywen | 1881 | 30 | 124 |
 | Suss [?] | Melech Israel [?] | 1881 | 30 | 126 |
@@ -45,7 +45,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Steiner | Jonas | 1881 | 40 | 183 |
 | Salamon | Ewa | 1881 | 41 | 190 |
 | Schertel [?] | Ester | 1881 | 43 | 211 |
-| Scheutler [?] | niezywo urodzone (stillborn) | 1881 | 43 | 212 |
+| Scheutler [?] | niezywo urodzone | 1881 | 43 | 212 |
 | Syneche [?] | Hersch [?] | 1881 | 45 | 216 |
 | Schindel | Laje [?] | 1881 | 46 | 218 |
 | Steinschneider | Maurycy | 1881 | 46 | 221 |
@@ -58,7 +58,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Sperber | Byrl [?] | 1881 | 49 | 235 |
 | Scheuber [?] | Sara | 1881 | 49 | 238 |
 | Schnitzinger [?] | Majzur [?] | 1881 | 51 | 248 |
-| Schmarlberg [?] | umarla bez imienia (died unnamed) | 1881 | 51 | 250 |
+| Schmarlberg [?] | umarla bez imienia | 1881 | 51 | 250 |
 | Schwarz | Izaak | 1881 | 52 | 254 |
 | Sommer | Chaym Jozef | 1881 | 53 | 260 |
 | Sanger [?] | Jakob Beale [?] | 1881 | 54 | 265 |
@@ -68,7 +68,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Silberman | Rachel | 1881 | 55 | 272 |
 | Steiner | Hinde | 1881 | 55 | 276 |
 | Sucy [?] | Anna | 1881 | 56 | 282 |
-| Schipster [?] | umarla bez imienia (died unnamed) | 1881 | 57 | 287 [?] |
+| Schipster [?] | umarla bez imienia | 1881 | 57 | 287 [?] |
 | Stulz [?] | Debora | 1881 | 58 | 293 |
 | Sobowryt [?] | Chaja | 1881 | 59 | 299 |
 | Suchwalda [?] | Rubetta [?] | 1881 | 60 | 303 |

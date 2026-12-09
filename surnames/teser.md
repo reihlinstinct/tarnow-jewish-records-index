@@ -28,6 +28,6 @@ description: "Index entries for the surname Teser in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| niezywo urodzone (stillborn) | 1892 | 227 | 58 | 393 | surname [?] | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
+| niezywo urodzone | 1892 | 227 | 58 | 393 | surname [?] | [scan 153](../tarnow/55222/indexes/deaths-1877-1899/scan-153) | [scan 153](https://photos.szukajwarchiwach.gov.pl/6b39e18e7dc1c19290e835d6df2142ffceacf7d7220b326fa268b331e7b7468a_max) |
 
 [Back to the surname list](index)

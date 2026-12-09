@@ -22,8 +22,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Bakelhamer [?] | Mechla [?] | 1895 | 387 | 81 |
-| Bochner | umarla bez imienia (died unnamed) | 1895 | 389 | 96 |
-| Bochner | umarla bez imienia (died unnamed) | 1895 | 390 | 100 |
+| Bochner | umarla bez imienia | 1895 | 389 | 96 |
+| Bochner | umarla bez imienia | 1895 | 390 | 100 |
 | Bernstein | Syla [?] | 1895 | 391 | 105 |
 | Bisgajer | Jochewet [?] | 1895 | 392 | 109 |
 | Burg | Liebe | 1895 | 393 | 120 |
@@ -34,7 +34,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Bolk [?] | Szaje [?] (: Jozef :) | 1895 | 6 | 154 |
 | Blumenfeld | Taube | 1895 | 10 | 176 |
 | Blumenfeld | Bert [?] | 1895 | 12 | 188 |
-| Baud [?] | umarla bez imienia (died unnamed) | 1895 | 13 | 193 |
+| Baud [?] | umarla bez imienia | 1895 | 13 | 193 |
 | Braf [?] | Joel Dawid | 1895 | 16 | 211 |
 | Bryl [?] | Dworea | 1895 | 16 | 214 |
 | Bisgajer | Mojzesz | 1895 | 17 | 222 |
@@ -63,7 +63,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Bibelman | Pesach [?] | 1896 | 44 | 14 |
 | Braw | Feiga | 1896 | 44 | 15 |
 | Blatt | Chana | 1896 | 49 | 48 |
-| Blatt | umarla bez imienia (died unnamed) | 1896 | 50 | 50 [?] |
+| Blatt | umarla bez imienia | 1896 | 50 | 50 [?] |
 | Bibelman | Gidel | 1896 | 50 | 52 [?] |
 | Bendholz | Izak | 1896 | 51 | 58 |
 | Braw | Zysel | 1896 | 52 | 65 |

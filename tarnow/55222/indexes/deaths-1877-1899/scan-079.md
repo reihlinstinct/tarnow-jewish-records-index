@@ -30,15 +30,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Klein | Leibe [?] | 1892 | 239 | 130 |
 | Kurcher [?] | Mayer | 1892 | 240 | 135 |
 | Kapf [?] | Fradel | 1892 | 241 | 140 |
-| Kehl [?] | umarla bez imienia (died unnamed) | 1892 | 242 | 149 |
+| Kehl [?] | umarla bez imienia | 1892 | 242 | 149 |
 | Kurz | Chaja Rachel | 1892 | 244 | 156 |
-| Kastenbaum [?] | umarla bez imienia (died unnamed) | 1892 | 244 | 159 |
+| Kastenbaum [?] | umarla bez imienia | 1892 | 244 | 159 |
 | Katzer [?] | Jozef | 1892 | 246 | 173 |
 | Korman [?] | Isak [?] | 1892 | 248 | 185 |
 | Kurland [?] | Sara | 1892 | 250 | 194 |
 | Kramer [?] | Jakob | 1892 | 252 | 209 |
 | Klapholz | Dawid | 1892 | 255 | 222 |
-| Kupfer [?] | niezywo urodzone (stillborn) | 1892 | 255 | 224 |
+| Kupfer [?] | niezywo urodzone | 1892 | 255 | 224 |
 | Krohane | Dawid | 1892 | 256 | 230 |
 | Klein | Dwora | 1892 | 256 | 232 |
 | Knoblauch [?] | Bert Schulim [?] | 1892 | 256 | 233 |
@@ -50,11 +50,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Key [?] | umarla bez imienia (died unnamed) | 1893 | 273 | 39 |
+| Key [?] | umarla bez imienia | 1893 | 273 | 39 |
 | Kleinhandler | Gittel [?] | 1893 | 275 | 48 |
 | Klupper [?] | Markus Gimpel [?] | 1893 | 277 | 61 |
 | Krampf [?] | Mayer Leib [?] | 1893 | 277 | 65 |
-| Klupfel [?] | niezywo urodzone (stillborn) | 1893 | 280 | 83 |
+| Klupfel [?] | niezywo urodzone | 1893 | 280 | 83 |
 | Kneller [?] | Wolf Hersch [?] | 1893 | 281 | 84 |
 | Kurcher [?] | Chaim | 1893 | 282 | 94 |
 | Kainarell [?] | Ester | 1893 | 283 | 100 |
@@ -64,15 +64,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Keller [?] | Jakob Isaak [?] | 1893 | 291 | 145 |
 | Kleinzahler [?] | Wolf Ber [?] | 1893 | 291 | 146 |
 | Kaminstter [?] | Perl | 1893 | 293 | 161 |
-| Kainarell [?] | umarla bez imienia (died unnamed) | 1893 | 295 | 172 |
+| Kainarell [?] | umarla bez imienia | 1893 | 295 | 172 |
 | Kirschbaum [?] | Lea | 1893 | 296 | 175 |
 | Kupfeman [?] | Abraham | 1893 | 298 | 188 |
-| Kurstenbaum [?] | umarla bez imienia (died unnamed) | 1893 | 299 | 193 |
+| Kurstenbaum [?] | umarla bez imienia | 1893 | 299 | 193 |
 | Klein | Sygmund | 1893 | 300 | 202 |
 | Klein | Rywka | 1893 | 303 | 217 |
 | Koch [?] | Leib | 1893 | 305 | 228 |
 | Klein | Judes [?] | 1893 | 314 | 283 |
 | Kogel [?] | Cypra [?] | 1893 | 314 | 286 |
 | Kluger | Szymdel [?] | 1893 | 315 | 288 |
-| Kurtzfrand [?] | umarla bez imienia (died unnamed) | 1893 | 315 | 290 |
+| Kurtzfrand [?] | umarla bez imienia | 1893 | 315 | 290 |
 | Krauftles [?] | Leib Mendel [?] | 1893 | 316 | 293 |

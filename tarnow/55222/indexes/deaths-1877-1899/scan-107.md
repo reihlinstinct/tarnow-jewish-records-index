@@ -26,12 +26,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Owiele [?] | Moses [?] | 1877 | 21 | 122 |
 | Osterweil | Zwete [?] | 1877 | 32 | 190 |
 | Ornstein [?] | Sura [?] | 1878 | 62 | 7 |
-| Owiele | umarla bez imienia (died unnamed) | 1878 | 66 | 32 |
-| Oberleder [?] | niezywo urodzone (stillborn) | 1878 | 88 | 164 |
-| Oberleder [?] | niezywo urodzone (stillborn) (dto) | 1878 | 88 | 165 |
-| Offenberg [?] | umarla bez imienia (died unnamed) | 1878 | 90 | 178 |
+| Owiele | umarla bez imienia | 1878 | 66 | 32 |
+| Oberleder [?] | niezywo urodzone | 1878 | 88 | 164 |
+| Oberleder [?] | niezywo urodzone | 1878 | 88 | 165 |
+| Offenberg [?] | umarla bez imienia | 1878 | 90 | 178 |
 | Ormianer [?] | Leib | 1878 | 105 | 267 |
-| Owiele | niezywo urodzone (stillborn) | 1878 | 107 | 277 |
+| Owiele | niezywo urodzone | 1878 | 107 | 277 |
 | Osterweil | Judes [?] | 1879 | 153 | 197 |
 | Ornstein | Reisel [?] | 1879 | 163 | 254 |
 | Osterweil | Jozef | 1880 | 186 | 103 |
@@ -41,10 +41,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Ornstein | Mojzesz | 1880 | 218 | 295 |
 | Orler [?] | Rachel [?] (Tom 9) | 1881 | 15 | 36 |
 | Osterweil | Feiga | 1881 | 37 | 167 |
-| Oberleder | umarla bez imienia (died unnamed) | 1881 | 42 | 195 |
-| Oberleder | umarla bez imienia (died unnamed) | 1881 | 43 | 201 |
+| Oberleder | umarla bez imienia | 1881 | 42 | 195 |
+| Oberleder | umarla bez imienia | 1881 | 43 | 201 |
 | Osterweil | Feiga | 1882 | 101 | 163 |
 | Owiele | Lea | 1882 | 103 | 179 |
 | Ofer [?] | Ruben [?] | 1882 | 114 | 244 |
 | Oflaum [?] | Chune [?] | 1883 | 147 | 95 |
-| Oflattner [?] | niezywo urodzone (stillborn) | 1883 | 146 | 98 |
+| Oflattner [?] | niezywo urodzone | 1883 | 146 | 98 |

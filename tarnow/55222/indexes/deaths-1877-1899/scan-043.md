@@ -21,7 +21,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Gelz [?] | Chaym (margin: Tom 8) | 1877 | 7 | 39 |
+| Gelz [?] | Chaym (margines: Tom 8) | 1877 | 7 | 39 |
 | Gottlieb | Markus Dawid | 1877 | 9 | 52 |
 | Grunbaum | Liebe | 1877 | 12 | 71 |
 | Grunfeld [?] | Markus Dawid | 1877 | 17 | 102 |
@@ -46,4 +46,4 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Grun | Liebe | 1877 | 60 | 355 |
 | Gestring | Szymche | 1878 | 65 | 27 |
 | Gewurz | Schulem | 1878 | 66 | 33 |
-| Goldglanz | Albert / Abraham [as written: "Albert alias Abraham"] | 1878 | 68 | 46 |
+| Goldglanz | Albert / Abraham [tak zapisano: "Albert alias Abraham"] | 1878 | 68 | 46 |

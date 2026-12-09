@@ -21,27 +21,27 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Homer [?] | niezywo urodzone (stillborn) | 1897 | 117 | 146 |
-| Holzer | Markus | 1897 | 119 | 160 (check mark) |
+| Homer [?] | niezywo urodzone | 1897 | 117 | 146 |
+| Holzer | Markus | 1897 | 119 | 160 (✓) |
 | Haller | Anna Reizel [?] | 1897 | 124 | 187 |
-| Hirsz | umarla bez imienia (died unnamed) | 1897 | 124 | 189 |
-| Hirsch | Baruch (: Leba :) [?] | 1897 | 133 | 241 (check mark) |
+| Hirsz | umarla bez imienia | 1897 | 124 | 189 |
+| Hirsch | Baruch (: Leba :) [?] | 1897 | 133 | 241 (✓) |
 | Henig | Ester | 1897 | 134 | 248 |
-| Helberger [?] | Leib | 1897 | 134 | 249 (check mark) |
+| Helberger [?] | Leib | 1897 | 134 | 249 (✓) |
 | Hirsberg [?] | Marjem | 1897 | 140 | 284 |
 | Horn | Lea | 1897 | 140 | 286 |
 | Heubler [?] | Hena | 1897 | 143 | 301 |
-| Henig | Saul | 1898 | 152 | 35 (check mark) |
-| Hollander | Rafael | 1898 | 149 | 17 (check mark) |
+| Henig | Saul | 1898 | 152 | 35 (✓) |
+| Hollander | Rafael | 1898 | 149 | 17 (✓) |
 | Hollander | Sara | 1898 | 151 | 29 |
 | Hochfeldt [?] | Liwie [?] | 1898 | 153 | 42 |
-| Hochschinder [?] | bez imienia (without name) | 1898 | 155 | 50 |
-| Horowitz | bez imienia (without name) | 1898 | 163 | 99 |
+| Hochschinder [?] | bez imienia | 1898 | 155 | 50 |
+| Horowitz | bez imienia | 1898 | 163 | 99 |
 | Honig | Feiga | 1898 | 163 | 102 |
-| Honig | Feiwel Mendel | 1898 | 166 | 120 (check mark) |
+| Honig | Feiwel Mendel | 1898 | 166 | 120 (✓) |
 | Hiesiger | Reindel Kewa [?] | 1898 | 174 | 166 |
 | Herl [?] | Zelda [?] | 1898 | 176 | 180 |
-| Hollander | Jakob | 1898 | 185 | 233 (check mark) |
+| Hollander | Jakob | 1898 | 185 | 233 (✓) |
 | Hoff [?] | Schifre [?] | 1898 | 189 | 255 |
 | Haut [?] | Marjem | 1898 | 195 | 288 |
 
@@ -49,24 +49,24 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Holzer [?] | Leib | 1899 | 1 | 6 (check mark) |
+| Holzer [?] | Leib | 1899 | 1 | 6 (✓) |
 | Hettlinger [?] | Reizel | 1899 | 3 | 14 |
 | Hirsz | Lea | 1899 | 7 | 38 |
-| Hirsch | Salomon | 1899 | 7 | 42 (check mark) |
-| Hochhauser | Samuel | 1899 | 9 | 52 (check mark) |
-| Haller | Samuel Lezar | 1899 | 10 | 59 (check mark) |
+| Hirsch | Salomon | 1899 | 7 | 42 (✓) |
+| Hochhauser | Samuel | 1899 | 9 | 52 (✓) |
+| Haller | Samuel Lezar | 1899 | 10 | 59 (✓) |
 | Henig | Ewa | 1899 | 13 | 76 |
-| Hochhauser | Eizyk | 1899 | 17 | 101 (check mark) |
+| Hochhauser | Eizyk | 1899 | 17 | 101 (✓) |
 | Henig | Pessel | 1899 | 17 | 102 |
 | Hollander | Lauya [?] | 1899 | 18 | 105 |
-| Honig | Chaskel | 1899 | 18 | 107 (check mark) |
-| Haber | Markus | 1899 | 20 | 116 (check mark) |
+| Honig | Chaskel | 1899 | 18 | 107 (✓) |
+| Haber | Markus | 1899 | 20 | 116 (✓) |
 | Hofjud [?] | Ester Marjem | 1899 | 26 | 155 |
-| Handgriff | Salomon | 1899 | 27 | 158 (check mark) |
-| Herbach | Jakob | 1899 | 40 | 240 (check mark) |
+| Handgriff | Salomon | 1899 | 27 | 158 (✓) |
+| Herbach | Jakob | 1899 | 40 | 240 (✓) |
 | Handgriff | Chaja Lea | 1899 | 42 | 252 |
-| Helfgot | Wolf | 1899 | 47 | 277 (check mark) |
-| Heller | Nachmen | 1899 | 47 | 289 [overwritten] (check mark) |
+| Helfgot | Wolf | 1899 | 47 | 277 (✓) |
+| Heller | Nachmen | 1899 | 47 | 289 [poprawione] (✓) |
 | Herbstman | Mechla [?] | 1899 | 49 | 294 |
 | Haut [?] | Jozef | 1899 | 57 | 322 |
 | Herbstman | Eljezer [?] | 1899 | 55 | 327 |

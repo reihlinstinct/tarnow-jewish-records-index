@@ -1,9 +1,9 @@
 ---
-title: "[struck out] - Tarnow Jewish records index"
-description: "Index entries for the surname [struck out] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
+title: "[wykreślone] - Tarnow Jewish records index"
+description: "Index entries for the surname [wykreślone] in the Jewish civil registry of Tarnow (Tarnow), Galicia: deaths index 1877-1899, with years, act numbers and scan links."
 ---
 
-# [struck out]
+# [wykreślone]
 
 7 index entries, deaths 1884-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
@@ -29,9 +29,9 @@ description: "Index entries for the surname [struck out] in the Jewish civil reg
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Mattes | 1884 | - | - | 41 | surname [?] given [?] | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
-| umarla bez imienia (died unnamed) | 1886 | - | - | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
-| [struck out] | 1886 | - | - | 42 | given [?] | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
-| Bykal  (: Mozel  :) [struck out] | 1889 | - | - | 42 | given [?] | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
+| umarla bez imienia | 1886 | - | - | 42 |  | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
+| [wykreślone] | 1886 | - | - | 42 | given [?] | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
+| Bykal  (: Mozel  :) [wykreślone] | 1889 | - | - | 42 | given [?] | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
 | Szymon | 1891 | - | - | 52 | given [?] | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
 | Jakob | 1896 | 64 | 125 | 43 | surname [?] karty [?] pozycyj [?] | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |
 | Jakob | 1896 | 73 | 49 | 43 | surname [?] pozycyj [?] | [scan 24](../tarnow/55222/indexes/deaths-1877-1899/scan-024) | [scan 24](https://photos.szukajwarchiwach.gov.pl/ae24be8bde5fae8c423236831b2a995641935107b07ac1bd3650dcdc57061a87_max) |

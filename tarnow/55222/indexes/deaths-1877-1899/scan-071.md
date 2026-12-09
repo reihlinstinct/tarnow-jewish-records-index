@@ -21,26 +21,26 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Kranzpisper [?] | Bruche [?] [struck out] | 1879 | 123 | 13 |
-| Krampfer [?] | niezywo urodzone (stillborn) [struck out] | 1879 | 130 | 58 |
-| Kornmehl [?] | Mindel [struck out] | 1879 | 133 | 76 |
-| Koffel [?] | bez imienia [struck out] | 1879 | 133 | 78 |
-| Klein | Eizyk [?] [struck out] | 1879 | 134 | 84 |
-| Kornmehl | umarla bez imienia (died unnamed) [struck out] | 1879 | 135 | 89 |
-| Klein | Taube [struck out] | 1879 | 136 | 95 |
-| Kestelman [?] | Chaym [struck out] | 1879 | 138 | 98 |
-| Kleinman | Samuel Mayer [struck out] | 1879 | 139 | 109 |
-| Kopf [?] | Jakob [struck out] | 1879 | 139 | 110 |
-| Klein | Szye [?] [struck out] | 1879 | 142 | 127 |
-| Krampfer | Marjem Debora [struck out] | 1879 | 142 | 128 |
-| Kurz [?] | Samuel Dawid [struck out] | 1879 | 149 | 140 |
-| Keller [?] | Marjem [struck out] | 1879 | 151 | 142 |
-| Korn | umarla bez imienia (died unnamed) [struck out] | 1879 | 152 | 157 |
-| Kalb | Wolf [struck out] | 1879 | 153 | 156 |
-| Kindersfreund [?] | Marjem Schaje [struck out] | 1879 | 154 | 164 |
-| Kapelner [?] | Lea [struck out] | 1879 | 155 | 167 |
-| Kurz | Leivere [?] [struck out] | 1879 | 158 | 203 |
-| Kornmehl | umarla bez imienia (died unnamed) [struck out] | 1879 | 158 | 227 |
+| Kranzpisper [?] | Bruche [?] [wykreślone] | 1879 | 123 | 13 |
+| Krampfer [?] | niezywo urodzone [wykreślone] | 1879 | 130 | 58 |
+| Kornmehl [?] | Mindel [wykreślone] | 1879 | 133 | 76 |
+| Koffel [?] | bez imienia [wykreślone] | 1879 | 133 | 78 |
+| Klein | Eizyk [?] [wykreślone] | 1879 | 134 | 84 |
+| Kornmehl | umarla bez imienia [wykreślone] | 1879 | 135 | 89 |
+| Klein | Taube [wykreślone] | 1879 | 136 | 95 |
+| Kestelman [?] | Chaym [wykreślone] | 1879 | 138 | 98 |
+| Kleinman | Samuel Mayer [wykreślone] | 1879 | 139 | 109 |
+| Kopf [?] | Jakob [wykreślone] | 1879 | 139 | 110 |
+| Klein | Szye [?] [wykreślone] | 1879 | 142 | 127 |
+| Krampfer | Marjem Debora [wykreślone] | 1879 | 142 | 128 |
+| Kurz [?] | Samuel Dawid [wykreślone] | 1879 | 149 | 140 |
+| Keller [?] | Marjem [wykreślone] | 1879 | 151 | 142 |
+| Korn | umarla bez imienia [wykreślone] | 1879 | 152 | 157 |
+| Kalb | Wolf [wykreślone] | 1879 | 153 | 156 |
+| Kindersfreund [?] | Marjem Schaje [wykreślone] | 1879 | 154 | 164 |
+| Kapelner [?] | Lea [wykreślone] | 1879 | 155 | 167 |
+| Kurz | Leivere [?] [wykreślone] | 1879 | 158 | 203 |
+| Kornmehl | umarla bez imienia [wykreślone] | 1879 | 158 | 227 |
 
 ## Page 173
 
@@ -54,16 +54,16 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Klotzer [?] | Mache Lea [?] | 1880 | 219 | 303 |
 | Karliner [?] | Ettel | 1880 | 229 | 332 |
 | Kurz | Neile [?] | 1880 | 227 | 349 |
-| Klein | umarla bez imienia (died unnamed) | 1880 | 228 | 358 |
+| Klein | umarla bez imienia | 1880 | 228 | 358 |
 | Kranzler [?] | Ester | 1880 | 135 [?] | 399 |
 | Kornmehl | Sente [?] | 1880 | 235 | 401 |
 | Kranzler [?] | Lea | 1880 | 235 | 409 |
 | Kastner [?] | Chana Reisel | 1880 | 236 | 407 |
 | Kellner | Helena Chaja [?] | 1880 | 237 | 410 |
-| Korn | Chaja Lea (margin: Tom 9) | 1880 | 2 | 423 |
+| Korn | Chaja Lea (margines: Tom 9) | 1880 | 2 | 423 |
 | Korn | Markus Dawid | 1880 | 3 | 427 |
 | Kortler [?] | Matka | 1880 | 3 | 430 |
-| Katz [?] | niezywo urodzone (stillborn) | 1880 | 4 | 433 |
+| Katz [?] | niezywo urodzone | 1880 | 4 | 433 |
 | Kiling [?] | Leizer | 1880 | 5 | 444 |
 | Klein | Chaja | 1880 | 6 | 445 |
 | Kanner [?] | Selig | 1880 | 8 | 462 |

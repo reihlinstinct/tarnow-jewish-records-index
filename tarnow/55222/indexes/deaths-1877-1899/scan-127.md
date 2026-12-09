@@ -24,10 +24,10 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Suft [?] | Bluma | 1878 | 96 | 216 |
 | Schonwald | Synche [?] | 1878 | 97 | 219 |
 | Stern | Ester | 1878 | 97 | 221 |
-| Suft [?] | umarla bez imienia (died unnamed) | 1878 | 100 | 237 |
-| Schmetter [?] | umarla bez imienia (died unnamed) | 1878 | 102 | 247 |
+| Suft [?] | umarla bez imienia | 1878 | 100 | 237 |
+| Schmetter [?] | umarla bez imienia | 1878 | 102 | 247 |
 | Scheinmetter [?] | Chaym | 1878 | 103 | 255 |
-| Sprung | umarla bez imienia (died unnamed) | 1878 | 104 | 262 |
+| Sprung | umarla bez imienia | 1878 | 104 | 262 |
 | Silber | Feiga | 1878 | 105 | 265 |
 | Springer [?] | Dwora | 1878 | 106 | 274 |
 | Symane [?] | Lea | 1878 | 107 | 282 [?] |
@@ -35,7 +35,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Suene [?] | Wilhelm [?] | 1878 | 108 | 285 |
 | Singer | Ryfke [?] | 1878 | 108 | 288 |
 | Sussner [?] | Frisal [?] | 1878 | 109 | 289 |
-| Silberman | niezywo urodzone (stillborn) | 1878 | 109 | 290 |
+| Silberman | niezywo urodzone | 1878 | 109 | 290 |
 | Steiner | Ryfa [?] | 1878 | 109 | 291 |
 | Suft [?] | Fradel | 1878 | 109 | 292 |
 | Schneider | Suda [?] | 1878 | 110 | 296 |
@@ -53,7 +53,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Stern | niezywo urodzone (stillborn) | 1878 | 119 | 351 |
+| Stern | niezywo urodzone | 1878 | 119 | 351 |
 | Suiff [?] | Freude | 1878 | 120 | 355 |
 | Siegler | Israel | 1879 | 121 | 3 |
 | Samuel | Chana | 1879 | 121 | 4 |
@@ -61,21 +61,21 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Stern | Stara [?] | 1879 | 126 | 15 |
 | Sprung | Mendel | 1879 | 128 | 30 |
 | Steiglitz | Abraham | 1879 | 128 | 36 |
-| Schontel [?] | umarla bez imienia (died unnamed) | 1879 | 129 | 39 |
+| Schontel [?] | umarla bez imienia | 1879 | 129 | 39 |
 | Szaps [?] | Sely [?] | 1879 | 129 | 40 |
 | Scharfstein [?] | Rifke | 1879 | 129 | 50 |
-| Stitlanger [?] | niezywo urodzone (stillborn) | 1879 | 129 | 52 |
+| Stitlanger [?] | niezywo urodzone | 1879 | 129 | 52 |
 | Schlepfanig [?] | Janchen [?] | 1879 | 129 | 55 |
-| Stern | niezywo urodzone (stillborn) | 1879 | 132 | 64 |
+| Stern | niezywo urodzone | 1879 | 132 | 64 |
 | Schinberg [?] | Leib | 1879 | 133 | 73 |
 | Spielvogel | Majzies [?] | 1879 | 133 | 74 |
 | Schrift [?] | Sprinze Rywka | 1879 | 133 | 77 |
 | Schreier | Mayer | 1879 | 136 | 92 |
-| Suft [?] | niezywo urodzone (stillborn) | 1879 | 138 | 104 |
-| Sitter [?] | bez imienia umarla [?] (died unnamed) | 1879 | 138 | 106 |
+| Suft [?] | niezywo urodzone | 1879 | 138 | 104 |
+| Sitter [?] | bez imienia umarla [?] | 1879 | 138 | 106 |
 | Steiner | Chune [?] | 1879 | 139 | 112 |
 | Spira | Hersz Mendel | 1879 | 141 | 121 |
 | Schnied [?] | Bertl [?] | 1879 | 146 | 151 |
 | Schwarz | Debora | 1879 | 146 | 155 |
 | Siegler | Taube | 1879 | 146 | 165 |
-| Schneeweiss | niezywo urodzone (stillborn) | 1879 | 147 | 160 |
+| Schneeweiss | niezywo urodzone | 1879 | 147 | 160 |

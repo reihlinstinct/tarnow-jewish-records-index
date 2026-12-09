@@ -21,33 +21,33 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Goldman | Matka Brandel (as written: "Goldman (: Matka :) Brandel" [?]) | 1890 | 157 | 292 |
-| Grunstein | niezywo urodzone (stillborn) | 1891 | 161 | 14 |
+| Goldman | Matka Brandel (tak zapisano: "Goldman (: Matka :) Brandel" [?]) | 1890 | 157 | 292 |
+| Grunstein | niezywo urodzone | 1891 | 161 | 14 |
 | Gutenberg | Chana | 1891 | 175 | 97 |
 | Gewolb | Jozef Baruch | 1891 | 182 | 142 |
 | Gewolb | Izya [?] | 1891 | 186 | 168 |
-| Goldstein | niezywo urodzone (stillborn) | 1891 | 190 | 191 |
+| Goldstein | niezywo urodzone | 1891 | 190 | 191 |
 | Goldglanz | Gerszon | 1891 | 190 | 192 |
 | Gruber | Chaja Sara | 1891 | 191 | 198 |
 | Grunhut | Mojzesz Chaim | 1891 | 192 | 203 |
-| Grzyb | umarla bez imienia (died unnamed) | 1891 | 193 | 205 |
+| Grzyb | umarla bez imienia | 1891 | 193 | 205 |
 | Gries | Chana | 1891 | 194 | 244 |
 | Grunblatt | Blima | 1891 | 202 | 263 |
 | Geminder | Joel | 1891 | 204 | 271 |
 | Goldfarb | Abraham | 1891 | 204 | 276 |
-| Goldberg | umarla bez imienia (died unnamed) | 1891 | 205 | 279 |
+| Goldberg | umarla bez imienia | 1891 | 205 | 279 |
 | Goldman | Chana | 1891 | 205 | 280 |
 | Gries | Mojzesz | 1891 | 215 | 337 |
 | Goldman | Abraham Abe | 1891 | 216 | 346 |
 | Gottlieb | Taube | 1892 | 221 | 23 |
-| Gutenberg | niezywo urodzone (stillborn) | 1892 | 222 | 25 |
+| Gutenberg | niezywo urodzone | 1892 | 222 | 25 |
 | Goldberg | Herman (: Hersz :) [?] | 1892 | 222 | 26 |
 
 ## Page 117
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Grunfeld | umarla bez imienia (died unnamed) | 1892 | 224 | 38 |
+| Grunfeld | umarla bez imienia | 1892 | 224 | 38 |
 | Grunhut | Eugenia (: Fryga :) [?] | 1892 | 226 | 49 |
 | Garfunkel | Reizel | 1892 | 227 | 57 |
 | Gross | Beile | 1892 | 231 | 83 |
@@ -57,7 +57,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Grun | Chaja Beila | 1892 | 237 | 117 |
 | Grunfeld | Kopel | 1892 | 238 | 123 |
 | Galicer [?] | Izak | 1892 | 242 | 148 |
-| Goldzahler | umarla bez imienia (died unnamed) | 1892 | 248 | 180 |
+| Goldzahler | umarla bez imienia | 1892 | 248 | 180 |
 | Greisman | Cyrya [?] | 1892 | 249 | 190 |
 | Grunfeld | Eidel | 1892 | 252 | 208 |
 | Gewurz | Eidel | 1892 | 253 | 213 |

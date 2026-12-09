@@ -32,7 +32,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Blumner | Pinkas | 1894 | 368 | 292 |
 | Braud | Rywka | 1894 | 372 | 313 |
 | Burstyn | Mojzesz | 1895 | 374 | 5 |
-| Bernstein | niezywo urodzone (stillborn) | 1895 | 377 | 24 |
+| Bernstein | niezywo urodzone | 1895 | 377 | 24 |
 | Beer | Jozef | 1895 | 378 | 25 |
 | Beer | Jozef | 1895 | 379 | 31 |
 | Buch | Jakob | 1895 | 379 | 32 |
@@ -40,34 +40,34 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Bienenstock | Kalmen (: Nuchem [?] :) | 1895 | 381 | 44 |
 | Berger | Frymet | 1895 | 381 | 46 |
 | Braw | Chana | 1895 | 381 | 47 |
-| Baum | niezywo urodzone (stillborn) | 1895 | 382 | 52 |
-| Brandstetter | Jozef (margin note under page: ciag dalszy pod [?], strona 10) | 1895 | 385 | 59 |
+| Baum | niezywo urodzone | 1895 | 382 | 52 |
+| Brandstetter | Jozef (notatka na dole strony: ciag dalszy pod [?], strona 10) | 1895 | 385 | 59 |
 
 ## Page 41
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Chaym | Sara (margin: Tom 8) | 1877 | 57 | 341 |
+| Chaym | Sara (margines: Tom 8) | 1877 | 57 | 341 |
 | Chaym | Israel | 1878 | 102 | 251 |
 | Celt [?] | Jozef | 1878 | 110 | 298 |
 | Celt | Rachel | 1878 | 228 | 355 |
-| Celt | niezywo urodzone (stillborn) | 1881 | 50 | 296 |
+| Celt | niezywo urodzone | 1881 | 50 | 296 |
 | Ceisler [?] | Chaym Markus | 1881 | 62 | 317 |
-| Cyzis [?] | umarla bez imienia (died unnamed) | 1881 | 62 | 218 |
-| Cymet | niezywo urodzone (stillborn) | 1881 | 70 | 364 |
+| Cyzis [?] | umarla bez imienia | 1881 | 62 | 218 |
+| Cymet | niezywo urodzone | 1881 | 70 | 364 |
 | Chemont [?] | Jette | 1881 | 71 | 370 |
 | Cymet | Maurycy Meilech | 1882 | 90 | 49 |
-| Cevitel [?] | niezywo urodzone (stillborn) | 1882 | 95 | 131 |
+| Cevitel [?] | niezywo urodzone | 1882 | 95 | 131 |
 | Crop | Rebekka | 1882 | 102 | 169 |
 | Cyger [?] | Salomon | 1882 | 126 | 314 |
 | Cyell [?] | Blume | 1883 | 132 | 17 |
-| Chemont | niezywo urodzone (stillborn) | 1883 | 135 | 22 |
+| Chemont | niezywo urodzone | 1883 | 135 | 22 |
 | Crop | Mirl | 1883 | 136 | 31 |
 | Cwiler [?] | Rachel | 1883 | 146 | 97 |
 | Cebula | Hinde Frende | 1883 | 151 | 161 |
-| Chemont | niezywo urodzone (stillborn) | 1883 | 160 | 174 |
-| Chrobell [?] | umarla bez imienia (died unnamed) | 1884 | 210 | 215 |
-| [struck out] [?] | Mattes [?] | 1884 | - | - |
+| Chemont | niezywo urodzone | 1883 | 160 | 174 |
+| Chrobell [?] | umarla bez imienia | 1884 | 210 | 215 |
+| [wykreślone] [?] | Mattes [?] | 1884 | - | - |
 | Celt | Mirl | 1884 | 212 | 243 |
-| Chemont | niezywo urodzone (stillborn) | 1884 | 226 | 311 |
+| Chemont | niezywo urodzone | 1884 | 226 | 311 |
 | Ceisler | Gitel | 1885 | 236 | 15 |

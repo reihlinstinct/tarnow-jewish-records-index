@@ -28,6 +28,6 @@ description: "Index entries for the surname Weisstok in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| bez imienia (unnamed) | 1899 | 5 | 26 | 441 | surname [?] | [scan 169](../tarnow/55222/indexes/deaths-1877-1899/scan-169) | [scan 169](https://photos.szukajwarchiwach.gov.pl/e0c810e430adbef865f2560e7bdcfd897a9bbd95eb8f770e39cd4f1d8cce1ac8_max) |
+| bez imienia | 1899 | 5 | 26 | 441 | surname [?] | [scan 169](../tarnow/55222/indexes/deaths-1877-1899/scan-169) | [scan 169](https://photos.szukajwarchiwach.gov.pl/e0c810e430adbef865f2560e7bdcfd897a9bbd95eb8f770e39cd4f1d8cce1ac8_max) |
 
 [Back to the surname list](index)

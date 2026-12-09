@@ -32,7 +32,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Fisch | Zelman | 1884 | 178 | 21 |
 | Frist [?] | Joachim | 1884 | 179 | 29 |
 | Flus [?] | Cypora | 1884 | 191 | 97 |
-| Fink | umarla bez imienia (died unnamed) | 1884 | 192 | 107 |
+| Fink | umarla bez imienia | 1884 | 192 | 107 |
 | Fuhrman | Feiga | 1884 | 193 | 111 |
 | Friedler | Jozef | 1884 | 196 | 127 |
 | Flink | Rywka | 1884 | 196 | 131 |
@@ -45,7 +45,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Fenichel | Sara Hinda | 1884 | 218 | 269 |
 | Faust | Selig | 1884 | 223 | 291 |
 | Feld | Schaje | 1884 | 224 | 296 |
-| Fischbein | umarla bez imienia (died unnamed) | 1884 | 225 | 305 |
+| Fischbein | umarla bez imienia | 1884 | 225 | 305 |
 
 ## Page 85
 
@@ -57,20 +57,20 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Fries | Reuben | 1884 | 232 | 348 |
 | Fenichel | Feiwel | 1884 | 233 | 349 |
 | Feuerstein | Moses Jonas | 1885 | 237 | 19 |
-| Feiwel | niezywo urodzone (stillborn) | 1885 | 243 | 57 |
+| Feiwel | niezywo urodzone | 1885 | 243 | 57 |
 | Fuhrman | Rywka | 1885 | 244 | 64 |
 | Frankel | Gerszon | 1885 | 246 | 78 |
 | Franzblau | Rochma [?] | 1885 | 247 | 82 |
 | Fuhrer [?] | Szeindel | 1885 | 251 | 107 |
 | Fisch | Salomon | 1885 | 255 | 128 |
 | Fucher [?] | Ester | 1885 | 256 | 134 |
-| Freund | niezywo urodzone (stillborn) | 1885 | 256 | 138 |
+| Freund | niezywo urodzone | 1885 | 256 | 138 |
 | Fornal [?] | Sara Ester | 1885 | 257 | 140 |
 | Fries | Naftaly | 1885 | 258 | 146 |
 | Fries | Chaschel [?] | 1885 | 258 | 148 |
 | Fisch | Mechel [?] | 1885 | 260 | 159 |
 | Feldbaum | Leib | 1885 | 262 | 172 |
-| Flink | umarla bez imienia (died unnamed) | 1885 | 265 | 190 |
+| Flink | umarla bez imienia | 1885 | 265 | 190 |
 | Feingold | Basia Matka | 1885 | 265 | 192 |
 | Flaschen | Gidel [?] | 1885 | 266 | 198 |
 | Feld | Mojzesz | 1885 | 267 | 204 |

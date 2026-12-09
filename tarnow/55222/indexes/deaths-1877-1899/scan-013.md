@@ -21,20 +21,20 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Ber | umarla bez imienia (died unnamed) | 1879 | 157 | 220 |
+| Ber | umarla bez imienia | 1879 | 157 | 220 |
 | Blaustein | Rywe [?] | 1879 | 158 | 226 |
 | Bleiweiss | Baruch | 1879 | 159 | 233 |
 | Bolner [?] | Beile | 1879 | 163 | 256 |
 | Blech | Ascher | 1879 | 165 | 265 |
-| Ber | umarla bez imienia (died unnamed) | 1880 | 169 | 3 |
+| Ber | umarla bez imienia | 1880 | 169 | 3 |
 | Bergman | Feiga | 1880 | 170 | 11 |
 | Balsam | Jessel [?] | 1880 | 174 | 32 |
-| Blatt | niezywo urodzone (stillborn) | 1880 | 174 | 33 |
+| Blatt | niezywo urodzone | 1880 | 174 | 33 |
 | Blatt | Abraham | 1880 | 175 | 37 |
-| Beer | umarla bez imienia (died unnamed) | 1880 | 176 | 48 |
+| Beer | umarla bez imienia | 1880 | 176 | 48 |
 | Berger | Lemel | 1880 | 177 | 53 |
 | Braund | Chaym | 1880 | 180 | 70 |
-| Blaumer | umarla bez imienia (died unnamed) | 1880 | 180 | 72 |
+| Blaumer | umarla bez imienia | 1880 | 180 | 72 |
 | Blatt | Chana | 1880 | 184 | 93 |
 | Bobrer [?] | Feiga | 1880 | 186 | 105 |
 | Bertkowicz | Chana | 1880 | 186 | 108 |
@@ -71,10 +71,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Baron | Rywka | 1880 | 224 | 335 |
 | Bett [?] | Ester | 1880 | 225 | 338 |
 | Baumgarten | Niedel [?] | 1880 | 225 | 339 |
-| Baron | umarla bez imienia (died unnamed) | 1880 | 226 | 343 |
+| Baron | umarla bez imienia | 1880 | 226 | 343 |
 | Biedermann | Mendel | 1880 | 227 | 352 |
 | Berger | Mendel | 1880 | 228 | 356 |
-| Bein [?] | umarla bez imienia (died unnamed) | 1880 | 228 | 357 |
+| Bein [?] | umarla bez imienia | 1880 | 228 | 357 |
 | Biederman | Chaym | 1880 | 229 | 362 |
-| Balamut | niezywo urodzone (stillborn) | 1880 | 229 | 380 [?] |
+| Balamut | niezywo urodzone | 1880 | 229 | 380 [?] |
 | Blumler [?] | Chiel [?] | 1880 | 233 | 390 |

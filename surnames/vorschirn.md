@@ -29,7 +29,7 @@ description: "Index entries for the surname Vorschirn in the Jewish civil regist
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Chaja | 1898 | 184 | 244 | 414 | surname [?] | [scan 159](../tarnow/55222/indexes/deaths-1877-1899/scan-159) | [scan 159](https://photos.szukajwarchiwach.gov.pl/fb837aa33b0e75bc70df9ea65e13f06366fb1316e9b1fa567cba1add2a8e618c_max) |
-| niezywo urodzone (stillborn) | 1899 | 6 | 36 | 414 | surname [?] | [scan 159](../tarnow/55222/indexes/deaths-1877-1899/scan-159) | [scan 159](https://photos.szukajwarchiwach.gov.pl/fb837aa33b0e75bc70df9ea65e13f06366fb1316e9b1fa567cba1add2a8e618c_max) |
+| niezywo urodzone | 1899 | 6 | 36 | 414 | surname [?] | [scan 159](../tarnow/55222/indexes/deaths-1877-1899/scan-159) | [scan 159](https://photos.szukajwarchiwach.gov.pl/fb837aa33b0e75bc70df9ea65e13f06366fb1316e9b1fa567cba1add2a8e618c_max) |
 | Leib | 1899 | 50 | 300 | 414 | surname [?] karty [?] | [scan 159](../tarnow/55222/indexes/deaths-1877-1899/scan-159) | [scan 159](https://photos.szukajwarchiwach.gov.pl/fb837aa33b0e75bc70df9ea65e13f06366fb1316e9b1fa567cba1add2a8e618c_max) |
 
 [Back to the surname list](index)

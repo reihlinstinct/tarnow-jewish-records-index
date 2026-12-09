@@ -21,7 +21,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Weiner | umarla bez imienia (died unnamed) | 1882 | 124 | 293 |
+| Weiner | umarla bez imienia | 1882 | 124 | 293 |
 | Wachsberg | Salomon [?] | 1882 | 123 | 297 |
 | Wurm | Feiga [?] | 1882 | 129 | 335 |
 | Waperman | Sara Mattha [?] | 1883 | 134 | 3 |
@@ -29,11 +29,11 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wildstein | Knecel [?] | 1883 | 137 | 44 |
 | Wald | Israel Mendel [?] | 1883 | 143 | 81 |
 | Weiden | Lea [?] | 1883 | 147 | 106 |
-| Wenger | umarla bez imienia (died unnamed) | 1883 | 154 | 145 |
-| Wenger | umarla bez imienia (died unnamed) | 1883 | 154 | 146 |
+| Wenger | umarla bez imienia | 1883 | 154 | 145 |
+| Wenger | umarla bez imienia | 1883 | 154 | 146 |
 | Weis | Chasthel [?] | 1883 | 153 | 160 |
 | Weber | Aron [?] | 1883 | 161 | 182 |
-| Weinberg | umarla bez imienia (died unnamed) | 1883 | 164 | 199 |
+| Weinberg | umarla bez imienia | 1883 | 164 | 199 |
 | Wismayer [?] | Jakob [?] | 1883 | 166 | 209 |
 | Wejsman | Mattha [?] | 1883 | 166 | 211 |
 | Weirisner | Lipe [?] | 1883 | 174 | 257 |
@@ -42,7 +42,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Wundel | Sara | 1884 | 187 | 74 |
 | Wachsberg | Alte Fischles [?] | 1884 | 189 | 83 |
 | Werner [?] | Myzisz [?] | 1884 | 190 | 96 |
-| Wildstein | umarla bez imienia (died unnamed) | 1884 | 191 | 99 |
+| Wildstein | umarla bez imienia | 1884 | 191 | 99 |
 | Weiser | Mone [?] | 1884 | 191 | 102 |
 | Watner | Reisel [?] | 1884 | 193 | 109 |
 | Wachsberg | Sara | 1884 | 193 | 110 |
@@ -64,9 +64,9 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Weis | Myzisz Chaje [?] | 1884 | 226 | 246 |
 | Wachs [?] | Chana [?] | 1884 | 219 | 253 |
 | Waperman | Mendel [?] | 1884 | 219 | 268 |
-| Wildstein | umarla bez imienia (died unnamed) | 1884 | 221 | 281 |
+| Wildstein | umarla bez imienia | 1884 | 221 | 281 |
 | Wengier [?] | Nathan [?] | 1884 | 226 | 309 |
-| Wald | niezywo urodzone (stillborn) | 1884 | 226 | 312 |
+| Wald | niezywo urodzone | 1884 | 226 | 312 |
 | Watner | Ewa Schifra [?] | 1884 | 227 | 324 |
 | Weiser | Myzisz [?] | 1884 | 228 | 329 |
 | Wilder | Seulem [?] | 1885 | 238 | 25 |

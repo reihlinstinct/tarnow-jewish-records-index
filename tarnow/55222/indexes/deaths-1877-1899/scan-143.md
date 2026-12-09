@@ -36,7 +36,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schneeweiss | Michel | 1893 | 274 | 45 |
 | Steinling [?] | Harta [?] | 1893 | 275 | 49 |
 | Schein | Kalmen [?] | 1893 | 276 | 54 |
-| Steinreich | niezywo urodzone (stillborn) | 1893 | 277 | 63 |
+| Steinreich | niezywo urodzone | 1893 | 277 | 63 |
 | Silberman | Myzisz [?] | 1893 | 277 | 64 |
 | Schwarz | Lea | 1893 | 278 | 70 |
 | Schiessler [?] | Leib [?] | 1893 | 280 | 80 |
@@ -51,7 +51,7 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Singer | Rywka Rachel [?] | 1893 | 294 | 165 |
-| Spieler | niezywo urodzone (stillborn) | 1893 | 294 | 166 |
+| Spieler | niezywo urodzone | 1893 | 294 | 166 |
 | Silberman | Lea Ernestyna f. [?] | 1893 | 297 | 182 |
 | Strauchen [?] | Benjamin Steinisch [?] | 1893 | 297 | 183 |
 | Schindler | Sara | 1893 | 299 | 197 |
@@ -61,10 +61,10 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Sturm [?] | Hine [?] | 1893 | 301 | 209 |
 | Spielvogel | Czalline [?] | 1893 | 302 | 215 |
 | Salz | Daniel | 1893 | 303 | 218 |
-| Strauchen [?] | umarla bez imienia (died unnamed) | 1893 | 303 | 219 |
+| Strauchen [?] | umarla bez imienia | 1893 | 303 | 219 |
 | Sebel [?] | Chana Mattha [?] | 1893 | 304 | 223 |
 | Stern | Jozef | 1893 | 306 | 236 |
-| Semei [?] | niezywo urodzone (stillborn) | 1893 | 307 | 241 |
+| Semei [?] | niezywo urodzone | 1893 | 307 | 241 |
 | Schipper | Ludwil [?] | 1893 | 307 | 242 |
 | Spenadel [?] | Baruch Elias [?] | 1893 | 308 | 244 |
 | Schiff | Herz [?] | 1893 | 309 | 251 |

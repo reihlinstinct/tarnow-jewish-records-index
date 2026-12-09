@@ -27,16 +27,16 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Balsam | Pinkas | 1890 | 156 | 284 |
 | Blumner | Perl | 1890 | 158 | 293 |
 | Blecheisen | Reizel | 1891 | 159 | 1 |
-| Blecheisen | umarla bez imienia (died unnamed) | 1891 | 159 | 2 |
+| Blecheisen | umarla bez imienia | 1891 | 159 | 2 |
 | Balsam | Chana Sprynca | 1891 | 159 | 3 |
 | Blasberg | Ester | 1891 | 161 | 13 |
 | Blutman | Chana | 1891 | 161 | 17 |
-| Bilfeld | niezywo urodzone (stillborn) | 1891 | 165 | 42 |
+| Bilfeld | niezywo urodzone | 1891 | 165 | 42 |
 | Buch | Mojzesz | 1891 | 167 | 51 |
 | Braud | Iszel Dawid [?] | 1891 | 168 | 56 |
 | Baud [?] | Nisen | 1891 | 170 | 71 |
 | Bromberg | Leon Dr | 1891 | 171 | 75 |
-| Berkowicz | umarla bez imienia (died unnamed) | 1891 | 173 | 89 |
+| Berkowicz | umarla bez imienia | 1891 | 173 | 89 |
 | Balsam | Salomon | 1891 | 175 | 102 |
 | Baron | Aron Chaim | 1891 | 177 | 114 |
 | Bender | Szeindel | 1891 | 178 | 115 |
@@ -50,15 +50,15 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Bauenfreund | Pinkas | 1891 | 182 | 143 |
 | Baumgarten | Ester | 1891 | 187 | 174 |
 | Bader | Alter Chaim | 1891 | 188 | 175 |
-| Berger | umarla bez imienia (died unnamed) | 1891 | 190 | 189 |
+| Berger | umarla bez imienia | 1891 | 190 | 189 |
 | Bloch | Izak | 1891 | 193 | 208 |
 | Ber | Lea | 1891 | 194 | 213 |
 | Berger | Etka | 1891 | 195 | 218 |
 | Bergman | Basia Brandel | 1891 | 196 | 225 |
 | Bloch | Gitel | 1891 | 197 | 234 |
-| Balsam | umarla bez imienia (died unnamed) [overwritten text] | 1891 | 198 | 236 |
+| Balsam | umarla bez imienia [poprawiony tekst] | 1891 | 198 | 236 |
 | Brenner | Dawid | 1891 | 199 | 242 |
-| Balsam | niezywo urodzone (stillborn) | 1891 | 199 | 245 |
+| Balsam | niezywo urodzone | 1891 | 199 | 245 |
 | Bienenstock | Chawa Roza | 1891 | 200 | 249 |
 | Berkowicz | Dawid | 1891 | 200 | 251 |
 | Bleiweiss | Adolf (: Aron :) | 1891 | 201 | 258 |

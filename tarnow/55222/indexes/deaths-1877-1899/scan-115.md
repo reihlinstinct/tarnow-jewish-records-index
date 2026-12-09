@@ -40,11 +40,11 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Ratheau [?] | Matties [?] | 1877 | 49 | 298 [?] |
 | Recit [?] | Mendel [?] | 1877 | 51 | 305 |
 | Rosenthal | Wolf | 1877 | 55 | 326 |
-| Redler [?] | niezywo urodzone (stillborn) | 1878 | 62 | 8 |
+| Redler [?] | niezywo urodzone | 1878 | 62 | 8 |
 | Rapaport | Schaje [?] | 1878 | 63 | 15 |
 | Rausch [?] | Abraham [?] | 1878 | 64 | 20 |
 | Rosenberg | Dawid | 1878 | 69 | 50 |
 | Rosenberg | Moses | 1878 | 69 | 52 |
-| Rausner [?] | niezywo urodzone (stillborn) | 1878 | 70 | 56 |
+| Rausner [?] | niezywo urodzone | 1878 | 70 | 56 |
 | Rapaport | Helena [?] | 1878 | 71 | 65 |
 | Riemer [?] | Abraham [?] | 1878 | 76 | 94 |

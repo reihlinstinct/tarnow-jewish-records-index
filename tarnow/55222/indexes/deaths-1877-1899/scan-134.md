@@ -26,24 +26,24 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Singer | Gela [?] | 1885 | 241 | 45 |
 | Spilner [?] | Josek [?] | 1885 | 244 [?] | 46 |
 | Seiden [?] | Ruben | 1885 | 247 [?] | 49 |
-| Sussane [?] | niezywe urodzone (stillborn) | 1885 | 247 | 50 |
+| Sussane [?] | niezywe urodzone | 1885 | 247 | 50 |
 | Sperber [?] | Martlan [?] | 1885 | 242 [?] | 52 |
-| Steiner | umarla bez imienia (died unnamed) | 1885 | 242 [?] | 54 |
+| Steiner | umarla bez imienia | 1885 | 242 [?] | 54 |
 | Schepsel [?] | Salomea | 1885 | 243 | 60 |
 | Sauerstrum [?] | Ester | 1885 | 244 | 66 |
 | Jucher [?] | Berthas [?] | 1885 | 244 [?] | 68 |
-| Sieglitz [?] | umarla bez imienia (died unnamed) | 1885 | 246 | 71 |
+| Sieglitz [?] | umarla bez imienia | 1885 | 246 | 71 |
 | Semel [?] | Liebe Hinde | 1885 | 247 | 80 |
 | Schiller | Szymon Sallol [?] | 1885 | 248 | 87 |
 | Sturm [?] | Rinde | 1885 | 251 | 105 |
 | Samuel | Stol [?] | 1885 | 251 | 106 |
 | Schwarzfischel [?] | Stara [?] | 1885 | 253 | 116 |
 | Steinberg | Mendel | 1885 | 253 | 118 |
-| Schmerling | umarla bez imienia (died unnamed) | 1885 | 255 | 132 |
-| Springer | niezywe urodzone (stillborn) | 1885 | 256 | 136 |
+| Schmerling | umarla bez imienia | 1885 | 255 | 132 |
+| Springer | niezywe urodzone | 1885 | 256 | 136 |
 | Stochler [?] | Pinkas | 1885 | 257 | 142 |
-| Streit | umarla bez imienia (died unnamed) | 1885 | 259 | 151 |
-| Streit | umarla bez imienia (died unnamed) | 1885 | 259 | 152 |
+| Streit | umarla bez imienia | 1885 | 259 | 151 |
+| Streit | umarla bez imienia | 1885 | 259 | 152 |
 | Singer | Cypra [?] | 1885 | 259 | 154 |
 | Schoenfeld [?] | Salomon | 1885 | 260 | 157 |
 | Scheier [?] | Naftuly | 1885 | 262 | 174 |
@@ -52,13 +52,13 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Schiffer | umarla bez imienia (died unnamed) | 1885 | 263 | 175 |
+| Schiffer | umarla bez imienia | 1885 | 263 | 175 |
 | Schmidel [?] | Rachel | 1885 | 264 | 185 |
-| Salomon | umarla bez imienia (died unnamed) | 1885 | 265 | 187 |
+| Salomon | umarla bez imienia | 1885 | 265 | 187 |
 | Sommer | Gimpel | 1885 | 266 | 193 |
 | Schindel | Debora | 1885 | 268 | 208 |
 | Steim [?] | Feiga | 1885 | 269 | 211 |
-| Scheine [?] | umarla bez imienia (died unnamed) | 1885 | 271 [?] | 217 |
+| Scheine [?] | umarla bez imienia | 1885 | 271 [?] | 217 |
 | Steiner [?] | Henzyk [?] | 1885 | 271 [?] | 218 |
 | Stuifel [?] | Beindel [?] | 1885 | 272 | 229 |
 | Schmittlunger [?] | Syjesta [?] | 1885 | 273 | 239 |

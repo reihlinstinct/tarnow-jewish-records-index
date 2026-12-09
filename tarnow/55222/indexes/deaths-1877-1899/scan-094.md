@@ -23,28 +23,28 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Leibel [?] | Sydonia (: Sydna :) [?] | 1897 | 124 | 191 |
 | Linder [?] | Ida [?] | 1897 | 125 | 194 |
-| Lustinger | umarla bez imienia (died unnamed) | 1897 | 128 | 212 |
+| Lustinger | umarla bez imienia | 1897 | 128 | 212 |
 | Lichtblau | Rijulla [?] | 1897 | 130 | 225 |
-| Langer [?] | niezywo urodzone (stillborn) | 1897 | 141 | 291 |
-| Landlerr [?] | umarla bez imienia (died unnamed) | 1897 | 145 | 314 |
-| Leser | umarla bez imienia (died unnamed) | 1898 | 149 | 19 |
-| Lichtblau | umarla bez imienia (died unnamed) | 1898 | 150 | 32 |
-| Leibel | umarla bez imienia (died unnamed) | 1898 | 156 | 56 |
+| Langer [?] | niezywo urodzone | 1897 | 141 | 291 |
+| Landlerr [?] | umarla bez imienia | 1897 | 145 | 314 |
+| Leser | umarla bez imienia | 1898 | 149 | 19 |
+| Lichtblau | umarla bez imienia | 1898 | 150 | 32 |
+| Leibel | umarla bez imienia | 1898 | 156 | 56 |
 | Lederberger [?] | Perla [?] | 1898 | 156 | 58 |
-| Lichtblau | Pinkas Mendel [?] (checked) | 1898 | 160 | 79 |
-| Leser | umarla bez imienia (died unnamed) | 1898 | 162 | 92 |
-| Leinder [?] | Izak [?] (checked) | 1898 | 168 | 127 |
+| Lichtblau | Pinkas Mendel [?] (✓) | 1898 | 160 | 79 |
+| Leser | umarla bez imienia | 1898 | 162 | 92 |
+| Leinder [?] | Izak [?] (✓) | 1898 | 168 | 127 |
 | Lowenstam [?] | Jozef | 1898 | 169 | 136 |
-| Lurzenberg [?] | Efraim David [?] (checked) | 1898 | 169 | 137 |
-| Lichtblau | Helena Gusta [?] (checked) | 1898 | 171 | 147 |
-| Lamb [?] | umarla bez imienia (died unnamed) | 1898 | 178 | 161 |
+| Lurzenberg [?] | Efraim David [?] (✓) | 1898 | 169 | 137 |
+| Lichtblau | Helena Gusta [?] (✓) | 1898 | 171 | 147 |
+| Lamb [?] | umarla bez imienia | 1898 | 178 | 161 |
 | Leuchter [?] | Rachel Lea | 1898 | 179 | 195 |
 | Lerner | Reisel [?] | 1898 | 179 | 196 |
-| Lederberger | Israel [?] (checked) | 1898 | 181 | 206 |
+| Lederberger | Israel [?] (✓) | 1898 | 181 | 206 |
 | Lupauer [?] | Gitla [?] | 1898 | 183 | 217 |
-| Laufer [?] | Chanz [?] (checked) | 1898 | 186 | 239 |
-| Leser [?] | Salomon (checked) | 1898 | 193 | 279 |
-| Lustberg [?] | Jakob (checked) | 1898 | 193 | 281 |
+| Laufer [?] | Chanz [?] (✓) | 1898 | 186 | 239 |
+| Leser [?] | Salomon (✓) | 1898 | 193 | 279 |
+| Lustberg [?] | Jakob (✓) | 1898 | 193 | 281 |
 
 ## Page 225
 
@@ -52,19 +52,19 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 |---|---|---|---|---|
 | Lauber [?] | Jernel [?] (Tom XII) | 1899 | 6 | 31 |
 | Lichtblau | Ryfka | 1899 | 13 | 74 |
-| Leser [?] | Markus (checked) | 1899 | 19 | 110 |
-| Linzer [?] | Jorua [?] (checked) | 1899 | 21 | 122 |
+| Leser [?] | Markus (✓) | 1899 | 19 | 110 |
+| Linzer [?] | Jorua [?] (✓) | 1899 | 21 | 122 |
 | Landau | Francia [?] | 1899 | 26 | 152 |
-| Leuberger [?] | Aron (checked) | 1899 | 29 | 171 |
+| Leuberger [?] | Aron (✓) | 1899 | 29 | 171 |
 | Lauter [?] | Feiga | 1899 | 30 | 176 |
-| Licht [?] | bez imienia (unnamed) | 1899 | 31 | 183 |
-| Linz [?] | bez imienia (unnamed) | 1899 | 35 | 205 |
+| Licht [?] | bez imienia | 1899 | 31 | 183 |
+| Linz [?] | bez imienia | 1899 | 35 | 205 |
 | Linz | Itta [?] | 1899 | 36 | 211 |
-| Lichtblau | nie zywo (stillborn) | 1899 | 36 | 213 |
-| Leichter [?] | Salomon Joref [?] (checked) | 1899 | 37 | 217 |
-| Laufer | Salomon (checked) | 1899 | 38 | 223 |
+| Lichtblau | nie zywo | 1899 | 36 | 213 |
+| Leichter [?] | Salomon Joref [?] (✓) | 1899 | 37 | 217 |
+| Laufer | Salomon (✓) | 1899 | 38 | 223 |
 | Leukerien [?] | Beile [?] | 1899 | 41 | 242 |
-| Leibel | Fischel [?] (checked) | 1899 | 41 | 245 |
-| Landau | Kartel [?] (checked) | 1899 | 46 | 275 |
-| Lustig [?] | Schmerl [?] (checked) | 1899 | 47 | 278 |
+| Leibel | Fischel [?] (✓) | 1899 | 41 | 245 |
+| Landau | Kartel [?] (✓) | 1899 | 46 | 275 |
+| Lustig [?] | Schmerl [?] (✓) | 1899 | 47 | 278 |
 | Lander [?] | Hendel [?] | 1899 | 53 | 318 |

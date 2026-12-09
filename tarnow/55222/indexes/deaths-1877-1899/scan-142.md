@@ -22,11 +22,11 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
 | Sturrel [?] | Feindel Lea [?] | 1891 | 215 | 337 |
-| Szapira | niezywo urodzone (stillborn) | 1891 | 216 | 345 |
+| Szapira | niezywo urodzone | 1891 | 216 | 345 |
 | Steiner | Matta [?] | 1891 | 217 | 352 |
 | Schobenhin [?] | Sule [?] | 1892 | 218 | 4 |
 | Schreier | Rywka [?] | 1892 | 219 | 12 |
-| Schiff | niezywo urodzone (stillborn) | 1892 | 222 | 29 |
+| Schiff | niezywo urodzone | 1892 | 222 | 29 |
 | Steumer [?] | Henzyk [?] | 1892 | 223 | 36 |
 | Spira | Mendel | 1892 | 225 | 43 |
 | Schonbach | Myzis [?] | 1892 | 228 | 60 |
@@ -37,10 +37,10 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Sturmwisd [?] | Leib | 1892 | 234 | 97 |
 | Steinlauf | Oryel Herz [?] | 1892 | 235 | 104 |
 | Steinberg | Sara | 1892 | 236 | 108 |
-| Schweiry [?] | niezywo urodzone (stillborn) | 1892 | 236 | 112 |
+| Schweiry [?] | niezywo urodzone | 1892 | 236 | 112 |
 | Scheps | Selig | 1892 | 237 | 119 |
 | Spieler | Mendel | 1892 | 237 | 126 |
-| Schlager | umarla bez imienia (died unnamed) | 1892 | 241 | 142 |
+| Schlager | umarla bez imienia | 1892 | 241 | 142 |
 | Sommer | Lea [?] | 1892 | 241 | 143 |
 | Synttner [?] | Myzen [?] | 1892 | 242 | 145 |
 | Schmelzman | Gittel | 1892 | 243 | 154 |
@@ -49,12 +49,12 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 
 | Surname | Given name / note | Rok | karty | pozycyj |
 |---|---|---|---|---|
-| Schnupflabatt [?] | umarla bez imienia (died unnamed) | 1892 | 245 | 165 |
-| Salomon | niezywo urodzone (stillborn) | 1892 | 246 | 169 |
+| Schnupflabatt [?] | umarla bez imienia | 1892 | 245 | 165 |
+| Salomon | niezywo urodzone | 1892 | 246 | 169 |
 | Safrman [?] | Aron | 1892 | 247 | 175 |
 | Spielvogel | Bluma [?] | 1892 | 247 | 179 |
 | Spol [?] | Zysel [?] | 1892 | 247 | 184 |
-| Schreik [?] | niezywo urodzone (stillborn) | 1892 | 250 | 193 |
+| Schreik [?] | niezywo urodzone | 1892 | 250 | 193 |
 | Serger [?] | Mushum Heisz [?] | 1892 | 250 | 196 |
 | Salpeter | Sara | 1892 | 251 | 198 |
 | Songer [?] | Gittel [?] | 1892 | 251 | 199 |
@@ -62,13 +62,13 @@ Imie i nazwisko | Rok | Liczba: karty | pozycyj
 | Schmichtholz [?] | Lea | 1892 | 253 | 212 |
 | Scheidl [?] | Regina | 1892 | 253 | 214 |
 | Schindel | Chaja | 1892 | 256 | 228 |
-| Spanier | niezywo urodzone (stillborn) | 1892 | 256 | 229 |
+| Spanier | niezywo urodzone | 1892 | 256 | 229 |
 | Steinreich | Elwira [?] | 1892 | 257 | 235 |
-| Stern | umarla bez imienia (died unnamed) | 1892 | 257 | 236 |
+| Stern | umarla bez imienia | 1892 | 257 | 236 |
 | Schwarz | Malet [?] | 1892 | 257 | 237 |
 | Stauchen [?] | Chyel [?] | 1892 | 258 | 245 |
 | Salat [?] | Bert [?] | 1892 | 259 | 250 |
 | Schnur | Seulem [?] | 1892 | 259 | 251 |
-| Spieler | niezywo urodzone (stillborn) | 1892 | 260 | 254 |
+| Spieler | niezywo urodzone | 1892 | 260 | 254 |
 | Steimer [?] | Meyer [?] | 1892 | 260 | 257 |
 | Schilley [?] | Chaja [?] | 1892 | 262 | 269 |

@@ -27,17 +27,17 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Regenbogen [?] | Gnendel [?] | 1878 | 82 | 127 |
 | Rosenzweig | Perl [?] | 1878 | 94 | 201 |
 | Rosenthal | Manna [?] | 1878 | 95 | 207 |
-| Riemer [?] | bez imienia (unnamed) | 1878 | 96 | 212 |
+| Riemer [?] | bez imienia | 1878 | 96 | 212 |
 | Rottinger [?] | Elias [?] | 1878 | 99 | 230 |
 | Ratz [?] | Czyze [?] | 1878 | 100 | 239 |
 | Roiwelt [?] | Lea Ester [?] | 1878 | 100 | 240 |
 | Reiser [?] | Eleonore [?] | 1878 | 101 | 243 |
-| Rottenberg | umarla bez imienia (died unnamed) | 1878 | 103 | 253 |
+| Rottenberg | umarla bez imienia | 1878 | 103 | 253 |
 | Romer [?] | Frymet [?] | 1878 | 103 | 257 |
 | Rauswald [?] | Alter Chanttel [?] | 1878 | 106 | 277 [?] |
 | Rojtler [?] | Janiel [?] | 1878 | 107 | 277 [?] |
 | Reich | Scheindel [?] | 1878 | 111 | 301 |
-| Rudner [?] | niezywo urodzone (stillborn) | 1878 | 112 | 310 [?] |
+| Rudner [?] | niezywo urodzone | 1878 | 112 | 310 [?] |
 | Rubin [?] | Szypsen [?] | 1878 | 114 | 327 |
 | Rubin [?] | Mendel [?] | 1878 | 115 | 329 |
 | Rudner [?] | Abraham [?] | 1878 | 120 | 359 [?] |
@@ -45,7 +45,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Rosenblum [?] | Beile [?] | 1879 | 123 | 18 |
 | Reinhold [?] | Howlem [?] | 1879 | 125 | 26 [?] |
 | Rojtler [?] | Salomon [?] | 1879 | 126 | 34 |
-| Rotterstein [?] | niezywo urodzone (stillborn) | 1879 | 127 | 42 |
+| Rotterstein [?] | niezywo urodzone | 1879 | 127 | 42 |
 | Roth [?] | Sprinze [?] | 1879 | 128 | 45 |
 | Riemer [?] | Mariem Gumpel [?] | 1879 | 130 | 52 [?] |
 | Riemer [?] | Mayer [?] | 1879 | 131 | 102 [?] |
@@ -61,12 +61,12 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Reich | Juda [?] | 1879 | 147 | 161 |
 | Rapaport | Rysche [?] | 1879 | 149 | 175 [?] |
 | Radar [?] | Feine [?] | 1879 | 154 | 204 |
-| Rudner [?] | niezywo urodzone (stillborn) | 1879 | 158 | 225 |
+| Rudner [?] | niezywo urodzone | 1879 | 158 | 225 |
 | Ritterstein [?] | Scheindel [?] | 1879 | 159 | 229 |
 | Riemer [?] | Feiga [?] | 1879 | 161 | 240 |
 | Rubin [?] | Mascha [?] | 1879 | 161 | 245 |
 | Reich [?] | Bruie [?] | 1879 | 161 | 245 [?] |
-| Rester [?] | niezywo urodzone (stillborn) [?] | 1879 | 162 | 249 |
+| Rester [?] | niezywo urodzone [?] | 1879 | 162 | 249 |
 | Raich [?] | Benjamin [?] | 1879 | 163 | 267 |
 | Rauzgery [?] | Samuel [?] | 1879 | 164 | 261 [?] |
 | Rofthal [?] | Natof [?] | 1879 | 165 | 270 [?] |
@@ -78,7 +78,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Rudaw [?] | Szypsen [?] | 1880 | 179 | 63 |
 | Reifel [?] | Cyze Rachel [?] | 1880 | 182 | 71 [?] |
 | Ryll [?] | Scheindel [?] | 1880 | 182 | 72 [?] |
-| Rubin [?] | umarla bez imienia (died unnamed) | 1880 | 186 | 106 |
+| Rubin [?] | umarla bez imienia | 1880 | 186 | 106 |
 | Raunwald [?] | Jakob [?] | 1880 | 187 | 114 [?] |
-| Reinhold [?] | niezywo urodzone (stillborn) | 1880 | 188 | 120 |
+| Reinhold [?] | niezywo urodzone | 1880 | 188 | 120 |
 | Regenbogen [?] | Israel Mendel [?] | 1880 | 189 | 127 |

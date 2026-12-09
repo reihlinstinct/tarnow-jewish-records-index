@@ -29,10 +29,10 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Krohane [?] | Rywka | 1877 | 59 | 354 |
 | Klaarman [?] | Henoch | 1878 | 61 | 3 |
 | Krop [?] | Abraham | 1878 | 62 | 9 |
-| Kramer | niezywo urodzone (stillborn) | 1878 | 63 | 16 |
+| Kramer | niezywo urodzone | 1878 | 63 | 16 |
 | Kalb [?] | Rube [?] | 1878 | 65 | 28 |
 | Krampfer | Freide [?] | 1878 | 66 | 34 |
-| Kiehl [?] | umarla bez imienia (died unnamed) | 1878 | 67 | 42 |
+| Kiehl [?] | umarla bez imienia | 1878 | 67 | 42 |
 | Korbel [?] | Feiga | 1878 | 68 | 43 |
 | Koeniggold [?] | Sara | 1878 | 69 | 49 |
 | Kreus [?] | Perl | 1878 | 69 | 53 |
@@ -43,7 +43,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kropf | Ester Rachel | 1878 | 75 | 86 |
 | Kanner [?] | Cyne [?] | 1878 | 78 | 103 |
 | Kestenbaum | Mayer | 1878 | 79 | 114 |
-| Kammerkuch [?] | bez imienia (without name) | 1878 | 80 | 117 |
+| Kammerkuch [?] | bez imienia | 1878 | 80 | 117 |
 | Kohn [?] | Beinisch | 1878 | 80 | 120 |
 
 ## Page 169
@@ -59,8 +59,8 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kestenbaum | Reisel | 1878 | 93 | 196 |
 | Kussner [?] | Jozef | 1878 | 95 | 205 |
 | Kusner [?] | Jozef | 1878 | 95 | 207 |
-| Kamer [?] | Feiga (surname written twice) | 1878 | 97 | 217 |
-| Kurz | bez imienia (without name) | 1878 | 97 | 220 |
+| Kamer [?] | Feiga (nazwisko zapisane dwa razy) | 1878 | 97 | 217 |
+| Kurz | bez imienia | 1878 | 97 | 220 |
 | Klawoner [?] | Hersh Leib | 1878 | 97 | 227 |
 | Kanreich [?] | Matka | 1878 | 98 | 229 |
 | Kunig [?] | Rachel | 1878 | 98 | 247 |
@@ -73,7 +73,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Kornmehl [?] | Eizyk | 1878 | 114 | 329 |
 | Kaminer [?] | Israel Aron | 1878 | 116 | 336 |
 | Klein | Taube | 1878 | 118 | 347 |
-| Kreisner [?] | niezywo urodzone (stillborn) | 1878 | 119 | 364 |
+| Kreisner [?] | niezywo urodzone | 1878 | 119 | 364 |
 | Kin [?] | Szynehe [?] | 1879 | 121 | 6 |
 | Kalz [?] | Chana | 1879 | 122 | 7 |
 | Krampf | Izak | 1879 | 123 | 15 |
