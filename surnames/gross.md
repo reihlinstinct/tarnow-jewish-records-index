@@ -5,7 +5,7 @@ description: "Index entries for the surname Gross in the Jewish civil registry o
 
 # Gross
 
-2 index entries, deaths 1878-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1878-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,9 @@ description: "Index entries for the surname Gross in the Jewish civil registry o
 |---|---|---|---|---|---|---|---|
 | Marjem | 1878 | 81 | 124 | 104 |  | [scan 44](../tarnow/55222/indexes/deaths-1877-1899/scan-044) | [scan 44](https://photos.szukajwarchiwach.gov.pl/295b8daa423a5eeda1cf3c3656d82a435e08d1ba3debf954468ec1006bec93a5_max) |
 | Rywka | 1880 | 222 | 319 | 106 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
+| Chaja Rachel | 1881 | 69 | 359 | 108 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
+| Jakob | 1882 | 85 | 68 | 108 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
+| Rywka Rachel | 1882 | 124 | 303 | 109 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
+| Elias Chaim | 1883 | 140 | 60 | 109 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
 
 [Back to the surname list](index)

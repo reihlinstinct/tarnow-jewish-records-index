@@ -5,7 +5,7 @@ description: "Index entries for the surname Goldfarb in the Jewish civil registr
 
 # Goldfarb
 
-5 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1877-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,8 @@ description: "Index entries for the surname Goldfarb in the Jewish civil registr
 | Chaje | 1877 | 55 | 325 | 103 |  | [scan 43](../tarnow/55222/indexes/deaths-1877-1899/scan-043) | [scan 43](https://photos.szukajwarchiwach.gov.pl/8431e23e46ef4b39863054afbcffd9409ae01cf5d2d3de6310a4641c7579a9ca_max) |
 | Laje | 1879 | 132 | 67 | 105 |  | [scan 44](../tarnow/55222/indexes/deaths-1877-1899/scan-044) | [scan 44](https://photos.szukajwarchiwach.gov.pl/295b8daa423a5eeda1cf3c3656d82a435e08d1ba3debf954468ec1006bec93a5_max) |
 | Mayer | 1880 | 202 | 203 | 106 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
+| Eliezer | 1881 | 47 | 224 | 108 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
+| Rachel | 1881 | 48 | 229 | 108 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
+| Israel | 1882 | 105 | 188 | 108 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
 
 [Back to the surname list](index)
