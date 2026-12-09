@@ -5,7 +5,7 @@ description: "Index entries for the surname Leibel in the Jewish civil registry 
 
 # Leibel
 
-10 index entries, deaths 1878-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+13 index entries, deaths 1878-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -38,5 +38,8 @@ description: "Index entries for the surname Leibel in the Jewish civil registry 
 | Freude Reirel | 1885 | 270 | 221 | 213 | given [?] | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
 | niezywo urodzone (stillborn) | 1885 | 272 | 230 | 213 |  | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
 | Anrel | 1885 | 272 | 231 | 213 | given [?] | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
+| Eriel | 1886 | 296 | 61 | 214 | given [?] pozycyj [?] | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
+| Brandel | 1887 | 351 | 115 | 214 |  | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
+| umarla bez imienia (died unnamed) | 1887 | 377 | 274 | 214 |  | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
 
 [Back to the surname list](index)

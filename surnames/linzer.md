@@ -5,7 +5,7 @@ description: "Index entries for the surname Linzer in the Jewish civil registry 
 
 # Linzer
 
-5 index entries, deaths 1879-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1879-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Linzer in the Jewish civil registry 
 | niezywo urodzone (stillborn) | 1882 | 120 | 280 | 210 | surname [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
 | Mayer | 1884 | 185 | 61 | 212 | surname [?] | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
 | Reizel | 1886 | 289 | 27 | 213 |  | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
+| Isaak | 1888 | 41 | 218 | 215 | surname [?] | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
 
 [Back to the surname list](index)

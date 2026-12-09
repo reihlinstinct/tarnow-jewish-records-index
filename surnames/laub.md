@@ -5,7 +5,7 @@ description: "Index entries for the surname Laub in the Jewish civil registry of
 
 # Laub
 
-4 index entries, deaths 1881-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1881-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,7 @@ description: "Index entries for the surname Laub in the Jewish civil registry of
 | Chaym | 1881 | 27 | 73 | 209 | surname [?] given [?] | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
 | Ester Matka | 1882 | 105 | 192 | 210 | surname [?] given [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
 | Ernestyna Marya | 1882 | 107 | 204 | 210 | given [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
+| Dawid | 1887 | 337 | 32 | 214 |  | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
+| Leib | 1887 | 371 | 235 | 214 |  | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
 
 [Back to the surname list](index)

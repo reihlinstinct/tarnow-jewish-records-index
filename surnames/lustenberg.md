@@ -5,7 +5,7 @@ description: "Index entries for the surname Lustenberg in the Jewish civil regis
 
 # Lustenberg
 
-1 index entry, deaths 1879-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1879-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Lustenberg in the Jewish civil regis
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Hersch | 1879 | 137 | 99 | 207 | surname [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
+| Syenche | 1886 | 297 | 76 | 214 | surname [?] given [?] pozycyj [?] | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
+| Dante | 1888 | 26 | 129 | 215 | surname [?] given [?] | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
 
 [Back to the surname list](index)
