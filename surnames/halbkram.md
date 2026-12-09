@@ -5,7 +5,7 @@ description: "Index entries for the surname Halbkram in the Jewish civil registr
 
 # Halbkram
 
-2 index entries, deaths 1891-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1891-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,9 @@ description: "Index entries for the surname Halbkram in the Jewish civil registr
 |---|---|---|---|---|---|---|---|
 | Abraham | 1891 | 169 | 62 | 136 | surname [?] | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
 | Ruchel | 1891 | 187 | 171 | 136 | surname [?] | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
+| Abraham | 1894 | 346 | 158 | 138 | surname [?] | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Rywka | 1894 | 350 | 182 | 139 | surname [?] | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Baruch Dawid | 1894 | 350 | 184 | 139 | surname [?] | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Blume | 1894 | 350 | 186 | 139 | surname [?] | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 
 [Back to the surname list](index)

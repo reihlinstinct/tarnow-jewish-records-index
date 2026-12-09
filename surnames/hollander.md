@@ -5,7 +5,7 @@ description: "Index entries for the surname Hollander in the Jewish civil regist
 
 # Hollander
 
-24 index entries, deaths 1877-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+31 index entries, deaths 1877-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -52,5 +52,12 @@ description: "Index entries for the surname Hollander in the Jewish civil regist
 | Haman | 1888 | 35 | 183 | 134 | given [?] | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
 | Liebe | 1890 | 145 | 221 | 135 |  | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
 | Uren  Leib | 1892 | 245 | 166 | 137 | given [?] | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
+| umarla bez imienia (died unnamed) | 1893 | 287 | 120 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Rywka | 1893 | 290 | 143 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Taube | 1894 | 347 | 168 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Chana | 1894 | 359 | 236 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Leizer | 1895 | 375 | 9 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Rachel | 1895 | 385 | 71 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Adolf Jakob (: Abraham :) | 1895 | 392 | 114 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 
 [Back to the surname list](index)

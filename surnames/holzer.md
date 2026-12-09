@@ -5,7 +5,7 @@ description: "Index entries for the surname Holzer in the Jewish civil registry 
 
 # Holzer
 
-7 index entries, deaths 1879-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1879-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,7 @@ description: "Index entries for the surname Holzer in the Jewish civil registry 
 | niezywo urodzone (stillborn) | 1885 | 241 | 48 | 132 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
 | Abraham | 1893 | 279 | 76 | 137 |  | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
 | Ester | 1893 | 286 | 114 | 137 |  | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
+| Chaja Gitel | 1893 | 308 | 245 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Gitel | 1895 | 3 | 133 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 
 [Back to the surname list](index)

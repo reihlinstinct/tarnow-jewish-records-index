@@ -5,7 +5,7 @@ description: "Index entries for the surname Haber in the Jewish civil registry o
 
 # Haber
 
-12 index entries, deaths 1878-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+16 index entries, deaths 1878-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -40,5 +40,9 @@ description: "Index entries for the surname Haber in the Jewish civil registry o
 | Beila | 1889 | 75 | 106 | 135 |  | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
 | Israel | 1889 | 97 | 240 | 135 |  | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
 | Szyfra (: Zofia :) | 1890 | 145 | 219 | 135 |  | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
+| Naftali | 1893 | 312 | 274 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Ize Bernard | 1894 | 349 | 177 | 139 | given [?] | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| niezywo urodzone (stillborn) | 1894 | 356 | 219 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Anszel | 1894 | 366 | 281 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 
 [Back to the surname list](index)
