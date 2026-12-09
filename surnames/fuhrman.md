@@ -5,7 +5,7 @@ description: "Index entries for the surname Fuhrman in the Jewish civil registry
 
 # Fuhrman
 
-7 index entries, deaths 1880-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1880-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,6 @@ description: "Index entries for the surname Fuhrman in the Jewish civil registry
 | Hirsz | 1892 | 248 | 181 | 91 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
 | Salomon | 1892 | 258 | 244 | 91 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
 | Rywka | 1896 | 69 | 165 | 95 |  | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
+| niezywo urodzone (stillborn) | 1897 | 127 | 206 | 96 |  | [scan 41](../tarnow/55222/indexes/deaths-1877-1899/scan-041) | [scan 41](https://photos.szukajwarchiwach.gov.pl/efdc43885f108192315b8f44420853db35b3b0d65a115e60d3348d2c4c0fc235_max) |
 
 [Back to the surname list](index)

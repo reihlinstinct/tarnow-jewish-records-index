@@ -5,7 +5,7 @@ description: "Index entries for the surname Fluhr in the Jewish civil registry o
 
 # Fluhr
 
-11 index entries, deaths 1880-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+12 index entries, deaths 1880-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -39,5 +39,6 @@ description: "Index entries for the surname Fluhr in the Jewish civil registry o
 | Marya | 1891 | 207 | 291 | 90 | surname [?] | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
 | Samuel Dawid | 1891 | 212 | 323 | 90 | surname [?] | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
 | Rachel | 1895 | 7 | 159 | 94 | surname [?] | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
+| umarla bez imienia (died unnamed) | 1897 | 106 | 79 | 96 | surname [?] | [scan 41](../tarnow/55222/indexes/deaths-1877-1899/scan-041) | [scan 41](https://photos.szukajwarchiwach.gov.pl/efdc43885f108192315b8f44420853db35b3b0d65a115e60d3348d2c4c0fc235_max) |
 
 [Back to the surname list](index)

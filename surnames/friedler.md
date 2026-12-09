@@ -5,7 +5,7 @@ description: "Index entries for the surname Friedler in the Jewish civil registr
 
 # Friedler
 
-1 index entry, deaths 1884-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1884-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Friedler in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Jozef | 1884 | 196 | 127 | 84 |  | [scan 35](../tarnow/55222/indexes/deaths-1877-1899/scan-035) | [scan 35](https://photos.szukajwarchiwach.gov.pl/5c6808bc908b04d21c5e75ed2ebb38ba4fc5a0fbd46fb1d60546e28b9dc93746_max) |
+| Helena Sara | 1897 | 127 | 209 | 96 |  | [scan 41](../tarnow/55222/indexes/deaths-1877-1899/scan-041) | [scan 41](https://photos.szukajwarchiwach.gov.pl/efdc43885f108192315b8f44420853db35b3b0d65a115e60d3348d2c4c0fc235_max) |
 
 [Back to the surname list](index)
