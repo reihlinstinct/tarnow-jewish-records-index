@@ -5,7 +5,7 @@ description: "Index entries for the surname Balsam in the Jewish civil registry 
 
 # Balsam
 
-31 index entries, deaths 1880-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+33 index entries, deaths 1880-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -52,6 +52,8 @@ description: "Index entries for the surname Balsam in the Jewish civil registry 
 | umarla bez imienia (died unnamed) [overwritten text] | 1891 | 198 | 236 | 35 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
 | niezywo urodzone (stillborn) | 1891 | 199 | 245 | 35 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
 | Chaja Sara | 1891 | 209 | 305 | 35 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
+| Pinkas | 1893 | 317 | 300 | 38 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
+| Pinkas | 1894 | 347 | 165 | 39 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
 | Markus | 1896 | 55 | 79 | 7 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Rywka | 1896 | 69 | 165 | 8 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | niezywo urodzone (stillborn) | 1897 | 124 | 192 | 9 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
