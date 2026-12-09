@@ -7,6 +7,15 @@ description: Searchable transcriptions of Jewish civil registry indexes from Tar
 
 Plain-text transcriptions of Jewish civil registry indexes from Tarnów (Tarnow), Poland. Each page is a table: surname, given name, year, register page and act number, with a link to the original scan.
 
+## Turka marriage register 1929 (Archiwum Głowne Akt Dawnych w Warszawie, 300/4098, Blatt 75)
+
+Verbatim act transcriptions from the Trauungs-Matrix, Blatt 75:
+
+- [Act 5/1929, Glauerman x Stark, 30 styczen 1929](turka/300/acts/marriages-1929/act-5-1929)
+- [Act 6/1929, Weiss x Moritz, 30 styczen 1929](turka/300/acts/marriages-1929/act-6-1929)
+- [Act 7/1929, Sudwarts x Keller, 3 luty 1929](turka/300/acts/marriages-1929/act-7-1929)
+- [Act 8/1929, Ament x Beurer, 4 luty 1929](turka/300/acts/marriages-1929/act-8-1929)
+
 ## Deaths index 1877-1899 (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, 33/276/0/-/79)
 
 Browse by surname: [surname index](surnames/) - one page per surname with years, act numbers and scan links.
