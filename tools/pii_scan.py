@@ -45,6 +45,8 @@ def main(root='.'):
     for path in tracked(root):
         if path.suffix.lower() not in TEXT or path.name == 'pii_scan.py' or path.name.startswith('test_'):
             continue
+        if not path.exists():
+            continue
         for number, name in scan_text(path.read_text(encoding='utf-8', errors='replace')):
             print(f'{path}:{number}: {name}')
             bad += 1
