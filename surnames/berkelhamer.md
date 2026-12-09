@@ -5,7 +5,7 @@ description: "Index entries for the surname Berkelhamer in the Jewish civil regi
 
 # Berkelhamer
 
-2 index entries, deaths 1897-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1897-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,8 @@ description: "Index entries for the surname Berkelhamer in the Jewish civil regi
 |---|---|---|---|---|---|---|---|
 | Kalmen | 1897 | 96 | 21 | 8 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | Israel | 1897 | 118 | 155 | 9 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
+| Szya | 1899 | 15 | 86 | 12 | given [?] | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |
+| Pinkas | 1899 | 37 | 221 | 12 | pozycyj [?] | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |
+| Tema | 1899 | 57 | 304 | 13 | given [?] karty [?] | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |
 
 [Back to the surname list](index)

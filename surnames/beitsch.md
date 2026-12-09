@@ -5,7 +5,7 @@ description: "Index entries for the surname Beitsch in the Jewish civil registry
 
 # Beitsch
 
-1 index entry, deaths 1898-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1898-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Beitsch in the Jewish civil registry
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Wilhelm Wolf | 1898 | 149 | 16 | 10 |  | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
+| Chaskel | 1899 | 17 | 97 | 12 |  | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |
 
 [Back to the surname list](index)
