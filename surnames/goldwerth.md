@@ -5,7 +5,7 @@ description: "Index entries for the surname Goldwerth in the Jewish civil regist
 
 # Goldwerth
 
-1 index entry, deaths 1882-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1882-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Goldwerth in the Jewish civil regist
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | umarla bez imienia (died unnamed) | 1882 | 125 | 309 | 109 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
+| Hany  (: Feiga Rechel :) | 1897 | 132 | 238 | 123 | given [?] | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
 
 [Back to the surname list](index)

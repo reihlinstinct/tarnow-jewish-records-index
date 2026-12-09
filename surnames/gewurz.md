@@ -5,7 +5,7 @@ description: "Index entries for the surname Gewurz in the Jewish civil registry 
 
 # Gewurz
 
-16 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -44,5 +44,8 @@ description: "Index entries for the surname Gewurz in the Jewish civil registry 
 | Mojzesz | 1895 | 24 | 259 | 120 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 | umarla bez imienia (died unnamed) | 1895 | 38 | 343 | 120 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 | Hinda | 1896 | 84 | 255 | 121 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
+| Taube | 1897 | 115 | 136 | 122 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
+| Gusta (: Gitel :) | 1897 | 122 | 179 | 122 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
+| niezywo urodzone (stillborn) | 1897 | 140 | 282 | 123 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
 
 [Back to the surname list](index)

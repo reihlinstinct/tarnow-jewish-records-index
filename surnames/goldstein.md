@@ -5,7 +5,7 @@ description: "Index entries for the surname Goldstein in the Jewish civil regist
 
 # Goldstein
 
-12 index entries, deaths 1878-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+13 index entries, deaths 1878-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -40,5 +40,6 @@ description: "Index entries for the surname Goldstein in the Jewish civil regist
 | Mendel | 1889 | 69 | 67 | 114 |  | [scan 49](../tarnow/55222/indexes/deaths-1877-1899/scan-049) | [scan 49](https://photos.szukajwarchiwach.gov.pl/f2b0ca06ce1226eef050b663017554a6b0603150f26baa915ed806b573ffd62a_max) |
 | niezywo urodzone (stillborn) | 1891 | 190 | 191 | 116 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
 | Abraham | 1895 | 34 | 321 | 120 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
+| Perl | 1897 | 122 | 176 | 122 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
 
 [Back to the surname list](index)
