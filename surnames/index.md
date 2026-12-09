@@ -1331,6 +1331,23 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Ostrowka [?] | 1 | 1888 | [Ostrowka](ostrowka) |
 | Owide [?] | 2 | 1893-1895 | [Owide](owide) |
 | Owiele [?] | 5 | 1877-1888 | [Owiele](owiele) |
+| Pajiel [?] | 2 | 1881-1882 | [Pajiel](pajiel) |
+| Peltzer [?] | 1 | 1881 | [Peltzer](peltzer) |
+| Pfeffer [?] | 3 | 1880-1881 | [Pfeffer](pfeffer) |
+| Piecier [?] | 1 | 1877 | [Piecier](piecier) |
+| Piegler [?] | 1 | 1882 | [Piegler](piegler) |
+| Plachke [?] | 2 | 1878-1880 | [Plachke](plachke) |
+| Plattner | 2 | 1877-1881 | [Plattner](plattner) |
+| Podmale [?] | 1 | 1880 | [Podmale](podmale) |
+| Pofter [?] | 1 | 1880 | [Pofter](pofter) |
+| Pohashman [?] | 1 | 1880 | [Pohashman](pohashman) |
+| Polesler [?] | 2 | 1878-1880 | [Polesler](polesler) |
+| Poller [?] | 2 | 1881 | [Poller](poller) |
+| Pomeranz | 3 | 1877-1880 | [Pomeranz](pomeranz) |
+| Porillaw [?] | 1 | 1878 | [Porillaw](porillaw) |
+| Proler [?] | 1 | 1878 | [Proler](proler) |
+| Promoch [?] | 1 | 1878 | [Promoch](promoch) |
+| Pulter [?] | 2 | 1879-1880 | [Pulter](pulter) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |
 | Rader | 1 | 1891 | [Rader](rader) |
