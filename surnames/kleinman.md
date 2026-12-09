@@ -5,7 +5,7 @@ description: "Index entries for the surname Kleinman in the Jewish civil registr
 
 # Kleinman
 
-14 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+15 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -42,5 +42,6 @@ description: "Index entries for the surname Kleinman in the Jewish civil registr
 | Joiy | 1891 | 168 | 55 | 186 | given [?] | [scan 78](../tarnow/55222/indexes/deaths-1877-1899/scan-078) | [scan 78](https://photos.szukajwarchiwach.gov.pl/415fc05294f62d8e6f07286fe5c0b14630f2eecb7998c900b16c3dfdebcd7ea2_max) |
 | Sara | 1895 | 38 | 347 | 192 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
 | Sechyel Michal | 1896 | 67 | 152 | 192 | given [?] | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
+| Dawid (checked) | 1898 | 194 | 282 | 196 |  | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
 
 [Back to the surname list](index)

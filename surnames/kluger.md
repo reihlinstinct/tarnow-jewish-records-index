@@ -5,7 +5,7 @@ description: "Index entries for the surname Kluger in the Jewish civil registry 
 
 # Kluger
 
-4 index entries, deaths 1885-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1885-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Kluger in the Jewish civil registry 
 | Bronistawa Franeiszka | 1886 | 285 | 4 | 180 | given [?] | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
 | Maurycy | 1886 | 287 | 14 | 180 |  | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
 | Szymdel | 1893 | 315 | 288 | 189 | given [?] | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
+| bez imienia (unnamed) | 1899 | 21 | 123 | 196 | surname [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
 
 [Back to the surname list](index)

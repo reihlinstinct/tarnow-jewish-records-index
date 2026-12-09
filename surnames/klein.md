@@ -5,7 +5,7 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 
 # Klein
 
-79 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+83 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -107,5 +107,9 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 | Liebe | 1898 | 169 | 133 | 195 |  | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
 | bez imienia (unnamed) | 1898 | 170 | 140 | 195 | surname [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
 | Branvel | 1898 | 172 | 152 | 195 | given [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
+| bez imienia (unnamed) | 1899 | 26 | 154 | 197 |  | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
+| Herman (checked) | 1899 | 37 | 219 | 197 |  | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
+| Dawid (checked) | 1899 | 39 | 231 | 197 |  | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
+| Cheel  (checked) | 1899 | 39 | 234 | 197 | given [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
 
 [Back to the surname list](index)

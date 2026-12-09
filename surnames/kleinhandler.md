@@ -5,7 +5,7 @@ description: "Index entries for the surname Kleinhandler in the Jewish civil reg
 
 # Kleinhandler
 
-19 index entries, deaths 1877-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+21 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -47,5 +47,7 @@ description: "Index entries for the surname Kleinhandler in the Jewish civil reg
 | Gittel | 1893 | 275 | 48 | 189 | given [?] | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
 | Blume | 1894 | 324 | 30 | 190 | given [?] | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
 | Chaim | 1894 | 372 | 318 | 190 |  | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
+| Chaim | 1899 | 12 | 70 | 196 | surname [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
+| Herman (checked) | 1899 | 39 | 226 | 197 | surname [?] | [scan 83](../tarnow/55222/indexes/deaths-1877-1899/scan-083) | [scan 83](https://photos.szukajwarchiwach.gov.pl/54ee66ccc13d94c1338a56ef8e2e3b034c7fbc4eba93e97073c32408e41a8b63_max) |
 
 [Back to the surname list](index)
