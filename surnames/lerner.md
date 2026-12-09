@@ -5,7 +5,7 @@ description: "Index entries for the surname Lerner in the Jewish civil registry 
 
 # Lerner
 
-4 index entries, deaths 1884-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1884-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Lerner in the Jewish civil registry 
 | Jozef | 1891 | 212 | 320 | 218 | surname [?] | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
 | Marjem | 1891 | 212 | 324 | 218 |  | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
 | Wolf | 1892 | 248 | 183 | 219 | surname [?] | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
+| Chaim | 1896 | 10 | 178 | 221 |  | [scan 92](../tarnow/55222/indexes/deaths-1877-1899/scan-092) | [scan 92](https://photos.szukajwarchiwach.gov.pl/5e34abd5df8378e220f0b04129502a00496484c5251d134de90374bc64391349_max) |
 
 [Back to the surname list](index)

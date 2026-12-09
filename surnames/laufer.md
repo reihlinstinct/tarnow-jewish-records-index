@@ -5,7 +5,7 @@ description: "Index entries for the surname Laufer in the Jewish civil registry 
 
 # Laufer
 
-10 index entries, deaths 1877-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+13 index entries, deaths 1877-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -38,5 +38,8 @@ description: "Index entries for the surname Laufer in the Jewish civil registry 
 | Anrel | 1884 | 227 | 317 | 212 | given [?] | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
 | Anrel | 1889 | 105 | 285 | 216 | given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
 | Mojzesz | 1891 | 169 | 66 | 217 | surname [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| niezywo urodzone (stillborn) | 1893 | 305 | 227 | 220 |  | [scan 92](../tarnow/55222/indexes/deaths-1877-1899/scan-092) | [scan 92](https://photos.szukajwarchiwach.gov.pl/5e34abd5df8378e220f0b04129502a00496484c5251d134de90374bc64391349_max) |
+| Ester Lera | 1894 | 341 | 127 | 221 | given [?] | [scan 92](../tarnow/55222/indexes/deaths-1877-1899/scan-092) | [scan 92](https://photos.szukajwarchiwach.gov.pl/5e34abd5df8378e220f0b04129502a00496484c5251d134de90374bc64391349_max) |
+| Rachel Feiga | 1895 | 390 | 97 | 221 | given [?] | [scan 92](../tarnow/55222/indexes/deaths-1877-1899/scan-092) | [scan 92](https://photos.szukajwarchiwach.gov.pl/5e34abd5df8378e220f0b04129502a00496484c5251d134de90374bc64391349_max) |
 
 [Back to the surname list](index)

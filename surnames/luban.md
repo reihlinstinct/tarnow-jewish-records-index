@@ -5,7 +5,7 @@ description: "Index entries for the surname Luban in the Jewish civil registry o
 
 # Luban
 
-5 index entries, deaths 1879-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1879-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Luban in the Jewish civil registry o
 | umarla bez imienia (died unnamed) | 1883 | 157 | 159 | 211 | surname [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
 | Ester | 1890 | 111 | 13 | 216 | surname [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
 | Naftali | 1891 | 166 | 44 | 217 | surname [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Salman Jakob | 1895 | 381 | 48 | 221 | surname [?] given [?] | [scan 92](../tarnow/55222/indexes/deaths-1877-1899/scan-092) | [scan 92](https://photos.szukajwarchiwach.gov.pl/5e34abd5df8378e220f0b04129502a00496484c5251d134de90374bc64391349_max) |
 
 [Back to the surname list](index)
