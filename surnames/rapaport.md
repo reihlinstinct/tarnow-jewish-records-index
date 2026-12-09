@@ -5,7 +5,7 @@ description: "Index entries for the surname Rapaport in the Jewish civil registr
 
 # Rapaport
 
-9 index entries, deaths 1878-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1878-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -36,6 +36,8 @@ description: "Index entries for the surname Rapaport in the Jewish civil registr
 | Alter Joref Chajim | 1882 | 96 | 135 | 309 | given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
 | Gidel Gerela | 1882 | 116 | 237 | 309 | given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
 | Razel vel Rozy | 1883 | 123 | 31 | 309 | given [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
+| Ernestyna (: Ester :) | 1883 | 155 | 153 | 310 | given [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
+| Mones | 1884 | 206 | 188 | 311 | given [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
 | Saul | 1891 | 210 | 310 | 315 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
 
 [Back to the surname list](index)

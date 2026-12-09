@@ -5,7 +5,7 @@ description: "Index entries for the surname Regenbogen in the Jewish civil regis
 
 # Regenbogen
 
-2 index entries, deaths 1878-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1878-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,7 @@ description: "Index entries for the surname Regenbogen in the Jewish civil regis
 |---|---|---|---|---|---|---|---|
 | Gnendel | 1878 | 82 | 127 | 306 | surname [?] given [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
 | Israel Mendel | 1880 | 189 | 127 | 307 | surname [?] given [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
+| Marjem Debora | 1884 | 190 | 92 | 310 | surname [?] given [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
+| Chaim | 1884 | 191 | 98 | 310 | surname [?] given [?] pozycyj [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
 
 [Back to the surname list](index)

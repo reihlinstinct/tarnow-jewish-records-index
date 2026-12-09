@@ -5,7 +5,7 @@ description: "Index entries for the surname Rosenblith in the Jewish civil regis
 
 # Rosenblith
 
-1 index entry, deaths 1882-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1882-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Rosenblith in the Jewish civil regis
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Emanuel | 1882 | 105 | 139 | 309 | surname [?] given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
+| Sura | 1883 | 154 | 147 | 310 | surname [?] given [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
 
 [Back to the surname list](index)
