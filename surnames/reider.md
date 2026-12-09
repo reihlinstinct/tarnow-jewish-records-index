@@ -5,7 +5,7 @@ description: "Index entries for the surname Reider in the Jewish civil registry 
 
 # Reider
 
-1 index entry, deaths 1895-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1889-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Reider in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| niezywo urodzone (stillborn) | 1889 | 96 | 250 | 313 | surname [?] given [?] pozycyj [?] | [scan 119](../tarnow/55222/indexes/deaths-1877-1899/scan-119) | [scan 119](https://photos.szukajwarchiwach.gov.pl/9bd33c2dccb82a67588802ffa49e7b7690a8c2a9dc046142f51c2675e49f0fe5_max) |
 | Brucha | 1895 | 21 | 246 | 319 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Rosenbrauch in the Jewish civil regi
 
 # Rosenbrauch
 
-1 index entry, deaths 1881-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1881-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Rosenbrauch in the Jewish civil regi
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Abraham | 1881 | 28 | 173 | 308 | surname [?] given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
+| Chaim Leib | 1887 | 373 | 249 | 312 | surname [?] given [?] pozycyj [?] | [scan 119](../tarnow/55222/indexes/deaths-1877-1899/scan-119) | [scan 119](https://photos.szukajwarchiwach.gov.pl/9bd33c2dccb82a67588802ffa49e7b7690a8c2a9dc046142f51c2675e49f0fe5_max) |
 
 [Back to the surname list](index)

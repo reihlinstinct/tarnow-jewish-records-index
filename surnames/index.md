@@ -1427,6 +1427,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Rader | 1 | 1891 | [Rader](rader) |
 | Radomysl [?] | 1 | 1896 | [Radomysl](radomysl) |
 | Radwan [?] | 1 | 1879 | [Radwan](radwan) |
+| Rafkin [?] | 1 | 1886 | [Rafkin](rafkin) |
 | Raich [?] | 1 | 1879 | [Raich](raich) |
 | Raider [?] | 1 | 1891 | [Raider](raider) |
 | Rainer [?] | 1 | 1877 | [Rainer](rainer) |
@@ -1435,7 +1436,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Raiski [?] | 1 | 1890 | [Raiski](raiski) |
 | Raki [?] | 1 | 1883 | [Raki](raki) |
 | Rames [?] | 1 | 1893 | [Rames](rames) |
-| Rapaport | 11 | 1878-1891 | [Rapaport](rapaport) |
+| Rapaport | 13 | 1878-1891 | [Rapaport](rapaport) |
 | Rappaport | 1 | 1896 | [Rappaport](rappaport) |
 | Rassner | 1 | 1894 | [Rassner](rassner) |
 | Ratheau [?] | 1 | 1877 | [Ratheau](ratheau) |
@@ -1449,10 +1450,12 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Rauer [?] | 1 | 1898 | [Rauer](rauer) |
 | Rauner | 1 | 1893 | [Rauner](rauner) |
 | Raunwald [?] | 1 | 1880 | [Raunwald](raunwald) |
-| Rausch [?] | 6 | 1878-1886 | [Rausch](rausch) |
+| Rausch [?] | 7 | 1878-1889 | [Rausch](rausch) |
+| Rauschwald [?] | 1 | 1888 | [Rauschwald](rauschwald) |
 | Rausner [?] | 1 | 1878 | [Rausner](rausner) |
 | Rauswald [?] | 1 | 1878 | [Rauswald](rauswald) |
 | Rauth [?] | 1 | 1880 | [Rauth](rauth) |
+| Rauwer [?] | 1 | 1889 | [Rauwer](rauwer) |
 | Rauzgery [?] | 1 | 1879 | [Rauzgery](rauzgery) |
 | Rebhun [?] | 1 | 1877 | [Rebhun](rebhun) |
 | Recit [?] | 1 | 1877 | [Recit](recit) |
@@ -1460,68 +1463,80 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Redler [?] | 1 | 1878 | [Redler](redler) |
 | Regenbogen [?] | 4 | 1878-1884 | [Regenbogen](regenbogen) |
 | Regent [?] | 1 | 1898 | [Regent](regent) |
-| Reich [?] | 20 | 1878-1899 | [Reich](reich) |
-| Reichard [?] | 1 | 1882 | [Reichard](reichard) |
+| Reiber [?] | 1 | 1889 | [Reiber](reiber) |
+| Reich [?] | 21 | 1878-1899 | [Reich](reich) |
+| Reichard [?] | 2 | 1882-1889 | [Reichard](reichard) |
 | Reichberg | 1 | 1895 | [Reichberg](reichberg) |
 | Reicher [?] | 4 | 1882-1897 | [Reicher](reicher) |
 | Reichert [?] | 1 | 1884 | [Reichert](reichert) |
-| Reider | 1 | 1895 | [Reider](reider) |
+| Reichwald [?] | 2 | 1888-1889 | [Reichwald](reichwald) |
+| Reider [?] | 2 | 1889-1895 | [Reider](reider) |
 | Reidy [?] | 1 | 1884 | [Reidy](reidy) |
 | Reier | 1 | 1891 | [Reier](reier) |
 | Reies [?] | 1 | 1894 | [Reies](reies) |
 | Reifel [?] | 1 | 1880 | [Reifel](reifel) |
+| Reifen [?] | 1 | 1889 | [Reifen](reifen) |
 | Reifer [?] | 1 | 1889 | [Reifer](reifer) |
 | Reifert [?] | 1 | 1891 | [Reifert](reifert) |
+| Reimer [?] | 1 | 1889 | [Reimer](reimer) |
 | Reinbrand [?] | 1 | 1893 | [Reinbrand](reinbrand) |
 | Reiner [?] | 2 | 1885-1889 | [Reiner](reiner) |
 | Reinhand [?] | 1 | 1891 | [Reinhand](reinhand) |
-| Reinhold [?] | 8 | 1879-1897 | [Reinhold](reinhold) |
+| Reinhold [?] | 9 | 1879-1897 | [Reinhold](reinhold) |
 | Reinthaler [?] | 1 | 1880 | [Reinthaler](reinthaler) |
-| Reintrand [?] | 1 | 1882 | [Reintrand](reintrand) |
+| Reintrand [?] | 2 | 1882-1888 | [Reintrand](reintrand) |
 | Reintraud [?] | 1 | 1877 | [Reintraud](reintraud) |
 | Reis [?] | 5 | 1882-1896 | [Reis](reis) |
 | Reiser [?] | 1 | 1878 | [Reiser](reiser) |
 | Reisler | 1 | 1899 | [Reisler](reisler) |
-| Reiter | 7 | 1878-1898 | [Reiter](reiter) |
+| Reiter [?] | 8 | 1878-1898 | [Reiter](reiter) |
+| Reizes [?] | 1 | 1888 | [Reizes](reizes) |
 | Renn [?] | 1 | 1896 | [Renn](renn) |
+| Renner [?] | 1 | 1886 | [Renner](renner) |
 | Resler | 1 | 1899 | [Resler](resler) |
-| Ressler | 1 | 1896 | [Ressler](ressler) |
-| Rester [?] | 8 | 1879-1896 | [Rester](rester) |
+| Ressler [?] | 2 | 1887-1896 | [Ressler](ressler) |
+| Rester [?] | 11 | 1879-1896 | [Rester](rester) |
 | Retter [?] | 1 | 1899 | [Retter](retter) |
 | Rettich | 2 | 1896 | [Rettich](rettich) |
 | Riblinger [?] | 1 | 1892 | [Riblinger](riblinger) |
+| Richter [?] | 2 | 1889 | [Richter](richter) |
 | Ridel [?] | 1 | 1897 | [Ridel](ridel) |
 | Rieder | 1 | 1890 | [Rieder](rieder) |
 | Riegel [?] | 3 | 1886-1895 | [Riegel](riegel) |
 | Riegelhaupt | 1 | 1899 | [Riegelhaupt](riegelhaupt) |
-| Riemer [?] | 13 | 1877-1894 | [Riemer](riemer) |
+| Riemer [?] | 16 | 1877-1894 | [Riemer](riemer) |
 | Rifer [?] | 1 | 1890 | [Rifer](rifer) |
 | Rifler [?] | 1 | 1884 | [Rifler](rifler) |
+| Rifsthal [?] | 1 | 1887 | [Rifsthal](rifsthal) |
 | Rilett [?] | 1 | 1886 | [Rilett](rilett) |
 | Ring [?] | 6 | 1879-1897 | [Ring](ring) |
 | Ringel | 1 | 1877 | [Ringel](ringel) |
-| Ringelheim | 1 | 1897 | [Ringelheim](ringelheim) |
+| Ringelheim [?] | 2 | 1888-1897 | [Ringelheim](ringelheim) |
 | Rister [?] | 1 | 1892 | [Rister](rister) |
 | Ritter [?] | 1 | 1880 | [Ritter](ritter) |
 | Ritterstein [?] | 1 | 1879 | [Ritterstein](ritterstein) |
+| Rittler [?] | 1 | 1886 | [Rittler](rittler) |
+| Rofner [?] | 1 | 1886 | [Rofner](rofner) |
 | Rofthal [?] | 1 | 1879 | [Rofthal](rofthal) |
 | Roiwelt [?] | 1 | 1878 | [Roiwelt](roiwelt) |
 | Rojtler [?] | 5 | 1878-1885 | [Rojtler](rojtler) |
 | Romer [?] | 1 | 1878 | [Romer](romer) |
 | Ronner [?] | 1 | 1881 | [Ronner](ronner) |
+| Ronnet [?] | 1 | 1886 | [Ronnet](ronnet) |
 | Rose | 1 | 1895 | [Rose](rose) |
 | Rosen | 1 | 1898 | [Rosen](rosen) |
 | Rosenbaum [?] | 1 | 1877 | [Rosenbaum](rosenbaum) |
-| Rosenberg [?] | 17 | 1877-1899 | [Rosenberg](rosenberg) |
+| Rosenberg [?] | 21 | 1877-1899 | [Rosenberg](rosenberg) |
 | Rosenblath | 1 | 1896 | [Rosenblath](rosenblath) |
 | Rosenblatt | 2 | 1891-1892 | [Rosenblatt](rosenblatt) |
+| Rosenblau [?] | 1 | 1889 | [Rosenblau](rosenblau) |
 | Rosenbliel [?] | 2 | 1880 | [Rosenbliel](rosenbliel) |
 | Rosenblith [?] | 2 | 1882-1883 | [Rosenblith](rosenblith) |
 | Rosenblum [?] | 4 | 1877-1898 | [Rosenblum](rosenblum) |
 | Rosenblut | 1 | 1892 | [Rosenblut](rosenblut) |
 | Rosenbluth [?] | 4 | 1890-1898 | [Rosenbluth](rosenbluth) |
-| Rosenbrauch [?] | 1 | 1881 | [Rosenbrauch](rosenbrauch) |
-| Rosenfeld [?] | 8 | 1877-1898 | [Rosenfeld](rosenfeld) |
+| Rosenbrauch [?] | 2 | 1881-1887 | [Rosenbrauch](rosenbrauch) |
+| Rosenfeld [?] | 10 | 1877-1898 | [Rosenfeld](rosenfeld) |
 | Rosenkranz [?] | 2 | 1881 | [Rosenkranz](rosenkranz) |
 | Rosenstok [?] | 1 | 1890 | [Rosenstok](rosenstok) |
 | Rosenstrauch | 1 | 1895 | [Rosenstrauch](rosenstrauch) |
@@ -1530,9 +1545,9 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Rosler | 1 | 1898 | [Rosler](rosler) |
 | Rosner | 2 | 1899 | [Rosner](rosner) |
 | Rossner | 4 | 1894-1896 | [Rossner](rossner) |
-| Rosthal [?] | 2 | 1884-1899 | [Rosthal](rosthal) |
+| Rosthal [?] | 3 | 1884-1899 | [Rosthal](rosthal) |
 | Rotenberg | 1 | 1893 | [Rotenberg](rotenberg) |
-| Roth [?] | 15 | 1879-1898 | [Roth](roth) |
+| Roth [?] | 17 | 1879-1898 | [Roth](roth) |
 | Rother [?] | 3 | 1895 | [Rother](rother) |
 | Rothkopf | 3 | 1891-1895 | [Rothkopf](rothkopf) |
 | Rothlich [?] | 1 | 1886 | [Rothlich](rothlich) |
@@ -1540,7 +1555,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Rothstein | 1 | 1893 | [Rothstein](rothstein) |
 | Rothstoff [?] | 2 | 1880-1884 | [Rothstoff](rothstoff) |
 | Rotlich [?] | 1 | 1883 | [Rotlich](rotlich) |
-| Rottenberg | 5 | 1878-1890 | [Rottenberg](rottenberg) |
+| Rottenberg | 7 | 1878-1890 | [Rottenberg](rottenberg) |
 | Rottenman [?] | 1 | 1883 | [Rottenman](rottenman) |
 | Rottenstein | 1 | 1899 | [Rottenstein](rottenstein) |
 | Rotter [?] | 2 | 1890-1899 | [Rotter](rotter) |
@@ -1553,12 +1568,12 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Rozak [?] | 1 | 1897 | [Rozak](rozak) |
 | Rozenrop [?] | 1 | 1896 | [Rozenrop](rozenrop) |
 | Rubi czyli Rubin | 1 | 1896 | [Rubi czyli Rubin](rubi-czyli-rubin) |
-| Rubin [?] | 29 | 1877-1899 | [Rubin](rubin) |
+| Rubin [?] | 34 | 1877-1899 | [Rubin](rubin) |
 | Ruch [?] | 1 | 1891 | [Ruch](ruch) |
 | Ruda [?] | 3 | 1886-1898 | [Ruda](ruda) |
 | Rudaw [?] | 1 | 1880 | [Rudaw](rudaw) |
 | Ruder [?] | 2 | 1880-1899 | [Ruder](ruder) |
-| Rudner [?] | 15 | 1878-1898 | [Rudner](rudner) |
+| Rudner [?] | 17 | 1878-1898 | [Rudner](rudner) |
 | Ruin [?] | 1 | 1897 | [Ruin](ruin) |
 | Rupin [?] | 1 | 1882 | [Rupin](rupin) |
 | Rupner [?] | 1 | 1892 | [Rupner](rupner) |
@@ -1568,7 +1583,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Ryf [?] | 1 | 1896 | [Ryf](ryf) |
 | Rygelhaupt [?] | 1 | 1882 | [Rygelhaupt](rygelhaupt) |
 | Rygier [?] | 1 | 1899 | [Rygier](rygier) |
-| Ryll [?] | 2 | 1877-1880 | [Ryll](ryll) |
+| Ryll [?] | 3 | 1877-1887 | [Ryll](ryll) |
 | Rymber [?] | 2 | 1896 | [Rymber](rymber) |
 | Rymes [?] | 1 | 1884 | [Rymes](rymes) |
 | Ryst [?] | 4 | 1891-1894 | [Ryst](ryst) |

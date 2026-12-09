@@ -5,7 +5,7 @@ description: "Index entries for the surname Roth in the Jewish civil registry of
 
 # Roth
 
-15 index entries, deaths 1879-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+17 index entries, deaths 1879-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,6 +32,8 @@ description: "Index entries for the surname Roth in the Jewish civil registry of
 | Chaja | 1884 | 207 | 196 | 311 | given [?] pozycyj [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
 | niezywo urodzone (stillborn) | 1885 | 235 | 11 | 311 |  | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
 | Breinde | 1885 | 238 | 27 | 311 | given [?] pozycyj [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
+| Jochwel | 1887 | 366 | 205 | 312 | surname [?] given [?] pozycyj [?] | [scan 119](../tarnow/55222/indexes/deaths-1877-1899/scan-119) | [scan 119](https://photos.szukajwarchiwach.gov.pl/9bd33c2dccb82a67588802ffa49e7b7690a8c2a9dc046142f51c2675e49f0fe5_max) |
+| Wolf | 1889 | 63 | 35 | 313 | surname [?] given [?] pozycyj [?] | [scan 119](../tarnow/55222/indexes/deaths-1877-1899/scan-119) | [scan 119](https://photos.szukajwarchiwach.gov.pl/9bd33c2dccb82a67588802ffa49e7b7690a8c2a9dc046142f51c2675e49f0fe5_max) |
 | Mendel | 1892 | 241 | 149 | 316 |  | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |
 | Chana Braundel | 1892 | 264 | 281 | 316 |  | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |
 | Szaindel | 1893 | 282 | 93 | 317 |  | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |

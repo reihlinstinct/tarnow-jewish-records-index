@@ -5,7 +5,7 @@ description: "Index entries for the surname Rosenfeld in the Jewish civil regist
 
 # Rosenfeld
 
-8 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,6 +32,8 @@ description: "Index entries for the surname Rosenfeld in the Jewish civil regist
 | Moses | 1882 | 83 | 38 | 309 | surname [?] given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
 | Perl | 1882 | 86 | 77 | 309 | surname [?] given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
 | Jakob | 1882 | 110 | 219 | 309 | surname [?] given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
+| Salomon | 1888 | 4 | 27 | 312 | surname [?] given [?] pozycyj [?] | [scan 119](../tarnow/55222/indexes/deaths-1877-1899/scan-119) | [scan 119](https://photos.szukajwarchiwach.gov.pl/9bd33c2dccb82a67588802ffa49e7b7690a8c2a9dc046142f51c2675e49f0fe5_max) |
+| Rivel Blume | 1888 | 21 | 99 | 313 | surname [?] given [?] pozycyj [?] | [scan 119](../tarnow/55222/indexes/deaths-1877-1899/scan-119) | [scan 119](https://photos.szukajwarchiwach.gov.pl/9bd33c2dccb82a67588802ffa49e7b7690a8c2a9dc046142f51c2675e49f0fe5_max) |
 | Chana Lea | 1889 | 98 | 242 | 314 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
 | Chana Paula | 1896 | 48 | 37 | 319 |  | [scan 122](../tarnow/55222/indexes/deaths-1877-1899/scan-122) | [scan 122](https://photos.szukajwarchiwach.gov.pl/301d5336297e4bbb757ee184605a3d5855b2cf2eb08f1c231b4f82dbd9863d1f_max) |
 | Mojzesz | 1898 | 162 | 91 | 321 |  | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |

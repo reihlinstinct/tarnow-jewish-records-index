@@ -5,7 +5,7 @@ description: "Index entries for the surname Rausch in the Jewish civil registry 
 
 # Rausch
 
-6 index entries, deaths 1878-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1878-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,6 @@ description: "Index entries for the surname Rausch in the Jewish civil registry 
 | Sonja | 1884 | 211 | 219 | 311 | surname [?] given [?] pozycyj [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
 | Henryk (: Herz :) | 1886 | 290 | 33 | 311 | surname [?] given [?] pozycyj [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
 | Ernestyna (: Ester :) | 1886 | 299 | 56 | 311 | surname [?] given [?] pozycyj [?] | [scan 118](../tarnow/55222/indexes/deaths-1877-1899/scan-118) | [scan 118](https://photos.szukajwarchiwach.gov.pl/919b973b225d1ab4bcfce576fd8e5b51532d21bb6665d29c191aa6723eb5d627_max) |
+| Racu | 1889 | 87 | 177 | 313 | surname [?] given [?] pozycyj [?] | [scan 119](../tarnow/55222/indexes/deaths-1877-1899/scan-119) | [scan 119](https://photos.szukajwarchiwach.gov.pl/9bd33c2dccb82a67588802ffa49e7b7690a8c2a9dc046142f51c2675e49f0fe5_max) |
 
 [Back to the surname list](index)
