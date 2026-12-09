@@ -5,7 +5,7 @@ description: "Index entries for the surname Riemer in the Jewish civil registry 
 
 # Riemer
 
-3 index entries, deaths 1890-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1877-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,9 @@ description: "Index entries for the surname Riemer in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Gisill  (Tom 8) | 1877 | 5 | 30 | 305 | surname [?] given [?] | [scan 115](../tarnow/55222/indexes/deaths-1877-1899/scan-115) | [scan 115](https://photos.szukajwarchiwach.gov.pl/85720665bcee703822c7939a24c7373fcec744ec44bcea2914cf17c6f1d1acf5_max) |
+| Chajim | 1877 | 36 | 211 | 305 | surname [?] given [?] | [scan 115](../tarnow/55222/indexes/deaths-1877-1899/scan-115) | [scan 115](https://photos.szukajwarchiwach.gov.pl/85720665bcee703822c7939a24c7373fcec744ec44bcea2914cf17c6f1d1acf5_max) |
+| Abraham | 1878 | 76 | 94 | 305 | surname [?] given [?] | [scan 115](../tarnow/55222/indexes/deaths-1877-1899/scan-115) | [scan 115](https://photos.szukajwarchiwach.gov.pl/85720665bcee703822c7939a24c7373fcec744ec44bcea2914cf17c6f1d1acf5_max) |
 | Ciaryl | 1890 | 144 | 214 | 314 | given [?] | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
 | Salomon Wagner | 1891 | 196 | 223 | 315 | given [?] | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
 | Rafael | 1894 | 336 | 99 | 317 |  | [scan 121](../tarnow/55222/indexes/deaths-1877-1899/scan-121) | [scan 121](https://photos.szukajwarchiwach.gov.pl/98a67cf4fbe3f651a3bdce8a621e9ad19fec52fb26321397e29f785e4413c4fd_max) |

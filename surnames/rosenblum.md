@@ -5,7 +5,7 @@ description: "Index entries for the surname Rosenblum in the Jewish civil regist
 
 # Rosenblum
 
-1 index entry, deaths 1898-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Rosenblum in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Joref | 1877 | 36 | 215 | 305 | surname [?] given [?] | [scan 115](../tarnow/55222/indexes/deaths-1877-1899/scan-115) | [scan 115](https://photos.szukajwarchiwach.gov.pl/85720665bcee703822c7939a24c7373fcec744ec44bcea2914cf17c6f1d1acf5_max) |
 | niezywo urodzone (stillborn) | 1898 | 163 | 100 | 321 |  | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
 
 [Back to the surname list](index)
