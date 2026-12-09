@@ -5,7 +5,7 @@ description: "Index entries for the surname Leser in the Jewish civil registry o
 
 # Leser
 
-21 index entries, deaths 1877-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+28 index entries, deaths 1877-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -49,5 +49,12 @@ description: "Index entries for the surname Leser in the Jewish civil registry o
 | umarla bez imienia (died unnamed) | 1884 | 194 | 119 | 212 |  | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
 | Sattel | 1885 | 264 | 184 | 213 | given [?] | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
 | niezywo urodzone (stillborn) | 1888 | 44 | 236 | 215 | surname [?] | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
+| Jone | 1889 | 71 | 84 | 216 | surname [?] given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Fradel | 1889 | 75 | 104 | 216 |  | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| umarla bez imienia (died unnamed) | 1889 | 103 | 274 | 216 | surname [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Ester Matka | 1890 | 110 | 8 | 216 | surname [?] given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Ertel | 1890 | 132 | 139 | 217 | surname [?] given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Abraham | 1890 | 141 | 173 | 217 |  | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| niezywo urodzone (stillborn) | 1891 | 165 | 41 | 217 | surname [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
 
 [Back to the surname list](index)

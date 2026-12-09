@@ -5,7 +5,7 @@ description: "Index entries for the surname Landman in the Jewish civil registry
 
 # Landman
 
-13 index entries, deaths 1880-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+16 index entries, deaths 1880-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -41,5 +41,8 @@ description: "Index entries for the surname Landman in the Jewish civil registry
 | Itzig | 1883 | 146 | 99 | 211 | surname [?] given [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
 | Wolf | 1885 | 235 | 10 | 213 |  | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
 | Szygnew | 1885 | 249 | 94 | 213 | given [?] | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
+| Cypra | 1888 | 56 | 208 | 216 | surname [?] given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Syas Martun | 1889 | 59 | 12 | 216 | given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Frenda | 1889 | 104 | 280 | 216 | given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
 
 [Back to the surname list](index)

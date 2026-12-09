@@ -5,7 +5,7 @@ description: "Index entries for the surname Lis in the Jewish civil registry of 
 
 # Lis
 
-5 index entries, deaths 1879-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1879-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,7 @@ description: "Index entries for the surname Lis in the Jewish civil registry of 
 | Kesel | 1881 | 4 | 434 | 208 | surname [?] given [?] | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
 | Kresel | 1881 | 14 | 21 | 209 | given [?] | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
 | Taube | 1886 | 286 | 7 | 213 | surname [?] | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
+| Israel Ber | 1889 | 87 | 175 | 216 | surname [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Abraham | 1889 | 93 | 216 | 216 |  | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
 
 [Back to the surname list](index)
