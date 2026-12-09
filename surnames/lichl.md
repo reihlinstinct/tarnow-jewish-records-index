@@ -5,7 +5,7 @@ description: "Index entries for the surname Lichl in the Jewish civil registry o
 
 # Lichl
 
-2 index entries, deaths 1880-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1880-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,7 @@ description: "Index entries for the surname Lichl in the Jewish civil registry o
 |---|---|---|---|---|---|---|---|
 | Salomon | 1880 | 223 | 327 | 208 | surname [?] | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
 | Salomon | 1881 | 32 | 136 | 209 | surname [?] | [scan 86](../tarnow/55222/indexes/deaths-1877-1899/scan-086) | [scan 86](https://photos.szukajwarchiwach.gov.pl/56c6824aeb8fa0bd0d9bfb3c14fd07153ef701c2b83c1659bfa6758d5ab2231e_max) |
+| Hene | 1882 | 103 | 177 | 210 | surname [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
+| Salomon | 1883 | 155 | 152 | 211 | surname [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
 
 [Back to the surname list](index)

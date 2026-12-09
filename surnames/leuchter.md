@@ -5,7 +5,7 @@ description: "Index entries for the surname Leuchter in the Jewish civil registr
 
 # Leuchter
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1877-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Leuchter in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Rachel | 1877 | 9 | 53 | 205 | surname [?] | [scan 84](../tarnow/55222/indexes/deaths-1877-1899/scan-084) | [scan 84](https://photos.szukajwarchiwach.gov.pl/004470ca49a14cf0dc23f0f8ddbb2f1cbab0eef22514775dc77158fc393d2b06_max) |
+| Ruchem | 1882 | 83 | 56 | 210 | surname [?] given [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
+| Baruch | 1883 | 170 | 236 | 211 | surname [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
 
 [Back to the surname list](index)

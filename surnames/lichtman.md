@@ -5,7 +5,7 @@ description: "Index entries for the surname Lichtman in the Jewish civil registr
 
 # Lichtman
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1877-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Lichtman in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Gitel | 1877 | 38 | 224 | 205 |  | [scan 84](../tarnow/55222/indexes/deaths-1877-1899/scan-084) | [scan 84](https://photos.szukajwarchiwach.gov.pl/004470ca49a14cf0dc23f0f8ddbb2f1cbab0eef22514775dc77158fc393d2b06_max) |
+| Abraham Mayer | 1882 | 86 | 75 | 210 |  | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
 
 [Back to the surname list](index)
