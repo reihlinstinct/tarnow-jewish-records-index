@@ -276,6 +276,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Durchschlag | 3 | 1877-1892 | [Durchschlag](durchschlag) |
 | Durkes [?] | 1 | 1897 | [Durkes](durkes) |
 | Durst | 8 | 1877-1897 | [Durst](durst) |
+| Dym [?] | 1 | 1907 | [Dym](dym) |
 | Ebendorf [?] | 1 | 1896 | [Ebendorf](ebendorf) |
 | Eberholz [?] | 2 | 1896-1897 | [Eberholz](eberholz) |
 | Eberstark | 5 | 1877-1895 | [Eberstark](eberstark) |
