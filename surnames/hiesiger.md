@@ -5,7 +5,7 @@ description: "Index entries for the surname Hiesiger in the Jewish civil registr
 
 # Hiesiger
 
-5 index entries, deaths 1885-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1885-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Hiesiger in the Jewish civil registr
 | Michel | 1888 | 50 | 270 | 135 |  | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
 | Izak | 1893 | 318 | 306 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 | Chaja | 1894 | 367 | 284 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Reindel Kewa | 1898 | 174 | 166 | 142 | given [?] | [scan 63](../tarnow/55222/indexes/deaths-1877-1899/scan-063) | [scan 63](https://photos.szukajwarchiwach.gov.pl/9e811b6dfcf56adfe0af699ab985fdbc78921122a23b0402a44f9b36da48c36e_max) |
 
 [Back to the surname list](index)

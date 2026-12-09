@@ -5,7 +5,7 @@ description: "Index entries for the surname Henig in the Jewish civil registry o
 
 # Henig
 
-19 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+22 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -47,5 +47,8 @@ description: "Index entries for the surname Henig in the Jewish civil registry o
 | Marya | 1893 | 312 | 271 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 | niezywo urodzone (stillborn) | 1894 | 351 | 190 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 | niezywo urodzone (stillborn) | 1896 | 55 | 82 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
+| Ester | 1897 | 134 | 248 | 142 |  | [scan 63](../tarnow/55222/indexes/deaths-1877-1899/scan-063) | [scan 63](https://photos.szukajwarchiwach.gov.pl/9e811b6dfcf56adfe0af699ab985fdbc78921122a23b0402a44f9b36da48c36e_max) |
+| Ewa | 1899 | 13 | 76 | 143 |  | [scan 63](../tarnow/55222/indexes/deaths-1877-1899/scan-063) | [scan 63](https://photos.szukajwarchiwach.gov.pl/9e811b6dfcf56adfe0af699ab985fdbc78921122a23b0402a44f9b36da48c36e_max) |
+| Pessel | 1899 | 17 | 102 | 143 |  | [scan 63](../tarnow/55222/indexes/deaths-1877-1899/scan-063) | [scan 63](https://photos.szukajwarchiwach.gov.pl/9e811b6dfcf56adfe0af699ab985fdbc78921122a23b0402a44f9b36da48c36e_max) |
 
 [Back to the surname list](index)
