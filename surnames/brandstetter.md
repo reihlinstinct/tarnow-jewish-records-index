@@ -5,7 +5,7 @@ description: "Index entries for the surname Brandstetter in the Jewish civil reg
 
 # Brandstetter
 
-2 index entries, deaths 1885-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1885-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,7 @@ description: "Index entries for the surname Brandstetter in the Jewish civil reg
 |---|---|---|---|---|---|---|---|
 | Leib (: Leopold :) | 1885 | 244 | 61 | 27 |  | [scan 16](../tarnow/55222/indexes/deaths-1877-1899/scan-016) | [scan 16](https://photos.szukajwarchiwach.gov.pl/1d290fa344c991ead3bdcb0f31d4fc140346282aef319afb58a0643cacec083e_max) |
 | Anna | 1886 | 325 | 246 | 29 |  | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
+| umarla bez imienia (died unnamed) | 1888 | 34 | 175 | 31 |  | [scan 18](../tarnow/55222/indexes/deaths-1877-1899/scan-018) | [scan 18](https://photos.szukajwarchiwach.gov.pl/34152f3c66885ccc7720bf3a766ac8404704243220a9f56200eac76520712b26_max) |
+| Leib | 1888 | 52 | 266 | 31 | pozycyj [?] | [scan 18](../tarnow/55222/indexes/deaths-1877-1899/scan-018) | [scan 18](https://photos.szukajwarchiwach.gov.pl/34152f3c66885ccc7720bf3a766ac8404704243220a9f56200eac76520712b26_max) |
 
 [Back to the surname list](index)

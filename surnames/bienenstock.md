@@ -5,7 +5,7 @@ description: "Index entries for the surname Bienenstock in the Jewish civil regi
 
 # Bienenstock
 
-8 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,6 +35,7 @@ description: "Index entries for the surname Bienenstock in the Jewish civil regi
 | Ghata | 1883 | 164 | 197 | 25 | given [?] | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
 | Chaim | 1886 | 320 | 216 | 28 |  | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
 | Wilhelm | 1887 | 334 | 16 | 29 |  | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
+| Tema | 1888 | 38 | 201 | 31 | given [?] | [scan 18](../tarnow/55222/indexes/deaths-1877-1899/scan-018) | [scan 18](https://photos.szukajwarchiwach.gov.pl/34152f3c66885ccc7720bf3a766ac8404704243220a9f56200eac76520712b26_max) |
 | Reizel | 1899 | 23 | 135 | 12 |  | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |
 
 [Back to the surname list](index)

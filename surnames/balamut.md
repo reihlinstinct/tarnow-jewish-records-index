@@ -5,7 +5,7 @@ description: "Index entries for the surname Balamut in the Jewish civil registry
 
 # Balamut
 
-3 index entries, deaths 1879-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1879-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,7 @@ description: "Index entries for the surname Balamut in the Jewish civil registry
 | Naftaly | 1879 | 120 | 11 | 19 | karty [?] | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
 | niezywo urodzone (stillborn) | 1880 | 229 | 380 | 21 | pozycyj [?] | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
 | Naftaly | 1886 | 298 | 82 | 28 |  | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
+| Gitel | 1888 | 17 | 74 | 30 |  | [scan 18](../tarnow/55222/indexes/deaths-1877-1899/scan-018) | [scan 18](https://photos.szukajwarchiwach.gov.pl/34152f3c66885ccc7720bf3a766ac8404704243220a9f56200eac76520712b26_max) |
+| Mayer Szaye | 1888 | 43 | 232 | 31 |  | [scan 18](../tarnow/55222/indexes/deaths-1877-1899/scan-018) | [scan 18](https://photos.szukajwarchiwach.gov.pl/34152f3c66885ccc7720bf3a766ac8404704243220a9f56200eac76520712b26_max) |
 
 [Back to the surname list](index)
