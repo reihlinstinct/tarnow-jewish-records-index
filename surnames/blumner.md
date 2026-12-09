@@ -5,7 +5,7 @@ description: "Index entries for the surname Blumner in the Jewish civil registry
 
 # Blumner
 
-5 index entries, deaths 1879-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1879-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,7 +29,9 @@ description: "Index entries for the surname Blumner in the Jewish civil registry
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Israel | 1879 | 127 | 38 | 19 |  | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
+| Sara | 1880 | 6 | 449 | 22 |  | [scan 14](../tarnow/55222/indexes/deaths-1877-1899/scan-014) | [scan 14](https://photos.szukajwarchiwach.gov.pl/15acea45c6a138ea3f25edd06272484ae2ac16ba08249f72500ac8e4f1d8884e_max) |
 | Abraham Szyje | 1880 | 210 | 252 | 21 | given [?] | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
+| Elias | 1882 | 105 | 190 | 23 |  | [scan 14](../tarnow/55222/indexes/deaths-1877-1899/scan-014) | [scan 14](https://photos.szukajwarchiwach.gov.pl/15acea45c6a138ea3f25edd06272484ae2ac16ba08249f72500ac8e4f1d8884e_max) |
 | Szymon | 1897 | 96 | 24 | 8 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | Feiga | 1897 | 104 | 71 | 9 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | Wesel | 1897 | 120 | 165 | 9 | given [?] | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |

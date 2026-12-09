@@ -5,7 +5,7 @@ description: "Index entries for the surname Blaugrund in the Jewish civil regist
 
 # Blaugrund
 
-2 index entries, deaths 1878-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1878-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,7 @@ description: "Index entries for the surname Blaugrund in the Jewish civil regist
 |---|---|---|---|---|---|---|---|
 | Samuel | 1878 | 102 | 249 | 18 |  | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
 | Judes | 1878 | 112 | 308 | 19 | given [?] | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
+| Syma | 1882 | 98 | 150 | 23 |  | [scan 14](../tarnow/55222/indexes/deaths-1877-1899/scan-014) | [scan 14](https://photos.szukajwarchiwach.gov.pl/15acea45c6a138ea3f25edd06272484ae2ac16ba08249f72500ac8e4f1d8884e_max) |
+| Wolf Ber | 1882 | 101 | 165 | 23 |  | [scan 14](../tarnow/55222/indexes/deaths-1877-1899/scan-014) | [scan 14](https://photos.szukajwarchiwach.gov.pl/15acea45c6a138ea3f25edd06272484ae2ac16ba08249f72500ac8e4f1d8884e_max) |
 
 [Back to the surname list](index)
