@@ -5,7 +5,7 @@ description: "Index entries for the surname Gotzler in the Jewish civil registry
 
 # Gotzler
 
-1 index entry, deaths 1898-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1898-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Gotzler in the Jewish civil registry
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Hersz | 1898 | 176 | 175 | 123 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
+| Rywka | 1899 | 2 | 10 | 124 |  | [scan 54](../tarnow/55222/indexes/deaths-1877-1899/scan-054) | [scan 54](https://photos.szukajwarchiwach.gov.pl/467c0ef96129d320968e350bfda8dbb5378cc4b545a9afae3fc1ee46f4fa81c7_max) |
 
 [Back to the surname list](index)

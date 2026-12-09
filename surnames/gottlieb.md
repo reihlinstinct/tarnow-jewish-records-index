@@ -5,7 +5,7 @@ description: "Index entries for the surname Gottlieb in the Jewish civil registr
 
 # Gottlieb
 
-19 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+20 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -47,5 +47,6 @@ description: "Index entries for the surname Gottlieb in the Jewish civil registr
 | niezywo urodzone (stillborn) | 1896 | 46 | 28 | 121 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 | Natan | 1896 | 48 | 40 | 121 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 | Lissel | 1896 | 65 | 144 | 121 | given [?] | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
+| Rywka | 1899 | 44 | 259 | 124 |  | [scan 54](../tarnow/55222/indexes/deaths-1877-1899/scan-054) | [scan 54](https://photos.szukajwarchiwach.gov.pl/467c0ef96129d320968e350bfda8dbb5378cc4b545a9afae3fc1ee46f4fa81c7_max) |
 
 [Back to the surname list](index)

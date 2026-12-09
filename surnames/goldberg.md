@@ -5,7 +5,7 @@ description: "Index entries for the surname Goldberg in the Jewish civil registr
 
 # Goldberg
 
-23 index entries, deaths 1878-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+24 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -51,5 +51,6 @@ description: "Index entries for the surname Goldberg in the Jewish civil registr
 | Beila | 1895 | 387 | 84 | 119 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
 | Izak | 1896 | 84 | 253 | 121 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 | Fradel | 1897 | 143 | 300 | 123 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
+| Matka | 1899 | 6 | 35 | 124 |  | [scan 54](../tarnow/55222/indexes/deaths-1877-1899/scan-054) | [scan 54](https://photos.szukajwarchiwach.gov.pl/467c0ef96129d320968e350bfda8dbb5378cc4b545a9afae3fc1ee46f4fa81c7_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Grun in the Jewish civil registry of
 
 # Grun
 
-20 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+22 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -48,5 +48,7 @@ description: "Index entries for the surname Grun in the Jewish civil registry of
 | Leib | 1896 | 73 | 187 | 121 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 | Izak | 1896 | 82 | 235 | 121 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 | Hena (: Chana Grun :) | 1897 | 111 | 111 | 122 |  | [scan 53](../tarnow/55222/indexes/deaths-1877-1899/scan-053) | [scan 53](https://photos.szukajwarchiwach.gov.pl/87a76f9fc6cf0bc0fedfea0d1a365f2166294aa80845676d1d3634ba22a13dd9_max) |
+| Chiel | 1899 | 39 | 234 | 124 | pozycyj [?] | [scan 54](../tarnow/55222/indexes/deaths-1877-1899/scan-054) | [scan 54](https://photos.szukajwarchiwach.gov.pl/467c0ef96129d320968e350bfda8dbb5378cc4b545a9afae3fc1ee46f4fa81c7_max) |
+| Mindel | 1899 | 43 | 256 | 124 |  | [scan 54](../tarnow/55222/indexes/deaths-1877-1899/scan-054) | [scan 54](https://photos.szukajwarchiwach.gov.pl/467c0ef96129d320968e350bfda8dbb5378cc4b545a9afae3fc1ee46f4fa81c7_max) |
 
 [Back to the surname list](index)
