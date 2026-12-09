@@ -5,7 +5,7 @@ description: "Index entries for the surname Plaum in the Jewish civil registry o
 
 # Plaum
 
-1 index entry, deaths 1883-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1883-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Plaum in the Jewish civil registry o
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Chane | 1883 | 137 | 45 | 282 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
+| Rijutka | 1896 | 72 | 182 | 286 | surname [?] given [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
 
 [Back to the surname list](index)

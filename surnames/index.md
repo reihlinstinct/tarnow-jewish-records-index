@@ -1335,29 +1335,35 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Pangu [?] | 1 | 1884 | [Pangu](pangu) |
 | Pasierman [?] | 3 | 1885-1893 | [Pasierman](pasierman) |
 | Paskernall [?] | 1 | 1894 | [Paskernall](paskernall) |
-| Pasternall [?] | 4 | 1891-1895 | [Pasternall](pasternall) |
+| Pasler [?] | 1 | 1898 | [Pasler](pasler) |
+| Pasternall [?] | 5 | 1891-1895 | [Pasternall](pasternall) |
 | Peltzer [?] | 1 | 1881 | [Peltzer](peltzer) |
 | Perelstein [?] | 1 | 1882 | [Perelstein](perelstein) |
+| Perlberg [?] | 1 | 1898 | [Perlberg](perlberg) |
 | Perlstein | 1 | 1891 | [Perlstein](perlstein) |
-| Pfeffer [?] | 9 | 1880-1891 | [Pfeffer](pfeffer) |
-| Pfinginen [?] | 1 | 1890 | [Pfinginen](pfinginen) |
+| Perlusfeld [?] | 1 | 1897 | [Perlusfeld](perlusfeld) |
+| Pfeffer [?] | 12 | 1880-1898 | [Pfeffer](pfeffer) |
+| Pfinginen [?] | 2 | 1890-1895 | [Pfinginen](pfinginen) |
 | Piecher [?] | 1 | 1888 | [Piecher](piecher) |
 | Piecier [?] | 1 | 1877 | [Piecier](piecier) |
 | Piegler [?] | 6 | 1882-1892 | [Piegler](piegler) |
 | Pilger [?] | 1 | 1892 | [Pilger](pilger) |
 | Piltz [?] | 1 | 1892 | [Piltz](piltz) |
 | Pincies [?] | 1 | 1894 | [Pincies](pincies) |
-| Piperberg [?] | 1 | 1892 | [Piperberg](piperberg) |
+| Pinkas [?] | 2 | 1898 | [Pinkas](pinkas) |
+| Piperberg [?] | 2 | 1892-1898 | [Piperberg](piperberg) |
+| Pistrong [?] | 1 | 1897 | [Pistrong](pistrong) |
 | Piulko [?] | 1 | 1884 | [Piulko](piulko) |
 | Piuterbeutel [?] | 1 | 1883 | [Piuterbeutel](piuterbeutel) |
 | Plachke [?] | 2 | 1878-1880 | [Plachke](plachke) |
-| Plachle [?] | 1 | 1894 | [Plachle](plachle) |
+| Plachle [?] | 2 | 1894-1897 | [Plachle](plachle) |
 | Plachner [?] | 1 | 1888 | [Plachner](plachner) |
-| Plattner | 4 | 1877-1891 | [Plattner](plattner) |
+| Plattner | 5 | 1877-1896 | [Plattner](plattner) |
 | Platzman [?] | 1 | 1891 | [Platzman](platzman) |
 | Plaule [?] | 1 | 1890 | [Plaule](plaule) |
-| Plaum [?] | 1 | 1883 | [Plaum](plaum) |
+| Plaum [?] | 2 | 1883-1896 | [Plaum](plaum) |
 | Plaunle [?] | 1 | 1890 | [Plaunle](plaunle) |
+| Pluckte [?] | 1 | 1899 | [Pluckte](pluckte) |
 | Plutmann [?] | 1 | 1887 | [Plutmann](plutmann) |
 | Plutzman [?] | 1 | 1886 | [Plutzman](plutzman) |
 | Podmale [?] | 1 | 1880 | [Podmale](podmale) |
@@ -1367,11 +1373,14 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Pohashmach [?] | 1 | 1882 | [Pohashmach](pohashmach) |
 | Pohashman [?] | 1 | 1880 | [Pohashman](pohashman) |
 | Polaisechen [?] | 1 | 1891 | [Polaisechen](polaisechen) |
+| Polaschmacher [?] | 1 | 1896 | [Polaschmacher](polaschmacher) |
 | Polauchman [?] | 1 | 1890 | [Polauchman](polauchman) |
+| Polawiecki [?] | 1 | 1899 | [Polawiecki](polawiecki) |
 | Polberg [?] | 1 | 1890 | [Polberg](polberg) |
 | Polder [?] | 6 | 1882-1889 | [Polder](polder) |
 | Polesler [?] | 3 | 1878-1882 | [Polesler](polesler) |
 | Polger [?] | 1 | 1887 | [Polger](polger) |
+| Polikant [?] | 1 | 1899 | [Polikant](polikant) |
 | Polillaw [?] | 1 | 1889 | [Polillaw](polillaw) |
 | Pollberg [?] | 1 | 1889 | [Pollberg](pollberg) |
 | Pollent [?] | 2 | 1893-1894 | [Pollent](pollent) |
@@ -1380,22 +1389,27 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Polot [?] | 1 | 1886 | [Polot](polot) |
 | Polskin [?] | 1 | 1891 | [Polskin](polskin) |
 | Polstein [?] | 1 | 1890 | [Polstein](polstein) |
-| Polter [?] | 2 | 1885-1890 | [Polter](polter) |
+| Polter [?] | 3 | 1885-1899 | [Polter](polter) |
 | Poltox [?] | 2 | 1886-1889 | [Poltox](poltox) |
 | Poluchman [?] | 1 | 1893 | [Poluchman](poluchman) |
 | Polunies [?] | 1 | 1892 | [Polunies](polunies) |
 | Pomeranz | 7 | 1877-1887 | [Pomeranz](pomeranz) |
 | Pongrer [?] | 1 | 1886 | [Pongrer](pongrer) |
 | Ponig [?] | 2 | 1887-1889 | [Ponig](ponig) |
+| Popier [?] | 1 | 1897 | [Popier](popier) |
 | Popower [?] | 1 | 1888 | [Popower](popower) |
+| Porcelan [?] | 1 | 1897 | [Porcelan](porcelan) |
 | Porillaw [?] | 3 | 1878-1886 | [Porillaw](porillaw) |
 | Posierman [?] | 1 | 1882 | [Posierman](posierman) |
+| Postring [?] | 1 | 1895 | [Postring](postring) |
+| Potaschman [?] | 1 | 1899 | [Potaschman](potaschman) |
 | Pottex [?] | 1 | 1886 | [Pottex](pottex) |
 | Pperberg [?] | 1 | 1884 | [Pperberg](pperberg) |
 | Prausin [?] | 1 | 1891 | [Prausin](prausin) |
 | Preilwe [?] | 1 | 1890 | [Preilwe](preilwe) |
 | Prenberg [?] | 1 | 1885 | [Prenberg](prenberg) |
 | Presser | 2 | 1892-1893 | [Presser](presser) |
+| Prewizw [?] | 1 | 1896 | [Prewizw](prewizw) |
 | Pricher [?] | 1 | 1890 | [Pricher](pricher) |
 | Prokesch [?] | 1 | 1890 | [Prokesch](prokesch) |
 | Proler [?] | 1 | 1878 | [Proler](proler) |

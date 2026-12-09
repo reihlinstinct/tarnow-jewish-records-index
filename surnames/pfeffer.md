@@ -5,7 +5,7 @@ description: "Index entries for the surname Pfeffer in the Jewish civil registry
 
 # Pfeffer
 
-9 index entries, deaths 1880-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+12 index entries, deaths 1880-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,8 @@ description: "Index entries for the surname Pfeffer in the Jewish civil registry
 | Chaja | 1888 | 11 | 38 | 283 | given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 | Lezer | 1888 | 40 | 210 | 283 | given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 | Herdam Herz | 1891 | 173 | 88 | 284 | given [?] pozycyj [?] | [scan 112](../tarnow/55222/indexes/deaths-1877-1899/scan-112) | [scan 112](https://photos.szukajwarchiwach.gov.pl/0e42450820c197d561dae12c6c17eebdf1ec48f6fc7cce8bab08ebf25864faa4_max) |
+| Dwora | 1895 | 11 | 185 | 286 | given [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
+| Ita | 1897 | 121 | 172 | 286 | given [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
+| Jochwed | 1898 | 173 | 160 | 286 | given [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
 
 [Back to the surname list](index)

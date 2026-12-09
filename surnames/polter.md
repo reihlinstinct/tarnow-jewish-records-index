@@ -5,7 +5,7 @@ description: "Index entries for the surname Polter in the Jewish civil registry 
 
 # Polter
 
-2 index entries, deaths 1885-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1885-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Polter in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | umarla bez imienia (died unnamed) | 1885 | 249 | 91 | 282 | surname [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 | Rijutka | 1890 | 116 | 37 | 284 | surname [?] given [?] | [scan 112](../tarnow/55222/indexes/deaths-1877-1899/scan-112) | [scan 112](https://photos.szukajwarchiwach.gov.pl/0e42450820c197d561dae12c6c17eebdf1ec48f6fc7cce8bab08ebf25864faa4_max) |
+| Bluma  (Tom 12) | 1899 | 7 | 40 | 287 | surname [?] given [?] | [scan 113](../tarnow/55222/indexes/deaths-1877-1899/scan-113) | [scan 113](https://photos.szukajwarchiwach.gov.pl/ec35cb874af44f9777409bab8302a13e6c8948276e89e77149210cc89dcf0718_max) |
 
 [Back to the surname list](index)
