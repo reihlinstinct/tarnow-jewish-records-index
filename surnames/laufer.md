@@ -5,7 +5,7 @@ description: "Index entries for the surname Laufer in the Jewish civil registry 
 
 # Laufer
 
-17 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -45,5 +45,7 @@ description: "Index entries for the surname Laufer in the Jewish civil registry 
 | Nate | 1896 | 42 | 1 | 222 | given [?] | [scan 93](../tarnow/55222/indexes/deaths-1877-1899/scan-093) | [scan 93](https://photos.szukajwarchiwach.gov.pl/46d6f19b2d00cc62f4cb5360deecc6d16467e2d494b0d84c28fcec2d609159b6_max) |
 | umarla bez imienia (died unnamed) | 1897 | 109 | 101 | 223 |  | [scan 93](../tarnow/55222/indexes/deaths-1877-1899/scan-093) | [scan 93](https://photos.szukajwarchiwach.gov.pl/46d6f19b2d00cc62f4cb5360deecc6d16467e2d494b0d84c28fcec2d609159b6_max) |
 | Izak (: Izower :)  (checked) | 1897 | 112 | 119 | 223 | given [?] | [scan 93](../tarnow/55222/indexes/deaths-1877-1899/scan-093) | [scan 93](https://photos.szukajwarchiwach.gov.pl/46d6f19b2d00cc62f4cb5360deecc6d16467e2d494b0d84c28fcec2d609159b6_max) |
+| Chanz  (checked) | 1898 | 186 | 239 | 224 | surname [?] given [?] | [scan 94](../tarnow/55222/indexes/deaths-1877-1899/scan-094) | [scan 94](https://photos.szukajwarchiwach.gov.pl/d712899c8dc45a3935001f42a329272fd92ff1dc57e8b05394e3fac7355e8954_max) |
+| Salomon (checked) | 1899 | 38 | 223 | 225 |  | [scan 94](../tarnow/55222/indexes/deaths-1877-1899/scan-094) | [scan 94](https://photos.szukajwarchiwach.gov.pl/d712899c8dc45a3935001f42a329272fd92ff1dc57e8b05394e3fac7355e8954_max) |
 
 [Back to the surname list](index)

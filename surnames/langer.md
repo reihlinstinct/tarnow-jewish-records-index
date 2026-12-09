@@ -5,7 +5,7 @@ description: "Index entries for the surname Langer in the Jewish civil registry 
 
 # Langer
 
-15 index entries, deaths 1878-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+16 index entries, deaths 1878-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -43,5 +43,6 @@ description: "Index entries for the surname Langer in the Jewish civil registry 
 | Aron | 1891 | 203 | 268 | 218 |  | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
 | Matka | 1892 | 261 | 260 | 219 | given [?] | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
 | Gitel | 1897 | 118 | 153 | 223 |  | [scan 93](../tarnow/55222/indexes/deaths-1877-1899/scan-093) | [scan 93](https://photos.szukajwarchiwach.gov.pl/46d6f19b2d00cc62f4cb5360deecc6d16467e2d494b0d84c28fcec2d609159b6_max) |
+| niezywo urodzone (stillborn) | 1897 | 141 | 291 | 224 | surname [?] | [scan 94](../tarnow/55222/indexes/deaths-1877-1899/scan-094) | [scan 94](https://photos.szukajwarchiwach.gov.pl/d712899c8dc45a3935001f42a329272fd92ff1dc57e8b05394e3fac7355e8954_max) |
 
 [Back to the surname list](index)

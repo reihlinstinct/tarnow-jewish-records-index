@@ -5,7 +5,7 @@ description: "Index entries for the surname Lustberg in the Jewish civil registr
 
 # Lustberg
 
-4 index entries, deaths 1878-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1878-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Lustberg in the Jewish civil registr
 | niezywo urodzone (stillborn) | 1879 | 153 | 195 | 207 | surname [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
 | Roza | 1893 | 298 | 191 | 220 | surname [?] | [scan 92](../tarnow/55222/indexes/deaths-1877-1899/scan-092) | [scan 92](https://photos.szukajwarchiwach.gov.pl/5e34abd5df8378e220f0b04129502a00496484c5251d134de90374bc64391349_max) |
 | niezywo urodzone (stillborn) | 1896 | 79 | 225 | 223 | surname [?] | [scan 93](../tarnow/55222/indexes/deaths-1877-1899/scan-093) | [scan 93](https://photos.szukajwarchiwach.gov.pl/46d6f19b2d00cc62f4cb5360deecc6d16467e2d494b0d84c28fcec2d609159b6_max) |
+| Jakob (checked) | 1898 | 193 | 281 | 224 | surname [?] | [scan 94](../tarnow/55222/indexes/deaths-1877-1899/scan-094) | [scan 94](https://photos.szukajwarchiwach.gov.pl/d712899c8dc45a3935001f42a329272fd92ff1dc57e8b05394e3fac7355e8954_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Linder in the Jewish civil registry 
 
 # Linder
 
-10 index entries, deaths 1878-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1878-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -38,5 +38,6 @@ description: "Index entries for the surname Linder in the Jewish civil registry 
 | umarla bez imienia (died unnamed) | 1894 | 346 | 162 | 221 | surname [?] | [scan 92](../tarnow/55222/indexes/deaths-1877-1899/scan-092) | [scan 92](https://photos.szukajwarchiwach.gov.pl/5e34abd5df8378e220f0b04129502a00496484c5251d134de90374bc64391349_max) |
 | Hinda | 1894 | 372 | 315 | 221 | given [?] | [scan 92](../tarnow/55222/indexes/deaths-1877-1899/scan-092) | [scan 92](https://photos.szukajwarchiwach.gov.pl/5e34abd5df8378e220f0b04129502a00496484c5251d134de90374bc64391349_max) |
 | Chaja | 1896 | 48 | 38 | 222 |  | [scan 93](../tarnow/55222/indexes/deaths-1877-1899/scan-093) | [scan 93](https://photos.szukajwarchiwach.gov.pl/46d6f19b2d00cc62f4cb5360deecc6d16467e2d494b0d84c28fcec2d609159b6_max) |
+| Ida | 1897 | 125 | 194 | 224 | surname [?] given [?] | [scan 94](../tarnow/55222/indexes/deaths-1877-1899/scan-094) | [scan 94](https://photos.szukajwarchiwach.gov.pl/d712899c8dc45a3935001f42a329272fd92ff1dc57e8b05394e3fac7355e8954_max) |
 
 [Back to the surname list](index)
