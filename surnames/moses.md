@@ -5,7 +5,7 @@ description: "Index entries for the surname Moses in the Jewish civil registry o
 
 # Moses
 
-10 index entries, deaths 1879-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+14 index entries, deaths 1879-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -38,5 +38,9 @@ description: "Index entries for the surname Moses in the Jewish civil registry o
 | Jakob | 1888 | 37 | 192 | 236 | surname [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 | Libe | 1889 | 86 | 175 | 237 | surname [?] given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 | Mathea | 1889 | 91 | 204 | 237 | surname [?] given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
+| Sara Lea | 1890 | 137 | 171 | 238 | surname [?] given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
+| Leizer | 1890 | 139 | 180 | 238 | given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
+| Biryn | 1891 | 173 | 86 | 238 | given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
+| Joref | 1891 | 174 | 94 | 238 | given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
 
 [Back to the surname list](index)

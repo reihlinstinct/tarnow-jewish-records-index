@@ -5,7 +5,7 @@ description: "Index entries for the surname Man in the Jewish civil registry of 
 
 # Man
 
-7 index entries, deaths 1886-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1886-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,6 @@ description: "Index entries for the surname Man in the Jewish civil registry of 
 | Fauny (: Feiga :) | 1889 | 100 | 258 | 237 | given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 | Jakob | 1889 | 103 | 274 | 237 |  | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 | Sara Libe | 1889 | 104 | 281 | 237 | given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
+| Abraham | 1891 | 202 | 260 | 239 | surname [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
 
 [Back to the surname list](index)

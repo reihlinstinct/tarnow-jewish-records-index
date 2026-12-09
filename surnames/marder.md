@@ -5,7 +5,7 @@ description: "Index entries for the surname Marder in the Jewish civil registry 
 
 # Marder
 
-1 index entry, deaths 1883-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1883-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Marder in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Dawid Hirsch | 1883 | 132 | 14 | 233 | surname [?] given [?] | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
+| Israel | 1891 | 184 | 151 | 238 | surname [?] given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
 
 [Back to the surname list](index)
