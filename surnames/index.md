@@ -401,6 +401,22 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Fuks | 2 | 1877-1891 | [Fuks](fuks) |
 | Furstenzell | 1 | 1895 | [Furstenzell](furstenzell) |
 | Furstenzer | 1 | 1896 | [Furstenzer](furstenzer) |
+| Galicer [?] | 1 | 1877 | [Galicer](galicer) |
+| Gartner | 1 | 1877 | [Gartner](gartner) |
+| Geiger | 1 | 1877 | [Geiger](geiger) |
+| Gelz [?] | 1 | 1877 | [Gelz](gelz) |
+| Gestring | 2 | 1877-1878 | [Gestring](gestring) |
+| Gewurz | 3 | 1877-1878 | [Gewurz](gewurz) |
+| Gimpel | 1 | 1877 | [Gimpel](gimpel) |
+| Goldfarb | 3 | 1877 | [Goldfarb](goldfarb) |
+| Goldglanz | 1 | 1878 | [Goldglanz](goldglanz) |
+| Goldner | 2 | 1877 | [Goldner](goldner) |
+| Gottlieb | 1 | 1877 | [Gottlieb](gottlieb) |
+| Grun | 2 | 1877 | [Grun](grun) |
+| Grunbaum | 2 | 1877 | [Grunbaum](grunbaum) |
+| Grunblatt | 1 | 1877 | [Grunblatt](grunblatt) |
+| Grunfeld [?] | 3 | 1877 | [Grunfeld](grunfeld) |
+| Gurtler [?] | 1 | 1877 | [Gurtler](gurtler) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
