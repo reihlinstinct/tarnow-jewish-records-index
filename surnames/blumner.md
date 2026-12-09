@@ -5,7 +5,7 @@ description: "Index entries for the surname Blumner in the Jewish civil registry
 
 # Blumner
 
-14 index entries, deaths 1879-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+15 index entries, deaths 1879-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -39,6 +39,7 @@ description: "Index entries for the surname Blumner in the Jewish civil registry
 | Perl | 1890 | 158 | 293 | 34 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
 | Izak | 1891 | 204 | 273 | 35 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
 | Chaim | 1891 | 208 | 300 | 35 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
+| Pinkas | 1894 | 368 | 292 | 40 |  | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
 | Szymon | 1897 | 96 | 24 | 8 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | Feiga | 1897 | 104 | 71 | 9 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | Wesel | 1897 | 120 | 165 | 9 | given [?] | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |

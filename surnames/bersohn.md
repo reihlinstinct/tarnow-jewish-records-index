@@ -5,7 +5,7 @@ description: "Index entries for the surname Bersohn in the Jewish civil registry
 
 # Bersohn
 
-1 index entry, deaths 1894-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1894-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Bersohn in the Jewish civil registry
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Zysel | 1894 | 340 | 121 | 39 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
+| Akiwa | 1894 | 366 | 279 | 40 | given [?] | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
 
 [Back to the surname list](index)

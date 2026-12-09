@@ -5,7 +5,7 @@ description: "Index entries for the surname Baum in the Jewish civil registry of
 
 # Baum
 
-22 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+23 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -49,6 +49,7 @@ description: "Index entries for the surname Baum in the Jewish civil registry of
 | Feiga | 1895 | 1 | 124 | 6 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Herz Meilech | 1895 | 18 | 228 | 6 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Ester | 1895 | 29 | 293 | 7 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
+| niezywo urodzone (stillborn) | 1895 | 382 | 52 | 40 |  | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
 | Herz Dawid | 1897 | 115 | 134 | 9 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 
 [Back to the surname list](index)

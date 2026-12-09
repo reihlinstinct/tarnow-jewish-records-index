@@ -5,7 +5,7 @@ description: "Index entries for the surname Blaumer in the Jewish civil registry
 
 # Blaumer
 
-10 index entries, deaths 1880-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+12 index entries, deaths 1880-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -38,5 +38,7 @@ description: "Index entries for the surname Blaumer in the Jewish civil registry
 | Herz Mendel | 1892 | 228 | 62 | 36 |  | [scan 21](../tarnow/55222/indexes/deaths-1877-1899/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/2b609510b96e2f5053a2ae1f1f31153d715ac85ed1e422bfaf15d13527275ede_max) |
 | Zysze | 1892 | 230 | 76 | 36 | given [?] | [scan 21](../tarnow/55222/indexes/deaths-1877-1899/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/2b609510b96e2f5053a2ae1f1f31153d715ac85ed1e422bfaf15d13527275ede_max) |
 | Lea | 1892 | 236 | 110 | 36 |  | [scan 21](../tarnow/55222/indexes/deaths-1877-1899/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/2b609510b96e2f5053a2ae1f1f31153d715ac85ed1e422bfaf15d13527275ede_max) |
+| Alta | 1894 | 362 | 256 | 40 |  | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
+| Israel | 1894 | 364 | 268 | 40 | pozycyj [?] | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
 
 [Back to the surname list](index)
