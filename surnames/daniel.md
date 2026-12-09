@@ -5,7 +5,7 @@ description: "Index entries for the surname Daniel in the Jewish civil registry 
 
 # Daniel
 
-1 index entry, deaths 1893-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1883-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Daniel in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Daniel i Ester Blumenthal | 1883 | 1 | 1 | 55 | given [?] pozycyj [?] | [scan 30](../tarnow/55222/indexes/births-marriages-deaths/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/08a5e1592ad67d54515c3072090349f2f7f7b1ec5995507da3f4de340a293624_max) |
 | Ludwik (: Leib :) | 1893 | 285 | 112 | 52 |  | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
 
 [Back to the surname list](index)

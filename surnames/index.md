@@ -248,7 +248,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Czech | 3 | 1887-1894 | [Czech](czech) |
 | Dam | 2 | 1892-1899 | [Dam](dam) |
 | Damm | 1 | 1894 | [Damm](damm) |
-| Daniel | 1 | 1893 | [Daniel](daniel) |
+| Daniel | 2 | 1883-1893 | [Daniel](daniel) |
 | Dankowicz | 21 | 1879-1898 | [Dankowicz](dankowicz) |
 | Dann | 5 | 1877-1882 | [Dann](dann) |
 | Dardiger [?] | 1 | 1896 | [Dardiger](dardiger) |
