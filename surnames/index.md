@@ -628,7 +628,19 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Hutmacher | 1 | 1877 | [Hutmacher](hutmacher) |
 | Hutner | 5 | 1888-1896 | [Hutner](hutner) |
 | Huttner | 3 | 1877-1883 | [Huttner](huttner) |
+| Iam [?] | 1 | 1879 | [Iam](iam) |
+| Ingber | 2 | 1877-1878 | [Ingber](ingber) |
+| Ingberg | 2 | 1879 | [Ingberg](ingberg) |
+| Isaak | 4 | 1877-1879 | [Isaak](isaak) |
+| Isall [?] | 1 | 1877 | [Isall](isall) |
+| Israel | 2 | 1878-1879 | [Israel](israel) |
+| Jachimowicz | 2 | 1877-1879 | [Jachimowicz](jachimowicz) |
+| Jakobowicz | 5 | 1877-1880 | [Jakobowicz](jakobowicz) |
+| Jochanowicz [?] | 2 | 1877-1878 | [Jochanowicz](jochanowicz) |
+| Joler [?] | 3 | 1877-1880 | [Joler](joler) |
+| Joz [?] | 1 | 1878 | [Joz](joz) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
+| Juttob [?] | 1 | 1879 | [Juttob](juttob) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
