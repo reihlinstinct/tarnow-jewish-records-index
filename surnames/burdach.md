@@ -5,7 +5,7 @@ description: "Index entries for the surname Burdach in the Jewish civil registry
 
 # Burdach
 
-1 index entry, deaths 1897-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1882-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Burdach in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Salomon | 1882 | 121 | 287 | 24 | pozycyj [?] | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
 | Micka | 1897 | 129 | 219 | 10 | given [?] | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
 
 [Back to the surname list](index)

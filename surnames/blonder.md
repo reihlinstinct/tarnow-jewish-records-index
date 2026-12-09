@@ -5,7 +5,7 @@ description: "Index entries for the surname Blonder in the Jewish civil registry
 
 # Blonder
 
-2 index entries, deaths 1880-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1880-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,7 @@ description: "Index entries for the surname Blonder in the Jewish civil registry
 |---|---|---|---|---|---|---|---|
 | Jakob | 1880 | 187 | 110 | 20 | surname [?] | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
 | Ester | 1882 | 105 | 187 | 23 |  | [scan 14](../tarnow/55222/indexes/deaths-1877-1899/scan-014) | [scan 14](https://photos.szukajwarchiwach.gov.pl/15acea45c6a138ea3f25edd06272484ae2ac16ba08249f72500ac8e4f1d8884e_max) |
+| Debora | 1882 | 114 | 245 | 24 |  | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
+| Mojzesz | 1883 | 135 | 33 | 25 |  | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
 
 [Back to the surname list](index)

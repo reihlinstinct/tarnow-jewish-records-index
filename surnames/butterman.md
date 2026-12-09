@@ -5,7 +5,7 @@ description: "Index entries for the surname Butterman in the Jewish civil regist
 
 # Butterman
 
-4 index entries, deaths 1880-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1880-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,6 +30,7 @@ description: "Index entries for the surname Butterman in the Jewish civil regist
 |---|---|---|---|---|---|---|---|
 | Samuel Aron | 1880 | 6 | 450 | 22 |  | [scan 14](../tarnow/55222/indexes/deaths-1877-1899/scan-014) | [scan 14](https://photos.szukajwarchiwach.gov.pl/15acea45c6a138ea3f25edd06272484ae2ac16ba08249f72500ac8e4f1d8884e_max) |
 | Ozyel | 1882 | 94 | 126 | 23 | given [?] pozycyj [?] | [scan 14](../tarnow/55222/indexes/deaths-1877-1899/scan-014) | [scan 14](https://photos.szukajwarchiwach.gov.pl/15acea45c6a138ea3f25edd06272484ae2ac16ba08249f72500ac8e4f1d8884e_max) |
+| Salomon | 1882 | 118 | 269 | 24 |  | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
 | Herman Hersz | 1896 | 61 | 117 | 8 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | Jenta | 1897 | 126 | 201 | 10 |  | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
 
