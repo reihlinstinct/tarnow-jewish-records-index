@@ -5,7 +5,7 @@ description: "Index entries for the surname Polder in the Jewish civil registry 
 
 # Polder
 
-5 index entries, deaths 1882-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1882-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Polder in the Jewish civil registry 
 | Frymet | 1887 | 328 | 37 | 283 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 | Abraham | 1887 | 344 | 76 | 283 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 | Israel | 1887 | 370 | 251 | 283 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
+| Szprenne | 1889 | 79 | 129 | 284 | surname [?] given [?] | [scan 112](../tarnow/55222/indexes/deaths-1877-1899/scan-112) | [scan 112](https://photos.szukajwarchiwach.gov.pl/0e42450820c197d561dae12c6c17eebdf1ec48f6fc7cce8bab08ebf25864faa4_max) |
 
 [Back to the surname list](index)
