@@ -31,26 +31,29 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 0
       - name: Verify every commit is GPG-signed
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          # One compare call covers the pushed range (max 250 commits);
-          # a single list call covers a newly created branch.
+          # Offline verification: import the automation key shipped in the repo
+          # and check each commit in the pushed range locally. No API calls.
+          export GNUPGHOME=$(mktemp -d)
+          gpg --batch --import .github/signing-key.asc
           before="${{ github.event.before }}"
           if [ -n "$before" ] && [ "$before" != "0000000000000000000000000000000000000000" ]; then
-            data=$(gh api "repos/${{ github.repository }}/compare/$before...${{ github.sha }}")
+            range="$before..${{ github.sha }}"
           else
-            data=$(gh api "repos/${{ github.repository }}/commits?per_page=100" --jq '{commits: .}')
+            range="HEAD"
           fi
           bad=0
-          while read -r sha verified total; do
-            [ -z "$sha" ] && continue
-            if [ "$total" -gt 250 ]; then echo "range too large for one compare call: $total commits"; bad=1; break; fi
-            [ "$verified" = "true" ] || { echo "unsigned: $sha"; bad=1; }
-          done < <(echo "$data" | jq -r '.total_commits as $t | .commits[] | [.sha, .commit.verification.verified, $t] | @tsv')
+          while read -r status sha; do
+            case "$status" in
+              G|U) : ;;
+              N) echo "unsigned: $sha"; bad=1 ;;
+              *) echo "bad signature ($status): $sha"; bad=1 ;;
+            esac
+          done < <(git log --format='%G? %H' "$range")
           echo "### Signature check" >> "$GITHUB_STEP_SUMMARY"
-          echo "Every commit pushed to main must show Verified on GitHub." >> "$GITHUB_STEP_SUMMARY"
+          echo "Every commit pushed to main must be signed by the repo's automation key (GitHub shows these as Verified)." >> "$GITHUB_STEP_SUMMARY"
           exit $bad
+
   index-fresh:
     runs-on: ubuntu-24.04
     steps:
