@@ -5,7 +5,7 @@ description: "Index entries for the surname Fluhr in the Jewish civil registry o
 
 # Fluhr
 
-6 index entries, deaths 1880-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1880-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,7 @@ description: "Index entries for the surname Fluhr in the Jewish civil registry o
 | Rywka | 1883 | 132 | 15 | 83 | surname [?] | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
 | Mojzesz | 1888 | 29 | 147 | 87 | surname [?] | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
 | Ester | 1888 | 42 | 221 | 87 | surname [?] | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
+| Chewita | 1890 | 110 | 10 | 88 | surname [?] given [?] | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
+| Brandel | 1890 | 119 | 66 | 88 | surname [?] | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
 
 [Back to the surname list](index)

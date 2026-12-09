@@ -5,7 +5,7 @@ description: "Index entries for the surname Feld in the Jewish civil registry of
 
 # Feld
 
-12 index entries, deaths 1877-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+16 index entries, deaths 1877-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -40,5 +40,9 @@ description: "Index entries for the surname Feld in the Jewish civil registry of
 | Abraham | 1883 | 161 | 178 | 84 |  | [scan 35](../tarnow/55222/indexes/deaths-1877-1899/scan-035) | [scan 35](https://photos.szukajwarchiwach.gov.pl/5c6808bc908b04d21c5e75ed2ebb38ba4fc5a0fbd46fb1d60546e28b9dc93746_max) |
 | Schaje | 1884 | 224 | 296 | 84 |  | [scan 35](../tarnow/55222/indexes/deaths-1877-1899/scan-035) | [scan 35](https://photos.szukajwarchiwach.gov.pl/5c6808bc908b04d21c5e75ed2ebb38ba4fc5a0fbd46fb1d60546e28b9dc93746_max) |
 | Mojzesz | 1885 | 267 | 204 | 85 |  | [scan 35](../tarnow/55222/indexes/deaths-1877-1899/scan-035) | [scan 35](https://photos.szukajwarchiwach.gov.pl/5c6808bc908b04d21c5e75ed2ebb38ba4fc5a0fbd46fb1d60546e28b9dc93746_max) |
+| Balbina | 1889 | 90 | 197 | 88 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
+| Ester | 1889 | 95 | 228 | 88 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
+| Pinkas | 1890 | 133 | 144 | 89 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
+| Sabina | 1891 | 179 | 126 | 89 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
 
 [Back to the surname list](index)

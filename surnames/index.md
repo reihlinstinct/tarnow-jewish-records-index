@@ -304,58 +304,60 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Ettlein [?] | 1 | 1888 | [Ettlein](ettlein) |
 | Ezryl [?] | 4 | 1880-1895 | [Ezryl](ezryl) |
 | Fabek [?] | 1 | 1878 | [Fabek](fabek) |
+| Falek [?] | 1 | 1889 | [Falek](falek) |
 | Falik | 1 | 1887 | [Falik](falik) |
-| Falk | 3 | 1878-1886 | [Falk](falk) |
-| Fass [?] | 6 | 1877-1888 | [Fass](fass) |
+| Falk | 4 | 1878-1889 | [Falk](falk) |
+| Fass [?] | 9 | 1877-1890 | [Fass](fass) |
 | Fast | 2 | 1881-1884 | [Fast](fast) |
 | Faust | 4 | 1882-1888 | [Faust](faust) |
 | Fecker [?] | 1 | 1886 | [Fecker](fecker) |
 | Feig | 1 | 1881 | [Feig](feig) |
-| Feigenbaum | 7 | 1878-1888 | [Feigenbaum](feigenbaum) |
+| Feigenbaum | 8 | 1878-1889 | [Feigenbaum](feigenbaum) |
 | Feinbuch [?] | 2 | 1878 | [Feinbuch](feinbuch) |
 | Feinel [?] | 1 | 1881 | [Feinel](feinel) |
-| Feingold | 3 | 1879-1888 | [Feingold](feingold) |
+| Feingold | 4 | 1879-1890 | [Feingold](feingold) |
 | Feit | 3 | 1877-1887 | [Feit](feit) |
 | Feitel | 3 | 1880-1884 | [Feitel](feitel) |
-| Feiwel | 4 | 1877-1888 | [Feiwel](feiwel) |
+| Feiwel | 6 | 1877-1889 | [Feiwel](feiwel) |
 | Felber | 1 | 1888 | [Felber](felber) |
-| Feld | 12 | 1877-1885 | [Feld](feld) |
+| Feld | 16 | 1877-1891 | [Feld](feld) |
 | Feldbaum | 1 | 1885 | [Feldbaum](feldbaum) |
 | Feldman | 2 | 1881-1883 | [Feldman](feldman) |
-| Fels | 1 | 1883 | [Fels](fels) |
-| Fenichel | 15 | 1878-1888 | [Fenichel](fenichel) |
+| Fels | 2 | 1883-1889 | [Fels](fels) |
+| Fenichel | 17 | 1878-1890 | [Fenichel](fenichel) |
 | Fenig | 1 | 1877 | [Fenig](fenig) |
-| Ferbig [?] | 4 | 1881-1887 | [Ferbig](ferbig) |
-| Feuer | 4 | 1878-1889 | [Feuer](feuer) |
-| Feuerstein | 2 | 1885-1888 | [Feuerstein](feuerstein) |
+| Ferbig [?] | 6 | 1881-1890 | [Ferbig](ferbig) |
+| Feuer | 7 | 1878-1891 | [Feuer](feuer) |
+| Feuerstein | 3 | 1885-1891 | [Feuerstein](feuerstein) |
 | Feuerzeug | 1 | 1881 | [Feuerzeug](feuerzeug) |
-| Finder | 3 | 1878-1888 | [Finder](finder) |
-| Fink | 4 | 1880-1888 | [Fink](fink) |
+| Finder | 4 | 1878-1889 | [Finder](finder) |
+| Fink | 5 | 1880-1889 | [Fink](fink) |
 | Finkel | 1 | 1880 | [Finkel](finkel) |
-| Finkelstein | 4 | 1878-1888 | [Finkelstein](finkelstein) |
-| Fisch | 14 | 1877-1888 | [Fisch](fisch) |
+| Finkelstein | 5 | 1878-1890 | [Finkelstein](finkelstein) |
+| Fisch | 17 | 1877-1890 | [Fisch](fisch) |
 | Fischbein | 8 | 1877-1887 | [Fischbein](fischbein) |
 | Fischel | 6 | 1878-1889 | [Fischel](fischel) |
 | Fischer | 4 | 1879-1886 | [Fischer](fischer) |
 | Fischhof | 1 | 1885 | [Fischhof](fischhof) |
 | Fischler | 1 | 1888 | [Fischler](fischler) |
-| Fischman | 3 | 1883-1888 | [Fischman](fischman) |
+| Fischman | 4 | 1883-1890 | [Fischman](fischman) |
 | Fisz | 1 | 1886 | [Fisz](fisz) |
 | Flamm [?] | 1 | 1879 | [Flamm](flamm) |
 | Flammenhaft [?] | 3 | 1877-1886 | [Flammenhaft](flammenhaft) |
 | Flantt [?] | 1 | 1884 | [Flantt](flantt) |
 | Flaschen | 2 | 1884-1885 | [Flaschen](flaschen) |
 | Flaum | 4 | 1881-1887 | [Flaum](flaum) |
-| Fleischer | 2 | 1883-1887 | [Fleischer](fleischer) |
+| Fleischer | 3 | 1883-1890 | [Fleischer](fleischer) |
 | Flerstenzel [?] | 1 | 1879 | [Flerstenzel](flerstenzel) |
 | Flink | 2 | 1884-1885 | [Flink](flink) |
 | Flugelman | 2 | 1878 | [Flugelman](flugelman) |
-| Fluhr [?] | 6 | 1880-1888 | [Fluhr](fluhr) |
+| Fluhr [?] | 8 | 1880-1890 | [Fluhr](fluhr) |
 | Flus [?] | 2 | 1884-1887 | [Flus](flus) |
 | Follman | 1 | 1877 | [Follman](follman) |
 | Fornal [?] | 1 | 1885 | [Fornal](fornal) |
+| Forschner / Fortzner [as written: "Forschner lub Fortzner"] | 1 | 1891 | [Forschner / Fortzner [as written: "Forschner lub Fortzner"]](forschner-fortzner-as-written-forschner-lub-fortzner) |
 | Foschner [?] | 1 | 1883 | [Foschner](foschner) |
-| Frankel | 11 | 1877-1888 | [Frankel](frankel) |
+| Frankel | 16 | 1877-1891 | [Frankel](frankel) |
 | Franzblau | 7 | 1880-1885 | [Franzblau](franzblau) |
 | Freiberg | 1 | 1881 | [Freiberg](freiberg) |
 | Freilich | 2 | 1878-1879 | [Freilich](freilich) |
@@ -368,8 +370,8 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Fried | 1 | 1877 | [Fried](fried) |
 | Friedlander | 3 | 1878-1881 | [Friedlander](friedlander) |
 | Friedler | 1 | 1884 | [Friedler](friedler) |
-| Friedman | 13 | 1877-1888 | [Friedman](friedman) |
-| Fries | 10 | 1877-1888 | [Fries](fries) |
+| Friedman | 16 | 1877-1891 | [Friedman](friedman) |
+| Fries | 17 | 1877-1890 | [Fries](fries) |
 | Frist [?] | 1 | 1884 | [Frist](frist) |
 | Frohdunst [?] | 2 | 1880-1882 | [Frohdunst](frohdunst) |
 | Frohlich | 1 | 1882 | [Frohlich](frohlich) |
