@@ -5,7 +5,7 @@ description: "Index entries for the surname Notowicz in the Jewish civil registr
 
 # Notowicz
 
-1 index entry, deaths 1882-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1882-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Notowicz in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Gemendel | 1882 | 96 | 136 | 253 | surname [?] given [?] | [scan 104](../tarnow/55222/indexes/deaths-1877-1899/scan-104) | [scan 104](https://photos.szukajwarchiwach.gov.pl/1a8ba15d366ccaeec2a2103c293c7bd6062618ec8f4d8e574842f24d132a449c_max) |
+| Sara | 1884 | 220 | 272 | 254 | surname [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Sara | 1886 | 289 | 27 | 254 |  | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Neuman in the Jewish civil registry 
 
 # Neuman
 
-2 index entries, deaths 1878-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1878-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,14 @@ description: "Index entries for the surname Neuman in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Rijotka | 1878 | 118 | 346 | 253 | surname [?] given [?] | [scan 104](../tarnow/55222/indexes/deaths-1877-1899/scan-104) | [scan 104](https://photos.szukajwarchiwach.gov.pl/1a8ba15d366ccaeec2a2103c293c7bd6062618ec8f4d8e574842f24d132a449c_max) |
 | Channa | 1880 | 210 | 251 | 253 | given [?] | [scan 104](../tarnow/55222/indexes/deaths-1877-1899/scan-104) | [scan 104](https://photos.szukajwarchiwach.gov.pl/1a8ba15d366ccaeec2a2103c293c7bd6062618ec8f4d8e574842f24d132a449c_max) |
+| Jachwet | 1883 | 126 | 318 | 254 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Jozef | 1885 | 236 | 18 | 254 |  | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Samuel Rela | 1885 | 276 | 256 | 254 | given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Chaim Jozef | 1885 | 280 | 279 | 254 | given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Mojzesz Jozef | 1887 | 346 | 83 | 254 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| niezywo urodzone (stillborn) | 1887 | 374 | 254 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| umarla bez imienia (died unnamed) | 1887 | 374 | 255 | 255 |  | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Freude | 1891 | 170 | 72 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Efraim Meilem | 1892 | 219 | 10 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 
 [Back to the surname list](index)

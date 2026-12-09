@@ -5,7 +5,7 @@ description: "Index entries for the surname Noth in the Jewish civil registry of
 
 # Noth
 
-2 index entries, deaths 1881-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1881-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,7 @@ description: "Index entries for the surname Noth in the Jewish civil registry of
 |---|---|---|---|---|---|---|---|
 | Chana | 1881 | 36 | 160 | 253 | surname [?] given [?] | [scan 104](../tarnow/55222/indexes/deaths-1877-1899/scan-104) | [scan 104](https://photos.szukajwarchiwach.gov.pl/1a8ba15d366ccaeec2a2103c293c7bd6062618ec8f4d8e574842f24d132a449c_max) |
 | niezywo urodzone (stillborn) | 1882 | 93 | 116 | 253 |  | [scan 104](../tarnow/55222/indexes/deaths-1877-1899/scan-104) | [scan 104](https://photos.szukajwarchiwach.gov.pl/1a8ba15d366ccaeec2a2103c293c7bd6062618ec8f4d8e574842f24d132a449c_max) |
+| Ewa | 1883 | 131 | 12 | 254 | surname [?] given [?] pozycyj [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Sara Reizel | 1889 | 87 | 141 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 
 [Back to the surname list](index)

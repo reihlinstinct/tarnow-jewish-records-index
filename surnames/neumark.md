@@ -5,7 +5,7 @@ description: "Index entries for the surname Neumark in the Jewish civil registry
 
 # Neumark
 
-2 index entries, deaths 1878-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1878-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,10 @@ description: "Index entries for the surname Neumark in the Jewish civil registry
 |---|---|---|---|---|---|---|---|
 | Chaym | 1878 | 113 | 317 | 253 | surname [?] given [?] | [scan 104](../tarnow/55222/indexes/deaths-1877-1899/scan-104) | [scan 104](https://photos.szukajwarchiwach.gov.pl/1a8ba15d366ccaeec2a2103c293c7bd6062618ec8f4d8e574842f24d132a449c_max) |
 | Freude | 1882 | 97 | 139 | 253 | surname [?] given [?] | [scan 104](../tarnow/55222/indexes/deaths-1877-1899/scan-104) | [scan 104](https://photos.szukajwarchiwach.gov.pl/1a8ba15d366ccaeec2a2103c293c7bd6062618ec8f4d8e574842f24d132a449c_max) |
+| Jotel | 1884 | 201 | 159 | 254 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Herman | 1885 | 245 | 69 | 254 | given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Rachel | 1887 | 357 | 168 | 255 | surname [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| niezywo urodzone (stillborn) | 1889 | 64 | 41 | 255 | surname [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Bert | 1890 | 134 | 121 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 
 [Back to the surname list](index)

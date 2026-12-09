@@ -534,6 +534,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Guttenberg | 1 | 1898 | [Guttenberg](guttenberg) |
 | Guttfreund | 1 | 1899 | [Guttfreund](guttfreund) |
 | Gutwirth | 6 | 1879-1899 | [Gutwirth](gutwirth) |
+| H. [?] | 2 | 1885 | [H.](h) |
 | Haar [?] | 1 | 1897 | [Haar](haar) |
 | Haber | 18 | 1878-1896 | [Haber](haber) |
 | Hackel [?] | 1 | 1880 | [Hackel](hackel) |
@@ -1252,23 +1253,45 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Muster [?] | 1 | 1880 | [Muster](muster) |
 | Muteles [?] | 1 | 1892 | [Muteles](muteles) |
 | Myling [?] | 1 | 1883 | [Myling](myling) |
+| Nadel [?] | 3 | 1889-1891 | [Nadel](nadel) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
+| Nagaregner [?] | 1 | 1890 | [Nagaregner](nagaregner) |
 | Nagawciner [?] | 1 | 1878 | [Nagawciner](nagawciner) |
-| Natowicz [?] | 2 | 1878-1881 | [Natowicz](natowicz) |
-| Nebenzahl [?] | 3 | 1880-1881 | [Nebenzahl](nebenzahl) |
+| Nalewicz [?] | 1 | 1887 | [Nalewicz](nalewicz) |
+| Natowicz [?] | 5 | 1878-1886 | [Natowicz](natowicz) |
+| Nebenzahl [?] | 6 | 1880-1888 | [Nebenzahl](nebenzahl) |
+| Nentroth [?] | 1 | 1886 | [Nentroth](nentroth) |
 | Neselroth [?] | 3 | 1877-1881 | [Neselroth](neselroth) |
+| Neubart [?] | 1 | 1891 | [Neubart](neubart) |
+| Neuberg [?] | 1 | 1886 | [Neuberg](neuberg) |
+| Neubut [?] | 1 | 1888 | [Neubut](neubut) |
 | Neugapier [?] | 1 | 1877 | [Neugapier](neugapier) |
+| Neugeboren [?] | 2 | 1886-1891 | [Neugeboren](neugeboren) |
+| Neugefer [?] | 1 | 1885 | [Neugefer](neugefer) |
 | Neugeworn [?] | 1 | 1881 | [Neugeworn](neugeworn) |
 | Neugut [?] | 1 | 1880 | [Neugut](neugut) |
-| Neuman [?] | 2 | 1878-1880 | [Neuman](neuman) |
-| Neumark [?] | 2 | 1878-1882 | [Neumark](neumark) |
+| Neuman [?] | 11 | 1878-1892 | [Neuman](neuman) |
+| Neumark [?] | 7 | 1878-1890 | [Neumark](neumark) |
 | Neustadl [?] | 2 | 1878-1881 | [Neustadl](neustadl) |
+| Neybruch aryl [?] | 1 | 1889 | [Neybruch aryl](neybruch-aryl) |
+| Neygefen [?] | 1 | 1889 | [Neygefen](neygefen) |
+| Neyhofgart [?] | 1 | 1883 | [Neyhofgart](neyhofgart) |
 | Niche [?] | 1 | 1877 | [Niche](niche) |
+| Nichtan [?] | 1 | 1889 | [Nichtan](nichtan) |
 | Nichtau [?] | 1 | 1882 | [Nichtau](nichtau) |
-| Nichtern [?] | 1 | 1881 | [Nichtern](nichtern) |
+| Nichtern [?] | 2 | 1881-1891 | [Nichtern](nichtern) |
 | Nierenfeld [?] | 1 | 1881 | [Nierenfeld](nierenfeld) |
-| Noth [?] | 2 | 1881-1882 | [Noth](noth) |
-| Notowicz [?] | 1 | 1882 | [Notowicz](notowicz) |
+| Noer [?] | 1 | 1883 | [Noer](noer) |
+| Nofel [?] | 1 | 1890 | [Nofel](nofel) |
+| Nop [?] | 1 | 1891 | [Nop](nop) |
+| Nosen [?] | 1 | 1889 | [Nosen](nosen) |
+| Noster [?] | 1 | 1884 | [Noster](noster) |
+| Noth [?] | 4 | 1881-1889 | [Noth](noth) |
+| Notowicz [?] | 3 | 1882-1886 | [Notowicz](notowicz) |
+| Nott [?] | 1 | 1891 | [Nott](nott) |
+| Nusbaum [?] | 3 | 1883-1884 | [Nusbaum](nusbaum) |
+| Nusen [?] | 1 | 1890 | [Nusen](nusen) |
+| Nute [?] | 1 | 1890 | [Nute](nute) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |
 | Rader | 1 | 1891 | [Rader](rader) |
