@@ -5,7 +5,7 @@ description: "Index entries for the surname Grabkowicz in the Jewish civil regis
 
 # Grabkowicz
 
-5 index entries, deaths 1879-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1879-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Grabkowicz in the Jewish civil regis
 | Laje | 1880 | 206 | 224 | 106 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
 | Szymche | 1881 | 17 | 46 | 107 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
 | Leib | 1885 | 260 | 169 | 111 |  | [scan 47](../tarnow/55222/indexes/deaths-1877-1899/scan-047) | [scan 47](https://photos.szukajwarchiwach.gov.pl/ff93c9ecdb16247602e9cad21ea153ea598f3dc89af538c75469c60596b24dd2_max) |
+| Matka | 1887 | 356 | 150 | 113 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
 
 [Back to the surname list](index)
