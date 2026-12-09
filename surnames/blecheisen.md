@@ -5,7 +5,7 @@ description: "Index entries for the surname Blecheisen in the Jewish civil regis
 
 # Blecheisen
 
-3 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,6 +29,10 @@ description: "Index entries for the surname Blecheisen in the Jewish civil regis
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Herman | 1877 | 39 | 229 | 17 |  | [scan 11](../tarnow/55222/indexes/deaths-1877-1899/scan-011) | [scan 11](https://photos.szukajwarchiwach.gov.pl/a9918fa3d0fafb581f91e0c4f05a64a4b58ea8c83d9dc4302399324c6ea7cc10_max) |
+| Tobias | 1878 | 68 | 45 | 18 |  | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
+| Abe | 1878 | 98 | 228 | 18 |  | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
+| Ejga | 1878 | 113 | 316 | 19 | given [?] | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
+| Marjem Ejga | 1879 | 143 | 123 | 19 | given [?] | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
 | Nuchem | 1896 | 76 | 209 | 8 | surname [?] | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | Mayer | 1898 | 176 | 177 | 11 |  | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
 
