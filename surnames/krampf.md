@@ -5,7 +5,7 @@ description: "Index entries for the surname Krampf in the Jewish civil registry 
 
 # Krampf
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1877-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Krampf in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Chaja | 1877 | 36 | 213 | 167 | surname [?] | [scan 68](../tarnow/55222/indexes/deaths-1877-1899/scan-068) | [scan 68](https://photos.szukajwarchiwach.gov.pl/df97d5773f0edcba30abc0006baacbf927e7beba241e14c624711f82bc774834_max) |
+| Ester | 1878 | 70 | 57 | 168 |  | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
+| Izak | 1879 | 123 | 15 | 169 |  | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
 
 [Back to the surname list](index)

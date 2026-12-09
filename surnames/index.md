@@ -676,28 +676,62 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Juttob [?] | 1 | 1879 | [Juttob](juttob) |
 | Jutzenka [?] | 1 | 1896 | [Jutzenka](jutzenka) |
 | Jutzentler [?] | 1 | 1894 | [Jutzentler](jutzentler) |
+| Kainlandler [?] | 1 | 1878 | [Kainlandler](kainlandler) |
+| Kalb [?] | 2 | 1878 | [Kalb](kalb) |
+| Kalfass [?] | 1 | 1878 | [Kalfass](kalfass) |
+| Kalz [?] | 1 | 1879 | [Kalz](kalz) |
+| Kamer [?] | 1 | 1878 | [Kamer](kamer) |
+| Kaminer [?] | 1 | 1878 | [Kaminer](kaminer) |
+| Kammerkuch [?] | 1 | 1878 | [Kammerkuch](kammerkuch) |
+| Kanner [?] | 2 | 1878 | [Kanner](kanner) |
+| Kanreich [?] | 1 | 1878 | [Kanreich](kanreich) |
+| Kellner [?] | 1 | 1877 | [Kellner](kellner) |
+| Kerber [?] | 2 | 1877-1879 | [Kerber](kerber) |
+| Kestel [?] | 1 | 1877 | [Kestel](kestel) |
+| Kestenbaum | 2 | 1878 | [Kestenbaum](kestenbaum) |
 | Kichlman [?] | 1 | 1877 | [Kichlman](kichlman) |
+| Kiehl [?] | 1 | 1878 | [Kiehl](kiehl) |
+| Kin [?] | 1 | 1879 | [Kin](kin) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |
 | Kitaj [?] | 1 | 1877 | [Kitaj](kitaj) |
-| Klein | 3 | 1877 | [Klein](klein) |
+| Klaarman [?] | 2 | 1878 | [Klaarman](klaarman) |
+| Klawoner [?] | 2 | 1878 | [Klawoner](klawoner) |
+| Klein | 6 | 1877-1878 | [Klein](klein) |
 | Kleiner | 2 | 1877 | [Kleiner](kleiner) |
-| Kleinhandler | 1 | 1877 | [Kleinhandler](kleinhandler) |
+| Kleinhandler | 2 | 1877-1878 | [Kleinhandler](kleinhandler) |
 | Kleinman | 1 | 1877 | [Kleinman](kleinman) |
 | Klotzer [?] | 1 | 1877 | [Klotzer](klotzer) |
+| Koch [?] | 1 | 1878 | [Koch](koch) |
+| Koeniggold [?] | 1 | 1878 | [Koeniggold](koeniggold) |
 | Kohl [?] | 1 | 1877 | [Kohl](kohl) |
+| Kohn [?] | 1 | 1878 | [Kohn](kohn) |
 | Konigsdorf [?] | 1 | 1877 | [Konigsdorf](konigsdorf) |
+| Korbel [?] | 1 | 1878 | [Korbel](korbel) |
 | Korn | 1 | 1877 | [Korn](korn) |
 | Korner [?] | 1 | 1877 | [Korner](korner) |
-| Kramer [?] | 1 | 1877 | [Kramer](kramer) |
-| Krampf [?] | 1 | 1877 | [Krampf](krampf) |
-| Krampfer [?] | 1 | 1877 | [Krampfer](krampfer) |
+| Kornmehl [?] | 1 | 1878 | [Kornmehl](kornmehl) |
+| Kramer [?] | 2 | 1877-1878 | [Kramer](kramer) |
+| Krampf [?] | 3 | 1877-1879 | [Krampf](krampf) |
+| Krampfer [?] | 2 | 1877-1878 | [Krampfer](krampfer) |
+| Kranz [?] | 1 | 1878 | [Kranz](kranz) |
+| Kranzoll [?] | 1 | 1878 | [Kranzoll](kranzoll) |
+| Kreisner [?] | 1 | 1878 | [Kreisner](kreisner) |
 | Kremer [?] | 1 | 1877 | [Kremer](kremer) |
+| Kreus [?] | 2 | 1878 | [Kreus](kreus) |
 | Krieger | 1 | 1877 | [Krieger](krieger) |
 | Krimer [?] | 1 | 1877 | [Krimer](krimer) |
-| Krohane [?] | 1 | 1877 | [Krohane](krohane) |
+| Krohane [?] | 2 | 1877 | [Krohane](krohane) |
+| Kronberg [?] | 1 | 1878 | [Kronberg](kronberg) |
+| Kronengold [?] | 1 | 1878 | [Kronengold](kronengold) |
+| Krop [?] | 1 | 1878 | [Krop](krop) |
+| Kropf | 1 | 1878 | [Kropf](kropf) |
 | Kugel [?] | 1 | 1877 | [Kugel](kugel) |
+| Kunig [?] | 1 | 1878 | [Kunig](kunig) |
+| Kunz [?] | 1 | 1877 | [Kunz](kunz) |
 | Kupper [?] | 1 | 1877 | [Kupper](kupper) |
-| Kurz | 2 | 1877 | [Kurz](kurz) |
+| Kurz | 4 | 1877-1878 | [Kurz](kurz) |
+| Kusner [?] | 1 | 1878 | [Kusner](kusner) |
+| Kussner [?] | 1 | 1878 | [Kussner](kussner) |
 | Kuttler [?] | 1 | 1877 | [Kuttler](kuttler) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
