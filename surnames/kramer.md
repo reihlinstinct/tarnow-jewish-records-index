@@ -5,7 +5,7 @@ description: "Index entries for the surname Kramer in the Jewish civil registry 
 
 # Kramer
 
-2 index entries, deaths 1877-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1877-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Kramer in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Naftali | 1877 | 2 | 9 | 167 | surname [?] | [scan 68](../tarnow/55222/indexes/deaths-1877-1899/scan-068) | [scan 68](https://photos.szukajwarchiwach.gov.pl/df97d5773f0edcba30abc0006baacbf927e7beba241e14c624711f82bc774834_max) |
 | niezywo urodzone (stillborn) | 1878 | 63 | 16 | 168 |  | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
+| Ryfka | 1892 | 227 | 54 | 187 | surname [?] | [scan 78](../tarnow/55222/indexes/deaths-1877-1899/scan-078) | [scan 78](https://photos.szukajwarchiwach.gov.pl/415fc05294f62d8e6f07286fe5c0b14630f2eecb7998c900b16c3dfdebcd7ea2_max) |
 
 [Back to the surname list](index)

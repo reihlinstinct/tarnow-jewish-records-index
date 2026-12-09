@@ -5,7 +5,7 @@ description: "Index entries for the surname Kanarvogel in the Jewish civil regis
 
 # Kanarvogel
 
-7 index entries, deaths 1882-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1882-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,6 @@ description: "Index entries for the surname Kanarvogel in the Jewish civil regis
 | niezywo urodzone (stillborn) | 1888 | 15 | 65 | 182 | surname [?] | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
 | Rywka Rachel | 1888 | 51 | 277 | 183 | surname [?] | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
 | Izak Eizyk | 1888 | 52 | 281 | 183 | surname [?] given [?] | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
+| umarla bez imienia (died unnamed) | 1892 | 231 | 82 | 187 | surname [?] | [scan 78](../tarnow/55222/indexes/deaths-1877-1899/scan-078) | [scan 78](https://photos.szukajwarchiwach.gov.pl/415fc05294f62d8e6f07286fe5c0b14630f2eecb7998c900b16c3dfdebcd7ea2_max) |
 
 [Back to the surname list](index)
