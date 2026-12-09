@@ -5,7 +5,7 @@ description: "Index entries for the surname Lipschutz in the Jewish civil regist
 
 # Lipschutz
 
-1 index entry, deaths 1889-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1889-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Lipschutz in the Jewish civil regist
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Leonora | 1889 | 66 | 50 | 216 | surname [?] given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Rebella (: Rywka :) | 1892 | 231 | 81 | 218 | surname [?] given [?] | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
+| Chaja | 1893 | 274 | 43 | 219 |  | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
 
 [Back to the surname list](index)

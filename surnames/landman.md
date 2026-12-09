@@ -5,7 +5,7 @@ description: "Index entries for the surname Landman in the Jewish civil registry
 
 # Landman
 
-16 index entries, deaths 1880-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+17 index entries, deaths 1880-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -44,5 +44,6 @@ description: "Index entries for the surname Landman in the Jewish civil registry
 | Cypra | 1888 | 56 | 208 | 216 | surname [?] given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
 | Syas Martun | 1889 | 59 | 12 | 216 | given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
 | Frenda | 1889 | 104 | 280 | 216 | given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Rachel | 1891 | 188 | 177 | 218 |  | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
 
 [Back to the surname list](index)

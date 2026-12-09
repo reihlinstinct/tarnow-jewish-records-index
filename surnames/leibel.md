@@ -5,7 +5,7 @@ description: "Index entries for the surname Leibel in the Jewish civil registry 
 
 # Leibel
 
-18 index entries, deaths 1878-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+22 index entries, deaths 1878-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -46,5 +46,9 @@ description: "Index entries for the surname Leibel in the Jewish civil registry 
 | Jert | 1889 | 99 | 248 | 216 | given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
 | Ernestyna | 1890 | 127 | 114 | 217 |  | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
 | Matka | 1891 | 165 | 39 | 217 | given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Anselm | 1891 | 189 | 186 | 218 | given [?] | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
+| niezywo urodzone (stillborn) | 1891 | 208 | 297 | 218 |  | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
+| umarla bez imienia (died unnamed) | 1891 | 214 | 336 | 218 |  | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
+| Abraham Leib | 1892 | 265 | 282 | 219 |  | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Leiser in the Jewish civil registry 
 
 # Leiser
 
-5 index entries, deaths 1877-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1877-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Leiser in the Jewish civil registry 
 | Syma | 1882 | 119 | 275 | 210 | surname [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
 | Ester | 1882 | 127 | 321 | 211 | surname [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
 | Kallel | 1890 | 121 | 73 | 216 | given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Rywka | 1891 | 195 | 222 | 218 | surname [?] | [scan 91](../tarnow/55222/indexes/deaths-1877-1899/scan-091) | [scan 91](https://photos.szukajwarchiwach.gov.pl/261ed15adcfc11228d88fd339423e94142c678163f34a33e8e1a92c0629595fa_max) |
 
 [Back to the surname list](index)
