@@ -5,7 +5,7 @@ description: "Index entries for the surname Grunfeld in the Jewish civil registr
 
 # Grunfeld
 
-17 index entries, deaths 1877-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+20 index entries, deaths 1877-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -45,5 +45,8 @@ description: "Index entries for the surname Grunfeld in the Jewish civil registr
 | Syma | 1886 | 303 | 111 | 112 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
 | Ruchel | 1887 | 335 | 19 | 112 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
 | Gitel | 1888 | 8 | 22 | 113 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
+| Sara | 1888 | 49 | 264 | 114 |  | [scan 49](../tarnow/55222/indexes/deaths-1877-1899/scan-049) | [scan 49](https://photos.szukajwarchiwach.gov.pl/f2b0ca06ce1226eef050b663017554a6b0603150f26baa915ed806b573ffd62a_max) |
+| umarla bez imienia (died unnamed) | 1889 | 82 | 146 | 114 |  | [scan 49](../tarnow/55222/indexes/deaths-1877-1899/scan-049) | [scan 49](https://photos.szukajwarchiwach.gov.pl/f2b0ca06ce1226eef050b663017554a6b0603150f26baa915ed806b573ffd62a_max) |
+| Beila | 1890 | 127 | 112 | 115 |  | [scan 49](../tarnow/55222/indexes/deaths-1877-1899/scan-049) | [scan 49](https://photos.szukajwarchiwach.gov.pl/f2b0ca06ce1226eef050b663017554a6b0603150f26baa915ed806b573ffd62a_max) |
 
 [Back to the surname list](index)
