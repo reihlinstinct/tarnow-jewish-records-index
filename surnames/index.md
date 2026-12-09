@@ -1299,7 +1299,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Nusen [?] | 1 | 1890 | [Nusen](nusen) |
 | Nussbaum [?] | 2 | 1896-1897 | [Nussbaum](nussbaum) |
 | Nute [?] | 1 | 1890 | [Nute](nute) |
-| Oberlander [?] | 1 | 1895 | [Oberlander](oberlander) |
+| Oberlander [?] | 2 | 1895-1897 | [Oberlander](oberlander) |
 | Oberleder [?] | 5 | 1878-1887 | [Oberleder](oberleder) |
 | Obstler [?] | 1 | 1880 | [Obstler](obstler) |
 | Oeler [?] | 1 | 1884 | [Oeler](oeler) |
@@ -1315,18 +1315,18 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Olbaum [?] | 1 | 1887 | [Olbaum](olbaum) |
 | Oorschutzer [?] | 1 | 1889 | [Oorschutzer](oorschutzer) |
 | Oppenheim [?] | 1 | 1894 | [Oppenheim](oppenheim) |
-| Orgel [?] | 1 | 1895 | [Orgel](orgel) |
+| Orgel [?] | 2 | 1895-1899 | [Orgel](orgel) |
 | Orgiel [?] | 1 | 1894 | [Orgiel](orgiel) |
 | Orlaman [?] | 2 | 1895-1896 | [Orlaman](orlaman) |
 | Orler [?] | 1 | 1881 | [Orler](orler) |
-| Ormian [?] | 1 | 1886 | [Ormian](ormian) |
+| Ormian [?] | 3 | 1886-1899 | [Ormian](ormian) |
 | Ormianer [?] | 2 | 1878-1892 | [Ormianer](ormianer) |
-| Ornstein [?] | 7 | 1878-1895 | [Ornstein](ornstein) |
+| Ornstein [?] | 9 | 1878-1898 | [Ornstein](ornstein) |
 | Orschutzer [?] | 1 | 1877 | [Orschutzer](orschutzer) |
 | Osnowicz [?] | 1 | 1890 | [Osnowicz](osnowicz) |
 | Osnowitz [?] | 1 | 1893 | [Osnowitz](osnowitz) |
-| Osterman [?] | 3 | 1887-1891 | [Osterman](osterman) |
-| Osterweil | 19 | 1877-1894 | [Osterweil](osterweil) |
+| Osterman [?] | 4 | 1887-1897 | [Osterman](osterman) |
+| Osterweil | 21 | 1877-1899 | [Osterweil](osterweil) |
 | Ostler [?] | 1 | 1887 | [Ostler](ostler) |
 | Ostrowka [?] | 1 | 1888 | [Ostrowka](ostrowka) |
 | Owide [?] | 2 | 1893-1895 | [Owide](owide) |

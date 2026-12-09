@@ -5,7 +5,7 @@ description: "Index entries for the surname Osterweil in the Jewish civil regist
 
 # Osterweil
 
-19 index entries, deaths 1877-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+21 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -47,5 +47,7 @@ description: "Index entries for the surname Osterweil in the Jewish civil regist
 | Aron | 1891 | 174 | 90 | 275 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
 | Bert | 1892 | 222 | 30 | 275 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
 | Lew | 1894 | 328 | 52 | 275 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Aron  (checked) | 1898 | 182 | 214 | 276 | given [?] | [scan 109](../tarnow/55222/indexes/deaths-1877-1899/scan-109) | [scan 109](https://photos.szukajwarchiwach.gov.pl/14632283bfea855474d7c0295f03e1e9bba24970bdc8c042a8af67a6a208fbd5_max) |
+| nie zywo (stillborn) | 1899 | 47 | 282 | 276 | given [?] | [scan 109](../tarnow/55222/indexes/deaths-1877-1899/scan-109) | [scan 109](https://photos.szukajwarchiwach.gov.pl/14632283bfea855474d7c0295f03e1e9bba24970bdc8c042a8af67a6a208fbd5_max) |
 
 [Back to the surname list](index)

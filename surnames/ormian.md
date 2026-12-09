@@ -5,7 +5,7 @@ description: "Index entries for the surname Ormian in the Jewish civil registry 
 
 # Ormian
 
-1 index entry, deaths 1886-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1886-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Ormian in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Syenche | 1886 | 304 | 115 | 274 | surname [?] given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Gidel | 1898 | 174 | 163 | 276 | surname [?] given [?] | [scan 109](../tarnow/55222/indexes/deaths-1877-1899/scan-109) | [scan 109](https://photos.szukajwarchiwach.gov.pl/14632283bfea855474d7c0295f03e1e9bba24970bdc8c042a8af67a6a208fbd5_max) |
+| Alte Chane | 1899 | 41 | 241 | 276 | surname [?] given [?] | [scan 109](../tarnow/55222/indexes/deaths-1877-1899/scan-109) | [scan 109](https://photos.szukajwarchiwach.gov.pl/14632283bfea855474d7c0295f03e1e9bba24970bdc8c042a8af67a6a208fbd5_max) |
 
 [Back to the surname list](index)
