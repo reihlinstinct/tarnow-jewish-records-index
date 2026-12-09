@@ -901,6 +901,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Kratzer [?] | 2 | 1899 | [Kratzer](kratzer) |
 | Krauftles [?] | 1 | 1893 | [Krauftles](krauftles) |
 | Kraus [?] | 7 | 1886-1898 | [Kraus](kraus) |
+| Krausz [?] | 1 | 1912 | [Krausz](krausz) |
 | Krebs [?] | 5 | 1880-1894 | [Krebs](krebs) |
 | Kreinig [?] | 3 | 1891-1892 | [Kreinig](kreinig) |
 | Kreis [?] | 1 | 1885 | [Kreis](kreis) |
