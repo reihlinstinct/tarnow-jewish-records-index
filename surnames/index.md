@@ -951,25 +951,57 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Kuttler [?] | 1 | 1877 | [Kuttler](kuttler) |
 | Kwadratstein [?] | 2 | 1898-1899 | [Kwadratstein](kwadratstein) |
 | Lanctman [?] | 1 | 1877 | [Lanctman](lanctman) |
-| Landau | 1 | 1877 | [Landau](landau) |
-| Langer [?] | 1 | 1878 | [Langer](langer) |
+| Landau | 2 | 1877-1880 | [Landau](landau) |
+| Lander [?] | 1 | 1879 | [Lander](lander) |
+| Landlau [?] | 1 | 1878 | [Landlau](landlau) |
+| Landman [?] | 1 | 1880 | [Landman](landman) |
+| Langer [?] | 2 | 1878-1879 | [Langer](langer) |
+| Lanket [?] | 1 | 1879 | [Lanket](lanket) |
+| Lauber [?] | 2 | 1879 | [Lauber](lauber) |
 | Laufer | 2 | 1877 | [Laufer](laufer) |
+| Laulicht [?] | 1 | 1878 | [Laulicht](laulicht) |
 | Leib | 2 | 1877 | [Leib](leib) |
-| Leibel [?] | 1 | 1878 | [Leibel](leibel) |
+| Leibel [?] | 4 | 1878-1879 | [Leibel](leibel) |
+| Leichter [?] | 1 | 1878 | [Leichter](leichter) |
 | Leig [?] | 1 | 1877 | [Leig](leig) |
-| Leiser [?] | 1 | 1877 | [Leiser](leiser) |
-| Leisten [?] | 2 | 1877 | [Leisten](leisten) |
-| Leser [?] | 3 | 1877-1878 | [Leser](leser) |
+| Leiser [?] | 2 | 1877-1878 | [Leiser](leiser) |
+| Leisten [?] | 3 | 1877-1879 | [Leisten](leisten) |
+| Lenkiewicz [?] | 2 | 1878-1880 | [Lenkiewicz](lenkiewicz) |
+| Leser [?] | 9 | 1877-1879 | [Leser](leser) |
 | Leuchter [?] | 1 | 1877 | [Leuchter](leuchter) |
+| Leustag [?] | 2 | 1878-1879 | [Leustag](leustag) |
+| Lezenbeir [?] | 1 | 1878 | [Lezenbeir](lezenbeir) |
+| Libkind [?] | 1 | 1878 | [Libkind](libkind) |
+| Libman [?] | 1 | 1879 | [Libman](libman) |
+| Libschitz [?] | 1 | 1878 | [Libschitz](libschitz) |
 | Lich [?] | 1 | 1877 | [Lich](lich) |
-| Lichtenberg [?] | 1 | 1877 | [Lichtenberg](lichtenberg) |
+| Lichtenberg [?] | 3 | 1877-1878 | [Lichtenberg](lichtenberg) |
 | Lichtinger [?] | 1 | 1877 | [Lichtinger](lichtinger) |
 | Lichtman | 1 | 1877 | [Lichtman](lichtman) |
+| Lieber [?] | 1 | 1878 | [Lieber](lieber) |
+| Liebman [?] | 1 | 1879 | [Liebman](liebman) |
 | Limer [?] | 1 | 1877 | [Limer](limer) |
 | Lindel [?] | 1 | 1877 | [Lindel](lindel) |
+| Linder [?] | 1 | 1878 | [Linder](linder) |
+| Linzenberg [?] | 1 | 1879 | [Linzenberg](linzenberg) |
+| Linzer [?] | 1 | 1879 | [Linzer](linzer) |
+| Lis [?] | 2 | 1879 | [Lis](lis) |
+| Lisy [?] | 1 | 1878 | [Lisy](lisy) |
+| Loffelholz [?] | 1 | 1878 | [Loffelholz](loffelholz) |
+| Lozo [?] | 1 | 1878 | [Lozo](lozo) |
+| Luban [?] | 1 | 1879 | [Luban](luban) |
 | Lubaor [?] | 1 | 1877 | [Lubaor](lubaor) |
-| Lustblau [?] | 1 | 1877 | [Lustblau](lustblau) |
-| Lustig [?] | 1 | 1877 | [Lustig](lustig) |
+| Lubar [?] | 1 | 1879 | [Lubar](lubar) |
+| Lublich [?] | 1 | 1880 | [Lublich](lublich) |
+| Luft [?] | 1 | 1878 | [Luft](luft) |
+| Lurisch [?] | 1 | 1878 | [Lurisch](lurisch) |
+| Lustag [?] | 1 | 1879 | [Lustag](lustag) |
+| Lustberg [?] | 2 | 1878-1879 | [Lustberg](lustberg) |
+| Lustblau [?] | 3 | 1877-1879 | [Lustblau](lustblau) |
+| Lustenberg [?] | 1 | 1879 | [Lustenberg](lustenberg) |
+| Lustgarten [?] | 1 | 1879 | [Lustgarten](lustgarten) |
+| Lustig [?] | 3 | 1877-1880 | [Lustig](lustig) |
+| Luzeb [?] | 1 | 1879 | [Luzeb](luzeb) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |

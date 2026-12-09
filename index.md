@@ -94,6 +94,7 @@ Transcribed scans:
 - [Scan 82, pages 194-195, K, 1897-1898](tarnow/55222/indexes/deaths-1877-1899/scan-082)
 - [Scan 83, pages 196-197, K, 1898-1899](tarnow/55222/indexes/deaths-1877-1899/scan-083)
 - [Scan 84, pages 205, L, 1877-1878](tarnow/55222/indexes/deaths-1877-1899/scan-084)
+- [Scan 85, pages 206-207, L, 1878-1880](tarnow/55222/indexes/deaths-1877-1899/scan-085)
 - [Scan 120, pages 314-315, R, 1889-1892](tarnow/55222/indexes/deaths-1877-1899/scan-120)
 - [Scan 121, pages 316-317, R, 1892-1894](tarnow/55222/indexes/deaths-1877-1899/scan-121)
 - [Scan 122, pages 318-319, R, 1894-1896](tarnow/55222/indexes/deaths-1877-1899/scan-122)
