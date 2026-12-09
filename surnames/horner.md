@@ -5,7 +5,7 @@ description: "Index entries for the surname Horner in the Jewish civil registry 
 
 # Horner
 
-2 index entries, deaths 1884-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1884-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Horner in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Ettel | 1884 | 214 | 228 | 132 | surname [?] | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
 | Mayer | 1893 | 313 | 275 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Dawid i Mina Weinberg | 1896 | 4 | 21 | 65 | surname [?] given [?] pozycyj [?] | [scan 34](../tarnow/55222/indexes/births-marriages-deaths/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/0f5af7b35168a8faf7ff24fef979d8c00d00cff441834f5813a6e77c97cee2a8_max) |
 
 [Back to the surname list](index)

@@ -636,7 +636,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Honig [poprzedzone wykreślonym słowem] | 1 | 1896 | [Honig [poprzedzone wykreślonym słowem]](honig-poprzedzone-wykreslonym-s-owem) |
 | Honigwachs | 3 | 1881-1896 | [Honigwachs](honigwachs) |
 | Horn | 15 | 1877-1897 | [Horn](horn) |
-| Horner [?] | 2 | 1884-1893 | [Horner](horner) |
+| Horner [?] | 3 | 1884-1896 | [Horner](horner) |
 | Horowitz | 8 | 1879-1898 | [Horowitz](horowitz) |
 | Huder [?] | 1 | 1884 | [Huder](huder) |
 | Hudes | 9 | 1885-1896 | [Hudes](hudes) |
