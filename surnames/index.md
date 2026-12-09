@@ -1253,6 +1253,22 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Muteles [?] | 1 | 1892 | [Muteles](muteles) |
 | Myling [?] | 1 | 1883 | [Myling](myling) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
+| Nagawciner [?] | 1 | 1878 | [Nagawciner](nagawciner) |
+| Natowicz [?] | 2 | 1878-1881 | [Natowicz](natowicz) |
+| Nebenzahl [?] | 3 | 1880-1881 | [Nebenzahl](nebenzahl) |
+| Neselroth [?] | 3 | 1877-1881 | [Neselroth](neselroth) |
+| Neugapier [?] | 1 | 1877 | [Neugapier](neugapier) |
+| Neugeworn [?] | 1 | 1881 | [Neugeworn](neugeworn) |
+| Neugut [?] | 1 | 1880 | [Neugut](neugut) |
+| Neuman [?] | 2 | 1878-1880 | [Neuman](neuman) |
+| Neumark [?] | 2 | 1878-1882 | [Neumark](neumark) |
+| Neustadl [?] | 2 | 1878-1881 | [Neustadl](neustadl) |
+| Niche [?] | 1 | 1877 | [Niche](niche) |
+| Nichtau [?] | 1 | 1882 | [Nichtau](nichtau) |
+| Nichtern [?] | 1 | 1881 | [Nichtern](nichtern) |
+| Nierenfeld [?] | 1 | 1881 | [Nierenfeld](nierenfeld) |
+| Noth [?] | 2 | 1881-1882 | [Noth](noth) |
+| Notowicz [?] | 1 | 1882 | [Notowicz](notowicz) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |
 | Rader | 1 | 1891 | [Rader](rader) |
