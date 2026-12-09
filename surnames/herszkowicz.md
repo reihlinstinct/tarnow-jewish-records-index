@@ -5,7 +5,7 @@ description: "Index entries for the surname Herszkowicz in the Jewish civil regi
 
 # Herszkowicz
 
-3 index entries, deaths 1877-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1877-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,6 @@ description: "Index entries for the surname Herszkowicz in the Jewish civil regi
 | Aszer Ruben | 1877 | 31 | 181 | 127 |  | [scan 55](../tarnow/55222/indexes/deaths-1877-1899/scan-055) | [scan 55](https://photos.szukajwarchiwach.gov.pl/922b9379b171b5733e4c0ebbda60ff806847535b43ffa1fc47ae9d31ecafc31d_max) |
 | Liebe | 1878 | 70 | 58 | 127 |  | [scan 55](../tarnow/55222/indexes/deaths-1877-1899/scan-055) | [scan 55](https://photos.szukajwarchiwach.gov.pl/922b9379b171b5733e4c0ebbda60ff806847535b43ffa1fc47ae9d31ecafc31d_max) |
 | Rachel | 1881 | 72 | 310 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
+| Lea | 1886 | 291 | 41 | 133 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Hollander in the Jewish civil regist
 
 # Hollander
 
-12 index entries, deaths 1877-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1877-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -40,5 +40,12 @@ description: "Index entries for the surname Hollander in the Jewish civil regist
 | Syma | 1882 | 95 | 128 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Marjem Sewa | 1882 | 110 | 217 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Juda | 1884 | 185 | 66 | 131 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
+| Jakob | 1884 | 187 | 73 | 132 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
+| Mojzesz | 1885 | 238 | 28 | 132 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
+| Dyna | 1885 | 241 | 43 | 132 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
+| Ettel | 1885 | 262 | 169 | 132 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
+| Lea | 1887 | 349 | 103 | 133 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
+| Jozef | 1887 | 349 | 104 | 133 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
+| Dawid | 1887 | 369 | 224 | 133 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
 
 [Back to the surname list](index)

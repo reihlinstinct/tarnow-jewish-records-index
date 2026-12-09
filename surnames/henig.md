@@ -32,9 +32,9 @@ description: "Index entries for the surname Henig in the Jewish civil registry o
 | Leib | 1878 | 117 | 337 | 128 |  | [scan 56](../tarnow/55222/indexes/deaths-1877-1899/scan-056) | [scan 56](https://photos.szukajwarchiwach.gov.pl/9130f9047597127e64ab98c937c89802229339c5df0782b81293c414839365a7_max) |
 | Abraham | 1879 | 167 | 289 | 129 |  | [scan 56](../tarnow/55222/indexes/deaths-1877-1899/scan-056) | [scan 56](https://photos.szukajwarchiwach.gov.pl/9130f9047597127e64ab98c937c89802229339c5df0782b81293c414839365a7_max) |
 | Baruch Mendel | 1880 | 227 | 354 | 129 |  | [scan 56](../tarnow/55222/indexes/deaths-1877-1899/scan-056) | [scan 56](https://photos.szukajwarchiwach.gov.pl/9130f9047597127e64ab98c937c89802229339c5df0782b81293c414839365a7_max) |
+| Chaim | 1883 | 134 | 29 | 131 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Szeindel | 1883 | 138 | 50 | 131 | given [?] | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Sara Gitel | 1883 | 149 | 116 | 131 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Rachel | 1883 | 169 | 225 | 131 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
-| Chaim | 1883 | 184 | 29 | 131 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 
 [Back to the surname list](index)

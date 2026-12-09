@@ -5,7 +5,7 @@ description: "Index entries for the surname Haut in the Jewish civil registry of
 
 # Haut
 
-2 index entries, deaths 1881-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1881-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Haut in the Jewish civil registry of
 |---|---|---|---|---|---|---|---|
 | Itte | 1881 | 26 | 99 | 129 | surname [?] | [scan 56](../tarnow/55222/indexes/deaths-1877-1899/scan-056) | [scan 56](https://photos.szukajwarchiwach.gov.pl/9130f9047597127e64ab98c937c89802229339c5df0782b81293c414839365a7_max) |
 | Sprynca | 1881 | 55 | 271 | 130 | surname [?] | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
+| umarla bez imienia (died unnamed) | 1884 | 204 | 178 | 132 | surname [?] | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
 
 [Back to the surname list](index)

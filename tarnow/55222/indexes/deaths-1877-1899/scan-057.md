@@ -57,7 +57,7 @@ Imie i nazwisko (given name and surname) | Rok (year) | Liczba: karty | pozycyj 
 | Hirsch [?] | Rywka | 1882 | 120 | 279 |
 | Heisiger [?] | Rywka Rachel | 1882 | 126 | 313 |
 | Halpern | Mojzesz Aron | 1882 | 149 | 334 |
-| Henig | Chaim | 1883 | 184 | 29 |
+| Henig | Chaim | 1883 | 134 | 29 |
 | Hakeman [?] | Zysel | 1883 | 135 | 54 |
 | Henig | Szeindel [?] | 1883 | 138 | 50 |
 | Holzer | Szaje | 1883 | 138 | 57 |
