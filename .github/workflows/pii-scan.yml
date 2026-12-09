@@ -34,13 +34,22 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          # One compare call covers the pushed range (max 250 commits);
+          # a single list call covers a newly created branch.
+          before="${{ github.event.before }}"
+          if [ -n "$before" ] && [ "$before" != "0000000000000000000000000000000000000000" ]; then
+            data=$(gh api "repos/${{ github.repository }}/compare/$before...${{ github.sha }}")
+          else
+            data=$(gh api "repos/${{ github.repository }}/commits?per_page=100" --jq '{commits: .}')
+          fi
           bad=0
-          for sha in $(git rev-list HEAD); do
-            v=$(gh api "repos/${{ github.repository }}/commits/$sha" --jq '.commit.verification.verified')
-            [ "$v" = "true" ] || { echo "unsigned: $sha"; bad=1; }
-          done
+          while read -r sha verified total; do
+            [ -z "$sha" ] && continue
+            if [ "$total" -gt 250 ]; then echo "range too large for one compare call: $total commits"; bad=1; break; fi
+            [ "$verified" = "true" ] || { echo "unsigned: $sha"; bad=1; }
+          done < <(echo "$data" | jq -r '.total_commits as $t | .commits[] | [.sha, .commit.verification.verified, $t] | @tsv')
           echo "### Signature check" >> "$GITHUB_STEP_SUMMARY"
-          echo "Every commit on main must show Verified on GitHub." >> "$GITHUB_STEP_SUMMARY"
+          echo "Every commit pushed to main must show Verified on GitHub." >> "$GITHUB_STEP_SUMMARY"
           exit $bad
   index-fresh:
     runs-on: ubuntu-24.04
