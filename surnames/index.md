@@ -238,6 +238,18 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Cyzer | 2 | 1889-1891 | [Cyzer](cyzer) |
 | Cyzis [?] | 1 | 1881 | [Cyzis](cyzis) |
 | Czech | 3 | 1887-1894 | [Czech](czech) |
+| Dankowicz | 3 | 1879-1880 | [Dankowicz](dankowicz) |
+| Dann | 3 | 1877-1878 | [Dann](dann) |
+| Dawid | 7 | 1877-1879 | [Dawid](dawid) |
+| Degen | 2 | 1877-1878 | [Degen](degen) |
+| Dekel [?] | 1 | 1878 | [Dekel](dekel) |
+| Derschowicz [?] | 1 | 1880 | [Derschowicz](derschowicz) |
+| Desenholz [?] | 1 | 1877 | [Desenholz](desenholz) |
+| Dienstag | 2 | 1878-1880 | [Dienstag](dienstag) |
+| Dikstein | 1 | 1879 | [Dikstein](dikstein) |
+| Dintenfass | 1 | 1878 | [Dintenfass](dintenfass) |
+| Durchschlag | 1 | 1877 | [Durchschlag](durchschlag) |
+| Durst | 1 | 1877 | [Durst](durst) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
