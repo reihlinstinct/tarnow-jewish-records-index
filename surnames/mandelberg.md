@@ -5,7 +5,7 @@ description: "Index entries for the surname Mandelberg in the Jewish civil regis
 
 # Mandelberg
 
-1 index entry, deaths 1882-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1882-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Mandelberg in the Jewish civil regis
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | niezywo urodzone (stillborn) | 1882 | 120 | 277 | 232 | surname [?] | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
+| Debora | 1890 | 111 | 16 | 237 | surname [?] given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 
 [Back to the surname list](index)

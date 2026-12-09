@@ -5,7 +5,7 @@ description: "Index entries for the surname Morl in the Jewish civil registry of
 
 # Morl
 
-1 index entry, deaths 1881-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1881-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Morl in the Jewish civil registry of
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Elias | 1881 | 30 | 125 | 231 | surname [?] given [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
+| Rywka | 1888 | 19 | 90 | 236 | surname [?] given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 
 [Back to the surname list](index)

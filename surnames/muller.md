@@ -5,7 +5,7 @@ description: "Index entries for the surname Muller in the Jewish civil registry 
 
 # Muller
 
-21 index entries, deaths 1877-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+24 index entries, deaths 1877-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -49,5 +49,8 @@ description: "Index entries for the surname Muller in the Jewish civil registry 
 | Lejgel (: Leib :) | 1886 | 326 | 247 | 235 | given [?] | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
 | Lea | 1887 | 336 | 26 | 235 |  | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
 | Sattel | 1887 | 336 | 30 | 235 | given [?] | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
+| Michal | 1887 | 366 | 208 | 236 | surname [?] given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
+| Joref | 1888 | 42 | 222 | 236 | given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
+| Sattel | 1889 | 99 | 247 | 237 | given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 
 [Back to the surname list](index)

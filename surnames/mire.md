@@ -5,7 +5,7 @@ description: "Index entries for the surname Mire in the Jewish civil registry of
 
 # Mire
 
-3 index entries, deaths 1877-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1877-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,6 @@ description: "Index entries for the surname Mire in the Jewish civil registry of
 | Herr | 1877 | 56 | 335 | 229 | surname [?] given [?] | [scan 95](../tarnow/55222/indexes/deaths-1877-1899/scan-095) | [scan 95](https://photos.szukajwarchiwach.gov.pl/2665482d2bc274a97d2364a52aa674bea67b5cbe587cc0856d6667ff99cef5b4_max) |
 | Wolf | 1878 | 102 | 145 | 230 | surname [?] pozycyj [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 | Hene | 1884 | 181 | 47 | 233 | surname [?] given [?] | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
+| Sulem | 1889 | 94 | 219 | 237 | surname [?] given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 
 [Back to the surname list](index)
