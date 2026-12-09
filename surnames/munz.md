@@ -5,7 +5,7 @@ description: "Index entries for the surname Munz in the Jewish civil registry of
 
 # Munz
 
-16 index entries, deaths 1877-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -44,5 +44,8 @@ description: "Index entries for the surname Munz in the Jewish civil registry of
 | Feimle | 1894 | 329 | 55 | 240 | surname [?] given [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
 | Rafael | 1894 | 362 | 254 | 241 | surname [?] given [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
 | umarla bez imienia (died unnamed) | 1894 | 367 | 285 | 241 |  | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
+| Abraham | 1895 | 16 | 213 | 242 | surname [?] | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
+| Chana | 1895 | 21 | 241 | 242 |  | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
+| Chaja | 1896 | 62 | 126 | 242 | surname [?] given [?] | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
 
 [Back to the surname list](index)

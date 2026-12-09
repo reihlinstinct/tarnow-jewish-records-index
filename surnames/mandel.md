@@ -5,7 +5,7 @@ description: "Index entries for the surname Mandel in the Jewish civil registry 
 
 # Mandel
 
-3 index entries, deaths 1881-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1881-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,7 @@ description: "Index entries for the surname Mandel in the Jewish civil registry 
 | Sattel | 1881 | 38 | 171 | 231 | surname [?] given [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 | Jozef | 1886 | 299 | 89 | 235 |  | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
 | Roman | 1888 | 13 | 54 | 236 | given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
+| Cyrla | 1896 | 45 | 22 | 242 | given [?] | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
+| Abraham (checked) | 1897 | 145 | 313 | 243 |  | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
 
 [Back to the surname list](index)
