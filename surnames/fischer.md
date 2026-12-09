@@ -5,7 +5,7 @@ description: "Index entries for the surname Fischer in the Jewish civil registry
 
 # Fischer
 
-5 index entries, deaths 1879-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1879-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,7 @@ description: "Index entries for the surname Fischer in the Jewish civil registry
 | Emil | 1884 | 212 | 224 | 84 |  | [scan 35](../tarnow/55222/indexes/deaths-1877-1899/scan-035) | [scan 35](https://photos.szukajwarchiwach.gov.pl/5c6808bc908b04d21c5e75ed2ebb38ba4fc5a0fbd46fb1d60546e28b9dc93746_max) |
 | Jakob | 1886 | 323 | 232 | 86 |  | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
 | Sara | 1892 | 218 | 1 | 90 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
+| Herman (: Herz :) | 1895 | 20 | 239 | 94 |  | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
+| Matka Blume | 1895 | 20 | 240 | 94 |  | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
 
 [Back to the surname list](index)

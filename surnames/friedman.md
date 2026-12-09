@@ -5,7 +5,7 @@ description: "Index entries for the surname Friedman in the Jewish civil registr
 
 # Friedman
 
-27 index entries, deaths 1877-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+30 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -52,8 +52,11 @@ description: "Index entries for the surname Friedman in the Jewish civil registr
 | Mincia | 1894 | 335 | 93 | 92 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
 | Israel Szymche | 1894 | 344 | 148 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
 | Chaim | 1895 | 5 | 147 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
+| Kuża | 1895 | 12 | 189 | 94 | given [?] | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
 | umarla bez imienia (died unnamed) | 1895 | 377 | 23 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
 | umarla bez imienia (died unnamed) | 1895 | 391 | 108 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
 | Hinda | 1895 | 392 | 112 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
+| Rachela | 1896 | 52 | 62 | 95 |  | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
+| Nuchem Leib | 1896 | 81 | 239 | 95 |  | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
 
 [Back to the surname list](index)
