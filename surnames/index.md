@@ -514,7 +514,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Grunblatt | 3 | 1877-1891 | [Grunblatt](grunblatt) |
 | Gruner | 1 | 1885 | [Gruner](gruner) |
 | Grunes [?] | 1 | 1880 | [Grunes](grunes) |
-| Grunfeld [?] | 33 | 1877-1898 | [Grunfeld](grunfeld) |
+| Grunfeld [?] | 34 | 1877-1898 | [Grunfeld](grunfeld) |
 | Grunhut [?] | 9 | 1881-1894 | [Grunhut](grunhut) |
 | Grunspan | 7 | 1878-1894 | [Grunspan](grunspan) |
 | Grunstein | 7 | 1883-1897 | [Grunstein](grunstein) |
