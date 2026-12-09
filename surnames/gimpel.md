@@ -5,7 +5,7 @@ description: "Index entries for the surname Gimpel in the Jewish civil registry 
 
 # Gimpel
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1877-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Gimpel in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Jozef | 1877 | 29 | 171 | 103 |  | [scan 43](../tarnow/55222/indexes/deaths-1877-1899/scan-043) | [scan 43](https://photos.szukajwarchiwach.gov.pl/8431e23e46ef4b39863054afbcffd9409ae01cf5d2d3de6310a4641c7579a9ca_max) |
+| Rubin | 1879 | 152 | 189 | 105 |  | [scan 44](../tarnow/55222/indexes/deaths-1877-1899/scan-044) | [scan 44](https://photos.szukajwarchiwach.gov.pl/295b8daa423a5eeda1cf3c3656d82a435e08d1ba3debf954468ec1006bec93a5_max) |
 
 [Back to the surname list](index)
