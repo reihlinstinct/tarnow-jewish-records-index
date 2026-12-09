@@ -5,7 +5,7 @@ description: "Index entries for the surname Mire in the Jewish civil registry of
 
 # Mire
 
-8 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -36,5 +36,6 @@ description: "Index entries for the surname Mire in the Jewish civil registry of
 | Chaim | 1892 | 247 | 187 | 239 | surname [?] given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
 | Ruchem  (checked) | 1897 | 119 | 159 | 243 | surname [?] given [?] | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
 | Moses Ser  (checked) | 1897 | 121 | 170 | 243 | surname [?] given [?] | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
+| Alter (: Jankel Joref :)  (checked) | 1899 | 46 | 274 | 245 | surname [?] given [?] | [scan 103](../tarnow/55222/indexes/deaths-1877-1899/scan-103) | [scan 103](https://photos.szukajwarchiwach.gov.pl/f2e2a085749588e984f07e8ebfb1262099491a9757ddf7bcbda33c4051f6971d_max) |
 
 [Back to the surname list](index)

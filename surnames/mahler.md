@@ -5,7 +5,7 @@ description: "Index entries for the surname Mahler in the Jewish civil registry 
 
 # Mahler
 
-7 index entries, deaths 1885-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1885-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,8 @@ description: "Index entries for the surname Mahler in the Jewish civil registry 
 | Rachel | 1894 | 337 | 104 | 241 | surname [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
 | Gitel | 1895 | 378 | 28 | 241 | surname [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
 | Lea | 1896 | 91 | 298 | 243 | surname [?] | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
+| Beila | 1898 | 164 | 103 | 244 | surname [?] given [?] | [scan 103](../tarnow/55222/indexes/deaths-1877-1899/scan-103) | [scan 103](https://photos.szukajwarchiwach.gov.pl/f2e2a085749588e984f07e8ebfb1262099491a9757ddf7bcbda33c4051f6971d_max) |
+| bez imienia (unnamed) | 1899 | 25 | 145 | 245 | surname [?] | [scan 103](../tarnow/55222/indexes/deaths-1877-1899/scan-103) | [scan 103](https://photos.szukajwarchiwach.gov.pl/f2e2a085749588e984f07e8ebfb1262099491a9757ddf7bcbda33c4051f6971d_max) |
+| Leou  (checked) | 1899 | 56 | 331 | 245 | surname [?] given [?] | [scan 103](../tarnow/55222/indexes/deaths-1877-1899/scan-103) | [scan 103](https://photos.szukajwarchiwach.gov.pl/f2e2a085749588e984f07e8ebfb1262099491a9757ddf7bcbda33c4051f6971d_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Metzger in the Jewish civil registry
 
 # Metzger
 
-16 index entries, deaths 1881-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+18 index entries, deaths 1881-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -44,5 +44,7 @@ description: "Index entries for the surname Metzger in the Jewish civil registry
 | Schifra | 1896 | 60 | 112 | 242 | given [?] | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
 | Chaim (checked) | 1897 | 103 | 62 | 243 |  | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
 | Jaros  (checked) | 1897 | 121 | 173 | 243 | given [?] | [scan 102](../tarnow/55222/indexes/deaths-1877-1899/scan-102) | [scan 102](https://photos.szukajwarchiwach.gov.pl/c38af571c88c21cdf3d95723fc13a766d1be6dbb9d8291ded0a7850ac04a06d1_max) |
+| Rechria | 1898 | 157 | 62 | 244 | surname [?] given [?] | [scan 103](../tarnow/55222/indexes/deaths-1877-1899/scan-103) | [scan 103](https://photos.szukajwarchiwach.gov.pl/f2e2a085749588e984f07e8ebfb1262099491a9757ddf7bcbda33c4051f6971d_max) |
+| Feiga | 1898 | 180 | 198 | 244 | surname [?] given [?] | [scan 103](../tarnow/55222/indexes/deaths-1877-1899/scan-103) | [scan 103](https://photos.szukajwarchiwach.gov.pl/f2e2a085749588e984f07e8ebfb1262099491a9757ddf7bcbda33c4051f6971d_max) |
 
 [Back to the surname list](index)

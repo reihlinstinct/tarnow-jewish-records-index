@@ -5,7 +5,7 @@ description: "Index entries for the surname Mikolajewicz in the Jewish civil reg
 
 # Mikolajewicz
 
-5 index entries, deaths 1878-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1878-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Mikolajewicz in the Jewish civil reg
 | Ruchel | 1889 | 89 | 191 | 237 | surname [?] given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 | Rachel | 1892 | 224 | 39 | 239 | surname [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
 | Izak | 1892 | 240 | 134 | 239 | given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
+| Jakob Izak  (checked) | 1898 | 192 | 270 | 244 | surname [?] given [?] | [scan 103](../tarnow/55222/indexes/deaths-1877-1899/scan-103) | [scan 103](https://photos.szukajwarchiwach.gov.pl/f2e2a085749588e984f07e8ebfb1262099491a9757ddf7bcbda33c4051f6971d_max) |
 
 [Back to the surname list](index)

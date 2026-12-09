@@ -5,7 +5,7 @@ description: "Index entries for the surname Mann in the Jewish civil registry of
 
 # Mann
 
-2 index entries, deaths 1881-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1881-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Mann in the Jewish civil registry of
 |---|---|---|---|---|---|---|---|
 | Hersch | 1881 | 10 | 1 | 231 | surname [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 | umarla bez imienia (died unnamed) | 1885 | 268 | 207 | 234 | surname [?] | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
+| Herman Moritz  (checked) | 1899 | 54 | 324 | 245 | surname [?] given [?] | [scan 103](../tarnow/55222/indexes/deaths-1877-1899/scan-103) | [scan 103](https://photos.szukajwarchiwach.gov.pl/f2e2a085749588e984f07e8ebfb1262099491a9757ddf7bcbda33c4051f6971d_max) |
 
 [Back to the surname list](index)
