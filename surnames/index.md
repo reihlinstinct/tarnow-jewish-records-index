@@ -268,7 +268,18 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Drucker | 5 | 1880-1891 | [Drucker](drucker) |
 | Durchschlag | 3 | 1877-1892 | [Durchschlag](durchschlag) |
 | Durst | 8 | 1877-1897 | [Durst](durst) |
+| Eberstark | 1 | 1877 | [Eberstark](eberstark) |
+| Ehrlich | 8 | 1878-1881 | [Ehrlich](ehrlich) |
+| Ehrman | 2 | 1879 | [Ehrman](ehrman) |
+| Eilband | 1 | 1879 | [Eilband](eilband) |
+| Einhorn | 2 | 1880 | [Einhorn](einhorn) |
+| Eisen | 2 | 1879-1881 | [Eisen](eisen) |
+| Eisenbach | 2 | 1879 | [Eisenbach](eisenbach) |
+| Eisenberg | 3 | 1877-1880 | [Eisenberg](eisenberg) |
+| Eisenschutz | 1 | 1877 | [Eisenschutz](eisenschutz) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
+| Ettinger | 2 | 1879 | [Ettinger](ettinger) |
+| Ezryl [?] | 1 | 1880 | [Ezryl](ezryl) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
