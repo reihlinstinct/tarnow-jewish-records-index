@@ -5,7 +5,7 @@ description: "Index entries for the surname Israel in the Jewish civil registry 
 
 # Israel
 
-2 index entries, deaths 1878-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1878-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,9 @@ description: "Index entries for the surname Israel in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Moses | 1878 | 109 | 250 | 151 | karty [?] | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
 | umarla bez imienia (died unnamed) | 1879 | 141 | 126 | 151 |  | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
+| Gitel | 1882 | 96 | 137 | 152 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Mayer | 1883 | 161 | 180 | 153 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Rachel | 1885 | 234 | 1 | 153 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Ester | 1885 | 239 | 33 | 153 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
 
 [Back to the surname list](index)

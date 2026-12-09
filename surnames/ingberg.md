@@ -5,7 +5,7 @@ description: "Index entries for the surname Ingberg in the Jewish civil registry
 
 # Ingberg
 
-2 index entries, deaths 1879-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1879-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,8 @@ description: "Index entries for the surname Ingberg in the Jewish civil registry
 |---|---|---|---|---|---|---|---|
 | Eidel | 1879 | 138 | 103 | 151 |  | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
 | Eidel | 1879 | 161 | 241 | 151 |  | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
+| Syma | 1880 | 199 | 185 | 152 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Mayer | 1880 | 213 | 230 | 152 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Ewa | 1883 | 166 | 207 | 153 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
 
 [Back to the surname list](index)

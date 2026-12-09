@@ -5,7 +5,7 @@ description: "Index entries for the surname Isall in the Jewish civil registry o
 
 # Isall
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1877-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,8 @@ description: "Index entries for the surname Isall in the Jewish civil registry o
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Taube (margin: Tom 8) | 1877 | 1 | 2 | 151 | surname [?] | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
+| Hirsch | 1880 | 181 | 76 | 152 | surname [?] | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Herman | 1882 | 17 | 59 | 152 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Marya Necha | 1885 | 277 | 261 | 153 | surname [?] given [?] | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
 
 [Back to the surname list](index)

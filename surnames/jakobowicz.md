@@ -5,7 +5,7 @@ description: "Index entries for the surname Jakobowicz in the Jewish civil regis
 
 # Jakobowicz
 
-5 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1877-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,11 @@ description: "Index entries for the surname Jakobowicz in the Jewish civil regis
 | Chaym | 1879 | 126 | 36 | 151 |  | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
 | Abraham Markus | 1879 | 138 | 108 | 151 |  | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
 | Benjamin | 1880 | 170 | 9 | 151 |  | [scan 64](../tarnow/55222/indexes/deaths-1877-1899/scan-064) | [scan 64](https://photos.szukajwarchiwach.gov.pl/86c134691c1cf8b7ab410313bb4fd63757db8df2114b517bbda175d72656d11d_max) |
+| Aron | 1881 | 2 | 69 | 152 | karty [?] | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Jozef | 1881 | 16 | 30 | 152 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Freude | 1881 | 53 | 261 | 152 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| umarla bez imienia (died unnamed) | 1882 | 129 | 304 | 153 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Lea | 1883 | 132 | 13 | 153 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Freiwet | 1883 | 144 | 88 | 153 | given [?] | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
 
 [Back to the surname list](index)

@@ -628,16 +628,30 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Hutmacher | 1 | 1877 | [Hutmacher](hutmacher) |
 | Hutner | 5 | 1888-1896 | [Hutner](hutner) |
 | Huttner | 3 | 1877-1883 | [Huttner](huttner) |
-| Iam [?] | 1 | 1879 | [Iam](iam) |
-| Ingber | 2 | 1877-1878 | [Ingber](ingber) |
-| Ingberg | 2 | 1879 | [Ingberg](ingberg) |
-| Isaak | 4 | 1877-1879 | [Isaak](isaak) |
-| Isall [?] | 1 | 1877 | [Isall](isall) |
-| Israel | 2 | 1878-1879 | [Israel](israel) |
-| Jachimowicz | 2 | 1877-1879 | [Jachimowicz](jachimowicz) |
-| Jakobowicz | 5 | 1877-1880 | [Jakobowicz](jakobowicz) |
+| Iam [?] | 3 | 1879-1884 | [Iam](iam) |
+| Iani [?] | 1 | 1880 | [Iani](iani) |
+| Igel [?] | 1 | 1883 | [Igel](igel) |
+| Ingber | 7 | 1877-1885 | [Ingber](ingber) |
+| Ingberg | 5 | 1879-1883 | [Ingberg](ingberg) |
+| Isaak | 6 | 1877-1883 | [Isaak](isaak) |
+| Isall [?] | 4 | 1877-1885 | [Isall](isall) |
+| Isalt [?] | 2 | 1881-1882 | [Isalt](isalt) |
+| Ise [?] | 1 | 1883 | [Ise](ise) |
+| Israel | 6 | 1878-1885 | [Israel](israel) |
+| Iszrik [?] | 1 | 1880 | [Iszrik](iszrik) |
+| Jachimowicz | 4 | 1877-1885 | [Jachimowicz](jachimowicz) |
+| Jakobowicz | 11 | 1877-1883 | [Jakobowicz](jakobowicz) |
+| Jallob [?] | 5 | 1882-1884 | [Jallob](jallob) |
+| Janek [?] | 1 | 1882 | [Janek](janek) |
+| Janof [?] | 1 | 1881 | [Janof](janof) |
+| Janowicz [?] | 1 | 1881 | [Janowicz](janowicz) |
+| Jasiob [?] | 1 | 1881 | [Jasiob](jasiob) |
+| Jaskel [?] | 1 | 1884 | [Jaskel](jaskel) |
+| Jattob [?] | 1 | 1881 | [Jattob](jattob) |
+| Jaul [?] | 1 | 1880 | [Jaul](jaul) |
 | Jochanowicz [?] | 2 | 1877-1878 | [Jochanowicz](jochanowicz) |
-| Joler [?] | 3 | 1877-1880 | [Joler](joler) |
+| Jogler [?] | 1 | 1885 | [Jogler](jogler) |
+| Joler [?] | 7 | 1877-1883 | [Joler](joler) |
 | Joz [?] | 1 | 1878 | [Joz](joz) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
 | Juttob [?] | 1 | 1879 | [Juttob](juttob) |
