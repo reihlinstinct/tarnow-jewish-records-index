@@ -5,7 +5,7 @@ description: "Index entries for the surname Kohl in the Jewish civil registry of
 
 # Kohl
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Kohl in the Jewish civil registry of
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Mayer Herz | 1877 | 26 | 156 | 167 | surname [?] | [scan 68](../tarnow/55222/indexes/deaths-1877-1899/scan-068) | [scan 68](https://photos.szukajwarchiwach.gov.pl/df97d5773f0edcba30abc0006baacbf927e7beba241e14c624711f82bc774834_max) |
+| Beila | 1897 | 106 | 82 | 193 | surname [?] | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
 
 [Back to the surname list](index)

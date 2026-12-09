@@ -5,7 +5,7 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 
 # Klein
 
-69 index entries, deaths 1877-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+74 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -97,5 +97,10 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 | Joja | 1894 | 361 | 248 | 190 | surname [?] given [?] | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
 | Abraham | 1895 | 380 | 39 | 191 |  | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
 | Beila | 1895 | 382 | 53 | 191 |  | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
+| Jonas | 1896 | 54 | 77 | 192 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
+| niezywo urodzone (stillborn) | 1896 | 58 | 99 | 192 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
+| umarla bez imienia (died unnamed) | 1896 | 58 | 100 | 192 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
+| umarla bez imienia (died unnamed) | 1897 | 114 | 130 | 193 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
+| Mindel | 1897 | 116 | 143 | 193 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
 
 [Back to the surname list](index)
