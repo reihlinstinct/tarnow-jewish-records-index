@@ -5,7 +5,7 @@ description: "Index entries for the surname Gross in the Jewish civil registry o
 
 # Gross
 
-12 index entries, deaths 1878-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+13 index entries, deaths 1878-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -40,5 +40,6 @@ description: "Index entries for the surname Gross in the Jewish civil registry o
 | Mirl | 1888 | 16 | 70 | 113 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
 | Chana Taube | 1888 | 23 | 114 | 114 |  | [scan 49](../tarnow/55222/indexes/deaths-1877-1899/scan-049) | [scan 49](https://photos.szukajwarchiwach.gov.pl/f2b0ca06ce1226eef050b663017554a6b0603150f26baa915ed806b573ffd62a_max) |
 | Dobra | 1889 | 99 | 251 | 115 |  | [scan 49](../tarnow/55222/indexes/deaths-1877-1899/scan-049) | [scan 49](https://photos.szukajwarchiwach.gov.pl/f2b0ca06ce1226eef050b663017554a6b0603150f26baa915ed806b573ffd62a_max) |
+| Beile | 1892 | 231 | 83 | 117 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
 
 [Back to the surname list](index)

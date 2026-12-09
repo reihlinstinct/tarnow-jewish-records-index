@@ -401,15 +401,16 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Fuks | 2 | 1877-1891 | [Fuks](fuks) |
 | Furstenzell | 1 | 1895 | [Furstenzell](furstenzell) |
 | Furstenzer | 1 | 1896 | [Furstenzer](furstenzer) |
-| Galicer [?] | 1 | 1877 | [Galicer](galicer) |
+| Galicer [?] | 2 | 1877-1892 | [Galicer](galicer) |
 | Gallus | 3 | 1880-1884 | [Gallus](gallus) |
 | Ganz [?] | 1 | 1887 | [Ganz](ganz) |
-| Garfunkel | 3 | 1880-1882 | [Garfunkel](garfunkel) |
+| Garfunkel | 4 | 1880-1892 | [Garfunkel](garfunkel) |
 | Gartenberg [?] | 1 | 1890 | [Gartenberg](gartenberg) |
 | Gartner | 3 | 1877-1887 | [Gartner](gartner) |
 | Gasper [?] | 1 | 1879 | [Gasper](gasper) |
-| Gast | 1 | 1881 | [Gast](gast) |
+| Gast | 2 | 1881-1892 | [Gast](gast) |
 | Gawrylewicz | 2 | 1889 | [Gawrylewicz](gawrylewicz) |
+| Gebel [?] | 1 | 1892 | [Gebel](gebel) |
 | Gehl [?] | 7 | 1879-1889 | [Gehl](gehl) |
 | Geigen [?] | 1 | 1880 | [Geigen](geigen) |
 | Geiger | 3 | 1877-1889 | [Geiger](geiger) |
@@ -419,6 +420,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Geler [?] | 1 | 1883 | [Geler](geler) |
 | Geller | 3 | 1878-1884 | [Geller](geller) |
 | Gelz [?] | 1 | 1877 | [Gelz](gelz) |
+| Geminder | 1 | 1891 | [Geminder](geminder) |
 | Gepfler [?] | 1 | 1881 | [Gepfler](gepfler) |
 | Gerst [?] | 1 | 1879 | [Gerst](gerst) |
 | Gerstein [?] | 4 | 1878-1889 | [Gerstein](gerstein) |
@@ -426,11 +428,11 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Gerstner [?] | 1 | 1879 | [Gerstner](gerstner) |
 | Gertler | 1 | 1882 | [Gertler](gertler) |
 | Gestring | 4 | 1877-1888 | [Gestring](gestring) |
-| Getz | 2 | 1880-1886 | [Getz](getz) |
+| Getz | 3 | 1880-1893 | [Getz](getz) |
 | Gewelber [?] | 1 | 1879 | [Gewelber](gewelber) |
-| Gewolb | 7 | 1879-1889 | [Gewolb](gewolb) |
+| Gewolb | 9 | 1879-1891 | [Gewolb](gewolb) |
 | Gewolber [?] | 1 | 1885 | [Gewolber](gewolber) |
-| Gewurz | 8 | 1877-1887 | [Gewurz](gewurz) |
+| Gewurz | 10 | 1877-1892 | [Gewurz](gewurz) |
 | Gewurzreich [?] | 1 | 1883 | [Gewurzreich](gewurzreich) |
 | Gies  Gieser [?] | 1 | 1887 | [Gies  Gieser](gies-gieser) |
 | Gimbel | 1 | 1887 | [Gimbel](gimbel) |
@@ -447,65 +449,67 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Glickmann | 1 | 1884 | [Glickmann](glickmann) |
 | Glinek [?] | 2 | 1885-1890 | [Glinek](glinek) |
 | Gluck | 2 | 1878-1886 | [Gluck](gluck) |
-| Goldberg | 16 | 1878-1890 | [Goldberg](goldberg) |
+| Goldberg | 18 | 1878-1892 | [Goldberg](goldberg) |
 | Goldberger | 1 | 1885 | [Goldberger](goldberger) |
 | Goldblatt | 2 | 1884-1890 | [Goldblatt](goldblatt) |
-| Goldfarb | 10 | 1877-1890 | [Goldfarb](goldfarb) |
+| Goldfarb | 11 | 1877-1891 | [Goldfarb](goldfarb) |
 | Goldfinger | 2 | 1885-1890 | [Goldfinger](goldfinger) |
 | Goldfried [?] | 1 | 1880 | [Goldfried](goldfried) |
-| Goldglanz | 2 | 1878-1879 | [Goldglanz](goldglanz) |
+| Goldglanz | 3 | 1878-1891 | [Goldglanz](goldglanz) |
 | Goldklang | 3 | 1881-1885 | [Goldklang](goldklang) |
-| Goldman | 5 | 1880-1888 | [Goldman](goldman) |
+| Goldman | 9 | 1880-1892 | [Goldman](goldman) |
 | Goldmann | 1 | 1880 | [Goldmann](goldmann) |
 | Goldner | 8 | 1877-1890 | [Goldner](goldner) |
 | Goldsand [?] | 4 | 1881-1887 | [Goldsand](goldsand) |
-| Goldstein | 10 | 1878-1889 | [Goldstein](goldstein) |
+| Goldstein | 11 | 1878-1891 | [Goldstein](goldstein) |
 | Goldwasser [?] | 6 | 1880-1890 | [Goldwasser](goldwasser) |
 | Goldwerth | 1 | 1882 | [Goldwerth](goldwerth) |
-| Goldzahler | 3 | 1879-1887 | [Goldzahler](goldzahler) |
+| Goldzahler | 4 | 1879-1892 | [Goldzahler](goldzahler) |
 | Gorgel [?] | 1 | 1882 | [Gorgel](gorgel) |
-| Gottlieb | 14 | 1877-1890 | [Gottlieb](gottlieb) |
+| Gottlieb | 15 | 1877-1892 | [Gottlieb](gottlieb) |
 | Gottlieb [margin note unreadable] | 1 | 1886 | [Gottlieb [margin note unreadable]](gottlieb-margin-note-unreadable) |
 | Grabarz [?] | 1 | 1880 | [Grabarz](grabarz) |
 | Grabkowicz | 6 | 1879-1887 | [Grabkowicz](grabkowicz) |
 | Grablich [?] | 1 | 1878 | [Grablich](grablich) |
 | Grabschrift [?] | 1 | 1886 | [Grabschrift](grabschrift) |
 | Granicer | 11 | 1880-1888 | [Granicer](granicer) |
+| Greisman | 1 | 1892 | [Greisman](greisman) |
 | Greismann | 3 | 1879-1886 | [Greismann](greismann) |
 | Greissmann | 2 | 1878-1881 | [Greissmann](greissmann) |
-| Gries | 1 | 1881 | [Gries](gries) |
+| Gries | 3 | 1881-1891 | [Gries](gries) |
 | Grobbuch [?] | 5 | 1881-1888 | [Grobbuch](grobbuch) |
 | Grobluch [?] | 1 | 1887 | [Grobluch](grobluch) |
 | Grobsbert [?] | 1 | 1880 | [Grobsbert](grobsbert) |
 | Grobschrift [?] | 1 | 1878 | [Grobschrift](grobschrift) |
 | Groder [?] | 1 | 1882 | [Groder](groder) |
 | Grosbart [?] | 1 | 1881 | [Grosbart](grosbart) |
-| Gross | 12 | 1878-1889 | [Gross](gross) |
+| Gross | 13 | 1878-1892 | [Gross](gross) |
 | Grossbard | 1 | 1883 | [Grossbard](grossbard) |
 | Grossbart | 1 | 1881 | [Grossbart](grossbart) |
 | Grossman | 1 | 1889 | [Grossman](grossman) |
-| Grun | 13 | 1877-1888 | [Grun](grun) |
+| Gruber | 2 | 1891-1892 | [Gruber](gruber) |
+| Grun | 15 | 1877-1892 | [Grun](grun) |
 | Grunbaum | 9 | 1877-1889 | [Grunbaum](grunbaum) |
 | Grunberg | 5 | 1882-1890 | [Grunberg](grunberg) |
 | Grunberger | 3 | 1880-1885 | [Grunberger](grunberger) |
-| Grunblatt | 2 | 1877-1880 | [Grunblatt](grunblatt) |
+| Grunblatt | 3 | 1877-1891 | [Grunblatt](grunblatt) |
 | Gruner | 1 | 1885 | [Gruner](gruner) |
 | Grunes [?] | 1 | 1880 | [Grunes](grunes) |
-| Grunfeld [?] | 20 | 1877-1890 | [Grunfeld](grunfeld) |
-| Grunhut [?] | 6 | 1881-1886 | [Grunhut](grunhut) |
+| Grunfeld [?] | 24 | 1877-1893 | [Grunfeld](grunfeld) |
+| Grunhut [?] | 8 | 1881-1892 | [Grunhut](grunhut) |
 | Grunspan | 6 | 1878-1890 | [Grunspan](grunspan) |
-| Grunstein | 2 | 1883-1887 | [Grunstein](grunstein) |
+| Grunstein | 4 | 1883-1893 | [Grunstein](grunstein) |
 | Grunwald | 1 | 1888 | [Grunwald](grunwald) |
 | Gruszwer [?] | 1 | 1883 | [Gruszwer](gruszwer) |
-| Grzyb | 3 | 1879-1890 | [Grzyb](grzyb) |
+| Grzyb | 4 | 1879-1891 | [Grzyb](grzyb) |
 | Gumprecht | 1 | 1883 | [Gumprecht](gumprecht) |
 | Gumreich [?] | 1 | 1890 | [Gumreich](gumreich) |
 | Gunz [?] | 1 | 1884 | [Gunz](gunz) |
 | Gurtler [?] | 1 | 1877 | [Gurtler](gurtler) |
 | Gutel [?] | 1 | 1882 | [Gutel](gutel) |
-| Gutenberg | 10 | 1881-1890 | [Gutenberg](gutenberg) |
+| Gutenberg | 13 | 1881-1892 | [Gutenberg](gutenberg) |
 | Guter [?] | 1 | 1882 | [Guter](guter) |
-| Gutman | 4 | 1881-1889 | [Gutman](gutman) |
+| Gutman | 5 | 1881-1892 | [Gutman](gutman) |
 | Gutwirth | 2 | 1879-1882 | [Gutwirth](gutwirth) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
