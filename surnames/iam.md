@@ -5,7 +5,7 @@ description: "Index entries for the surname Iam in the Jewish civil registry of 
 
 # Iam
 
-4 index entries, deaths 1879-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1879-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Iam in the Jewish civil registry of 
 | Michal | 1882 | 91 | 105 | 152 | surname [?] | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
 | Ruben | 1884 | 220 | 243 | 153 | surname [?] | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
 | Rachel | 1890 | 144 | 211 | 155 | surname [?] | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
+| Samuel | 1894 | 321 | 9 | 156 | surname [?] | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
 
 [Back to the surname list](index)

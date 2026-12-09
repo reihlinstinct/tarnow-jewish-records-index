@@ -5,7 +5,7 @@ description: "Index entries for the surname Jakobowicz in the Jewish civil regis
 
 # Jakobowicz
 
-16 index entries, deaths 1877-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -44,5 +44,8 @@ description: "Index entries for the surname Jakobowicz in the Jewish civil regis
 | Szeindel | 1888 | 56 | 302 | 155 |  | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
 | Mayer | 1889 | 85 | 165 | 155 |  | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
 | Mayer | 1891 | 179 | 125 | 155 |  | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
+| Sara | 1893 | 319 | 313 | 156 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| Marx Mayer | 1896 | 42 | 2 | 156 | given [?] | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| Sara | 1896 | 94 | 8 | 157 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Jakob in the Jewish civil registry o
 
 # Jakob
 
-1 index entry, deaths 1890-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1890-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Jakob in the Jewish civil registry o
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Israel | 1890 | 128 | 119 | 155 | surname [?] | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
+| Abraham | 1894 | 333 | 31 | 156 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| Herman Jozef (margin: Sam XII ) | 1899 | 4 | 24 | 157 | given [?] | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
 
 [Back to the surname list](index)

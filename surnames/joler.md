@@ -5,7 +5,7 @@ description: "Index entries for the surname Joler in the Jewish civil registry o
 
 # Joler
 
-9 index entries, deaths 1877-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1877-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,6 @@ description: "Index entries for the surname Joler in the Jewish civil registry o
 | Lea | 1883 | 140 | 65 | 153 |  | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
 | umarla bez imienia (died unnamed) | 1888 | 54 | 293 | 155 |  | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
 | umarla bez imienia (died unnamed) | 1891 | 172 | 83 | 155 |  | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
+| Leizer | 1895 | 20 | 235 | 156 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
 
 [Back to the surname list](index)

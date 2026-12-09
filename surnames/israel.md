@@ -5,7 +5,7 @@ description: "Index entries for the surname Israel in the Jewish civil registry 
 
 # Israel
 
-19 index entries, deaths 1878-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+27 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -47,5 +47,13 @@ description: "Index entries for the surname Israel in the Jewish civil registry 
 | Chaja Lea | 1892 | 265 | 286 | 155 |  | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
 | Tola Rachel | 1892 | 266 | 288 | 155 | given [?] | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
 | Dawid | 1893 | 281 | 86 | 155 |  | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
+| Ettel | 1893 | 283 | 97 | 156 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| Freude | 1893 | 285 | 98 | 156 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| Debora | 1895 | 6 | 152 | 156 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| Maurycy (: Wolf Mojzesz Leib :) | 1895 | 37 | 336 | 156 | given [?] | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| Dawid | 1895 | 379 | 35 | 156 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| Chaja | 1896 | 42 | 4 | 157 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| Ita Necha | 1897 | 100 | 48 | 157 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
+| bez imienia (without name) | 1899 | 38 | 225 | 157 |  | [scan 67](../tarnow/55222/indexes/deaths-1877-1899/scan-067) | [scan 67](https://photos.szukajwarchiwach.gov.pl/baf7110d49417e7cc2eacb4a5a958662979fd85522f7d02e28e12c82fe814ed2_max) |
 
 [Back to the surname list](index)
