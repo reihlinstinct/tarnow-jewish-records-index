@@ -5,7 +5,7 @@ description: "Index entries for the surname Grunhut in the Jewish civil registry
 
 # Grunhut
 
-8 index entries, deaths 1881-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1881-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -36,5 +36,6 @@ description: "Index entries for the surname Grunhut in the Jewish civil registry
 | Gnoga | 1886 | 300 | 93 | 112 | given [?] | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
 | Mojzesz Chaim | 1891 | 192 | 203 | 116 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
 | Eugenia (: Fryga :) | 1892 | 226 | 49 | 117 | given [?] | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
+| Gala | 1894 | 332 | 76 | 119 | given [?] | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
 
 [Back to the surname list](index)

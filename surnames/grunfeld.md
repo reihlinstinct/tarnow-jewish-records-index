@@ -5,7 +5,7 @@ description: "Index entries for the surname Grunfeld in the Jewish civil registr
 
 # Grunfeld
 
-24 index entries, deaths 1877-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+27 index entries, deaths 1877-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -52,5 +52,8 @@ description: "Index entries for the surname Grunfeld in the Jewish civil registr
 | Kopel | 1892 | 238 | 123 | 117 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
 | Eidel | 1892 | 252 | 208 | 117 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
 | Samuel | 1893 | 268 | 12 | 117 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
+| Chana | 1894 | 351 | 192 | 119 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
+| Leib | 1894 | 353 | 199 | 119 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
+| Izak | 1894 | 353 | 200 | 119 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
 
 [Back to the surname list](index)

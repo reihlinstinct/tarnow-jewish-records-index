@@ -5,7 +5,7 @@ description: "Index entries for the surname Goldman in the Jewish civil registry
 
 # Goldman
 
-9 index entries, deaths 1880-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+13 index entries, deaths 1880-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,9 @@ description: "Index entries for the surname Goldman in the Jewish civil registry
 | Chana | 1891 | 205 | 280 | 116 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
 | Abraham Abe | 1891 | 216 | 346 | 116 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
 | Aron | 1892 | 254 | 217 | 117 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
+| Syma | 1893 | 307 | 208 | 118 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
+| Abraham | 1894 | 326 | 39 | 118 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
+| Israel Ber | 1894 | 361 | 252 | 119 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
+| Chaim | 1894 | 366 | 280 | 119 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
 
 [Back to the surname list](index)
