@@ -5,7 +5,7 @@ description: "Index entries for the surname Grunberger in the Jewish civil regis
 
 # Grunberger
 
-2 index entries, deaths 1880-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1880-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Grunberger in the Jewish civil regis
 |---|---|---|---|---|---|---|---|
 | Jakob | 1880 | 220 | 310 | 106 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
 | Wolf | 1880 | 223 | 330 | 107 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
+| Leon | 1885 | 270 | 217 | 111 |  | [scan 47](../tarnow/55222/indexes/deaths-1877-1899/scan-047) | [scan 47](https://photos.szukajwarchiwach.gov.pl/ff93c9ecdb16247602e9cad21ea153ea598f3dc89af538c75469c60596b24dd2_max) |
 
 [Back to the surname list](index)

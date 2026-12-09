@@ -5,7 +5,7 @@ description: "Index entries for the surname Gewurz in the Jewish civil registry 
 
 # Gewurz
 
-4 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1877-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Gewurz in the Jewish civil registry 
 | Schaje | 1877 | 52 | 310 | 103 |  | [scan 43](../tarnow/55222/indexes/deaths-1877-1899/scan-043) | [scan 43](https://photos.szukajwarchiwach.gov.pl/8431e23e46ef4b39863054afbcffd9409ae01cf5d2d3de6310a4641c7579a9ca_max) |
 | Schulem | 1878 | 66 | 33 | 103 |  | [scan 43](../tarnow/55222/indexes/deaths-1877-1899/scan-043) | [scan 43](https://photos.szukajwarchiwach.gov.pl/8431e23e46ef4b39863054afbcffd9409ae01cf5d2d3de6310a4641c7579a9ca_max) |
 | Schulem | 1880 | 190 | 132 | 106 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
+| Dawid Leib | 1885 | 251 | 104 | 111 |  | [scan 47](../tarnow/55222/indexes/deaths-1877-1899/scan-047) | [scan 47](https://photos.szukajwarchiwach.gov.pl/ff93c9ecdb16247602e9cad21ea153ea598f3dc89af538c75469c60596b24dd2_max) |
 
 [Back to the surname list](index)

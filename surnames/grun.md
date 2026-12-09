@@ -5,7 +5,7 @@ description: "Index entries for the surname Grun in the Jewish civil registry of
 
 # Grun
 
-9 index entries, deaths 1877-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1877-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,6 @@ description: "Index entries for the surname Grun in the Jewish civil registry of
 | Kalmen | 1880 | 236 | 403 | 107 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
 | Chaym | 1881 | 47 | 226 | 108 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
 | Hersz | 1883 | 154 | 141 | 109 |  | [scan 46](../tarnow/55222/indexes/deaths-1877-1899/scan-046) | [scan 46](https://photos.szukajwarchiwach.gov.pl/bde63230dc055fc73b2dc4593ba4f3e3c4efb588a27cdf4aabfd49319b35caca_max) |
+| niezywo urodzone (stillborn) | 1885 | 249 | 95 | 111 |  | [scan 47](../tarnow/55222/indexes/deaths-1877-1899/scan-047) | [scan 47](https://photos.szukajwarchiwach.gov.pl/ff93c9ecdb16247602e9cad21ea153ea598f3dc89af538c75469c60596b24dd2_max) |
 
 [Back to the surname list](index)
