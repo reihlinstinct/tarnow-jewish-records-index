@@ -48,11 +48,12 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Ausenberg | 12 | 1888-1898 | [Ausenberg](ausenberg) |
 | Auskraut [?] | 1 | 1899 | [Auskraut](auskraut) |
 | Auster [?] | 1 | 1898 | [Auster](auster) |
+| Bader | 2 | 1890 | [Bader](bader) |
 | Bakelhamer [?] | 1 | 1895 | [Bakelhamer](bakelhamer) |
-| Balamut | 5 | 1879-1888 | [Balamut](balamut) |
+| Balamut | 6 | 1879-1890 | [Balamut](balamut) |
 | Balat [?] | 1 | 1884 | [Balat](balat) |
 | Baldinger | 1 | 1898 | [Baldinger](baldinger) |
-| Balsam | 23 | 1880-1899 | [Balsam](balsam) |
+| Balsam | 24 | 1880-1899 | [Balsam](balsam) |
 | Bamberg [?] | 1 | 1881 | [Bamberg](bamberg) |
 | Ban | 2 | 1898 | [Ban](ban) |
 | Bandien [?] | 1 | 1879 | [Bandien](bandien) |
@@ -60,17 +61,17 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Bareleck [?] | 1 | 1878 | [Bareleck](bareleck) |
 | Barenberg | 1 | 1887 | [Barenberg](barenberg) |
 | Barenhirsch | 1 | 1897 | [Barenhirsch](barenhirsch) |
-| Baron | 13 | 1880-1898 | [Baron](baron) |
-| Basler [?] | 4 | 1878-1899 | [Basler](basler) |
+| Baron | 15 | 1880-1898 | [Baron](baron) |
+| Basler [?] | 5 | 1878-1899 | [Basler](basler) |
 | Bass [?] | 1 | 1886 | [Bass](bass) |
 | Batist [?] | 1 | 1896 | [Batist](batist) |
 | Battist | 8 | 1878-1899 | [Battist](battist) |
-| Bau | 4 | 1886-1888 | [Bau](bau) |
+| Bau | 5 | 1886-1890 | [Bau](bau) |
 | Baud [?] | 1 | 1895 | [Baud](baud) |
 | Bauder [?] | 5 | 1880-1898 | [Bauder](bauder) |
 | Bauenfreund [?] | 3 | 1882-1895 | [Bauenfreund](bauenfreund) |
-| Baum | 17 | 1877-1897 | [Baum](baum) |
-| Bauman | 1 | 1898 | [Bauman](bauman) |
+| Baum | 18 | 1877-1897 | [Baum](baum) |
+| Bauman | 2 | 1890-1898 | [Bauman](bauman) |
 | Baumann [?] | 1 | 1880 | [Baumann](baumann) |
 | Baumfeld | 1 | 1899 | [Baumfeld](baumfeld) |
 | Baumgarten | 2 | 1880-1887 | [Baumgarten](baumgarten) |
@@ -79,32 +80,33 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Becher | 2 | 1897 | [Becher](becher) |
 | Beer | 12 | 1878-1899 | [Beer](beer) |
 | Bein [?] | 2 | 1880-1882 | [Bein](bein) |
-| Beitsch | 4 | 1884-1899 | [Beitsch](beitsch) |
+| Beitsch | 5 | 1884-1899 | [Beitsch](beitsch) |
 | Belamut | 1 | 1877 | [Belamut](belamut) |
-| Bell [?] | 1 | 1896 | [Bell](bell) |
+| Bell [?] | 2 | 1890-1896 | [Bell](bell) |
 | Bellerman | 1 | 1889 | [Bellerman](bellerman) |
 | Bellermann | 2 | 1884-1899 | [Bellermann](bellermann) |
 | Bendel | 1 | 1886 | [Bendel](bendel) |
-| Bender | 8 | 1878-1899 | [Bender](bender) |
+| Bender | 9 | 1878-1899 | [Bender](bender) |
 | Bendholz | 1 | 1896 | [Bendholz](bendholz) |
+| Bendiner | 1 | 1889 | [Bendiner](bendiner) |
 | Ber [?] | 10 | 1879-1898 | [Ber](ber) |
 | Berdiner [?] | 1 | 1885 | [Berdiner](berdiner) |
 | Berenberg | 1 | 1897 | [Berenberg](berenberg) |
 | Berenhirsch | 1 | 1899 | [Berenhirsch](berenhirsch) |
-| Berger [?] | 19 | 1877-1898 | [Berger](berger) |
+| Berger [?] | 20 | 1877-1898 | [Berger](berger) |
 | Bergknap [?] | 1 | 1880 | [Bergknap](bergknap) |
 | Berglas | 1 | 1899 | [Berglas](berglas) |
 | Bergman | 3 | 1880-1897 | [Bergman](bergman) |
 | Bergofen [?] | 1 | 1887 | [Bergofen](bergofen) |
 | Berkelhamer | 15 | 1877-1899 | [Berkelhamer](berkelhamer) |
 | Berkowicz | 5 | 1883-1889 | [Berkowicz](berkowicz) |
-| Bernstein | 15 | 1882-1899 | [Bernstein](bernstein) |
+| Bernstein | 16 | 1882-1899 | [Bernstein](bernstein) |
 | Berschm [?] | 1 | 1884 | [Berschm](berschm) |
 | Bertkowicz [?] | 4 | 1879-1880 | [Bertkowicz](bertkowicz) |
 | Berustein [?] | 2 | 1896 | [Berustein](berustein) |
 | Betrubnis [?] | 1 | 1899 | [Betrubnis](betrubnis) |
 | Bett [?] | 1 | 1880 | [Bett](bett) |
-| Bibelman | 8 | 1884-1898 | [Bibelman](bibelman) |
+| Bibelman | 10 | 1884-1898 | [Bibelman](bibelman) |
 | Biber | 2 | 1879-1886 | [Biber](biber) |
 | Bider [?] | 1 | 1896 | [Bider](bider) |
 | Bidner [?] | 1 | 1884 | [Bidner](bidner) |
@@ -113,26 +115,28 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Biegeleisen [?] | 1 | 1897 | [Biegeleisen](biegeleisen) |
 | Bien [?] | 1 | 1882 | [Bien](bien) |
 | Bienenstock | 9 | 1877-1899 | [Bienenstock](bienenstock) |
-| Bier | 3 | 1884-1897 | [Bier](bier) |
-| Bierer [?] | 4 | 1877-1897 | [Bierer](bierer) |
+| Bier | 4 | 1884-1897 | [Bier](bier) |
+| Bierer [?] | 5 | 1877-1897 | [Bierer](bierer) |
 | Bigajer | 1 | 1882 | [Bigajer](bigajer) |
 | Bild [?] | 6 | 1878-1898 | [Bild](bild) |
 | Bilfeld | 2 | 1897-1898 | [Bilfeld](bilfeld) |
 | Bilkerman [?] | 1 | 1879 | [Bilkerman](bilkerman) |
 | Bion [?] | 1 | 1899 | [Bion](bion) |
 | Birn [?] | 2 | 1884-1896 | [Birn](birn) |
-| Birnbaum | 1 | 1878 | [Birnbaum](birnbaum) |
+| Birnbaum | 2 | 1878-1890 | [Birnbaum](birnbaum) |
 | Birnberg [?] | 1 | 1883 | [Birnberg](birnberg) |
 | Bisgajer | 3 | 1895 | [Bisgajer](bisgajer) |
 | Blas [?] | 1 | 1883 | [Blas](blas) |
 | Blasbalg | 5 | 1877-1883 | [Blasbalg](blasbalg) |
 | Blasberg | 2 | 1880 | [Blasberg](blasberg) |
 | Blasenstein [?] | 1 | 1898 | [Blasenstein](blasenstein) |
-| Blatt | 29 | 1877-1899 | [Blatt](blatt) |
+| Blaser | 1 | 1889 | [Blaser](blaser) |
+| Blasterter [?] | 1 | 1890 | [Blasterter](blasterter) |
+| Blatt | 30 | 1877-1899 | [Blatt](blatt) |
 | Blaubalg | 1 | 1880 | [Blaubalg](blaubalg) |
-| Blaugrund | 4 | 1878-1882 | [Blaugrund](blaugrund) |
+| Blaugrund | 5 | 1878-1890 | [Blaugrund](blaugrund) |
 | Blaumer | 5 | 1880-1889 | [Blaumer](blaumer) |
-| Blaustein | 3 | 1878-1895 | [Blaustein](blaustein) |
+| Blaustein | 4 | 1878-1895 | [Blaustein](blaustein) |
 | Blauttol [?] | 1 | 1883 | [Blauttol](blauttol) |
 | Blech | 1 | 1879 | [Blech](blech) |
 | Blecheisen [?] | 13 | 1877-1898 | [Blecheisen](blecheisen) |
@@ -145,29 +149,30 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Blonder [?] | 4 | 1880-1883 | [Blonder](blonder) |
 | Blum | 1 | 1899 | [Blum](blum) |
 | Blumenberg | 1 | 1883 | [Blumenberg](blumenberg) |
-| Blumenfeld | 7 | 1878-1895 | [Blumenfeld](blumenfeld) |
-| Blumenkranz | 6 | 1877-1897 | [Blumenkranz](blumenkranz) |
+| Blumenfeld | 8 | 1878-1895 | [Blumenfeld](blumenfeld) |
+| Blumenkranz | 7 | 1877-1897 | [Blumenkranz](blumenkranz) |
 | Blumler [?] | 1 | 1880 | [Blumler](blumler) |
-| Blumner | 9 | 1879-1897 | [Blumner](blumner) |
+| Blumner | 11 | 1879-1897 | [Blumner](blumner) |
 | Blutman | 6 | 1877-1885 | [Blutman](blutman) |
 | Bobrer [?] | 1 | 1880 | [Bobrer](bobrer) |
 | Bochner | 2 | 1895 | [Bochner](bochner) |
-| Bogen | 2 | 1898 | [Bogen](bogen) |
+| Bogen | 3 | 1890-1898 | [Bogen](bogen) |
 | Bohn [?] | 1 | 1884 | [Bohn](bohn) |
 | Bolk [?] | 3 | 1882-1895 | [Bolk](bolk) |
 | Bolner [?] | 1 | 1879 | [Bolner](bolner) |
-| Bonat [?] | 6 | 1878-1889 | [Bonat](bonat) |
+| Bonat [?] | 8 | 1878-1890 | [Bonat](bonat) |
 | Bonet [?] | 1 | 1881 | [Bonet](bonet) |
 | Borgenicht | 4 | 1895-1899 | [Borgenicht](borgenicht) |
 | Borsahn [?] | 1 | 1878 | [Borsahn](borsahn) |
 | Boyer [?] | 1 | 1897 | [Boyer](boyer) |
-| Braf [?] | 1 | 1895 | [Braf](braf) |
+| Braf [?] | 2 | 1890-1895 | [Braf](braf) |
+| Brandes | 1 | 1889 | [Brandes](brandes) |
 | Brandman | 1 | 1883 | [Brandman](brandman) |
 | Brandstatter | 6 | 1878-1899 | [Brandstatter](brandstatter) |
-| Brandstetter | 4 | 1885-1888 | [Brandstetter](brandstetter) |
+| Brandstetter | 5 | 1885-1890 | [Brandstetter](brandstetter) |
 | Brandt  / Niela [?] | 1 | 1898 | [Brandt  / Niela](brandt-niela) |
-| Braud [?] | 1 | 1878 | [Braud](braud) |
-| Braun | 14 | 1877-1899 | [Braun](braun) |
+| Braud [?] | 4 | 1878-1890 | [Braud](braud) |
+| Braun | 15 | 1877-1899 | [Braun](braun) |
 | Braun oder Bibelman [?] | 1 | 1895 | [Braun oder Bibelman](braun-oder-bibelman) |
 | Braund [?] | 11 | 1880-1899 | [Braund](braund) |
 | Brauner | 1 | 1896 | [Brauner](brauner) |
@@ -175,8 +180,9 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Braunstatter | 2 | 1898 | [Braunstatter](braunstatter) |
 | Braunstetter [?] | 1 | 1897 | [Braunstetter](braunstetter) |
 | Braustein [?] | 1 | 1879 | [Braustein](braustein) |
-| Braw | 21 | 1877-1899 | [Braw](braw) |
+| Braw | 22 | 1877-1899 | [Braw](braw) |
 | Bredheim [?] | 1 | 1886 | [Bredheim](bredheim) |
+| Bredman | 1 | 1889 | [Bredman](bredman) |
 | Brenner | 12 | 1877-1899 | [Brenner](brenner) |
 | Bresel [?] | 1 | 1896 | [Bresel](bresel) |
 | Bresla [?] | 1 | 1898 | [Bresla](bresla) |
@@ -189,17 +195,18 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Bryl [?] | 6 | 1880-1898 | [Bryl](bryl) |
 | Brytl [?] | 1 | 1878 | [Brytl](brytl) |
 | Buch | 4 | 1881-1897 | [Buch](buch) |
-| Buchholz | 1 | 1877 | [Buchholz](buchholz) |
+| Buchholz | 2 | 1877-1889 | [Buchholz](buchholz) |
+| Buchman | 1 | 1890 | [Buchman](buchman) |
 | Buchs [?] | 1 | 1889 | [Buchs](buchs) |
 | Budziner [?] | 1 | 1883 | [Budziner](budziner) |
 | Bun [?] | 1 | 1878 | [Bun](bun) |
 | Burdach | 2 | 1882-1897 | [Burdach](burdach) |
 | Burg | 3 | 1888-1896 | [Burg](burg) |
-| Burstyn [?] | 1 | 1895 | [Burstyn](burstyn) |
+| Burstyn [?] | 2 | 1890-1895 | [Burstyn](burstyn) |
 | Burzaer [?] | 1 | 1895 | [Burzaer](burzaer) |
 | Busler [?] | 1 | 1884 | [Busler](busler) |
 | Butterfass | 3 | 1882-1888 | [Butterfass](butterfass) |
-| Butterman | 5 | 1880-1897 | [Butterman](butterman) |
+| Butterman | 7 | 1880-1897 | [Butterman](butterman) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
