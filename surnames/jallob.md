@@ -5,7 +5,7 @@ description: "Index entries for the surname Jallob in the Jewish civil registry 
 
 # Jallob
 
-5 index entries, deaths 1882-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1882-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,10 @@ description: "Index entries for the surname Jallob in the Jewish civil registry 
 | Sura Gitel | 1883 | 144 | 84 | 153 | surname [?] | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
 | Berl | 1883 | 173 | 250 | 153 | surname [?] | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
 | Niche | 1884 | 232 | 296 | 153 | surname [?] given [?] | [scan 65](../tarnow/55222/indexes/deaths-1877-1899/scan-065) | [scan 65](https://photos.szukajwarchiwach.gov.pl/9b742817cea98421927abeb193b9cbda901eb79859bc06674879ec01124bda65_max) |
+| Jallob | 1886 | 282 | 189 | 154 | surname [?] given [?] | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
+| Leizer | 1886 | 320 | 211 | 154 | surname [?] | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
+| Chaim | 1887 | 360 | 169 | 154 | surname [?] | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
+| Izak (both marked "alle") | 1888 | 13 | 51 | 154 | surname [?] | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
+| Gitel | 1888 | 33 | 173 | 155 | surname [?] | [scan 66](../tarnow/55222/indexes/deaths-1877-1899/scan-066) | [scan 66](https://photos.szukajwarchiwach.gov.pl/5c1d45ee344cca3fc99fdb68ff37c9b19821117dcd928650096ebe1d425ca92d_max) |
 
 [Back to the surname list](index)

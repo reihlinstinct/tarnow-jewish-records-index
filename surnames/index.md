@@ -628,32 +628,44 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Hutmacher | 1 | 1877 | [Hutmacher](hutmacher) |
 | Hutner | 5 | 1888-1896 | [Hutner](hutner) |
 | Huttner | 3 | 1877-1883 | [Huttner](huttner) |
-| Iam [?] | 3 | 1879-1884 | [Iam](iam) |
+| Iam [?] | 4 | 1879-1890 | [Iam](iam) |
 | Iani [?] | 1 | 1880 | [Iani](iani) |
 | Igel [?] | 1 | 1883 | [Igel](igel) |
-| Ingber | 7 | 1877-1885 | [Ingber](ingber) |
+| Ingber | 11 | 1877-1893 | [Ingber](ingber) |
 | Ingberg | 5 | 1879-1883 | [Ingberg](ingberg) |
+| Irem [?] | 1 | 1888 | [Irem](irem) |
 | Isaak | 6 | 1877-1883 | [Isaak](isaak) |
-| Isall [?] | 4 | 1877-1885 | [Isall](isall) |
+| Isall [?] | 10 | 1877-1891 | [Isall](isall) |
 | Isalt [?] | 2 | 1881-1882 | [Isalt](isalt) |
+| Isariel [?] | 1 | 1888 | [Isariel](isariel) |
 | Ise [?] | 1 | 1883 | [Ise](ise) |
-| Israel | 6 | 1878-1885 | [Israel](israel) |
+| Israel | 19 | 1878-1893 | [Israel](israel) |
 | Iszrik [?] | 1 | 1880 | [Iszrik](iszrik) |
-| Jachimowicz | 4 | 1877-1885 | [Jachimowicz](jachimowicz) |
-| Jakobowicz | 11 | 1877-1883 | [Jakobowicz](jakobowicz) |
-| Jallob [?] | 5 | 1882-1884 | [Jallob](jallob) |
+| Jablewer [?] | 1 | 1887 | [Jablewer](jablewer) |
+| Jabloner [?] | 1 | 1892 | [Jabloner](jabloner) |
+| Jachimowicz | 7 | 1877-1892 | [Jachimowicz](jachimowicz) |
+| Jager [?] | 1 | 1887 | [Jager](jager) |
+| Jakob [?] | 1 | 1890 | [Jakob](jakob) |
+| Jakobowicz | 16 | 1877-1891 | [Jakobowicz](jakobowicz) |
+| Jakobsohn [?] | 2 | 1888-1889 | [Jakobsohn](jakobsohn) |
+| Jallob [?] | 10 | 1882-1888 | [Jallob](jallob) |
 | Janek [?] | 1 | 1882 | [Janek](janek) |
+| Janew [?] | 1 | 1887 | [Janew](janew) |
 | Janof [?] | 1 | 1881 | [Janof](janof) |
 | Janowicz [?] | 1 | 1881 | [Janowicz](janowicz) |
+| Janowitz [?] | 1 | 1892 | [Janowitz](janowitz) |
 | Jasiob [?] | 1 | 1881 | [Jasiob](jasiob) |
 | Jaskel [?] | 1 | 1884 | [Jaskel](jaskel) |
 | Jattob [?] | 1 | 1881 | [Jattob](jattob) |
 | Jaul [?] | 1 | 1880 | [Jaul](jaul) |
+| Jendling [?] | 1 | 1887 | [Jendling](jendling) |
 | Jochanowicz [?] | 2 | 1877-1878 | [Jochanowicz](jochanowicz) |
 | Jogler [?] | 1 | 1885 | [Jogler](jogler) |
-| Joler [?] | 7 | 1877-1883 | [Joler](joler) |
+| Joler [?] | 9 | 1877-1891 | [Joler](joler) |
+| Jollowicz [?] | 1 | 1888 | [Jollowicz](jollowicz) |
 | Joz [?] | 1 | 1878 | [Joz](joz) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
+| Jus [?] | 1 | 1887 | [Jus](jus) |
 | Juttob [?] | 1 | 1879 | [Juttob](juttob) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
