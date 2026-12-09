@@ -5,7 +5,7 @@ description: "Index entries for the surname Fisch in the Jewish civil registry o
 
 # Fisch
 
-17 index entries, deaths 1877-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+21 index entries, deaths 1877-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -45,5 +45,9 @@ description: "Index entries for the surname Fisch in the Jewish civil registry o
 | Mayer | 1890 | 118 | 58 | 88 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
 | Fischel | 1890 | 123 | 85 | 89 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
 | Gitel | 1890 | 128 | 118 | 89 |  | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
+| Elias | 1891 | 211 | 317 | 90 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
+| Rywka | 1892 | 228 | 63 | 90 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
+| Kreindel | 1892 | 230 | 75 | 90 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
+| Chana | 1893 | 273 | 41 | 91 |  | [scan 38](../tarnow/55222/indexes/deaths-1877-1899/scan-038) | [scan 38](https://photos.szukajwarchiwach.gov.pl/841def14d2d32fa69db82955a7fc1497ccfb4f28d10dde63ec2de78a30ec2f6d_max) |
 
 [Back to the surname list](index)
