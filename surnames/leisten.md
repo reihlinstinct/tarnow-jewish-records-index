@@ -5,7 +5,7 @@ description: "Index entries for the surname Leisten in the Jewish civil registry
 
 # Leisten
 
-4 index entries, deaths 1877-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1877-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Leisten in the Jewish civil registry
 | Chachel | 1877 | 17 | 100 | 205 | given [?] | [scan 84](../tarnow/55222/indexes/deaths-1877-1899/scan-084) | [scan 84](https://photos.szukajwarchiwach.gov.pl/004470ca49a14cf0dc23f0f8ddbb2f1cbab0eef22514775dc77158fc393d2b06_max) |
 | Rijotta | 1879 | 154 | 203 | 207 | surname [?] given [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
 | Salomon | 1883 | 139 | 55 | 211 | surname [?] | [scan 87](../tarnow/55222/indexes/deaths-1877-1899/scan-087) | [scan 87](https://photos.szukajwarchiwach.gov.pl/0136ff788a3d15e57a19773cc2be8aa46a6cd1d11e8b9c0707a91eba80d81187_max) |
+| Leizer | 1886 | 290 | 34 | 213 |  | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
 
 [Back to the surname list](index)

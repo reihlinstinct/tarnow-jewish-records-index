@@ -5,7 +5,7 @@ description: "Index entries for the surname Langer in the Jewish civil registry 
 
 # Langer
 
-2 index entries, deaths 1878-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1878-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,8 @@ description: "Index entries for the surname Langer in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Jehaje Itzig | 1878 | 65 | 29 | 205 | surname [?] given [?] | [scan 84](../tarnow/55222/indexes/deaths-1877-1899/scan-084) | [scan 84](https://photos.szukajwarchiwach.gov.pl/004470ca49a14cf0dc23f0f8ddbb2f1cbab0eef22514775dc77158fc393d2b06_max) |
 | Marci | 1879 | 136 | 98 | 207 | given [?] | [scan 85](../tarnow/55222/indexes/deaths-1877-1899/scan-085) | [scan 85](https://photos.szukajwarchiwach.gov.pl/6f436c1b6148150c1a2a1196ce6f50ea497e33f35260f0e1fe2de52d284539d9_max) |
+| Amalia | 1884 | 182 | 47 | 212 | given [?] | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
+| Leib | 1884 | 182 | 48 | 212 |  | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
+| Ruben | 1884 | 221 | 280 | 212 | given [?] | [scan 88](../tarnow/55222/indexes/deaths-1877-1899/scan-088) | [scan 88](https://photos.szukajwarchiwach.gov.pl/e4c9b8a68b8e6d9bdd879625a966257edd15eb21b0d012226683d51c9fae54d9_max) |
 
 [Back to the surname list](index)
