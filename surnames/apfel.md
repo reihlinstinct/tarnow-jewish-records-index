@@ -5,7 +5,7 @@ description: "Index entries for the surname Apfel in the Jewish civil registry o
 
 # Apfel
 
-4 index entries, deaths 1889-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1889-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,7 @@ description: "Index entries for the surname Apfel in the Jewish civil registry o
 | Mayer Hirsz | 1890 | 114 | 31 | 2 |  | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
 | Sabina | 1890 | 127 | 110 | 2 |  | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
 | Ernestyna Amalia (: Mattka  :) | 1890 | 151 | 253 | 2 | given [?] | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
+| Franciszka (: Sara :) | 1894 | 365 | 272 | 4 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| Chana | 1895 | 30 | 297 | 4 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
 
 [Back to the surname list](index)

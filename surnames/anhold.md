@@ -5,7 +5,7 @@ description: "Index entries for the surname Anhold in the Jewish civil registry 
 
 # Anhold
 
-1 index entry, deaths 1889-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1889-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Anhold in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Chaskel | 1889 | 67 | 60 | 1 | surname [?] | [scan 4](../tarnow/55222/indexes/deaths-1877-1899/scan-004) | [scan 4](https://photos.szukajwarchiwach.gov.pl/1688a0842be7d184a6adba7e49b0185f53c6e53c4ebc2cb09facd15aad909707_max) |
+| Pinkas | 1899 | 10 | 56 | 5 | surname [?] | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
 
 [Back to the surname list](index)

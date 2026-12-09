@@ -5,7 +5,7 @@ description: "Index entries for the surname Ausenberg in the Jewish civil regist
 
 # Ausenberg
 
-7 index entries, deaths 1888-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+12 index entries, deaths 1888-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,10 @@ description: "Index entries for the surname Ausenberg in the Jewish civil regist
 | Lea | 1892 | 241 | 139 | 3 |  | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
 | Israel Chaim | 1893 | 299 | 195 | 3 |  | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
 | Izak | 1894 | 335 | 91 | 3 |  | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
+| Chaja Sara | 1894 | 363 | 260 | 4 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| Chana | 1895 | 26 | 275 | 4 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| Rywka | 1895 | 387 | 83 | 4 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| Elias | 1897 | 143 | 299 | 5 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| Dwora | 1898 | 191 | 264 | 5 | given [?] | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
 
 [Back to the surname list](index)

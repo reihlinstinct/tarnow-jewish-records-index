@@ -5,7 +5,7 @@ description: "Index entries for the surname Abend in the Jewish civil registry o
 
 # Abend
 
-3 index entries, deaths 1888-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1888-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,7 @@ description: "Index entries for the surname Abend in the Jewish civil registry o
 | Leib | 1888 | 51 | 276 | 1 |  | [scan 4](../tarnow/55222/indexes/deaths-1877-1899/scan-004) | [scan 4](https://photos.szukajwarchiwach.gov.pl/1688a0842be7d184a6adba7e49b0185f53c6e53c4ebc2cb09facd15aad909707_max) |
 | Perl | 1889 | 64 | 39 | 1 |  | [scan 4](../tarnow/55222/indexes/deaths-1877-1899/scan-004) | [scan 4](https://photos.szukajwarchiwach.gov.pl/1688a0842be7d184a6adba7e49b0185f53c6e53c4ebc2cb09facd15aad909707_max) |
 | Sucher | 1892 | 226 | 51 | 3 | given [?] | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
+| Feiga | 1896 | 70 | 174 | 4 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| umarla bez imienia (died unnamed) | 1899 | 54 | 323 | 5 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Alban in the Jewish civil registry o
 
 # Alban
 
-2 index entries, deaths 1889-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1889-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,8 @@ description: "Index entries for the surname Alban in the Jewish civil registry o
 |---|---|---|---|---|---|---|---|
 | Chana Rywka | 1889 | 87 | 180 | 2 |  | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
 | Meilech | 1890 | 139 | 184 | 2 |  | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
+| Leib | 1894 | 352 | 194 | 4 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| Mojzesz | 1897 | 139 | 277 | 5 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| Feiga | 1898 | 191 | 265 | 5 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
 
 [Back to the surname list](index)

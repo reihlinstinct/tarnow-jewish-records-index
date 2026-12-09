@@ -5,7 +5,7 @@ description: "Index entries for the surname Auber in the Jewish civil registry o
 
 # Auber
 
-3 index entries, deaths 1888-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1888-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,8 @@ description: "Index entries for the surname Auber in the Jewish civil registry o
 | Jakob | 1888 | 51 | 280 | 1 | surname [?] | [scan 4](../tarnow/55222/indexes/deaths-1877-1899/scan-004) | [scan 4](https://photos.szukajwarchiwach.gov.pl/1688a0842be7d184a6adba7e49b0185f53c6e53c4ebc2cb09facd15aad909707_max) |
 | Leib | 1889 | 80 | 138 | 2 |  | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
 | niezywo urodzone (stillborn) | 1891 | 188 | 180 | 2 |  | [scan 5](../tarnow/55222/indexes/deaths-1877-1899/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/d0264b1bbfd01474059b8bedd8af9f0f75323278d8b9bb38c6ada9fe43f32701_max) |
+| Irena | 1895 | 34 | 322 | 4 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| umarla bez imienia (died unnamed) | 1898 | 163 | 97 | 5 |  | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
+| umarla bez imienia (died unnamed) | 1899 | 6 | 33 | 5 | surname [?] | [scan 6](../tarnow/55222/indexes/deaths-1877-1899/scan-006) | [scan 6](https://photos.szukajwarchiwach.gov.pl/379abe3b396ded388948a203778d3a7a05f85b10cdb27614d67ff384ea0c0449_max) |
 
 [Back to the surname list](index)

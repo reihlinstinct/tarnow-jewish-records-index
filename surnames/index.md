@@ -9,35 +9,43 @@ Every surname spelling as written in the index. Variants of one name stay separa
 
 | Surname | Entries | Years | Page |
 |---|---|---|---|
-| Abend | 3 | 1888-1892 | [Abend](abend) |
+| Abend | 5 | 1888-1899 | [Abend](abend) |
 | Ablerman [?] | 1 | 1888 | [Ablerman](ablerman) |
-| Abraham | 6 | 1887-1889 | [Abraham](abraham) |
+| Abraham | 10 | 1887-1899 | [Abraham](abraham) |
 | Abrahamer | 1 | 1890 | [Abrahamer](abrahamer) |
 | Abrisch [?] | 1 | 1889 | [Abrisch](abrisch) |
 | Aczer [?] | 2 | 1889-1892 | [Aczer](aczer) |
-| Adler | 5 | 1889-1893 | [Adler](adler) |
+| Adler | 10 | 1889-1899 | [Adler](adler) |
+| Adwollat [?] | 1 | 1895 | [Adwollat](adwollat) |
 | Aeber [?] | 1 | 1891 | [Aeber](aeber) |
-| Alban | 2 | 1889-1890 | [Alban](alban) |
+| Alban | 5 | 1889-1898 | [Alban](alban) |
 | Alband [?] | 2 | 1888-1889 | [Alband](alband) |
+| Alberman lub Aberman [?] | 1 | 1897 | [Alberman lub Aberman](alberman-lub-aberman) |
 | Albert | 1 | 1892 | [Albert](albert) |
 | Alster | 1 | 1890 | [Alster](alster) |
-| Altschiller | 2 | 1889 | [Altschiller](altschiller) |
-| Amsterdam | 1 | 1893 | [Amsterdam](amsterdam) |
-| Anhold [?] | 1 | 1889 | [Anhold](anhold) |
-| Anisfeld [?] | 1 | 1892 | [Anisfeld](anisfeld) |
-| Apfel | 4 | 1889-1890 | [Apfel](apfel) |
+| Altermann [?] | 1 | 1896 | [Altermann](altermann) |
+| Altschiller | 4 | 1889-1895 | [Altschiller](altschiller) |
+| Amsterdam | 2 | 1893-1894 | [Amsterdam](amsterdam) |
+| Anhold [?] | 2 | 1889-1899 | [Anhold](anhold) |
+| Anisfeld [?] | 2 | 1892-1896 | [Anisfeld](anisfeld) |
+| Apfel | 6 | 1889-1895 | [Apfel](apfel) |
+| Apfelroth [?] | 1 | 1896 | [Apfelroth](apfelroth) |
 | Apfler [?] | 1 | 1891 | [Apfler](apfler) |
-| Appelbaum | 8 | 1888-1894 | [Appelbaum](appelbaum) |
+| Appelbaum | 9 | 1888-1899 | [Appelbaum](appelbaum) |
 | Aralyn [?] | 1 | 1893 | [Aralyn](aralyn) |
-| Arymowicz [?] | 1 | 1887 | [Arymowicz](arymowicz) |
-| Arzt | 1 | 1888 | [Arzt](arzt) |
+| Arymowicz [?] | 2 | 1887-1897 | [Arymowicz](arymowicz) |
+| Arzt | 2 | 1888-1895 | [Arzt](arzt) |
+| Ascher [?] | 1 | 1894 | [Ascher](ascher) |
+| Aschis [?] | 1 | 1894 | [Aschis](aschis) |
 | Atflass [?] | 1 | 1894 | [Atflass](atflass) |
 | Atlass | 1 | 1891 | [Atlass](atlass) |
-| Auber [?] | 3 | 1888-1891 | [Auber](auber) |
-| Auerbach | 1 | 1893 | [Auerbach](auerbach) |
+| Auber [?] | 6 | 1888-1899 | [Auber](auber) |
+| Auerbach | 2 | 1893-1898 | [Auerbach](auerbach) |
 | Auger [?] | 1 | 1893 | [Auger](auger) |
-| Auker [?] | 8 | 1888-1893 | [Auker](auker) |
-| Ausenberg | 7 | 1888-1894 | [Ausenberg](ausenberg) |
+| Auker [?] | 14 | 1888-1899 | [Auker](auker) |
+| Ausenberg | 12 | 1888-1898 | [Ausenberg](ausenberg) |
+| Auskraut [?] | 1 | 1899 | [Auskraut](auskraut) |
+| Auster [?] | 1 | 1898 | [Auster](auster) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
