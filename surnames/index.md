@@ -1107,6 +1107,27 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Lustlo [?] | 1 | 1885 | [Lustlo](lustlo) |
 | Lustman [?] | 1 | 1896 | [Lustman](lustman) |
 | Luzeb [?] | 1 | 1879 | [Luzeb](luzeb) |
+| Main [?] | 1 | 1877 | [Main](main) |
+| Maiter [?] | 1 | 1877 | [Maiter](maiter) |
+| Maltz [?] | 2 | 1877 | [Maltz](maltz) |
+| Malviller [?] | 1 | 1877 | [Malviller](malviller) |
+| Margulies [?] | 1 | 1878 | [Margulies](margulies) |
+| Markus [?] | 2 | 1877-1878 | [Markus](markus) |
+| Martrid [?] | 1 | 1878 | [Martrid](martrid) |
+| Mayer | 1 | 1878 | [Mayer](mayer) |
+| Meisinger [?] | 1 | 1877 | [Meisinger](meisinger) |
+| Menasche [?] | 1 | 1878 | [Menasche](menasche) |
+| Mendlinger [?] | 1 | 1877 | [Mendlinger](mendlinger) |
+| Merel [?] | 1 | 1878 | [Merel](merel) |
+| Mikolajewicz [?] | 1 | 1878 | [Mikolajewicz](mikolajewicz) |
+| Mire [?] | 1 | 1877 | [Mire](mire) |
+| Mohr [?] | 1 | 1878 | [Mohr](mohr) |
+| Mohrer [?] | 1 | 1877 | [Mohrer](mohrer) |
+| Molt [?] | 1 | 1877 | [Molt](molt) |
+| Morser [?] | 1 | 1877 | [Morser](morser) |
+| Moszkowicz [?] | 1 | 1878 | [Moszkowicz](moszkowicz) |
+| Muller | 2 | 1877 | [Muller](muller) |
+| Munz [?] | 3 | 1877-1878 | [Munz](munz) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |
