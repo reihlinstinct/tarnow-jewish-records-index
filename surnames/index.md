@@ -676,7 +676,29 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Juttob [?] | 1 | 1879 | [Juttob](juttob) |
 | Jutzenka [?] | 1 | 1896 | [Jutzenka](jutzenka) |
 | Jutzentler [?] | 1 | 1894 | [Jutzentler](jutzentler) |
+| Kichlman [?] | 1 | 1877 | [Kichlman](kichlman) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |
+| Kitaj [?] | 1 | 1877 | [Kitaj](kitaj) |
+| Klein | 3 | 1877 | [Klein](klein) |
+| Kleiner | 2 | 1877 | [Kleiner](kleiner) |
+| Kleinhandler | 1 | 1877 | [Kleinhandler](kleinhandler) |
+| Kleinman | 1 | 1877 | [Kleinman](kleinman) |
+| Klotzer [?] | 1 | 1877 | [Klotzer](klotzer) |
+| Kohl [?] | 1 | 1877 | [Kohl](kohl) |
+| Konigsdorf [?] | 1 | 1877 | [Konigsdorf](konigsdorf) |
+| Korn | 1 | 1877 | [Korn](korn) |
+| Korner [?] | 1 | 1877 | [Korner](korner) |
+| Kramer [?] | 1 | 1877 | [Kramer](kramer) |
+| Krampf [?] | 1 | 1877 | [Krampf](krampf) |
+| Krampfer [?] | 1 | 1877 | [Krampfer](krampfer) |
+| Kremer [?] | 1 | 1877 | [Kremer](kremer) |
+| Krieger | 1 | 1877 | [Krieger](krieger) |
+| Krimer [?] | 1 | 1877 | [Krimer](krimer) |
+| Krohane [?] | 1 | 1877 | [Krohane](krohane) |
+| Kugel [?] | 1 | 1877 | [Kugel](kugel) |
+| Kupper [?] | 1 | 1877 | [Kupper](kupper) |
+| Kurz | 2 | 1877 | [Kurz](kurz) |
+| Kuttler [?] | 1 | 1877 | [Kuttler](kuttler) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |
