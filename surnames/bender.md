@@ -5,7 +5,7 @@ description: "Index entries for the surname Bender in the Jewish civil registry 
 
 # Bender
 
-6 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,6 +30,8 @@ description: "Index entries for the surname Bender in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Mindel | 1878 | 76 | 91 | 18 |  | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
 | Chana | 1878 | 111 | 302 | 18 |  | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
+| Mojzesz | 1884 | 189 | 87 | 26 |  | [scan 16](../tarnow/55222/indexes/deaths-1877-1899/scan-016) | [scan 16](https://photos.szukajwarchiwach.gov.pl/1d290fa344c991ead3bdcb0f31d4fc140346282aef319afb58a0643cacec083e_max) |
+| Sara Golda | 1885 | 235 | 7 | 27 |  | [scan 16](../tarnow/55222/indexes/deaths-1877-1899/scan-016) | [scan 16](https://photos.szukajwarchiwach.gov.pl/1d290fa344c991ead3bdcb0f31d4fc140346282aef319afb58a0643cacec083e_max) |
 | Leib | 1895 | 20 | 237 | 6 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Herz | 1897 | 108 | 96 | 9 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | Berl | 1899 | 33 | 193 | 12 |  | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |

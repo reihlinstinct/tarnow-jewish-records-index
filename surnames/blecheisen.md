@@ -5,7 +5,7 @@ description: "Index entries for the surname Blecheisen in the Jewish civil regis
 
 # Blecheisen
 
-12 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+13 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -38,6 +38,7 @@ description: "Index entries for the surname Blecheisen in the Jewish civil regis
 | umarla bez imienia (died unnamed) | 1882 | 116 | 257 | 24 |  | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
 | Aron | 1883 | 165 | 204 | 25 |  | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
 | Alter | 1883 | 167 | 216 | 25 | pozycyj [?] | [scan 15](../tarnow/55222/indexes/deaths-1877-1899/scan-015) | [scan 15](https://photos.szukajwarchiwach.gov.pl/860c550ab8c3dfad7346a4cfeeb4df9dc3f8cc01fda5a24824c3ae6332b01d1b_max) |
+| Chenje | 1884 | 187 | 78 | 26 | given [?] | [scan 16](../tarnow/55222/indexes/deaths-1877-1899/scan-016) | [scan 16](https://photos.szukajwarchiwach.gov.pl/1d290fa344c991ead3bdcb0f31d4fc140346282aef319afb58a0643cacec083e_max) |
 | Nuchem | 1896 | 76 | 209 | 8 | surname [?] | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 | Mayer | 1898 | 176 | 177 | 11 |  | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
 

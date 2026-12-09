@@ -5,7 +5,7 @@ description: "Index entries for the surname Birn in the Jewish civil registry of
 
 # Birn
 
-1 index entry, deaths 1896-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1884-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Birn in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Rafael | 1884 | 179 | 25 | 26 |  | [scan 16](../tarnow/55222/indexes/deaths-1877-1899/scan-016) | [scan 16](https://photos.szukajwarchiwach.gov.pl/1d290fa344c991ead3bdcb0f31d4fc140346282aef319afb58a0643cacec083e_max) |
 | Jakob | 1896 | 60 | 115 | 8 | surname [?] pozycyj [?] | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 
 [Back to the surname list](index)
