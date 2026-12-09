@@ -288,6 +288,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Ehrlich | 29 | 1878-1895 | [Ehrlich](ehrlich) |
 | Ehrman | 8 | 1879-1899 | [Ehrman](ehrman) |
 | Eichenholz | 11 | 1881-1896 | [Eichenholz](eichenholz) |
+| Eichner [?] | 1 | 1896 | [Eichner](eichner) |
 | Eiland [?] | 5 | 1881-1894 | [Eiland](eiland) |
 | Eilband | 1 | 1879 | [Eilband](eilband) |
 | Eilbaum [?] | 2 | 1896-1897 | [Eilbaum](eilbaum) |
@@ -296,7 +297,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Einspruch [?] | 1 | 1890 | [Einspruch](einspruch) |
 | Eisen | 12 | 1879-1899 | [Eisen](eisen) |
 | Eisenbach | 6 | 1879-1894 | [Eisenbach](eisenbach) |
-| Eisenberg | 6 | 1877-1891 | [Eisenberg](eisenberg) |
+| Eisenberg [?] | 7 | 1877-1898 | [Eisenberg](eisenberg) |
 | Eisenschutz | 4 | 1877-1893 | [Eisenschutz](eisenschutz) |
 | Eisenschutz / Eichenholz [poprawione] | 1 | 1893 | [Eisenschutz / Eichenholz [poprawione]](eisenschutz-eichenholz-poprawione) |
 | Eisig | 1 | 1887 | [Eisig](eisig) |

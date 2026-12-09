@@ -5,7 +5,7 @@ description: "Index entries for the surname Eisenberg in the Jewish civil regist
 
 # Eisenberg
 
-6 index entries, deaths 1877-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,6 @@ description: "Index entries for the surname Eisenberg in the Jewish civil regist
 | Maryem | 1881 | 57 | 294 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
 | Maria Menchem | 1881 | 61 | 309 | 60 | given [?] | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
 | Hersz | 1891 | 187 | 170 | 62 |  | [scan 30](../tarnow/55222/indexes/deaths-1877-1899/scan-030) | [scan 30](https://photos.szukajwarchiwach.gov.pl/ffbab03cf3f16470366d14865b03b3a4a7ce4b0ea93bd6ded16e7d4047823255_max) |
+| Justrie i Mechime Mugar | 1898 | 5 | 27 | 57 | surname [?] given [?] pozycyj [?] | [scan 31](../tarnow/55222/indexes/births-marriages-deaths/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/607344723bb013963bc4845da5ed96443962aa275499f673da7af075ddc804db_max) |
 
 [Back to the surname list](index)
