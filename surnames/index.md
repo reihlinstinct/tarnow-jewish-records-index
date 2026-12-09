@@ -47,37 +47,61 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Auskraut [?] | 1 | 1899 | [Auskraut](auskraut) |
 | Auster [?] | 1 | 1898 | [Auster](auster) |
 | Bakelhamer [?] | 1 | 1895 | [Bakelhamer](bakelhamer) |
-| Balsam | 1 | 1896 | [Balsam](balsam) |
-| Baron | 1 | 1895 | [Baron](baron) |
+| Balsam | 4 | 1896-1897 | [Balsam](balsam) |
+| Baron | 2 | 1895-1896 | [Baron](baron) |
 | Batist [?] | 1 | 1896 | [Batist](batist) |
 | Baud [?] | 1 | 1895 | [Baud](baud) |
+| Bauder [?] | 2 | 1896 | [Bauder](bauder) |
 | Bauenfreund [?] | 1 | 1895 | [Bauenfreund](bauenfreund) |
-| Baum | 3 | 1895 | [Baum](baum) |
+| Baum | 4 | 1895-1897 | [Baum](baum) |
 | Bauminger [?] | 1 | 1896 | [Bauminger](bauminger) |
-| Bender | 1 | 1895 | [Bender](bender) |
+| Becher | 2 | 1897 | [Becher](becher) |
+| Bell [?] | 1 | 1896 | [Bell](bell) |
+| Bender | 2 | 1895-1897 | [Bender](bender) |
 | Bendholz | 1 | 1896 | [Bendholz](bendholz) |
-| Ber | 1 | 1895 | [Ber](ber) |
+| Ber | 2 | 1895-1897 | [Ber](ber) |
+| Berenberg | 1 | 1897 | [Berenberg](berenberg) |
+| Berkelhamer | 2 | 1897 | [Berkelhamer](berkelhamer) |
 | Bernstein | 1 | 1895 | [Bernstein](bernstein) |
-| Bibelman | 2 | 1896 | [Bibelman](bibelman) |
-| Bild [?] | 1 | 1896 | [Bild](bild) |
+| Berustein [?] | 2 | 1896 | [Berustein](berustein) |
+| Bibelman | 3 | 1896 | [Bibelman](bibelman) |
+| Bider [?] | 1 | 1896 | [Bider](bider) |
+| Bier | 1 | 1897 | [Bier](bier) |
+| Bierer [?] | 1 | 1897 | [Bierer](bierer) |
+| Bild [?] | 2 | 1896 | [Bild](bild) |
+| Bilfeld | 1 | 1897 | [Bilfeld](bilfeld) |
+| Birn [?] | 1 | 1896 | [Birn](birn) |
 | Bisgajer | 3 | 1895 | [Bisgajer](bisgajer) |
-| Blatt | 4 | 1895-1896 | [Blatt](blatt) |
+| Blatt | 6 | 1895-1897 | [Blatt](blatt) |
 | Blaustein | 1 | 1895 | [Blaustein](blaustein) |
+| Blecheisen [?] | 1 | 1896 | [Blecheisen](blecheisen) |
+| Blechman [?] | 1 | 1897 | [Blechman](blechman) |
 | Bleiweiss | 1 | 1895 | [Bleiweiss](bleiweiss) |
+| Block [?] | 1 | 1897 | [Block](block) |
 | Blumenfeld | 2 | 1895 | [Blumenfeld](blumenfeld) |
 | Blumenkranz | 1 | 1896 | [Blumenkranz](blumenkranz) |
+| Blumner | 3 | 1897 | [Blumner](blumner) |
 | Bochner | 2 | 1895 | [Bochner](bochner) |
 | Bolk [?] | 1 | 1895 | [Bolk](bolk) |
 | Borgenicht | 1 | 1895 | [Borgenicht](borgenicht) |
+| Boyer [?] | 1 | 1897 | [Boyer](boyer) |
 | Braf [?] | 1 | 1895 | [Braf](braf) |
+| Braun | 3 | 1897 | [Braun](braun) |
 | Braun oder Bibelman [?] | 1 | 1895 | [Braun oder Bibelman](braun-oder-bibelman) |
+| Braund [?] | 1 | 1896 | [Braund](braund) |
 | Brauner | 1 | 1896 | [Brauner](brauner) |
+| Braunstetter [?] | 1 | 1897 | [Braunstetter](braunstetter) |
 | Braw | 5 | 1895-1896 | [Braw](braw) |
+| Bresel [?] | 1 | 1896 | [Bresel](bresel) |
+| Bresler | 1 | 1896 | [Bresler](bresler) |
+| Bressman [?] | 1 | 1897 | [Bressman](bressman) |
 | Brodheim | 1 | 1895 | [Brodheim](brodheim) |
 | Bryl [?] | 1 | 1895 | [Bryl](bryl) |
-| Burg | 1 | 1895 | [Burg](burg) |
+| Buch | 1 | 1897 | [Buch](buch) |
+| Burg | 2 | 1895-1896 | [Burg](burg) |
 | Burstyn [?] | 1 | 1895 | [Burstyn](burstyn) |
 | Burzaer [?] | 1 | 1895 | [Burzaer](burzaer) |
+| Butterman | 1 | 1896 | [Butterman](butterman) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
