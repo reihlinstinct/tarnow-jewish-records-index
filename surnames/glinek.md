@@ -5,7 +5,7 @@ description: "Index entries for the surname Glinek in the Jewish civil registry 
 
 # Glinek
 
-2 index entries, deaths 1885-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1885-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Glinek in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Marjem | 1885 | 252 | 112 | 111 | surname [?] | [scan 47](../tarnow/55222/indexes/deaths-1877-1899/scan-047) | [scan 47](https://photos.szukajwarchiwach.gov.pl/ff93c9ecdb16247602e9cad21ea153ea598f3dc89af538c75469c60596b24dd2_max) |
 | niezywo urodzone (stillborn) | 1890 | 134 | 153 | 115 | surname [?] | [scan 49](../tarnow/55222/indexes/deaths-1877-1899/scan-049) | [scan 49](https://photos.szukajwarchiwach.gov.pl/f2b0ca06ce1226eef050b663017554a6b0603150f26baa915ed806b573ffd62a_max) |
+| umarla bez imienia (died unnamed) | 1896 | 67 | 155 | 121 | surname [?] | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 
 [Back to the surname list](index)

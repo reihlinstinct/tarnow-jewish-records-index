@@ -5,7 +5,7 @@ description: "Index entries for the surname Goldklang in the Jewish civil regist
 
 # Goldklang
 
-3 index entries, deaths 1881-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1881-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,7 @@ description: "Index entries for the surname Goldklang in the Jewish civil regist
 | Salomon | 1881 | 28 | 113 | 107 |  | [scan 45](../tarnow/55222/indexes/deaths-1877-1899/scan-045) | [scan 45](https://photos.szukajwarchiwach.gov.pl/7ed877b4db8447f958b6a10d53dd7ec5ace824acbef24ebd1c3cc0d6845e7c06_max) |
 | Szye Hersz | 1885 | 234 | 4 | 111 |  | [scan 47](../tarnow/55222/indexes/deaths-1877-1899/scan-047) | [scan 47](https://photos.szukajwarchiwach.gov.pl/ff93c9ecdb16247602e9cad21ea153ea598f3dc89af538c75469c60596b24dd2_max) |
 | Jozef | 1885 | 258 | 147 | 111 |  | [scan 47](../tarnow/55222/indexes/deaths-1877-1899/scan-047) | [scan 47](https://photos.szukajwarchiwach.gov.pl/ff93c9ecdb16247602e9cad21ea153ea598f3dc89af538c75469c60596b24dd2_max) |
+| Chawa | 1895 | 16 | 212 | 120 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
+| Chaim | 1895 | 19 | 234 | 120 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 
 [Back to the surname list](index)

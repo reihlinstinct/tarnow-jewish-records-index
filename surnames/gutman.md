@@ -5,7 +5,7 @@ description: "Index entries for the surname Gutman in the Jewish civil registry 
 
 # Gutman
 
-5 index entries, deaths 1881-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1881-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,6 @@ description: "Index entries for the surname Gutman in the Jewish civil registry 
 | Reizel | 1888 | 40 | 212 | 114 |  | [scan 49](../tarnow/55222/indexes/deaths-1877-1899/scan-049) | [scan 49](https://photos.szukajwarchiwach.gov.pl/f2b0ca06ce1226eef050b663017554a6b0603150f26baa915ed806b573ffd62a_max) |
 | Wolf | 1889 | 68 | 61 | 114 |  | [scan 49](../tarnow/55222/indexes/deaths-1877-1899/scan-049) | [scan 49](https://photos.szukajwarchiwach.gov.pl/f2b0ca06ce1226eef050b663017554a6b0603150f26baa915ed806b573ffd62a_max) |
 | Juda | 1892 | 266 | 291 | 117 |  | [scan 50](../tarnow/55222/indexes/deaths-1877-1899/scan-050) | [scan 50](https://photos.szukajwarchiwach.gov.pl/75eaf220e034f62cf7233c6a4edd18bb29f545e6d800d57297ee87e6705367aa_max) |
+| Baruch Elias | 1895 | 23 | 255 | 120 |  | [scan 52](../tarnow/55222/indexes/deaths-1877-1899/scan-052) | [scan 52](https://photos.szukajwarchiwach.gov.pl/0801907ca594b69e016e40a1261aae598fd584880c888a9c6df48eb64c08a337_max) |
 
 [Back to the surname list](index)
