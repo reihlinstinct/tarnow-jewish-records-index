@@ -5,7 +5,7 @@ description: "Index entries for the surname Freudenfeld in the Jewish civil regi
 
 # Freudenfeld
 
-1 index entry, deaths 1895-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1895-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Freudenfeld in the Jewish civil regi
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Mojzesz Leib | 1895 | 376 | 16 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
+| bez imienia (without name) | 1899 | 4 | 20 | 98 |  | [scan 42](../tarnow/55222/indexes/deaths-1877-1899/scan-042) | [scan 42](https://photos.szukajwarchiwach.gov.pl/eac565ba79a18e0cce6faab9934f0ddb0471b873e70ec9d4e66e30e500429216_max) |
 
 [Back to the surname list](index)

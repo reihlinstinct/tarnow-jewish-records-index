@@ -5,7 +5,7 @@ description: "Index entries for the surname Fenichel in the Jewish civil registr
 
 # Fenichel
 
-22 index entries, deaths 1878-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+23 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -50,5 +50,6 @@ description: "Index entries for the surname Fenichel in the Jewish civil registr
 | Pinkas | 1895 | 14 | 204 | 94 |  | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
 | Rosa | 1895 | 35 | 327 | 94 | given [?] | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
 | bez imienia (without name) | 1898 | 164 | 104 | 97 |  | [scan 41](../tarnow/55222/indexes/deaths-1877-1899/scan-041) | [scan 41](https://photos.szukajwarchiwach.gov.pl/efdc43885f108192315b8f44420853db35b3b0d65a115e60d3348d2c4c0fc235_max) |
+| bez imienia (without name) | 1899 | 48 | 287 | 99 |  | [scan 42](../tarnow/55222/indexes/deaths-1877-1899/scan-042) | [scan 42](https://photos.szukajwarchiwach.gov.pl/eac565ba79a18e0cce6faab9934f0ddb0471b873e70ec9d4e66e30e500429216_max) |
 
 [Back to the surname list](index)

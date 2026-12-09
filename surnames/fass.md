@@ -5,7 +5,7 @@ description: "Index entries for the surname Fass in the Jewish civil registry of
 
 # Fass
 
-9 index entries, deaths 1877-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,7 @@ description: "Index entries for the surname Fass in the Jewish civil registry of
 | Jakob Wolf | 1890 | 130 | 131 | 89 | surname [?] | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
 | umarla bez imienia (died unnamed) | 1890 | 135 | 156 | 89 | surname [?] | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
 | Dennie Moe | 1890 | 137 | 172 | 89 | surname [?] given [?] | [scan 37](../tarnow/55222/indexes/deaths-1877-1899/scan-037) | [scan 37](https://photos.szukajwarchiwach.gov.pl/30200cb203ff711878e0be32f0e4769e48ab8240af5381595c9a20f770d2cdca_max) |
+| Chana Sara | 1898 | 183 | 220 | 98 | surname [?] | [scan 42](../tarnow/55222/indexes/deaths-1877-1899/scan-042) | [scan 42](https://photos.szukajwarchiwach.gov.pl/eac565ba79a18e0cce6faab9934f0ddb0471b873e70ec9d4e66e30e500429216_max) |
+| Ester | 1898 | 192 | 273 | 98 | surname [?] | [scan 42](../tarnow/55222/indexes/deaths-1877-1899/scan-042) | [scan 42](https://photos.szukajwarchiwach.gov.pl/eac565ba79a18e0cce6faab9934f0ddb0471b873e70ec9d4e66e30e500429216_max) |
 
 [Back to the surname list](index)

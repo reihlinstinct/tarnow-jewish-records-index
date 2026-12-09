@@ -5,7 +5,7 @@ description: "Index entries for the surname Fingerhut in the Jewish civil regist
 
 # Fingerhut
 
-1 index entry, deaths 1895-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1895-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Fingerhut in the Jewish civil regist
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Pepi | 1895 | 33 | 316 | 94 | given [?] | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
+| Mendel Mojzesz | 1899 | 1 | 2 | 98 |  | [scan 42](../tarnow/55222/indexes/deaths-1877-1899/scan-042) | [scan 42](https://photos.szukajwarchiwach.gov.pl/eac565ba79a18e0cce6faab9934f0ddb0471b873e70ec9d4e66e30e500429216_max) |
 
 [Back to the surname list](index)
