@@ -5,7 +5,7 @@ description: "Index entries for the surname Rapaport in the Jewish civil registr
 
 # Rapaport
 
-4 index entries, deaths 1878-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+9 index entries, deaths 1878-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,6 +31,11 @@ description: "Index entries for the surname Rapaport in the Jewish civil registr
 | Schaje | 1878 | 63 | 15 | 305 | given [?] | [scan 115](../tarnow/55222/indexes/deaths-1877-1899/scan-115) | [scan 115](https://photos.szukajwarchiwach.gov.pl/85720665bcee703822c7939a24c7373fcec744ec44bcea2914cf17c6f1d1acf5_max) |
 | Helena | 1878 | 71 | 65 | 305 | given [?] | [scan 115](../tarnow/55222/indexes/deaths-1877-1899/scan-115) | [scan 115](https://photos.szukajwarchiwach.gov.pl/85720665bcee703822c7939a24c7373fcec744ec44bcea2914cf17c6f1d1acf5_max) |
 | Rysche | 1879 | 149 | 175 | 307 | given [?] pozycyj [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
+| Israel | 1881 | 41 | 187 | 308 | pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
+| Mendel | 1881 | 71 | 368 | 309 | given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
+| Alter Joref Chajim | 1882 | 96 | 135 | 309 | given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
+| Gidel Gerela | 1882 | 116 | 237 | 309 | given [?] pozycyj [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
+| Razel vel Rozy | 1883 | 123 | 31 | 309 | given [?] | [scan 117](../tarnow/55222/indexes/deaths-1877-1899/scan-117) | [scan 117](https://photos.szukajwarchiwach.gov.pl/447baa1e98a2fd68c9f7550f3b13672877a3f57e5047e055924875c223b36277_max) |
 | Saul | 1891 | 210 | 310 | 315 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
 
 [Back to the surname list](index)
