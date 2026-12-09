@@ -5,7 +5,7 @@ description: "Index entries for the surname Muller in the Jewish civil registry 
 
 # Muller
 
-15 index entries, deaths 1877-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+21 index entries, deaths 1877-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -43,5 +43,11 @@ description: "Index entries for the surname Muller in the Jewish civil registry 
 | Elias | 1882 | 104 | 181 | 232 |  | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
 | niezywo urodzone (stillborn) | 1882 | 144 | 333 | 233 |  | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
 | Meche | 1883 | 141 | 69 | 233 | given [?] | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
+| Ester | 1884 | 231 | 374 | 234 |  | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
+| umarla bez imienia (died unnamed) | 1885 | 276 | 218 | 234 |  | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
+| Chaim | 1886 | 304 | 117 | 235 |  | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
+| Lejgel (: Leib :) | 1886 | 326 | 247 | 235 | given [?] | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
+| Lea | 1887 | 336 | 26 | 235 |  | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
+| Sattel | 1887 | 336 | 30 | 235 | given [?] | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
 
 [Back to the surname list](index)

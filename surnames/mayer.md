@@ -5,7 +5,7 @@ description: "Index entries for the surname Mayer in the Jewish civil registry o
 
 # Mayer
 
-13 index entries, deaths 1878-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+14 index entries, deaths 1878-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -41,5 +41,6 @@ description: "Index entries for the surname Mayer in the Jewish civil registry o
 | Lea | 1882 | 100 | 162 | 232 |  | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
 | Jozef | 1882 | 110 | 222 | 232 |  | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
 | Mendel | 1884 | 182 | 46 | 233 | pozycyj [?] | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
+| Merem | 1884 | 217 | 258 | 234 | surname [?] given [?] | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
 
 [Back to the surname list](index)
