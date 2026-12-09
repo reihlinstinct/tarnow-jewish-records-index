@@ -5,7 +5,7 @@ description: "Index entries for the surname Pajiel in the Jewish civil registry 
 
 # Pajiel
 
-2 index entries, deaths 1881-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1881-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,10 @@ description: "Index entries for the surname Pajiel in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Breindel | 1881 | 26 | 107 | 281 | surname [?] given [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
 | Feiga | 1882 | 92 | 112 | 281 | surname [?] given [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
+| Lea | 1882 | 123 | 276 | 282 | surname [?] given [?] pozycyj [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
+| bez imienia umarlo | 1883 | 171 | 241 | 282 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
+| umarla bez imienia (died unnamed) | 1884 | 230 | 333 | 282 | surname [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
+| Seulam | 1885 | 284 | 301 | 283 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
+| Rachel | 1886 | 314 | 176 | 283 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 
 [Back to the surname list](index)

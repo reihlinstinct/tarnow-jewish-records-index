@@ -5,7 +5,7 @@ description: "Index entries for the surname Polesler in the Jewish civil registr
 
 # Polesler
 
-2 index entries, deaths 1878-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1878-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Polesler in the Jewish civil registr
 |---|---|---|---|---|---|---|---|
 | Maleryee | 1878 | 90 | 177 | 281 | surname [?] given [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
 | Rozalia | 1880 | 208 | 238 | 281 | surname [?] given [?] pozycyj [?] | [scan 110](../tarnow/55222/indexes/deaths-1877-1899/scan-110) | [scan 110](https://photos.szukajwarchiwach.gov.pl/87802af0d50729dcacdd61a9436271c64d2ead6e8f69b98b95f29f51fe506229_max) |
+| Chaja Ceder | 1882 | 98 | 146 | 282 | surname [?] given [?] | [scan 111](../tarnow/55222/indexes/deaths-1877-1899/scan-111) | [scan 111](https://photos.szukajwarchiwach.gov.pl/37240da8b2848befb511835091e260c7aa424dbc347efcb8fcfe9b46e03ab49a_max) |
 
 [Back to the surname list](index)

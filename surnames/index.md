@@ -1331,23 +1331,52 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Ostrowka [?] | 1 | 1888 | [Ostrowka](ostrowka) |
 | Owide [?] | 2 | 1893-1895 | [Owide](owide) |
 | Owiele [?] | 5 | 1877-1888 | [Owiele](owiele) |
-| Pajiel [?] | 2 | 1881-1882 | [Pajiel](pajiel) |
+| Pajiel [?] | 7 | 1881-1886 | [Pajiel](pajiel) |
+| Pangu [?] | 1 | 1884 | [Pangu](pangu) |
+| Pasierman [?] | 1 | 1885 | [Pasierman](pasierman) |
 | Peltzer [?] | 1 | 1881 | [Peltzer](peltzer) |
-| Pfeffer [?] | 3 | 1880-1881 | [Pfeffer](pfeffer) |
+| Perelstein [?] | 1 | 1882 | [Perelstein](perelstein) |
+| Pfeffer [?] | 8 | 1880-1888 | [Pfeffer](pfeffer) |
+| Piecher [?] | 1 | 1888 | [Piecher](piecher) |
 | Piecier [?] | 1 | 1877 | [Piecier](piecier) |
-| Piegler [?] | 1 | 1882 | [Piegler](piegler) |
+| Piegler [?] | 4 | 1882-1887 | [Piegler](piegler) |
+| Piulko [?] | 1 | 1884 | [Piulko](piulko) |
+| Piuterbeutel [?] | 1 | 1883 | [Piuterbeutel](piuterbeutel) |
 | Plachke [?] | 2 | 1878-1880 | [Plachke](plachke) |
-| Plattner | 2 | 1877-1881 | [Plattner](plattner) |
+| Plachner [?] | 1 | 1888 | [Plachner](plachner) |
+| Plattner | 3 | 1877-1883 | [Plattner](plattner) |
+| Plaum [?] | 1 | 1883 | [Plaum](plaum) |
+| Plutmann [?] | 1 | 1887 | [Plutmann](plutmann) |
+| Plutzman [?] | 1 | 1886 | [Plutzman](plutzman) |
 | Podmale [?] | 1 | 1880 | [Podmale](podmale) |
+| Podolski [?] | 1 | 1888 | [Podolski](podolski) |
+| Pofper [?] | 1 | 1885 | [Pofper](pofper) |
 | Pofter [?] | 1 | 1880 | [Pofter](pofter) |
+| Pohashmach [?] | 1 | 1882 | [Pohashmach](pohashmach) |
 | Pohashman [?] | 1 | 1880 | [Pohashman](pohashman) |
-| Polesler [?] | 2 | 1878-1880 | [Polesler](polesler) |
+| Polder [?] | 5 | 1882-1887 | [Polder](polder) |
+| Polesler [?] | 3 | 1878-1882 | [Polesler](polesler) |
+| Polger [?] | 1 | 1887 | [Polger](polger) |
 | Poller [?] | 2 | 1881 | [Poller](poller) |
-| Pomeranz | 3 | 1877-1880 | [Pomeranz](pomeranz) |
-| Porillaw [?] | 1 | 1878 | [Porillaw](porillaw) |
+| Polot [?] | 1 | 1886 | [Polot](polot) |
+| Polter [?] | 1 | 1885 | [Polter](polter) |
+| Poltox [?] | 1 | 1886 | [Poltox](poltox) |
+| Pomeranz | 7 | 1877-1887 | [Pomeranz](pomeranz) |
+| Pongrer [?] | 1 | 1886 | [Pongrer](pongrer) |
+| Ponig [?] | 1 | 1887 | [Ponig](ponig) |
+| Popower [?] | 1 | 1888 | [Popower](popower) |
+| Porillaw [?] | 3 | 1878-1886 | [Porillaw](porillaw) |
+| Posierman [?] | 1 | 1882 | [Posierman](posierman) |
+| Pottex [?] | 1 | 1886 | [Pottex](pottex) |
+| Pperberg [?] | 1 | 1884 | [Pperberg](pperberg) |
+| Prenberg [?] | 1 | 1885 | [Prenberg](prenberg) |
 | Proler [?] | 1 | 1878 | [Proler](proler) |
 | Promoch [?] | 1 | 1878 | [Promoch](promoch) |
-| Pulter [?] | 2 | 1879-1880 | [Pulter](pulter) |
+| Pujerman [?] | 1 | 1884 | [Pujerman](pujerman) |
+| Pulstein [?] | 1 | 1883 | [Pulstein](pulstein) |
+| Pulter [?] | 3 | 1879-1882 | [Pulter](pulter) |
+| Pusierman [?] | 1 | 1882 | [Pusierman](pusierman) |
+| Pusternath [?] | 1 | 1887 | [Pusternath](pusternath) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |
 | Rader | 1 | 1891 | [Rader](rader) |
