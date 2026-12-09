@@ -5,7 +5,7 @@ description: "Index entries for the surname Braud in the Jewish civil registry o
 
 # Braud
 
-4 index entries, deaths 1878-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1878-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Braud in the Jewish civil registry o
 | Herz | 1889 | 84 | 157 | 32 |  | [scan 19](../tarnow/55222/indexes/deaths-1877-1899/scan-019) | [scan 19](https://photos.szukajwarchiwach.gov.pl/985503ae49b6b10229e5397e22e82503dc87d85a46f13784b76310e3c54d5099_max) |
 | Jakob | 1889 | 105 | 288 | 32 |  | [scan 19](../tarnow/55222/indexes/deaths-1877-1899/scan-019) | [scan 19](https://photos.szukajwarchiwach.gov.pl/985503ae49b6b10229e5397e22e82503dc87d85a46f13784b76310e3c54d5099_max) |
 | Sheila  Rachel | 1890 | 129 | 125 | 33 | given [?] | [scan 19](../tarnow/55222/indexes/deaths-1877-1899/scan-019) | [scan 19](https://photos.szukajwarchiwach.gov.pl/985503ae49b6b10229e5397e22e82503dc87d85a46f13784b76310e3c54d5099_max) |
+| Iszel Dawid | 1891 | 168 | 56 | 34 | given [?] | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
 
 [Back to the surname list](index)
