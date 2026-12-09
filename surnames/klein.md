@@ -5,7 +5,7 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 
 # Klein
 
-64 index entries, deaths 1877-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+69 index entries, deaths 1877-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -92,5 +92,10 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 | Sygmund | 1893 | 300 | 202 | 189 |  | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
 | Rywka | 1893 | 303 | 217 | 189 |  | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
 | Judes | 1893 | 314 | 283 | 189 | given [?] | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
+| Chaim Hersz | 1894 | 322 | 13 | 190 |  | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
+| Dawid | 1894 | 329 | 56 | 190 |  | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
+| Joja | 1894 | 361 | 248 | 190 | surname [?] given [?] | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
+| Abraham | 1895 | 380 | 39 | 191 |  | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
+| Beila | 1895 | 382 | 53 | 191 |  | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
 
 [Back to the surname list](index)
