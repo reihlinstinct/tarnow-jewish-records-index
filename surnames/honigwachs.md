@@ -5,7 +5,7 @@ description: "Index entries for the surname Honigwachs in the Jewish civil regis
 
 # Honigwachs
 
-2 index entries, deaths 1881-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1881-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Honigwachs in the Jewish civil regis
 |---|---|---|---|---|---|---|---|
 | Marya | 1881 | 62 | 315 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Blume | 1884 | 179 | 27 | 131 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
+| Jozef | 1896 | 49 | 43 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
 
 [Back to the surname list](index)

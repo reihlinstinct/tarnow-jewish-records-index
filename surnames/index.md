@@ -533,7 +533,8 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Guttenberg | 1 | 1898 | [Guttenberg](guttenberg) |
 | Guttfreund | 1 | 1899 | [Guttfreund](guttfreund) |
 | Gutwirth | 6 | 1879-1899 | [Gutwirth](gutwirth) |
-| Haber | 16 | 1878-1894 | [Haber](haber) |
+| Haar [?] | 1 | 1897 | [Haar](haar) |
+| Haber | 18 | 1878-1896 | [Haber](haber) |
 | Hackel [?] | 1 | 1880 | [Hackel](hackel) |
 | Hacker [?] | 1 | 1891 | [Hacker](hacker) |
 | Hajyko [?] | 1 | 1886 | [Hajyko](hajyko) |
@@ -543,22 +544,23 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Halberstam | 1 | 1894 | [Halberstam](halberstam) |
 | Halbkram [?] | 6 | 1891-1894 | [Halbkram](halbkram) |
 | Hallel [?] | 1 | 1880 | [Hallel](hallel) |
-| Haller | 8 | 1879-1894 | [Haller](haller) |
+| Haller | 9 | 1879-1896 | [Haller](haller) |
 | Halpern | 7 | 1877-1892 | [Halpern](halpern) |
 | Hamer | 1 | 1878 | [Hamer](hamer) |
 | Hamer cyli Kamer [as written: "Hamer czyli Kamer"] | 1 | 1878 | [Hamer cyli Kamer [as written: "Hamer czyli Kamer"]](hamer-cyli-kamer-as-written-hamer-czyli-kamer) |
-| Handgriff | 16 | 1882-1892 | [Handgriff](handgriff) |
+| Hamerle [?] | 1 | 1896 | [Hamerle](hamerle) |
+| Handgriff | 17 | 1882-1895 | [Handgriff](handgriff) |
 | Handler | 4 | 1883-1888 | [Handler](handler) |
 | Hanft | 2 | 1886-1888 | [Hanft](hanft) |
-| Hartman | 1 | 1877 | [Hartman](hartman) |
+| Hartman | 2 | 1877-1896 | [Hartman](hartman) |
 | Hastel [?] | 1 | 1893 | [Hastel](hastel) |
-| Hausman | 4 | 1888-1894 | [Hausman](hausman) |
+| Hausman | 7 | 1888-1896 | [Hausman](hausman) |
 | Hausmann | 1 | 1892 | [Hausmann](hausmann) |
 | Haut [?] | 3 | 1881-1884 | [Haut](haut) |
 | Hebenstreit | 1 | 1888 | [Hebenstreit](hebenstreit) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hecht [?] | 1 | 1893 | [Hecht](hecht) |
-| Hecker [?] | 2 | 1881-1892 | [Hecker](hecker) |
+| Hecker [?] | 3 | 1881-1896 | [Hecker](hecker) |
 | Hecner [?] | 1 | 1883 | [Hecner](hecner) |
 | Heilborn [?] | 1 | 1891 | [Heilborn](heilborn) |
 | Heim | 1 | 1879 | [Heim](heim) |
@@ -566,14 +568,17 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Helberger [?] | 1 | 1891 | [Helberger](helberger) |
 | Helfgott | 6 | 1880-1891 | [Helfgott](helfgott) |
 | Heller | 11 | 1877-1892 | [Heller](heller) |
-| Henig | 18 | 1877-1894 | [Henig](henig) |
+| Henig | 19 | 1877-1896 | [Henig](henig) |
 | Herbach [?] | 3 | 1885-1890 | [Herbach](herbach) |
 | Herbst | 14 | 1878-1894 | [Herbst](herbst) |
 | Herold [?] | 1 | 1890 | [Herold](herold) |
+| Herschfeld | 1 | 1896 | [Herschfeld](herschfeld) |
+| Herschthal | 1 | 1897 | [Herschthal](herschthal) |
 | Herszkowicz | 4 | 1877-1886 | [Herszkowicz](herszkowicz) |
 | Herz | 11 | 1877-1892 | [Herz](herz) |
 | Herzbaum [?] | 1 | 1886 | [Herzbaum](herzbaum) |
-| Herzig | 3 | 1882-1893 | [Herzig](herzig) |
+| Herzenbaum | 1 | 1896 | [Herzenbaum](herzenbaum) |
+| Herzig | 4 | 1882-1895 | [Herzig](herzig) |
 | Herzkowicz | 1 | 1892 | [Herzkowicz](herzkowicz) |
 | Hetzker [?] | 1 | 1893 | [Hetzker](hetzker) |
 | Heude [?] | 1 | 1890 | [Heude](heude) |
@@ -581,7 +586,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Heumann [?] | 2 | 1885-1891 | [Heumann](heumann) |
 | Hiesiger | 5 | 1885-1894 | [Hiesiger](hiesiger) |
 | Hirsch [?] | 15 | 1878-1895 | [Hirsch](hirsch) |
-| Hirsz | 27 | 1878-1893 | [Hirsz](hirsz) |
+| Hirsz | 33 | 1878-1896 | [Hirsz](hirsz) |
 | Hirt [?] | 1 | 1879 | [Hirt](hirt) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
 | Hochberg | 1 | 1879 | [Hochberg](hochberg) |
@@ -589,26 +594,29 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Hochhauser  / Hollander [overwritten] [?] | 1 | 1887 | [Hochhauser  / Hollander [overwritten]](hochhauser-hollander-overwritten) |
 | Hochstein | 2 | 1884-1886 | [Hochstein](hochstein) |
 | Hocner [?] | 1 | 1888 | [Hocner](hocner) |
-| Hof | 4 | 1878-1888 | [Hof](hof) |
+| Hof | 6 | 1878-1896 | [Hof](hof) |
 | Hoffeit [?] | 1 | 1886 | [Hoffeit](hoffeit) |
 | Hoffried [?] | 2 | 1884-1885 | [Hoffried](hoffried) |
 | Hofmeister | 2 | 1877-1891 | [Hofmeister](hofmeister) |
 | Hofried [?] | 3 | 1878-1888 | [Hofried](hofried) |
-| Hollander | 31 | 1877-1895 | [Hollander](hollander) |
+| Holland | 1 | 1896 | [Holland](holland) |
+| Hollander | 37 | 1877-1897 | [Hollander](hollander) |
 | Holman | 1 | 1878 | [Holman](holman) |
 | Holz [?] | 1 | 1877 | [Holz](holz) |
-| Holzapfel | 1 | 1882 | [Holzapfel](holzapfel) |
-| Holzer | 9 | 1879-1895 | [Holzer](holzer) |
+| Holzapfel | 2 | 1882-1896 | [Holzapfel](holzapfel) |
+| Holzer | 10 | 1879-1896 | [Holzer](holzer) |
+| Holzgrun | 1 | 1895 | [Holzgrun](holzgrun) |
 | Honig | 8 | 1886-1895 | [Honig](honig) |
-| Honigwachs | 2 | 1881-1884 | [Honigwachs](honigwachs) |
-| Horn | 13 | 1877-1895 | [Horn](horn) |
+| Honig [preceded by struck-out word] | 1 | 1896 | [Honig [preceded by struck-out word]](honig-preceded-by-struck-out-word) |
+| Honigwachs | 3 | 1881-1896 | [Honigwachs](honigwachs) |
+| Horn | 14 | 1877-1895 | [Horn](horn) |
 | Horner [?] | 2 | 1884-1893 | [Horner](horner) |
-| Horowitz | 5 | 1879-1892 | [Horowitz](horowitz) |
+| Horowitz | 7 | 1879-1895 | [Horowitz](horowitz) |
 | Huder [?] | 1 | 1884 | [Huder](huder) |
-| Hudes | 8 | 1885-1894 | [Hudes](hudes) |
+| Hudes | 9 | 1885-1896 | [Hudes](hudes) |
 | Hut | 1 | 1895 | [Hut](hut) |
 | Hutmacher | 1 | 1877 | [Hutmacher](hutmacher) |
-| Hutner | 4 | 1888-1894 | [Hutner](hutner) |
+| Hutner | 5 | 1888-1896 | [Hutner](hutner) |
 | Huttner | 3 | 1877-1883 | [Huttner](huttner) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |

@@ -5,7 +5,7 @@ description: "Index entries for the surname Hollander in the Jewish civil regist
 
 # Hollander
 
-31 index entries, deaths 1877-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+37 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -56,8 +56,14 @@ description: "Index entries for the surname Hollander in the Jewish civil regist
 | Rywka | 1893 | 290 | 143 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 | Taube | 1894 | 347 | 168 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 | Chana | 1894 | 359 | 236 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Ester | 1895 | 32 | 306 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
 | Leizer | 1895 | 375 | 9 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 | Rachel | 1895 | 385 | 71 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 | Adolf Jakob (: Abraham :) | 1895 | 392 | 114 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| Cypora Lea | 1896 | 51 | 60 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
+| Mojzesz | 1896 | 71 | 176 | 141 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
+| Beila Dyna | 1896 | 82 | 243 | 141 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
+| Reizel Fradel | 1897 | 97 | 28 | 141 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
+| Ruchel | 1897 | 106 | 81 | 141 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
 
 [Back to the surname list](index)

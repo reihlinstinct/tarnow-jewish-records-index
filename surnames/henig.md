@@ -5,7 +5,7 @@ description: "Index entries for the surname Henig in the Jewish civil registry o
 
 # Henig
 
-18 index entries, deaths 1877-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -46,5 +46,6 @@ description: "Index entries for the surname Henig in the Jewish civil registry o
 | umarla bez imienia (died unnamed) | 1893 | 311 | 263 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 | Marya | 1893 | 312 | 271 | 138 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
 | niezywo urodzone (stillborn) | 1894 | 351 | 190 | 139 |  | [scan 61](../tarnow/55222/indexes/deaths-1877-1899/scan-061) | [scan 61](https://photos.szukajwarchiwach.gov.pl/0c396518223dd31f9f5bf6553899341b68e5d131915dd4e57e5ceaa44d6b8b44_max) |
+| niezywo urodzone (stillborn) | 1896 | 55 | 82 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
 
 [Back to the surname list](index)

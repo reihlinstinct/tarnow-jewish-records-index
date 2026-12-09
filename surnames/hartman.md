@@ -5,7 +5,7 @@ description: "Index entries for the surname Hartman in the Jewish civil registry
 
 # Hartman
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1877-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Hartman in the Jewish civil registry
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Rywka Rachel | 1877 | 20 | 115 | 127 |  | [scan 55](../tarnow/55222/indexes/deaths-1877-1899/scan-055) | [scan 55](https://photos.szukajwarchiwach.gov.pl/922b9379b171b5733e4c0ebbda60ff806847535b43ffa1fc47ae9d31ecafc31d_max) |
+| Chewet | 1896 | 48 | 42 | 140 |  | [scan 62](../tarnow/55222/indexes/deaths-1877-1899/scan-062) | [scan 62](https://photos.szukajwarchiwach.gov.pl/bec213f80349f285061a1a3aff181b2115d6ccdffd4b8bb70e1c4f6557b4ddd9_max) |
 
 [Back to the surname list](index)
