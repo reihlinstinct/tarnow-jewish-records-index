@@ -5,7 +5,7 @@ description: "Index entries for the surname Muller in the Jewish civil registry 
 
 # Muller
 
-2 index entries, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1877-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,11 @@ description: "Index entries for the surname Muller in the Jewish civil registry 
 |---|---|---|---|---|---|---|---|
 | Doba Lea | 1877 | 7 | 12 | 229 | given [?] | [scan 95](../tarnow/55222/indexes/deaths-1877-1899/scan-095) | [scan 95](https://photos.szukajwarchiwach.gov.pl/2665482d2bc274a97d2364a52aa674bea67b5cbe587cc0856d6667ff99cef5b4_max) |
 | Jozef | 1877 | 16 | 92 | 229 |  | [scan 95](../tarnow/55222/indexes/deaths-1877-1899/scan-095) | [scan 95](https://photos.szukajwarchiwach.gov.pl/2665482d2bc274a97d2364a52aa674bea67b5cbe587cc0856d6667ff99cef5b4_max) |
+| umarla bez imienia (died unnamed) | 1878 | 101 | 141 | 230 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
+| Jozef | 1879 | 140 | 118 | 230 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
+| Rachel | 1880 | 172 | 24 | 230 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
+| Matten | 1880 | 217 | 259 | 231 | given [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
+| Gitel | 1880 | 235 | 397 | 231 | surname [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
+| Rorw | 1881 | 22 | 74 | 231 | given [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 
 [Back to the surname list](index)
