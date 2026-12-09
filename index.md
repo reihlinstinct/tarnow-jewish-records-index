@@ -71,6 +71,7 @@ Transcribed scans:
 - [Scan 56, pages 119, K (smierci za granice), -](tarnow/55222/indexes/births-marriages-deaths/scan-056)
 - [Scan 57, pages 120-121, K-L (smierci za granice), -](tarnow/55222/indexes/births-marriages-deaths/scan-057)
 - [Scan 58, pages 123, M (smierci za granice), -](tarnow/55222/indexes/births-marriages-deaths/scan-058)
+- [Scan 59, pages 125, N (smierci za granice), 1899](tarnow/55222/indexes/births-marriages-deaths/scan-059)
 - [Scan 4, pages 1, A, 1887-1889](tarnow/55222/indexes/deaths-1877-1899/scan-004)
 - [Scan 5, pages 2-3, A, 1889-1894](tarnow/55222/indexes/deaths-1877-1899/scan-005)
 - [Scan 6, pages 4-5, A, 1894-1899](tarnow/55222/indexes/deaths-1877-1899/scan-006)
