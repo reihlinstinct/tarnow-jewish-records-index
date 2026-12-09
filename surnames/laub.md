@@ -5,7 +5,7 @@ description: "Index entries for the surname Laub in the Jewish civil registry of
 
 # Laub
 
-7 index entries, deaths 1881-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1881-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,6 @@ description: "Index entries for the surname Laub in the Jewish civil registry of
 | Dawid | 1887 | 337 | 32 | 214 |  | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
 | Leib | 1887 | 371 | 235 | 214 |  | [scan 89](../tarnow/55222/indexes/deaths-1877-1899/scan-089) | [scan 89](https://photos.szukajwarchiwach.gov.pl/b414377e8a7a8be65207962d6a2e9ea6164637536835ee1e1be95bddfe2a033a_max) |
 | Juli | 1889 | 66 | 53 | 216 | given [?] | [scan 90](../tarnow/55222/indexes/deaths-1877-1899/scan-090) | [scan 90](https://photos.szukajwarchiwach.gov.pl/d9a588d560f189bb7275760138d67220250933cfc9d71e8357202e1cb917c776_max) |
+| Szyne | 1896 | 85 | 263 | 223 | given [?] | [scan 93](../tarnow/55222/indexes/deaths-1877-1899/scan-093) | [scan 93](https://photos.szukajwarchiwach.gov.pl/46d6f19b2d00cc62f4cb5360deecc6d16467e2d494b0d84c28fcec2d609159b6_max) |
 
 [Back to the surname list](index)
