@@ -5,7 +5,7 @@ description: "Index entries for the surname Kornmehl in the Jewish civil registr
 
 # Kornmehl
 
-24 index entries, deaths 1878-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+25 index entries, deaths 1878-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -52,5 +52,6 @@ description: "Index entries for the surname Kornmehl in the Jewish civil registr
 | Chana | 1895 | 27 | 280 | 192 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
 | Froydel | 1895 | 28 | 285 | 192 | given [?] | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
 | Baruch | 1896 | 54 | 76 | 192 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
+| Roza | 1897 | 131 | 231 | 194 |  | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
 
 [Back to the surname list](index)

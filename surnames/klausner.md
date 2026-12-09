@@ -5,7 +5,7 @@ description: "Index entries for the surname Klausner in the Jewish civil registr
 
 # Klausner
 
-6 index entries, deaths 1882-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1882-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,6 @@ description: "Index entries for the surname Klausner in the Jewish civil registr
 | Nachme | 1886 | 296 | 71 | 180 | given [?] | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
 | Wolf | 1889 | 96 | 233 | 184 |  | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 | Sara | 1895 | 30 | 294 | 192 | surname [?] | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
+| Herz (checked) | 1897 | 121 | 169 | 194 | surname [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
 
 [Back to the surname list](index)

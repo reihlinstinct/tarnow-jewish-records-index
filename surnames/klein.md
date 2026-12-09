@@ -5,7 +5,7 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 
 # Klein
 
-74 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+79 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -102,5 +102,10 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 | umarla bez imienia (died unnamed) | 1896 | 58 | 100 | 192 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
 | umarla bez imienia (died unnamed) | 1897 | 114 | 130 | 193 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
 | Mindel | 1897 | 116 | 143 | 193 |  | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
+| Reisel | 1898 | 152 | 31 | 195 |  | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
+| Wolf (checked) | 1898 | 168 | 128 | 195 |  | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
+| Liebe | 1898 | 169 | 133 | 195 |  | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
+| bez imienia (unnamed) | 1898 | 170 | 140 | 195 | surname [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
+| Branvel | 1898 | 172 | 152 | 195 | given [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
 
 [Back to the surname list](index)

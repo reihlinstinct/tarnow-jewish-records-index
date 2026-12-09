@@ -5,7 +5,7 @@ description: "Index entries for the surname Korn in the Jewish civil registry of
 
 # Korn
 
-27 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+30 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -55,5 +55,8 @@ description: "Index entries for the surname Korn in the Jewish civil registry of
 | Reizel | 1896 | 15 | 206 | 191 |  | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
 | Jozef Kalman | 1896 | 90 | 290 | 193 | given [?] | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
 | Herz  (checked) | 1897 | 99 | 37 | 193 | surname [?] given [?] | [scan 81](../tarnow/55222/indexes/deaths-1877-1899/scan-081) | [scan 81](https://photos.szukajwarchiwach.gov.pl/3ae596212b5ccda53f511581465a0490f96ba64e88e04f31393fa13065ca2af6_max) |
+| Salomon (checked) | 1897 | 125 | 198 | 194 | surname [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
+| niezywo urodzone (stillborn) | 1897 | 133 | 246 | 194 |  | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
+| Chane | 1898 | 166 | 119 | 195 |  | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
 
 [Back to the surname list](index)

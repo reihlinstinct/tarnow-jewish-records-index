@@ -5,7 +5,7 @@ description: "Index entries for the surname Kupper in the Jewish civil registry 
 
 # Kupper
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Kupper in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Feiga Chaja | 1877 | 18 | 104 | 167 | surname [?] | [scan 68](../tarnow/55222/indexes/deaths-1877-1899/scan-068) | [scan 68](https://photos.szukajwarchiwach.gov.pl/df97d5773f0edcba30abc0006baacbf927e7beba241e14c624711f82bc774834_max) |
+| Abraham (checked) | 1898 | 184 | 223 | 195 | surname [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Kapelner in the Jewish civil registr
 
 # Kapelner
 
-6 index entries, deaths 1879-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1879-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,6 @@ description: "Index entries for the surname Kapelner in the Jewish civil registr
 | Jakob | 1887 | 374 | 238 | 182 |  | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
 | niezywo urodzone (stillborn) | 1894 | 332 | 73 | 190 | surname [?] | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
 | Abraham | 1894 | 339 | 79 | 190 |  | [scan 80](../tarnow/55222/indexes/deaths-1877-1899/scan-080) | [scan 80](https://photos.szukajwarchiwach.gov.pl/06f29f4b3a849bf09bd25c96b346e25ca0af4cb80982faacf171e002f00aba70_max) |
+| Regina (: Rywka :) | 1897 | 123 | 186 | 194 | given [?] | [scan 82](../tarnow/55222/indexes/deaths-1877-1899/scan-082) | [scan 82](https://photos.szukajwarchiwach.gov.pl/26a8e4a51ab20b741f194ba3c420a4447f6679912d421b0367e7b3e9a79e279d_max) |
 
 [Back to the surname list](index)
