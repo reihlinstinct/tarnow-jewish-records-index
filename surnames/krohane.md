@@ -5,7 +5,7 @@ description: "Index entries for the surname Krohane in the Jewish civil registry
 
 # Krohane
 
-2 index entries, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1877-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Krohane in the Jewish civil registry
 |---|---|---|---|---|---|---|---|
 | Feiwel | 1877 | 9 | 54 | 167 | surname [?] | [scan 68](../tarnow/55222/indexes/deaths-1877-1899/scan-068) | [scan 68](https://photos.szukajwarchiwach.gov.pl/df97d5773f0edcba30abc0006baacbf927e7beba241e14c624711f82bc774834_max) |
 | Rywka | 1877 | 59 | 354 | 168 | surname [?] | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
+| Marjem | 1881 | 15 | 33 | 173 | surname [?] | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
 
 [Back to the surname list](index)

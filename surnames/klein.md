@@ -5,7 +5,7 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 
 # Klein
 
-10 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+15 index entries, deaths 1877-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,8 +35,13 @@ description: "Index entries for the surname Klein in the Jewish civil registry o
 | Wolf | 1878 | 110 | 300 | 169 |  | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
 | Taube | 1878 | 118 | 347 | 169 |  | [scan 69](../tarnow/55222/indexes/deaths-1877-1899/scan-069) | [scan 69](https://photos.szukajwarchiwach.gov.pl/94ef2cd082820647345d18969e65f653890c4f3426be9dbfbee4646a27ad2819_max) |
 | Eizyk | 1879 | 134 | 84 | 170 | given [?] | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
+| Eizyk  [struck out] | 1879 | 134 | 84 | 172 | given [?] | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
+| Taube [struck out] | 1879 | 136 | 95 | 172 |  | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
 | Taube | 1879 | 136 | 96 | 170 |  | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
+| Szye  [struck out] | 1879 | 142 | 127 | 172 | given [?] | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
 | Szye | 1879 | 149 | 127 | 170 | given [?] | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
+| Chaja | 1880 | 6 | 445 | 173 |  | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
 | Mojzesz | 1880 | 207 | 229 | 171 |  | [scan 70](../tarnow/55222/indexes/deaths-1877-1899/scan-070) | [scan 70](https://photos.szukajwarchiwach.gov.pl/21c812897b3fd2272e05e5ea1205eef60e235eccb4bf54a12899c5f59773327f_max) |
+| umarla bez imienia (died unnamed) | 1880 | 228 | 358 | 173 |  | [scan 71](../tarnow/55222/indexes/deaths-1877-1899/scan-071) | [scan 71](https://photos.szukajwarchiwach.gov.pl/16f19e3ac2b9beea97e3a7e052524ff3c2bb113b541ef7f3d129452ff132e387_max) |
 
 [Back to the surname list](index)
