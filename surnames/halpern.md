@@ -5,7 +5,7 @@ description: "Index entries for the surname Halpern in the Jewish civil registry
 
 # Halpern
 
-5 index entries, deaths 1877-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1877-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -33,5 +33,7 @@ description: "Index entries for the surname Halpern in the Jewish civil registry
 | Jozef | 1882 | 92 | 110 | 130 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Mojzesz Aron | 1882 | 149 | 334 | 131 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Getzel | 1886 | 293 | 57 | 133 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
+| Chaim | 1891 | 168 | 58 | 136 |  | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
+| Berl Meles | 1892 | 243 | 155 | 137 | given [?] | [scan 60](../tarnow/55222/indexes/deaths-1877-1899/scan-060) | [scan 60](https://photos.szukajwarchiwach.gov.pl/6367ccc79cb0b014af5eae21fd411754f212614a791c4545b39075714ba5ee8e_max) |
 
 [Back to the surname list](index)

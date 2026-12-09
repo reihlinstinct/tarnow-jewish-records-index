@@ -535,68 +535,76 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Gutwirth | 6 | 1879-1899 | [Gutwirth](gutwirth) |
 | Haber | 12 | 1878-1890 | [Haber](haber) |
 | Hackel [?] | 1 | 1880 | [Hackel](hackel) |
+| Hacker [?] | 1 | 1891 | [Hacker](hacker) |
 | Hajyko [?] | 1 | 1886 | [Hajyko](hajyko) |
 | Hajyon [?] | 1 | 1886 | [Hajyon](hajyon) |
 | Hakeman [?] | 1 | 1883 | [Hakeman](hakeman) |
 | Halbband [?] | 1 | 1881 | [Halbband](halbband) |
+| Halbkram [?] | 2 | 1891 | [Halbkram](halbkram) |
 | Hallel [?] | 1 | 1880 | [Hallel](hallel) |
 | Haller | 6 | 1879-1885 | [Haller](haller) |
-| Halpern | 5 | 1877-1886 | [Halpern](halpern) |
+| Halpern | 7 | 1877-1892 | [Halpern](halpern) |
 | Hamer | 1 | 1878 | [Hamer](hamer) |
 | Hamer cyli Kamer [as written: "Hamer czyli Kamer"] | 1 | 1878 | [Hamer cyli Kamer [as written: "Hamer czyli Kamer"]](hamer-cyli-kamer-as-written-hamer-czyli-kamer) |
-| Handgriff | 9 | 1882-1889 | [Handgriff](handgriff) |
+| Handgriff | 16 | 1882-1892 | [Handgriff](handgriff) |
 | Handler | 4 | 1883-1888 | [Handler](handler) |
 | Hanft | 2 | 1886-1888 | [Hanft](hanft) |
 | Hartman | 1 | 1877 | [Hartman](hartman) |
 | Hausman | 2 | 1888-1890 | [Hausman](hausman) |
+| Hausmann | 1 | 1892 | [Hausmann](hausmann) |
 | Haut [?] | 3 | 1881-1884 | [Haut](haut) |
 | Hebenstreit | 1 | 1888 | [Hebenstreit](hebenstreit) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
-| Hecker [?] | 1 | 1881 | [Hecker](hecker) |
+| Hecker [?] | 2 | 1881-1892 | [Hecker](hecker) |
 | Hecner [?] | 1 | 1883 | [Hecner](hecner) |
+| Heilborn [?] | 1 | 1891 | [Heilborn](heilborn) |
 | Heim | 1 | 1879 | [Heim](heim) |
 | Heisiger [?] | 1 | 1882 | [Heisiger](heisiger) |
-| Helfgott | 5 | 1880-1887 | [Helfgott](helfgott) |
-| Heller | 10 | 1877-1889 | [Heller](heller) |
-| Henig | 8 | 1877-1883 | [Henig](henig) |
+| Helberger [?] | 1 | 1891 | [Helberger](helberger) |
+| Helfgott | 6 | 1880-1891 | [Helfgott](helfgott) |
+| Heller | 11 | 1877-1892 | [Heller](heller) |
+| Henig | 13 | 1877-1893 | [Henig](henig) |
 | Herbach [?] | 3 | 1885-1890 | [Herbach](herbach) |
 | Herbst | 12 | 1878-1890 | [Herbst](herbst) |
 | Herold [?] | 1 | 1890 | [Herold](herold) |
 | Herszkowicz | 4 | 1877-1886 | [Herszkowicz](herszkowicz) |
-| Herz | 8 | 1877-1889 | [Herz](herz) |
+| Herz | 11 | 1877-1892 | [Herz](herz) |
 | Herzbaum [?] | 1 | 1886 | [Herzbaum](herzbaum) |
 | Herzig | 2 | 1882-1888 | [Herzig](herzig) |
+| Herzkowicz | 1 | 1892 | [Herzkowicz](herzkowicz) |
+| Hetzker [?] | 1 | 1893 | [Hetzker](hetzker) |
 | Heude [?] | 1 | 1890 | [Heude](heude) |
-| Heumann [?] | 1 | 1885 | [Heumann](heumann) |
+| Heufeld [?] | 1 | 1890 | [Heufeld](heufeld) |
+| Heumann [?] | 2 | 1885-1891 | [Heumann](heumann) |
 | Hiesiger | 3 | 1885-1888 | [Hiesiger](hiesiger) |
 | Hirsch [?] | 13 | 1878-1884 | [Hirsch](hirsch) |
-| Hirsz | 22 | 1878-1889 | [Hirsz](hirsz) |
+| Hirsz | 26 | 1878-1893 | [Hirsz](hirsz) |
 | Hirt [?] | 1 | 1879 | [Hirt](hirt) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
 | Hochberg | 1 | 1879 | [Hochberg](hochberg) |
-| Hochhauser | 1 | 1888 | [Hochhauser](hochhauser) |
+| Hochhauser | 2 | 1888-1893 | [Hochhauser](hochhauser) |
 | Hochhauser  / Hollander [overwritten] [?] | 1 | 1887 | [Hochhauser  / Hollander [overwritten]](hochhauser-hollander-overwritten) |
 | Hochstein | 2 | 1884-1886 | [Hochstein](hochstein) |
 | Hocner [?] | 1 | 1888 | [Hocner](hocner) |
 | Hof | 4 | 1878-1888 | [Hof](hof) |
 | Hoffeit [?] | 1 | 1886 | [Hoffeit](hoffeit) |
 | Hoffried [?] | 2 | 1884-1885 | [Hoffried](hoffried) |
-| Hofmeister | 1 | 1877 | [Hofmeister](hofmeister) |
+| Hofmeister | 2 | 1877-1891 | [Hofmeister](hofmeister) |
 | Hofried [?] | 3 | 1878-1888 | [Hofried](hofried) |
-| Hollander | 23 | 1877-1890 | [Hollander](hollander) |
+| Hollander | 24 | 1877-1892 | [Hollander](hollander) |
 | Holman | 1 | 1878 | [Holman](holman) |
 | Holz [?] | 1 | 1877 | [Holz](holz) |
 | Holzapfel | 1 | 1882 | [Holzapfel](holzapfel) |
-| Holzer | 5 | 1879-1885 | [Holzer](holzer) |
-| Honig | 4 | 1886-1889 | [Honig](honig) |
+| Holzer | 7 | 1879-1893 | [Holzer](holzer) |
+| Honig | 7 | 1886-1893 | [Honig](honig) |
 | Honigwachs | 2 | 1881-1884 | [Honigwachs](honigwachs) |
-| Horn | 9 | 1877-1890 | [Horn](horn) |
+| Horn | 10 | 1877-1892 | [Horn](horn) |
 | Horner [?] | 1 | 1884 | [Horner](horner) |
-| Horowitz | 4 | 1879-1890 | [Horowitz](horowitz) |
+| Horowitz | 5 | 1879-1892 | [Horowitz](horowitz) |
 | Huder [?] | 1 | 1884 | [Huder](huder) |
-| Hudes | 5 | 1885-1889 | [Hudes](hudes) |
+| Hudes | 7 | 1885-1893 | [Hudes](hudes) |
 | Hutmacher | 1 | 1877 | [Hutmacher](hutmacher) |
-| Hutner | 1 | 1888 | [Hutner](hutner) |
+| Hutner | 3 | 1888-1891 | [Hutner](hutner) |
 | Huttner | 3 | 1877-1883 | [Huttner](huttner) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |
