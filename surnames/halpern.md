@@ -5,7 +5,7 @@ description: "Index entries for the surname Halpern in the Jewish civil registry
 
 # Halpern
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1877-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Halpern in the Jewish civil registry
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Chaym | 1877 | 35 | 209 | 127 |  | [scan 55](../tarnow/55222/indexes/deaths-1877-1899/scan-055) | [scan 55](https://photos.szukajwarchiwach.gov.pl/922b9379b171b5733e4c0ebbda60ff806847535b43ffa1fc47ae9d31ecafc31d_max) |
+| Lea | 1878 | 100 | 238 | 128 |  | [scan 56](../tarnow/55222/indexes/deaths-1877-1899/scan-056) | [scan 56](https://photos.szukajwarchiwach.gov.pl/9130f9047597127e64ab98c937c89802229339c5df0782b81293c414839365a7_max) |
 
 [Back to the surname list](index)

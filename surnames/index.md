@@ -533,25 +533,39 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Guttenberg | 1 | 1898 | [Guttenberg](guttenberg) |
 | Guttfreund | 1 | 1899 | [Guttfreund](guttfreund) |
 | Gutwirth | 6 | 1879-1899 | [Gutwirth](gutwirth) |
-| Haber | 1 | 1878 | [Haber](haber) |
-| Halpern | 1 | 1877 | [Halpern](halpern) |
+| Haber | 2 | 1878-1879 | [Haber](haber) |
+| Hackel [?] | 1 | 1880 | [Hackel](hackel) |
+| Hallel [?] | 1 | 1880 | [Hallel](hallel) |
+| Haller | 3 | 1879-1881 | [Haller](haller) |
+| Halpern | 2 | 1877-1878 | [Halpern](halpern) |
 | Hamer | 1 | 1878 | [Hamer](hamer) |
+| Hamer cyli Kamer [as written: "Hamer czyli Kamer"] | 1 | 1878 | [Hamer cyli Kamer [as written: "Hamer czyli Kamer"]](hamer-cyli-kamer-as-written-hamer-czyli-kamer) |
 | Hartman | 1 | 1877 | [Hartman](hartman) |
+| Haut [?] | 1 | 1881 | [Haut](haut) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
-| Heller | 1 | 1877 | [Heller](heller) |
-| Henig | 1 | 1877 | [Henig](henig) |
+| Heim | 1 | 1879 | [Heim](heim) |
+| Helfgott | 2 | 1880 | [Helfgott](helfgott) |
+| Heller | 4 | 1877-1880 | [Heller](heller) |
+| Henig | 4 | 1877-1880 | [Henig](henig) |
+| Herbst | 3 | 1878-1880 | [Herbst](herbst) |
 | Herszkowicz | 2 | 1877-1878 | [Herszkowicz](herszkowicz) |
-| Herz | 1 | 1877 | [Herz](herz) |
-| Hirsch | 1 | 1878 | [Hirsch](hirsch) |
+| Herz | 3 | 1877-1880 | [Herz](herz) |
+| Hirsch | 10 | 1878-1881 | [Hirsch](hirsch) |
+| Hirsz | 6 | 1878-1881 | [Hirsz](hirsz) |
+| Hirt [?] | 1 | 1879 | [Hirt](hirt) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
+| Hochberg | 1 | 1879 | [Hochberg](hochberg) |
+| Hof | 2 | 1878-1881 | [Hof](hof) |
 | Hofmeister | 1 | 1877 | [Hofmeister](hofmeister) |
-| Hofried [?] | 1 | 1878 | [Hofried](hofried) |
-| Hollander | 6 | 1877-1878 | [Hollander](hollander) |
+| Hofried [?] | 2 | 1878-1880 | [Hofried](hofried) |
+| Hollander | 9 | 1877-1881 | [Hollander](hollander) |
 | Holman | 1 | 1878 | [Holman](holman) |
 | Holz [?] | 1 | 1877 | [Holz](holz) |
-| Horn | 4 | 1877-1878 | [Horn](horn) |
+| Holzer | 2 | 1879-1880 | [Holzer](holzer) |
+| Horn | 6 | 1877-1879 | [Horn](horn) |
+| Horowitz | 2 | 1879 | [Horowitz](horowitz) |
 | Hutmacher | 1 | 1877 | [Hutmacher](hutmacher) |
-| Huttner | 1 | 1877 | [Huttner](huttner) |
+| Huttner | 2 | 1877-1880 | [Huttner](huttner) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
