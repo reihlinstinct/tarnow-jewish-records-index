@@ -5,7 +5,7 @@ description: "Index entries for the surname Eilbaum in the Jewish civil registry
 
 # Eilbaum
 
-1 index entry, deaths 1896-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1896-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Eilbaum in the Jewish civil registry
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Naftali | 1896 | 59 | 103 | 64 |  | [scan 31](../tarnow/55222/indexes/deaths-1877-1899/scan-031) | [scan 31](https://photos.szukajwarchiwach.gov.pl/68768c55b60ba45c627df2f54d4a9d16d1fbeab989ef5738f374415fba68f1bc_max) |
+| Dawid | 1897 | 15 | 85 | 9 | surname [?] pozycyj [?] | [scan 7](../tarnow/55222/indexes/births-marriages-deaths/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/4e69d4f041f76f4fb460cc8fa115297acd57361ec2afe95f617aa766b3699dad_max) |
 
 [Back to the surname list](index)

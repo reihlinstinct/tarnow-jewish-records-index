@@ -284,12 +284,13 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Eder | 4 | 1883-1895 | [Eder](eder) |
 | Ehrenberg | 1 | 1884 | [Ehrenberg](ehrenberg) |
 | Ehrenreich | 1 | 1886 | [Ehrenreich](ehrenreich) |
+| Ehrholz [?] | 1 | 1892 | [Ehrholz](ehrholz) |
 | Ehrlich | 29 | 1878-1895 | [Ehrlich](ehrlich) |
 | Ehrman | 8 | 1879-1899 | [Ehrman](ehrman) |
 | Eichenholz | 11 | 1881-1896 | [Eichenholz](eichenholz) |
 | Eiland [?] | 5 | 1881-1894 | [Eiland](eiland) |
 | Eilband | 1 | 1879 | [Eilband](eilband) |
-| Eilbaum | 1 | 1896 | [Eilbaum](eilbaum) |
+| Eilbaum [?] | 2 | 1896-1897 | [Eilbaum](eilbaum) |
 | Eilend [?] | 5 | 1881-1895 | [Eilend](eilend) |
 | Einhorn | 3 | 1880-1895 | [Einhorn](einhorn) |
 | Einspruch [?] | 1 | 1890 | [Einspruch](einspruch) |
@@ -309,7 +310,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Eppel [?] | 1 | 1896 | [Eppel](eppel) |
 | Epstein | 6 | 1886-1898 | [Epstein](epstein) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
-| Ettinger | 10 | 1879-1897 | [Ettinger](ettinger) |
+| Ettinger [?] | 11 | 1879-1897 | [Ettinger](ettinger) |
 | Ettlein [?] | 1 | 1888 | [Ettlein](ettlein) |
 | Ezryl [?] | 4 | 1880-1895 | [Ezryl](ezryl) |
 | Fabek [?] | 1 | 1878 | [Fabek](fabek) |
