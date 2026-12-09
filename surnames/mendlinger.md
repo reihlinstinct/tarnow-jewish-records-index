@@ -5,7 +5,7 @@ description: "Index entries for the surname Mendlinger in the Jewish civil regis
 
 # Mendlinger
 
-6 index entries, deaths 1877-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1877-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,7 @@ description: "Index entries for the surname Mendlinger in the Jewish civil regis
 | Perl | 1880 | 224 | 274 | 231 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 | Wolf | 1881 | 17 | 47 | 231 |  | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
 | Hinde | 1881 | 21 | 70 | 231 | given [?] | [scan 96](../tarnow/55222/indexes/deaths-1877-1899/scan-096) | [scan 96](https://photos.szukajwarchiwach.gov.pl/03a52e4b1d3302a03667f5d4a8472e1fa7d59690907e345b693fa68fba26c396_max) |
+| niezywo urodzone (stillborn) | 1882 | 79 | 33 | 232 |  | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
+| niezywo urodzone (stillborn) | 1882 | 100 | 160 | 232 |  | [scan 97](../tarnow/55222/indexes/deaths-1877-1899/scan-097) | [scan 97](https://photos.szukajwarchiwach.gov.pl/f3ce1ac68a63668f76d8b7b8caf7a3de5925fd10391d07705e1478fe90f20581_max) |
 
 [Back to the surname list](index)
