@@ -9,6 +9,35 @@ Every surname spelling as written in the index. Variants of one name stay separa
 
 | Surname | Entries | Years | Page |
 |---|---|---|---|
+| Abend | 3 | 1888-1892 | [Abend](abend) |
+| Ablerman [?] | 1 | 1888 | [Ablerman](ablerman) |
+| Abraham | 6 | 1887-1889 | [Abraham](abraham) |
+| Abrahamer | 1 | 1890 | [Abrahamer](abrahamer) |
+| Abrisch [?] | 1 | 1889 | [Abrisch](abrisch) |
+| Aczer [?] | 2 | 1889-1892 | [Aczer](aczer) |
+| Adler | 5 | 1889-1893 | [Adler](adler) |
+| Aeber [?] | 1 | 1891 | [Aeber](aeber) |
+| Alban | 2 | 1889-1890 | [Alban](alban) |
+| Alband [?] | 2 | 1888-1889 | [Alband](alband) |
+| Albert | 1 | 1892 | [Albert](albert) |
+| Alster | 1 | 1890 | [Alster](alster) |
+| Altschiller | 2 | 1889 | [Altschiller](altschiller) |
+| Amsterdam | 1 | 1893 | [Amsterdam](amsterdam) |
+| Anhold [?] | 1 | 1889 | [Anhold](anhold) |
+| Anisfeld [?] | 1 | 1892 | [Anisfeld](anisfeld) |
+| Apfel | 4 | 1889-1890 | [Apfel](apfel) |
+| Apfler [?] | 1 | 1891 | [Apfler](apfler) |
+| Appelbaum | 8 | 1888-1894 | [Appelbaum](appelbaum) |
+| Aralyn [?] | 1 | 1893 | [Aralyn](aralyn) |
+| Arymowicz [?] | 1 | 1887 | [Arymowicz](arymowicz) |
+| Arzt | 1 | 1888 | [Arzt](arzt) |
+| Atflass [?] | 1 | 1894 | [Atflass](atflass) |
+| Atlass | 1 | 1891 | [Atlass](atlass) |
+| Auber [?] | 3 | 1888-1891 | [Auber](auber) |
+| Auerbach | 1 | 1893 | [Auerbach](auerbach) |
+| Auger [?] | 1 | 1893 | [Auger](auger) |
+| Auker [?] | 8 | 1888-1893 | [Auker](auker) |
+| Ausenberg | 7 | 1888-1894 | [Ausenberg](ausenberg) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
