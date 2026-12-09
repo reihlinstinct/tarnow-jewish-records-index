@@ -1299,6 +1299,18 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Nusen [?] | 1 | 1890 | [Nusen](nusen) |
 | Nussbaum [?] | 2 | 1896-1897 | [Nussbaum](nussbaum) |
 | Nute [?] | 1 | 1890 | [Nute](nute) |
+| Oberleder [?] | 4 | 1878-1881 | [Oberleder](oberleder) |
+| Obstler [?] | 1 | 1880 | [Obstler](obstler) |
+| Ofer [?] | 1 | 1882 | [Ofer](ofer) |
+| Offenberg [?] | 1 | 1878 | [Offenberg](offenberg) |
+| Oflattner [?] | 1 | 1883 | [Oflattner](oflattner) |
+| Oflaum [?] | 1 | 1883 | [Oflaum](oflaum) |
+| Orler [?] | 1 | 1881 | [Orler](orler) |
+| Ormianer [?] | 1 | 1878 | [Ormianer](ormianer) |
+| Ornstein [?] | 4 | 1878-1880 | [Ornstein](ornstein) |
+| Orschutzer [?] | 1 | 1877 | [Orschutzer](orschutzer) |
+| Osterweil | 7 | 1877-1882 | [Osterweil](osterweil) |
+| Owiele [?] | 4 | 1877-1882 | [Owiele](owiele) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |
 | Rader | 1 | 1891 | [Rader](rader) |
