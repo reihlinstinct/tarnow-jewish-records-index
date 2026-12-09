@@ -5,7 +5,7 @@ description: "Index entries for the surname Katz in the Jewish civil registry of
 
 # Katz
 
-6 index entries, deaths 1880-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1880-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,6 @@ description: "Index entries for the surname Katz in the Jewish civil registry of
 | Feiwel | 1883 | 171 | 233 | 177 | surname [?] | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
 | Mehenye | 1883 | 172 | 243 | 177 | surname [?] given [?] | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
 | Devota Dienel | 1888 | 7 | 15 | 182 | surname [?] given [?] | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
+| Sareke Marjem | 1891 | 162 | 21 | 185 | surname [?] given [?] | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 
 [Back to the surname list](index)

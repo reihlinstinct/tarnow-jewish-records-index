@@ -5,7 +5,7 @@ description: "Index entries for the surname Kohn in the Jewish civil registry of
 
 # Kohn
 
-4 index entries, deaths 1878-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1878-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Kohn in the Jewish civil registry of
 | umarla bez imienia (died unnamed) | 1886 | 294 | 58 | 180 | surname [?] | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
 | Amalia | 1886 | 295 | 63 | 180 | surname [?] | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
 | Dobra Chana | 1887 | 335 | 20 | 181 | surname [?] | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
+| Keile | 1890 | 154 | 271 | 185 | surname [?] given [?] | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 
 [Back to the surname list](index)

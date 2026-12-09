@@ -5,7 +5,7 @@ description: "Index entries for the surname Kleinman in the Jewish civil registr
 
 # Kleinman
 
-10 index entries, deaths 1877-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1877-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -38,5 +38,6 @@ description: "Index entries for the surname Kleinman in the Jewish civil registr
 | Grella | 1885 | 267 | 201 | 179 | given [?] | [scan 74](../tarnow/55222/indexes/deaths-1877-1899/scan-074) | [scan 74](https://photos.szukajwarchiwach.gov.pl/a2f6be16f3e2106619120dad20a6eeb984aeac59f650b44a38341c1ab069b105_max) |
 | Salomon | 1886 | 285 | 5 | 180 |  | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
 | Mendel | 1886 | 288 | 19 | 180 |  | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
+| Abraham | 1889 | 86 | 169 | 184 |  | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 
 [Back to the surname list](index)
