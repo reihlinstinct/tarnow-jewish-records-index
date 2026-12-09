@@ -5,7 +5,7 @@ description: "Index entries for the surname Basler in the Jewish civil registry 
 
 # Basler
 
-5 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1878-1905. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,6 +32,9 @@ description: "Index entries for the surname Basler in the Jewish civil registry 
 | Leonora Lea | 1886 | 311 | 162 | 28 |  | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
 | Salomon Jozef | 1888 | 47 | 251 | 31 |  | [scan 18](../tarnow/55222/indexes/deaths-1877-1899/scan-018) | [scan 18](https://photos.szukajwarchiwach.gov.pl/34152f3c66885ccc7720bf3a766ac8404704243220a9f56200eac76520712b26_max) |
 | Sara | 1890 | 113 | 29 | 32 |  | [scan 19](../tarnow/55222/indexes/deaths-1877-1899/scan-019) | [scan 19](https://photos.szukajwarchiwach.gov.pl/985503ae49b6b10229e5397e22e82503dc87d85a46f13784b76310e3c54d5099_max) |
+| Margarethe | 1897 | 16 | 91 | 3 | surname [?] given [?] | [scan 5](../tarnow/55222/indexes/births-marriages-deaths/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/ec6b4803d7fbb83ee08b4e5e5eac3ad78ee1803d2fe71d107d367ee333c6f933_max) |
+| Ludwig | 1898 | 25 | 144 | 3 | surname [?] given [?] | [scan 5](../tarnow/55222/indexes/births-marriages-deaths/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/ec6b4803d7fbb83ee08b4e5e5eac3ad78ee1803d2fe71d107d367ee333c6f933_max) |
 | Pinkas | 1899 | 16 | 93 | 12 | surname [?] | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |
+| Oskar | 1905 | 24 | 192 | 3 | surname [?] given [?] | [scan 5](../tarnow/55222/indexes/births-marriages-deaths/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/ec6b4803d7fbb83ee08b4e5e5eac3ad78ee1803d2fe71d107d367ee333c6f933_max) |
 
 [Back to the surname list](index)

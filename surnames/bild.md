@@ -5,7 +5,7 @@ description: "Index entries for the surname Bild in the Jewish civil registry of
 
 # Bild
 
-7 index entries, deaths 1878-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1878-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,6 +34,7 @@ description: "Index entries for the surname Bild in the Jewish civil registry of
 | Taube Reizel | 1894 | 364 | 265 | 40 |  | [scan 23](../tarnow/55222/indexes/deaths-1877-1899/scan-023) | [scan 23](https://photos.szukajwarchiwach.gov.pl/91426d68b69a2ecddfad0c2e0f660a323656f1d8561b2f6ab015d4964c070a90_max) |
 | Israel | 1896 | 58 | 101 | 7 | surname [?] | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Awner | 1896 | 73 | 191 | 8 |  | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
+| Adolf | 1898 | 24 | 143 | 3 |  | [scan 5](../tarnow/55222/indexes/births-marriages-deaths/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/ec6b4803d7fbb83ee08b4e5e5eac3ad78ee1803d2fe71d107d367ee333c6f933_max) |
 | Ruchel | 1898 | 183 | 218 | 11 |  | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
 
 [Back to the surname list](index)

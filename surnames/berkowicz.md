@@ -5,7 +5,7 @@ description: "Index entries for the surname Berkowicz in the Jewish civil regist
 
 # Berkowicz
 
-9 index entries, deaths 1883-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1883-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,6 @@ description: "Index entries for the surname Berkowicz in the Jewish civil regist
 | Dawid | 1891 | 200 | 251 | 35 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
 | Alter | 1893 | 316 | 294 | 38 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
 | Abraham Jakob | 1894 | 328 | 50 | 39 |  | [scan 22](../tarnow/55222/indexes/deaths-1877-1899/scan-022) | [scan 22](https://photos.szukajwarchiwach.gov.pl/200c272db626ddd0278d9fd5b7c509b182bf983cb94c215cab6121c89965376a_max) |
+| Jakob | 1897 | 18 | 105 | 3 | surname [?] given [?] | [scan 5](../tarnow/55222/indexes/births-marriages-deaths/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/ec6b4803d7fbb83ee08b4e5e5eac3ad78ee1803d2fe71d107d367ee333c6f933_max) |
 
 [Back to the surname list](index)

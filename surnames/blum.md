@@ -5,7 +5,7 @@ description: "Index entries for the surname Blum in the Jewish civil registry of
 
 # Blum
 
-1 index entry, deaths 1899-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1897-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Blum in the Jewish civil registry of
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Rosa | 1897 | 24 | 140 | 3 | surname [?] given [?] | [scan 5](../tarnow/55222/indexes/births-marriages-deaths/scan-005) | [scan 5](https://photos.szukajwarchiwach.gov.pl/ec6b4803d7fbb83ee08b4e5e5eac3ad78ee1803d2fe71d107d367ee333c6f933_max) |
 | Mayer Michal | 1899 | 30 | 180 | 12 |  | [scan 10](../tarnow/55222/indexes/deaths-1877-1899/scan-010) | [scan 10](https://photos.szukajwarchiwach.gov.pl/e8ee336390bba90f58449e7cd051a8b62301c1c09c7791286823120b4f61f705_max) |
 
 [Back to the surname list](index)
