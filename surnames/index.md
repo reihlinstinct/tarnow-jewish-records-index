@@ -1617,7 +1617,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Salomon | 20 | 1877-1899 | [Salomon](salomon) |
 | Salpeter | 6 | 1877-1894 | [Salpeter](salpeter) |
 | Saly [?] | 1 | 1886 | [Saly](saly) |
-| Salz | 7 | 1890-1898 | [Salz](salz) |
+| Salz [?] | 8 | 1890-1906 | [Salz](salz) |
 | Salzman | 3 | 1882-1889 | [Salzman](salzman) |
 | Salzmann | 1 | 1884 | [Salzmann](salzmann) |
 | Samet | 1 | 1897 | [Samet](samet) |

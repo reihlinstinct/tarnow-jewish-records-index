@@ -5,7 +5,7 @@ description: "Index entries for the surname Salz in the Jewish civil registry of
 
 # Salz
 
-7 index entries, deaths 1890-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1890-1906. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,6 @@ description: "Index entries for the surname Salz in the Jewish civil registry of
 | Rywka | 1894 | 362 | 253 | 368 | given [?] | [scan 145](../tarnow/55222/indexes/deaths-1877-1899/scan-145) | [scan 145](https://photos.szukajwarchiwach.gov.pl/6fc424fc6ac479ebfcbf755d3cdc7e7e9c43e341476dc0dbd8df14e41b7b9f9f_max) |
 | Reisel | 1895 | 390 | 101 | 369 | given [?] | [scan 145](../tarnow/55222/indexes/deaths-1877-1899/scan-145) | [scan 145](https://photos.szukajwarchiwach.gov.pl/6fc424fc6ac479ebfcbf755d3cdc7e7e9c43e341476dc0dbd8df14e41b7b9f9f_max) |
 | Mojzesz | 1898 | 150 | 19 | 375 |  | [scan 148](../tarnow/55222/indexes/deaths-1877-1899/scan-148) | [scan 148](https://photos.szukajwarchiwach.gov.pl/1b8a61a0411f967cb1094bc6a1ee7a429624daf9208abc6b445045bc54406706_max) |
+| Hennyk | 1906 | 35 | 218 | 36 | surname [?] given [?] pozycyj [?] | [scan 21](../tarnow/55222/indexes/births-marriages-deaths/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/19c6e98f0692119c89bae19c0da10d63ba267c6d430c006a3bbb1336a1b6aaa0_max) |
 
 [Back to the surname list](index)
