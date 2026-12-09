@@ -5,7 +5,7 @@ description: "Index entries for the surname Frohlich in the Jewish civil registr
 
 # Frohlich
 
-1 index entry, deaths 1882-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1882-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Frohlich in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Feiwel | 1882 | 104 | 183 | 83 |  | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
+| Ruchel | 1895 | 389 | 93 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
 
 [Back to the surname list](index)
