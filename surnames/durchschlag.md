@@ -5,7 +5,7 @@ description: "Index entries for the surname Durchschlag in the Jewish civil regi
 
 # Durchschlag
 
-2 index entries, deaths 1877-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1877-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Durchschlag in the Jewish civil regi
 |---|---|---|---|---|---|---|---|
 | Moses (margin: Tom 8) | 1877 | 6 | 34 | 49 |  | [scan 25](../tarnow/55222/indexes/deaths-1877-1899/scan-025) | [scan 25](https://photos.szukajwarchiwach.gov.pl/2fd737334f7278a7089c90314b1bdcf88835ce69ce66ff76f865f780b94a7d65_max) |
 | Chaja Eidel | 1890 | 157 | 288 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Pesel | 1892 | 263 | 271 | 52 |  | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
 
 [Back to the surname list](index)

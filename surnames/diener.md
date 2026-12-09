@@ -5,7 +5,7 @@ description: "Index entries for the surname Diener in the Jewish civil registry 
 
 # Diener
 
-1 index entry, deaths 1880-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1880-1896. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Diener in the Jewish civil registry 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Moses Leib | 1880 | 204 | 211 | 50 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Markus | 1896 | 55 | 83 | 53 |  | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
 
 [Back to the surname list](index)

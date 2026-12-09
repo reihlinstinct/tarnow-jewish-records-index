@@ -5,7 +5,7 @@ description: "Index entries for the surname Dawid in the Jewish civil registry o
 
 # Dawid
 
-12 index entries, deaths 1877-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+17 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -40,5 +40,10 @@ description: "Index entries for the surname Dawid in the Jewish civil registry o
 | Zuzanna Izyl | 1886 | 302 | 105 | 51 | given [?] | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
 | Golda | 1888 | 45 | 242 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
 | Sydonia | 1890 | 119 | 63 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Sprynca Rosa | 1893 | 287 | 124 | 52 |  | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
+| Nuchem | 1894 | 326 | 38 | 52 |  | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
+| Mendel | 1898 | 170 | 141 | 53 |  | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
+| Feiga | 1898 | 172 | 156 | 53 |  | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
+| Abraham | 1899 | 21 | 126 | 53 |  | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
 
 [Back to the surname list](index)

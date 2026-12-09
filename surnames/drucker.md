@@ -5,7 +5,7 @@ description: "Index entries for the surname Drucker in the Jewish civil registry
 
 # Drucker
 
-4 index entries, deaths 1880-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1880-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Drucker in the Jewish civil registry
 | Reuben | 1884 | 216 | 247 | 50 | given [?] | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
 | Kalmen | 1889 | 61 | 22 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
 | Matka Brandel | 1889 | 63 | 32 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Elchanan | 1891 | 202 | 261 | 52 |  | [scan 27](../tarnow/55222/indexes/deaths-1877-1899/scan-027) | [scan 27](https://photos.szukajwarchiwach.gov.pl/cd030bd5038826e50fc9b72ce9e6bdb829fd96d3fabb4458b0078571b2490648_max) |
 
 [Back to the surname list](index)

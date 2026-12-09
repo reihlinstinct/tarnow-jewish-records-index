@@ -9,8 +9,8 @@ Every surname spelling as written in the index. Variants of one name stay separa
 
 | Surname | Entries | Years | Page |
 |---|---|---|---|
-|  [?] | 1 | 1887 | [](unknown) |
-| [struck out] [?] | 6 | 1884-1896 | [[struck out]](struck-out) |
+|  [?] | 2 | 1887-1897 | [](unknown) |
+| [struck out] [?] | 7 | 1884-1896 | [[struck out]](struck-out) |
 | Abend | 5 | 1888-1899 | [Abend](abend) |
 | Ablerman [?] | 1 | 1888 | [Ablerman](ablerman) |
 | Abraham | 10 | 1887-1899 | [Abraham](abraham) |
@@ -123,6 +123,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Bierer [?] | 6 | 1877-1897 | [Bierer](bierer) |
 | Bigajer | 1 | 1882 | [Bigajer](bigajer) |
 | Bild [?] | 7 | 1878-1898 | [Bild](bild) |
+| Bilet Dawfest [?] | 1 | 1896 | [Bilet Dawfest](bilet-dawfest) |
 | Bilfeld | 4 | 1891-1898 | [Bilfeld](bilfeld) |
 | Bilkerman [?] | 1 | 1879 | [Bilkerman](bilkerman) |
 | Bion [?] | 1 | 1899 | [Bion](bion) |
@@ -238,24 +239,35 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Cyzer | 2 | 1889-1891 | [Cyzer](cyzer) |
 | Cyzis [?] | 1 | 1881 | [Cyzis](cyzis) |
 | Czech | 3 | 1887-1894 | [Czech](czech) |
-| Dankowicz | 16 | 1879-1891 | [Dankowicz](dankowicz) |
+| Dam | 2 | 1892-1899 | [Dam](dam) |
+| Damm | 1 | 1894 | [Damm](damm) |
+| Daniel | 1 | 1893 | [Daniel](daniel) |
+| Dankowicz | 21 | 1879-1898 | [Dankowicz](dankowicz) |
 | Dann | 5 | 1877-1882 | [Dann](dann) |
-| Dawid | 12 | 1877-1890 | [Dawid](dawid) |
-| Degen | 8 | 1877-1887 | [Degen](degen) |
+| Dardiger [?] | 1 | 1896 | [Dardiger](dardiger) |
+| Dawid | 17 | 1877-1899 | [Dawid](dawid) |
+| Dawidowicz | 2 | 1892-1894 | [Dawidowicz](dawidowicz) |
+| Degen | 9 | 1877-1891 | [Degen](degen) |
 | Dekel [?] | 2 | 1878-1887 | [Dekel](dekel) |
 | Derschowicz [?] | 2 | 1880 | [Derschowicz](derschowicz) |
 | Derszowicz | 2 | 1880-1881 | [Derszowicz](derszowicz) |
 | Desenholz [?] | 1 | 1877 | [Desenholz](desenholz) |
-| Diener | 1 | 1880 | [Diener](diener) |
+| Diamant | 1 | 1891 | [Diamant](diamant) |
+| Diener | 2 | 1880-1896 | [Diener](diener) |
 | Dienstag | 3 | 1878-1889 | [Dienstag](dienstag) |
-| Dikstein | 6 | 1879-1890 | [Dikstein](dikstein) |
-| Dintenfass | 7 | 1878-1889 | [Dintenfass](dintenfass) |
+| Dikstein | 8 | 1879-1896 | [Dikstein](dikstein) |
+| Dintenfass | 8 | 1878-1897 | [Dintenfass](dintenfass) |
 | Dobrze | 1 | 1888 | [Dobrze](dobrze) |
-| Dorf [?] | 1 | 1886 | [Dorf](dorf) |
+| Dordiger [?] | 1 | 1892 | [Dordiger](dordiger) |
+| Dorf [?] | 8 | 1886-1898 | [Dorf](dorf) |
+| Dornam [?] | 1 | 1896 | [Dornam](dornam) |
+| Dornfest | 1 | 1897 | [Dornfest](dornfest) |
 | Dreifuss | 1 | 1886 | [Dreifuss](dreifuss) |
-| Drucker | 4 | 1880-1889 | [Drucker](drucker) |
-| Durchschlag | 2 | 1877-1890 | [Durchschlag](durchschlag) |
-| Durst | 5 | 1877-1889 | [Durst](durst) |
+| Drellich | 1 | 1899 | [Drellich](drellich) |
+| Drobner | 1 | 1898 | [Drobner](drobner) |
+| Drucker | 5 | 1880-1891 | [Drucker](drucker) |
+| Durchschlag | 3 | 1877-1892 | [Durchschlag](durchschlag) |
+| Durst | 8 | 1877-1897 | [Durst](durst) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
