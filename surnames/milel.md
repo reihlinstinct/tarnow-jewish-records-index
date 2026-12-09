@@ -5,7 +5,7 @@ description: "Index entries for the surname Milel in the Jewish civil registry o
 
 # Milel
 
-3 index entries, deaths 1886-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1886-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,6 @@ description: "Index entries for the surname Milel in the Jewish civil registry o
 | Brindel | 1886 | 293 | 54 | 235 | surname [?] given [?] | [scan 98](../tarnow/55222/indexes/deaths-1877-1899/scan-098) | [scan 98](https://photos.szukajwarchiwach.gov.pl/f73bb8600247c5c2ff214a48ce47433dc5a2179f06ed8e20282418e120ae70fd_max) |
 | Gitel | 1889 | 64 | 38 | 237 | surname [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
 | Feiga | 1889 | 65 | 43 | 237 | given [?] | [scan 99](../tarnow/55222/indexes/deaths-1877-1899/scan-099) | [scan 99](https://photos.szukajwarchiwach.gov.pl/b4213189b3967b1ae532b60cae3a786c0dbaa2ed60a86039cacd724258debaec_max) |
+| Lea Malia | 1894 | 325 | 33 | 240 | surname [?] given [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
 
 [Back to the surname list](index)

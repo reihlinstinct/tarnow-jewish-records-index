@@ -5,7 +5,7 @@ description: "Index entries for the surname Moses in the Jewish civil registry o
 
 # Moses
 
-14 index entries, deaths 1879-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+18 index entries, deaths 1879-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -42,5 +42,9 @@ description: "Index entries for the surname Moses in the Jewish civil registry o
 | Leizer | 1890 | 139 | 180 | 238 | given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
 | Biryn | 1891 | 173 | 86 | 238 | given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
 | Joref | 1891 | 174 | 94 | 238 | given [?] | [scan 100](../tarnow/55222/indexes/deaths-1877-1899/scan-100) | [scan 100](https://photos.szukajwarchiwach.gov.pl/ebce4878b27a4424302282f872c5fc268d7b236e1f00aa8162eac7715f1616cd_max) |
+| Feiga Sypca | 1893 | 300 | 203 | 240 | surname [?] given [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
+| Laizer | 1894 | 337 | 106 | 241 | surname [?] given [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
+| Rachel | 1894 | 369 | 295 | 241 | surname [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
+| Samuel | 1895 | 375 | 8 | 241 | surname [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
 
 [Back to the surname list](index)

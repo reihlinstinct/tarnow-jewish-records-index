@@ -5,7 +5,7 @@ description: "Index entries for the surname Molt in the Jewish civil registry of
 
 # Molt
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1877-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Molt in the Jewish civil registry of
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Feiga | 1877 | 24 | 140 | 229 | surname [?] | [scan 95](../tarnow/55222/indexes/deaths-1877-1899/scan-095) | [scan 95](https://photos.szukajwarchiwach.gov.pl/2665482d2bc274a97d2364a52aa674bea67b5cbe587cc0856d6667ff99cef5b4_max) |
+| Izak | 1893 | 281 | 88 | 240 | surname [?] given [?] | [scan 101](../tarnow/55222/indexes/deaths-1877-1899/scan-101) | [scan 101](https://photos.szukajwarchiwach.gov.pl/b4c60e4fa04ffb808f4b86d1806ac8433737d6220bc80af4855d937ca030ed78_max) |
 
 [Back to the surname list](index)
