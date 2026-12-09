@@ -46,6 +46,38 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Ausenberg | 12 | 1888-1898 | [Ausenberg](ausenberg) |
 | Auskraut [?] | 1 | 1899 | [Auskraut](auskraut) |
 | Auster [?] | 1 | 1898 | [Auster](auster) |
+| Bakelhamer [?] | 1 | 1895 | [Bakelhamer](bakelhamer) |
+| Balsam | 1 | 1896 | [Balsam](balsam) |
+| Baron | 1 | 1895 | [Baron](baron) |
+| Batist [?] | 1 | 1896 | [Batist](batist) |
+| Baud [?] | 1 | 1895 | [Baud](baud) |
+| Bauenfreund [?] | 1 | 1895 | [Bauenfreund](bauenfreund) |
+| Baum | 3 | 1895 | [Baum](baum) |
+| Bauminger [?] | 1 | 1896 | [Bauminger](bauminger) |
+| Bender | 1 | 1895 | [Bender](bender) |
+| Bendholz | 1 | 1896 | [Bendholz](bendholz) |
+| Ber | 1 | 1895 | [Ber](ber) |
+| Bernstein | 1 | 1895 | [Bernstein](bernstein) |
+| Bibelman | 2 | 1896 | [Bibelman](bibelman) |
+| Bild [?] | 1 | 1896 | [Bild](bild) |
+| Bisgajer | 3 | 1895 | [Bisgajer](bisgajer) |
+| Blatt | 4 | 1895-1896 | [Blatt](blatt) |
+| Blaustein | 1 | 1895 | [Blaustein](blaustein) |
+| Bleiweiss | 1 | 1895 | [Bleiweiss](bleiweiss) |
+| Blumenfeld | 2 | 1895 | [Blumenfeld](blumenfeld) |
+| Blumenkranz | 1 | 1896 | [Blumenkranz](blumenkranz) |
+| Bochner | 2 | 1895 | [Bochner](bochner) |
+| Bolk [?] | 1 | 1895 | [Bolk](bolk) |
+| Borgenicht | 1 | 1895 | [Borgenicht](borgenicht) |
+| Braf [?] | 1 | 1895 | [Braf](braf) |
+| Braun oder Bibelman [?] | 1 | 1895 | [Braun oder Bibelman](braun-oder-bibelman) |
+| Brauner | 1 | 1896 | [Brauner](brauner) |
+| Braw | 5 | 1895-1896 | [Braw](braw) |
+| Brodheim | 1 | 1895 | [Brodheim](brodheim) |
+| Bryl [?] | 1 | 1895 | [Bryl](bryl) |
+| Burg | 1 | 1895 | [Burg](burg) |
+| Burstyn [?] | 1 | 1895 | [Burstyn](burstyn) |
+| Burzaer [?] | 1 | 1895 | [Burzaer](burzaer) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
