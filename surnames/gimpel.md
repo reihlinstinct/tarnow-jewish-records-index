@@ -5,7 +5,7 @@ description: "Index entries for the surname Gimpel in the Jewish civil registry 
 
 # Gimpel
 
-10 index entries, deaths 1877-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1877-1900. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -38,5 +38,6 @@ description: "Index entries for the surname Gimpel in the Jewish civil registry 
 | niezywo urodzone | 1886 | 314 | 180 | 112 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
 | niezywo urodzone | 1886 | 323 | 233 | 112 |  | [scan 48](../tarnow/55222/indexes/deaths-1877-1899/scan-048) | [scan 48](https://photos.szukajwarchiwach.gov.pl/d8e3c3de83978fcad40aa5bcee210bbc6424e84841719a3aa215122f7cf1661b_max) |
 | Mojzesz | 1894 | 321 | 7 | 118 |  | [scan 51](../tarnow/55222/indexes/deaths-1877-1899/scan-051) | [scan 51](https://photos.szukajwarchiwach.gov.pl/bd1aa6c59ab6f09a4e8dee2be547322ca0eedde9d04d2c099a56e0f55c676a52_max) |
+| Josef | 1900 | 32 | 190 | 13 | surname [?] pozycyj [?] | [scan 9](../tarnow/55222/indexes/births-marriages-deaths/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/83a543bb40c3925f48809c536de3f70885eea6cd5ba32cd143b1b7b78f758810_max) |
 
 [Back to the surname list](index)

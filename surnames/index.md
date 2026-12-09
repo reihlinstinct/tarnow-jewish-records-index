@@ -459,7 +459,7 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Gewurzreich [?] | 1 | 1883 | [Gewurzreich](gewurzreich) |
 | Gies  Gieser [?] | 1 | 1887 | [Gies  Gieser](gies-gieser) |
 | Gimbel | 1 | 1887 | [Gimbel](gimbel) |
-| Gimpel | 10 | 1877-1894 | [Gimpel](gimpel) |
+| Gimpel [?] | 11 | 1877-1900 | [Gimpel](gimpel) |
 | Ginger [?] | 1 | 1886 | [Ginger](ginger) |
 | Gintel | 1 | 1893 | [Gintel](gintel) |
 | Glasberg | 2 | 1896 | [Glasberg](glasberg) |
