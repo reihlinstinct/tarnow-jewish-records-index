@@ -5,7 +5,7 @@ description: "Index entries for the surname Dikstein in the Jewish civil registr
 
 # Dikstein
 
-1 index entry, deaths 1879-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1879-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,10 @@ description: "Index entries for the surname Dikstein in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Ester | 1879 | 146 | 156 | 49 |  | [scan 25](../tarnow/55222/indexes/deaths-1877-1899/scan-025) | [scan 25](https://photos.szukajwarchiwach.gov.pl/2fd737334f7278a7089c90314b1bdcf88835ce69ce66ff76f865f780b94a7d65_max) |
+| Dwora | 1885 | 283 | 299 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Izak Aule | 1888 | 55 | 301 | 51 | given [?] | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Pinkas | 1889 | 59 | 10 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Mirel | 1890 | 130 | 130 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Jozef Adler | 1890 | 135 | 159 | 51 | given [?] | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
 
 [Back to the surname list](index)

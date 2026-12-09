@@ -5,7 +5,7 @@ description: "Index entries for the surname Dekel in the Jewish civil registry o
 
 # Dekel
 
-1 index entry, deaths 1878-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1878-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Dekel in the Jewish civil registry o
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Akiwa | 1878 | 99 | 233 | 49 | surname [?] | [scan 25](../tarnow/55222/indexes/deaths-1877-1899/scan-025) | [scan 25](https://photos.szukajwarchiwach.gov.pl/2fd737334f7278a7089c90314b1bdcf88835ce69ce66ff76f865f780b94a7d65_max) |
+| Chaja | 1887 | 376 | 265 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
 
 [Back to the surname list](index)

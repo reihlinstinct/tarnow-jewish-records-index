@@ -5,7 +5,7 @@ description: "Index entries for the surname Degen in the Jewish civil registry o
 
 # Degen
 
-2 index entries, deaths 1877-1878. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1877-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,11 @@ description: "Index entries for the surname Degen in the Jewish civil registry o
 |---|---|---|---|---|---|---|---|
 | Taube | 1877 | 34 | 199 | 49 |  | [scan 25](../tarnow/55222/indexes/deaths-1877-1899/scan-025) | [scan 25](https://photos.szukajwarchiwach.gov.pl/2fd737334f7278a7089c90314b1bdcf88835ce69ce66ff76f865f780b94a7d65_max) |
 | Wolf Ber | 1878 | 100 | 235 | 49 |  | [scan 25](../tarnow/55222/indexes/deaths-1877-1899/scan-025) | [scan 25](https://photos.szukajwarchiwach.gov.pl/2fd737334f7278a7089c90314b1bdcf88835ce69ce66ff76f865f780b94a7d65_max) |
+| umarla bez imienia (died unnamed) (margin: Tom 9) | 1881 | 16 | 28 | 50 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Mayer | 1881 | 55 | 273 | 50 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Pesel | 1883 | 151 | 179 | 50 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Izyk | 1884 | 175 | 2 | 50 | given [?] | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Mendel | 1885 | 265 | 189 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
+| Berl | 1887 | 357 | 155 | 51 |  | [scan 26](../tarnow/55222/indexes/deaths-1877-1899/scan-026) | [scan 26](https://photos.szukajwarchiwach.gov.pl/9e1d2bf46b5cc7ae0d5bcc41e0724e19ee1c614bcba62578eff42a4e121cfc40_max) |
 
 [Back to the surname list](index)
