@@ -5,7 +5,7 @@ description: "Index entries for the surname Ruder in the Jewish civil registry o
 
 # Ruder
 
-1 index entry, deaths 1899-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1880-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Ruder in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Abraham | 1880 | 176 | 43 | 307 | surname [?] given [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
 | Majer | 1899 | 11 | 66 | 321 | surname [?] | [scan 123](../tarnow/55222/indexes/deaths-1877-1899/scan-123) | [scan 123](https://photos.szukajwarchiwach.gov.pl/b3e654de19075a122f13a8420309e1b0b08de4cf4802ae41ade4e03447735f65_max) |
 
 [Back to the surname list](index)

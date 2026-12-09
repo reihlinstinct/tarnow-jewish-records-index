@@ -5,7 +5,7 @@ description: "Index entries for the surname Reich in the Jewish civil registry o
 
 # Reich
 
-15 index entries, deaths 1891-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1878-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,10 @@ description: "Index entries for the surname Reich in the Jewish civil registry o
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
+| Scheindel | 1878 | 111 | 301 | 306 | given [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
+| Juda | 1879 | 147 | 161 | 307 | given [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
+| Bruie | 1879 | 161 | 245 | 307 | surname [?] given [?] pozycyj [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
+| Cerka | 1880 | 172 | 20 | 307 | surname [?] given [?] | [scan 116](../tarnow/55222/indexes/deaths-1877-1899/scan-116) | [scan 116](https://photos.szukajwarchiwach.gov.pl/4d9983d674366be937d97ff792dd35b7659842346715cfc7410a2bef2adab7e9_max) |
 | Jozef | 1891 | 131 | 96 | 315 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
 | Leali | 1891 | 166 | 45 | 314 | given [?] | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
 | Uszer | 1891 | 169 | 61 | 314 |  | [scan 120](../tarnow/55222/indexes/deaths-1877-1899/scan-120) | [scan 120](https://photos.szukajwarchiwach.gov.pl/06fd8724bdee0345f73b8b5dd4881d030190421bff249b9a5731dfa7f6f06295_max) |
