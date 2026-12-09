@@ -5,7 +5,7 @@ description: "Index entries for the surname Nadel in the Jewish civil registry o
 
 # Nadel
 
-3 index entries, deaths 1889-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1889-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,8 @@ description: "Index entries for the surname Nadel in the Jewish civil registry o
 | Reizel | 1889 | 78 | 123 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 | Jona (: Hinde Rachel :) | 1890 | 121 | 26 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 | Ruben (: Szypsen :) | 1891 | 163 | 25 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Pawel | 1893 | 304 | 221 | 256 | surname [?] given [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
+| Rozalia (: Klara :) | 1894 | 347 | 166 | 256 | surname [?] given [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
+| Feiga Dwora | 1897 | 101 | 54 | 257 | surname [?] given [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
 
 [Back to the surname list](index)

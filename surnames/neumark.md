@@ -5,7 +5,7 @@ description: "Index entries for the surname Neumark in the Jewish civil registry
 
 # Neumark
 
-7 index entries, deaths 1878-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+11 index entries, deaths 1878-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,9 @@ description: "Index entries for the surname Neumark in the Jewish civil registry
 | Rachel | 1887 | 357 | 168 | 255 | surname [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 | niezywo urodzone (stillborn) | 1889 | 64 | 41 | 255 | surname [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 | Bert | 1890 | 134 | 121 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Mayer | 1892 | 225 | 46 | 256 | surname [?] given [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
+| Chana Gitel | 1893 | 302 | 212 | 256 | surname [?] given [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
+| Chana | 1893 | 310 | 261 | 256 | given [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
+| Enya | 1894 | 368 | 294 | 256 | surname [?] given [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
 
 [Back to the surname list](index)

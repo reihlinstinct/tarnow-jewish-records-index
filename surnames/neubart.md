@@ -5,7 +5,7 @@ description: "Index entries for the surname Neubart in the Jewish civil registry
 
 # Neubart
 
-1 index entry, deaths 1891-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1891-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Neubart in the Jewish civil registry
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Mojzesz | 1891 | 215 | 339 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Freidel | 1897 | 95 | 15 | 257 | surname [?] given [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
 
 [Back to the surname list](index)

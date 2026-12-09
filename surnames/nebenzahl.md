@@ -5,7 +5,7 @@ description: "Index entries for the surname Nebenzahl in the Jewish civil regist
 
 # Nebenzahl
 
-6 index entries, deaths 1880-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1880-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,7 @@ description: "Index entries for the surname Nebenzahl in the Jewish civil regist
 | umarla bez imienia (died unnamed) | 1883 | 125 | 307 | 254 |  | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 | umarla bez imienia (died unnamed) | 1884 | 192 | 106 | 254 |  | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 | Majem | 1888 | 12 | 47 | 255 | given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Mendel | 1895 | 26 | 276 | 256 | surname [?] given [?] pozycyj [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
+| Markus | 1895 | 39 | 351 | 256 | surname [?] given [?] pozycyj [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
 
 [Back to the surname list](index)

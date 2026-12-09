@@ -5,7 +5,7 @@ description: "Index entries for the surname Neugeboren in the Jewish civil regis
 
 # Neugeboren
 
-2 index entries, deaths 1886-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1886-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Neugeboren in the Jewish civil regis
 |---|---|---|---|---|---|---|---|
 | Etyel Herz | 1886 | 295 | 62 | 254 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
 | Chaim | 1891 | 170 | 70 | 255 | surname [?] given [?] | [scan 105](../tarnow/55222/indexes/deaths-1877-1899/scan-105) | [scan 105](https://photos.szukajwarchiwach.gov.pl/bb9a551b039ddd72e453bcdc9d7bf5052f36c57ccae5aebd7abd4158d600374f_max) |
+| Bluma | 1893 | 274 | 72 | 256 | surname [?] given [?] | [scan 106](../tarnow/55222/indexes/deaths-1877-1899/scan-106) | [scan 106](https://photos.szukajwarchiwach.gov.pl/dc74ab56b090e6c992503e20a3d7377b35943b0669f61cc6d599c4cd3665afb5_max) |
 
 [Back to the surname list](index)
