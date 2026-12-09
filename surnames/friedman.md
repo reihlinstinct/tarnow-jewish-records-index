@@ -5,7 +5,7 @@ description: "Index entries for the surname Friedman in the Jewish civil registr
 
 # Friedman
 
-38 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+39 index entries, deaths 1877-1899. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -65,6 +65,7 @@ description: "Index entries for the surname Friedman in the Jewish civil registr
 | bez imienia | 1898 | 167 | 122 | 97 |  | [scan 41](../tarnow/55222/indexes/deaths-1877-1899/scan-041) | [scan 41](https://photos.szukajwarchiwach.gov.pl/efdc43885f108192315b8f44420853db35b3b0d65a115e60d3348d2c4c0fc235_max) |
 | Lea Fradel | 1899 | 3 | 17 | 98 |  | [scan 42](../tarnow/55222/indexes/deaths-1877-1899/scan-042) | [scan 42](https://photos.szukajwarchiwach.gov.pl/eac565ba79a18e0cce6faab9934f0ddb0471b873e70ec9d4e66e30e500429216_max) |
 | Naftali Jakob | 1899 | 19 | 174 | 98 |  | [scan 42](../tarnow/55222/indexes/deaths-1877-1899/scan-042) | [scan 42](https://photos.szukajwarchiwach.gov.pl/eac565ba79a18e0cce6faab9934f0ddb0471b873e70ec9d4e66e30e500429216_max) |
+| Oskar | 1899 | 28 | 166 | 11 | given [?] pozycyj [?] | [scan 8](../tarnow/55222/indexes/births-marriages-deaths/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/59ba2e1b94e5086cfee3c4aa5af8a4ed5ec74b4eef62d3e8fc267d82ea7d6a62_max) |
 | bez imienia | 1899 | 29 | 170 | 98 |  | [scan 42](../tarnow/55222/indexes/deaths-1877-1899/scan-042) | [scan 42](https://photos.szukajwarchiwach.gov.pl/eac565ba79a18e0cce6faab9934f0ddb0471b873e70ec9d4e66e30e500429216_max) |
 
 [Back to the surname list](index)

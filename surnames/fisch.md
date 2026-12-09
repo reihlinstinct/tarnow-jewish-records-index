@@ -5,7 +5,7 @@ description: "Index entries for the surname Fisch in the Jewish civil registry o
 
 # Fisch
 
-29 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+30 index entries, deaths 1877-1900. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -57,5 +57,6 @@ description: "Index entries for the surname Fisch in the Jewish civil registry o
 | Chana | 1895 | 392 | 110 | 93 |  | [scan 39](../tarnow/55222/indexes/deaths-1877-1899/scan-039) | [scan 39](https://photos.szukajwarchiwach.gov.pl/cdfc45e81bff5d85a26cbe81fa3ad5f185ab6af5173593957691ac3c5455264c_max) |
 | Fradel Lea | 1896 | 90 | 288 | 95 |  | [scan 40](../tarnow/55222/indexes/deaths-1877-1899/scan-040) | [scan 40](https://photos.szukajwarchiwach.gov.pl/cdd5cba6b7d7e3a2f4b78b02a2cfb51739097a90358cecf41664a0bc9861d797_max) |
 | Chana | 1898 | 147 | 3 | 97 |  | [scan 41](../tarnow/55222/indexes/deaths-1877-1899/scan-041) | [scan 41](https://photos.szukajwarchiwach.gov.pl/efdc43885f108192315b8f44420853db35b3b0d65a115e60d3348d2c4c0fc235_max) |
+| Eszther | 1900 | 33 | 197 | 11 | surname [?] given [?] pozycyj [?] | [scan 8](../tarnow/55222/indexes/births-marriages-deaths/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/59ba2e1b94e5086cfee3c4aa5af8a4ed5ec74b4eef62d3e8fc267d82ea7d6a62_max) |
 
 [Back to the surname list](index)
