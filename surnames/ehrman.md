@@ -5,7 +5,7 @@ description: "Index entries for the surname Ehrman in the Jewish civil registry 
 
 # Ehrman
 
-2 index entries, deaths 1879-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1879-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,7 +28,11 @@ description: "Index entries for the surname Ehrman in the Jewish civil registry 
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| umarla bez imienia (died unnamed) | 1879 | 120 | 12 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
-| Laje | 1879 | 160 | 240 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| umarla bez imienia (died unnamed) | 1879 | 120 | 12 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Laje | 1879 | 160 | 240 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Salomon | 1881 | 53 | 264 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Chawa | 1881 | 61 | 307 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Rachel | 1886 | 318 | 203 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Taube | 1887 | 333 | 9 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
 
 [Back to the surname list](index)

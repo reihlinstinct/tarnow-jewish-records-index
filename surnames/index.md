@@ -268,17 +268,30 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Drucker | 5 | 1880-1891 | [Drucker](drucker) |
 | Durchschlag | 3 | 1877-1892 | [Durchschlag](durchschlag) |
 | Durst | 8 | 1877-1897 | [Durst](durst) |
-| Eberstark | 1 | 1877 | [Eberstark](eberstark) |
-| Ehrlich | 8 | 1878-1881 | [Ehrlich](ehrlich) |
-| Ehrman | 2 | 1879 | [Ehrman](ehrman) |
+| Eberstark | 2 | 1877-1882 | [Eberstark](eberstark) |
+| Edelstein | 5 | 1881-1886 | [Edelstein](edelstein) |
+| Eder | 2 | 1883-1887 | [Eder](eder) |
+| Ehrenberg | 1 | 1884 | [Ehrenberg](ehrenberg) |
+| Ehrenreich | 1 | 1886 | [Ehrenreich](ehrenreich) |
+| Ehrlich | 22 | 1878-1887 | [Ehrlich](ehrlich) |
+| Ehrman | 6 | 1879-1887 | [Ehrman](ehrman) |
+| Eichenholz | 2 | 1881-1883 | [Eichenholz](eichenholz) |
+| Eiland [?] | 3 | 1881-1885 | [Eiland](eiland) |
 | Eilband | 1 | 1879 | [Eilband](eilband) |
+| Eilend [?] | 1 | 1881 | [Eilend](eilend) |
 | Einhorn | 2 | 1880 | [Einhorn](einhorn) |
-| Eisen | 2 | 1879-1881 | [Eisen](eisen) |
-| Eisenbach | 2 | 1879 | [Eisenbach](eisenbach) |
-| Eisenberg | 3 | 1877-1880 | [Eisenberg](eisenberg) |
-| Eisenschutz | 1 | 1877 | [Eisenschutz](eisenschutz) |
+| Eisen | 4 | 1879-1887 | [Eisen](eisen) |
+| Eisenbach | 3 | 1879-1881 | [Eisenbach](eisenbach) |
+| Eisenberg | 5 | 1877-1881 | [Eisenberg](eisenberg) |
+| Eisenschutz | 3 | 1877-1887 | [Eisenschutz](eisenschutz) |
+| Eisig | 1 | 1887 | [Eisig](eisig) |
+| Eisner [?] | 1 | 1884 | [Eisner](eisner) |
+| Engel | 3 | 1884-1888 | [Engel](engel) |
+| Engelberg | 1 | 1884 | [Engelberg](engelberg) |
+| Englander | 1 | 1886 | [Englander](englander) |
+| Epstein | 1 | 1886 | [Epstein](epstein) |
 | Eskman [?] | 1 | 1899 | [Eskman](eskman) |
-| Ettinger | 2 | 1879 | [Ettinger](ettinger) |
+| Ettinger | 6 | 1879-1887 | [Ettinger](ettinger) |
 | Ezryl [?] | 1 | 1880 | [Ezryl](ezryl) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |

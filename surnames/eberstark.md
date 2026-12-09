@@ -5,7 +5,7 @@ description: "Index entries for the surname Eberstark in the Jewish civil regist
 
 # Eberstark
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1877-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,6 +28,7 @@ description: "Index entries for the surname Eberstark in the Jewish civil regist
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Basia | 1877 | 42 | 249 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Basia | 1877 | 42 | 249 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Sewa | 1882 | 125 | 312 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
 
 [Back to the surname list](index)

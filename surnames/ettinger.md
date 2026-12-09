@@ -5,7 +5,7 @@ description: "Index entries for the surname Ettinger in the Jewish civil registr
 
 # Ettinger
 
-2 index entries, deaths 1879-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1879-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,7 +28,11 @@ description: "Index entries for the surname Ettinger in the Jewish civil registr
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Feiga | 1879 | 123 | 14 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
-| Salomon | 1879 | 124 | 21 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Feiga | 1879 | 123 | 14 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Salomon | 1879 | 124 | 21 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Mechme | 1883 | 167 | 218 | 60 | given [?] | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Juliusz (: Joel :) | 1884 | 224 | 299 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Leib | 1887 | 342 | 62 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Szymon | 1887 | 357 | 152 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
 
 [Back to the surname list](index)

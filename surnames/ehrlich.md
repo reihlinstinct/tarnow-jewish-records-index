@@ -5,7 +5,7 @@ description: "Index entries for the surname Ehrlich in the Jewish civil registry
 
 # Ehrlich
 
-8 index entries, deaths 1878-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+22 index entries, deaths 1878-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -28,13 +28,27 @@ description: "Index entries for the surname Ehrlich in the Jewish civil registry
 
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
-| Feiwel | 1878 | 89 | 169 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
-| Lea | 1879 | 126 | 33 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
-| Chaja Jutte | 1879 | 141 | 122 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
-| Mojzesz | 1879 | 143 | 135 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
-| Hene | 1879 | 164 | 259 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
-| Doba | 1880 | 171 | 14 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
-| Chaym | 1880 | 214 | 276 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
-| Izak | 1881 | 19 | 56 | 54 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Feiwel | 1878 | 89 | 169 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Lea | 1879 | 126 | 33 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Chaja Jutte | 1879 | 141 | 122 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Mojzesz | 1879 | 143 | 135 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Hene | 1879 | 164 | 259 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Doba | 1880 | 171 | 14 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Chaym | 1880 | 214 | 276 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Izak | 1881 | 19 | 56 | 59 |  | [scan 28](../tarnow/55222/indexes/deaths-1877-1899/scan-028) | [scan 28](https://photos.szukajwarchiwach.gov.pl/9c5956656bb81c41466628d1e7f863d7b26e0d46a2e16a3a32e667930c92b0a7_max) |
+| Abraham | 1881 | 30 | 122 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Chawa | 1884 | 213 | 229 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Szeindel | 1884 | 217 | 257 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Chaja Sara | 1884 | 218 | 261 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Jozef | 1885 | 234 | 3 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Israel | 1885 | 246 | 75 | 60 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| umarla bez imienia (died unnamed) | 1885 | 249 | 93 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Reizel | 1885 | 254 | 122 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Pinkas Jozef | 1885 | 256 | 137 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Szymon | 1886 | 310 | 155 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Taube | 1886 | 324 | 236 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Hirsz | 1886 | 327 | 257 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Leizer | 1887 | 1 | 298 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
+| Mojzesz | 1887 | 340 | 52 | 61 |  | [scan 29](../tarnow/55222/indexes/deaths-1877-1899/scan-029) | [scan 29](https://photos.szukajwarchiwach.gov.pl/3347c67ea4be9bb1a0164fcfe71d7bf9a831665ef7cffe9158b139792f57bc7d_max) |
 
 [Back to the surname list](index)
