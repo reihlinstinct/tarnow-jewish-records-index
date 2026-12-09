@@ -5,7 +5,7 @@ description: "Index entries for the surname Bierer in the Jewish civil registry 
 
 # Bierer
 
-5 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,6 +32,7 @@ description: "Index entries for the surname Bierer in the Jewish civil registry 
 | umarla bez imienia (died unnamed) | 1887 | 346 | 86 | 29 |  | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
 | Marya Mindel | 1887 | 347 | 95 | 29 |  | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
 | Matka | 1889 | 107 | 296 | 32 |  | [scan 19](../tarnow/55222/indexes/deaths-1877-1899/scan-019) | [scan 19](https://photos.szukajwarchiwach.gov.pl/985503ae49b6b10229e5397e22e82503dc87d85a46f13784b76310e3c54d5099_max) |
+| umarla bez imienia (died unnamed) | 1893 | 286 | 117 | 37 |  | [scan 21](../tarnow/55222/indexes/deaths-1877-1899/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/2b609510b96e2f5053a2ae1f1f31153d715ac85ed1e422bfaf15d13527275ede_max) |
 | Mayer | 1897 | 110 | 105 | 9 | surname [?] | [scan 8](../tarnow/55222/indexes/deaths-1877-1899/scan-008) | [scan 8](https://photos.szukajwarchiwach.gov.pl/4cda16911547baeef0823e99f420c8d5f65fad0c23f68799a43f7fd5287450b5_max) |
 
 [Back to the surname list](index)

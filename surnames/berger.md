@@ -5,7 +5,7 @@ description: "Index entries for the surname Berger in the Jewish civil registry 
 
 # Berger
 
-22 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+23 index entries, deaths 1877-1898. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -49,6 +49,7 @@ description: "Index entries for the surname Berger in the Jewish civil registry 
 | Szymon | 1889 | 70 | 78 | 32 |  | [scan 19](../tarnow/55222/indexes/deaths-1877-1899/scan-019) | [scan 19](https://photos.szukajwarchiwach.gov.pl/985503ae49b6b10229e5397e22e82503dc87d85a46f13784b76310e3c54d5099_max) |
 | umarla bez imienia (died unnamed) | 1891 | 190 | 189 | 35 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
 | Etka | 1891 | 195 | 218 | 35 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
+| Leib | 1893 | 267 | 6 | 37 |  | [scan 21](../tarnow/55222/indexes/deaths-1877-1899/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/2b609510b96e2f5053a2ae1f1f31153d715ac85ed1e422bfaf15d13527275ede_max) |
 | Henryk Salo | 1898 | 172 | 155 | 11 |  | [scan 9](../tarnow/55222/indexes/deaths-1877-1899/scan-009) | [scan 9](https://photos.szukajwarchiwach.gov.pl/57d5ef5067911808c81a50d5cfa06cedef2dbdcd6105a298f6fb89d0d1f8abbd_max) |
 
 [Back to the surname list](index)

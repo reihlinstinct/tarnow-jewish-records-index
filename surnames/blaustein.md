@@ -5,7 +5,7 @@ description: "Index entries for the surname Blaustein in the Jewish civil regist
 
 # Blaustein
 
-4 index entries, deaths 1878-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1878-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,6 +31,7 @@ description: "Index entries for the surname Blaustein in the Jewish civil regist
 | Moses Isr | 1878 | 111 | 304 | 18 | given [?] | [scan 12](../tarnow/55222/indexes/deaths-1877-1899/scan-012) | [scan 12](https://photos.szukajwarchiwach.gov.pl/c3241d0860f8c40660fd7271b9315e617cac88b59a104bcbb6668d5922c5b383_max) |
 | Rywe | 1879 | 158 | 226 | 20 | given [?] | [scan 13](../tarnow/55222/indexes/deaths-1877-1899/scan-013) | [scan 13](https://photos.szukajwarchiwach.gov.pl/031b72f32ecabdff4be213316a1be79542bbe8a9ab2d07af58d07c3f8634ae18_max) |
 | Zofia | 1889 | 91 | 203 | 32 |  | [scan 19](../tarnow/55222/indexes/deaths-1877-1899/scan-019) | [scan 19](https://photos.szukajwarchiwach.gov.pl/985503ae49b6b10229e5397e22e82503dc87d85a46f13784b76310e3c54d5099_max) |
+| Eber | 1892 | 248 | 182 | 37 | given [?] | [scan 21](../tarnow/55222/indexes/deaths-1877-1899/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/2b609510b96e2f5053a2ae1f1f31153d715ac85ed1e422bfaf15d13527275ede_max) |
 | Tobias | 1895 | 33 | 317 | 7 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 
 [Back to the surname list](index)

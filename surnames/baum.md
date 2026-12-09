@@ -5,7 +5,7 @@ description: "Index entries for the surname Baum in the Jewish civil registry of
 
 # Baum
 
-18 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1877-1897. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -42,6 +42,7 @@ description: "Index entries for the surname Baum in the Jewish civil registry of
 | Debora Hinda | 1884 | 208 | 204 | 26 |  | [scan 16](../tarnow/55222/indexes/deaths-1877-1899/scan-016) | [scan 16](https://photos.szukajwarchiwach.gov.pl/1d290fa344c991ead3bdcb0f31d4fc140346282aef319afb58a0643cacec083e_max) |
 | Abraham | 1887 | 343 | 70 | 29 |  | [scan 17](../tarnow/55222/indexes/deaths-1877-1899/scan-017) | [scan 17](https://photos.szukajwarchiwach.gov.pl/8a03c8570aea3b1403696a8cdb594bb9f9a6ab4315b0139f2cab894d6062b40e_max) |
 | umarla bez imienia (died unnamed) | 1889 | 95 | 223 | 32 |  | [scan 19](../tarnow/55222/indexes/deaths-1877-1899/scan-019) | [scan 19](https://photos.szukajwarchiwach.gov.pl/985503ae49b6b10229e5397e22e82503dc87d85a46f13784b76310e3c54d5099_max) |
+| Matka | 1892 | 228 | 65 | 36 |  | [scan 21](../tarnow/55222/indexes/deaths-1877-1899/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/2b609510b96e2f5053a2ae1f1f31153d715ac85ed1e422bfaf15d13527275ede_max) |
 | Feiga | 1895 | 1 | 124 | 6 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Herz Meilech | 1895 | 18 | 228 | 6 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |
 | Ester | 1895 | 29 | 293 | 7 |  | [scan 7](../tarnow/55222/indexes/deaths-1877-1899/scan-007) | [scan 7](https://photos.szukajwarchiwach.gov.pl/0046341cb1cecba7085c56237f293171800e497603c6fdae95e9dc95f5d108a5_max) |

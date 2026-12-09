@@ -5,7 +5,7 @@ description: "Index entries for the surname Bromberg in the Jewish civil registr
 
 # Bromberg
 
-2 index entries, deaths 1880-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1880-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Bromberg in the Jewish civil registr
 |---|---|---|---|---|---|---|---|
 | Babeli Bronislawa (margin: Tom 9) | 1880 | 9 | 445 | 22 | pozycyj [?] | [scan 14](../tarnow/55222/indexes/deaths-1877-1899/scan-014) | [scan 14](https://photos.szukajwarchiwach.gov.pl/15acea45c6a138ea3f25edd06272484ae2ac16ba08249f72500ac8e4f1d8884e_max) |
 | Leon Dr | 1891 | 171 | 75 | 34 |  | [scan 20](../tarnow/55222/indexes/deaths-1877-1899/scan-020) | [scan 20](https://photos.szukajwarchiwach.gov.pl/c403be6a620cd15a00c96b9bff4b7c4e3ad8b761bbd5244e0773655454401306_max) |
+| Maksymilian | 1892 | 239 | 129 | 36 |  | [scan 21](../tarnow/55222/indexes/deaths-1877-1899/scan-021) | [scan 21](https://photos.szukajwarchiwach.gov.pl/2b609510b96e2f5053a2ae1f1f31153d715ac85ed1e422bfaf15d13527275ede_max) |
 
 [Back to the surname list](index)
