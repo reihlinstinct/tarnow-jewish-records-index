@@ -5,7 +5,7 @@ description: "Index entries for the surname Kimel in the Jewish civil registry o
 
 # Kimel
 
-1 index entry, deaths 1884-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1884-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Kimel in the Jewish civil registry o
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Marya | 1884 | 204 | 179 | 178 | surname [?] | [scan 74](../tarnow/55222/indexes/deaths-1877-1899/scan-074) | [scan 74](https://photos.szukajwarchiwach.gov.pl/a2f6be16f3e2106619120dad20a6eeb984aeac59f650b44a38341c1ab069b105_max) |
+| Berl | 1888 | 56 | 310 | 183 | surname [?] | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
 
 [Back to the surname list](index)

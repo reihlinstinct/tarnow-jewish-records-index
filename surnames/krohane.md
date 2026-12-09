@@ -5,7 +5,7 @@ description: "Index entries for the surname Krohane in the Jewish civil registry
 
 # Krohane
 
-19 index entries, deaths 1877-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+20 index entries, deaths 1877-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -47,5 +47,6 @@ description: "Index entries for the surname Krohane in the Jewish civil registry
 | Rywka | 1886 | 312 | 166 | 180 |  | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
 | Samuel | 1887 | 350 | 110 | 181 |  | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
 | Froyer | 1887 | 352 | 125 | 181 | given [?] | [scan 75](../tarnow/55222/indexes/deaths-1877-1899/scan-075) | [scan 75](https://photos.szukajwarchiwach.gov.pl/87af710eb8e1988c0404f65ae501ef26ee59c4da28a17dd938ba6fc32f475b86_max) |
+| Eunice | 1887 | 370 | 232 | 182 | given [?] | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
 
 [Back to the surname list](index)
