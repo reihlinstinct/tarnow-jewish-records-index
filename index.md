@@ -30,6 +30,7 @@ Transcribed scans:
 - [Scan 15, pages 25, M, 1874-1908](tarnow/55222/indexes/births-marriages-deaths/scan-015)
 - [Scan 16, pages 27, N, 1896-1912](tarnow/55222/indexes/births-marriages-deaths/scan-016)
 - [Scan 17, pages 29, O, 1900](tarnow/55222/indexes/births-marriages-deaths/scan-017)
+- [Scan 18, pages 31, P, 1908](tarnow/55222/indexes/births-marriages-deaths/scan-018)
 - [Scan 4, pages 1, A, 1887-1889](tarnow/55222/indexes/deaths-1877-1899/scan-004)
 - [Scan 5, pages 2-3, A, 1889-1894](tarnow/55222/indexes/deaths-1877-1899/scan-005)
 - [Scan 6, pages 4-5, A, 1894-1899](tarnow/55222/indexes/deaths-1877-1899/scan-006)
