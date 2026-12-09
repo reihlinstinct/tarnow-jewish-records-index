@@ -1,4 +1,7 @@
 name: PII scan
+concurrency:
+  group: pii-scan-${{ github.ref }}
+  cancel-in-progress: true
 on:
   push:
     branches: [main]
