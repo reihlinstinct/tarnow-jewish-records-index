@@ -5,7 +5,7 @@ description: "Index entries for the surname Hofried in the Jewish civil registry
 
 # Hofried
 
-2 index entries, deaths 1878-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1878-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Hofried in the Jewish civil registry
 |---|---|---|---|---|---|---|---|
 | Sara | 1878 | 89 | 172 | 127 | surname [?] | [scan 55](../tarnow/55222/indexes/deaths-1877-1899/scan-055) | [scan 55](https://photos.szukajwarchiwach.gov.pl/922b9379b171b5733e4c0ebbda60ff806847535b43ffa1fc47ae9d31ecafc31d_max) |
 | Sara | 1880 | 206 | 227 | 129 | surname [?] | [scan 56](../tarnow/55222/indexes/deaths-1877-1899/scan-056) | [scan 56](https://photos.szukajwarchiwach.gov.pl/9130f9047597127e64ab98c937c89802229339c5df0782b81293c414839365a7_max) |
+| Szymche | 1888 | 25 | 111 | 134 | surname [?] | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
 
 [Back to the surname list](index)

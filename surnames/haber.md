@@ -5,7 +5,7 @@ description: "Index entries for the surname Haber in the Jewish civil registry o
 
 # Haber
 
-9 index entries, deaths 1878-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+12 index entries, deaths 1878-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,8 @@ description: "Index entries for the surname Haber in the Jewish civil registry o
 | umarla bez imienia (died unnamed) | 1883 | 173 | 261 | 131 |  | [scan 57](../tarnow/55222/indexes/deaths-1877-1899/scan-057) | [scan 57](https://photos.szukajwarchiwach.gov.pl/a33e966c67ddf62a0978697540d9dc7bc168227069ef1fb1d5421455d01afe66_max) |
 | Rafael | 1886 | 298 | 84 | 133 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
 | niezywo urodzone (stillborn) | 1887 | 332 | 2 | 133 |  | [scan 58](../tarnow/55222/indexes/deaths-1877-1899/scan-058) | [scan 58](https://photos.szukajwarchiwach.gov.pl/5986a86a208f2c135612cecd3fe5d1669af216ece922d57b0c1ee79bd4ffce20_max) |
+| Beila | 1889 | 75 | 106 | 135 |  | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
+| Israel | 1889 | 97 | 240 | 135 |  | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
+| Szyfra (: Zofia :) | 1890 | 145 | 219 | 135 |  | [scan 59](../tarnow/55222/indexes/deaths-1877-1899/scan-059) | [scan 59](https://photos.szukajwarchiwach.gov.pl/bfa6cc018106f9da182fdd5e45729125a04373e9efb2a38f914b435a6e2f5c33_max) |
 
 [Back to the surname list](index)
