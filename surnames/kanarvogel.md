@@ -5,7 +5,7 @@ description: "Index entries for the surname Kanarvogel in the Jewish civil regis
 
 # Kanarvogel
 
-3 index entries, deaths 1882-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+4 index entries, deaths 1882-1884. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -31,5 +31,6 @@ description: "Index entries for the surname Kanarvogel in the Jewish civil regis
 | niezywo urodzone (stillborn) | 1882 | 88 | 86 | 175 | surname [?] | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
 | umarla bez imienia (died unnamed) | 1882 | 88 | 90 | 175 | surname [?] | [scan 72](../tarnow/55222/indexes/deaths-1877-1899/scan-072) | [scan 72](https://photos.szukajwarchiwach.gov.pl/fc18bafba2894ce2aaa21791532efe78f77f5881cda91a329ca9339dcc75b4df_max) |
 | Moses | 1883 | 161 | 179 | 177 | surname [?] | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
+| niezywo urodzone (stillborn) | 1884 | 221 | 282 | 178 | surname [?] | [scan 74](../tarnow/55222/indexes/deaths-1877-1899/scan-074) | [scan 74](https://photos.szukajwarchiwach.gov.pl/a2f6be16f3e2106619120dad20a6eeb984aeac59f650b44a38341c1ab069b105_max) |
 
 [Back to the surname list](index)

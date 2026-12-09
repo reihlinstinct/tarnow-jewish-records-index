@@ -5,7 +5,7 @@ description: "Index entries for the surname Kleinman in the Jewish civil registr
 
 # Kleinman
 
-6 index entries, deaths 1877-1883. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+8 index entries, deaths 1877-1885. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -34,5 +34,7 @@ description: "Index entries for the surname Kleinman in the Jewish civil registr
 | Seim | 1883 | 133 | 27 | 176 | given [?] | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
 | umarla bez imienia (died unnamed) | 1883 | 136 | 37 | 176 |  | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
 | Elianer | 1883 | 159 | 169 | 177 | given [?] | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
+| Matka | 1884 | 190 | 91 | 178 |  | [scan 74](../tarnow/55222/indexes/deaths-1877-1899/scan-074) | [scan 74](https://photos.szukajwarchiwach.gov.pl/a2f6be16f3e2106619120dad20a6eeb984aeac59f650b44a38341c1ab069b105_max) |
+| Grella | 1885 | 267 | 201 | 179 | given [?] | [scan 74](../tarnow/55222/indexes/deaths-1877-1899/scan-074) | [scan 74](https://photos.szukajwarchiwach.gov.pl/a2f6be16f3e2106619120dad20a6eeb984aeac59f650b44a38341c1ab069b105_max) |
 
 [Back to the surname list](index)

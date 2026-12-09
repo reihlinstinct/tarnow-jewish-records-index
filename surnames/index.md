@@ -680,20 +680,23 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Kahil [?] | 1 | 1882 | [Kahil](kahil) |
 | Kainlandler [?] | 1 | 1878 | [Kainlandler](kainlandler) |
 | Kalb [?] | 5 | 1878-1881 | [Kalb](kalb) |
-| Kalender [?] | 2 | 1881-1882 | [Kalender](kalender) |
+| Kalem [?] | 1 | 1885 | [Kalem](kalem) |
+| Kalender [?] | 3 | 1881-1884 | [Kalender](kalender) |
 | Kalenner [?] | 1 | 1880 | [Kalenner](kalenner) |
 | Kalfass [?] | 1 | 1878 | [Kalfass](kalfass) |
+| Kallender [?] | 1 | 1884 | [Kallender](kallender) |
 | Kaller [?] | 1 | 1881 | [Kaller](kaller) |
 | Kalz [?] | 1 | 1879 | [Kalz](kalz) |
 | Kamer [?] | 1 | 1878 | [Kamer](kamer) |
+| Kamerstuck [?] | 1 | 1884 | [Kamerstuck](kamerstuck) |
 | Kaminer [?] | 1 | 1878 | [Kaminer](kaminer) |
 | Kammerkuch [?] | 1 | 1878 | [Kammerkuch](kammerkuch) |
 | Kanaregel [?] | 1 | 1881 | [Kanaregel](kanaregel) |
 | Kanarell [?] | 1 | 1881 | [Kanarell](kanarell) |
 | Kanarienvogel [?] | 1 | 1881 | [Kanarienvogel](kanarienvogel) |
-| Kanarvogel [?] | 3 | 1882-1883 | [Kanarvogel](kanarvogel) |
+| Kanarvogel [?] | 4 | 1882-1884 | [Kanarvogel](kanarvogel) |
 | Kanel [?] | 2 | 1880 | [Kanel](kanel) |
-| Kanner [?] | 8 | 1878-1883 | [Kanner](kanner) |
+| Kanner [?] | 10 | 1878-1884 | [Kanner](kanner) |
 | Kannerlech [?] | 1 | 1883 | [Kannerlech](kannerlech) |
 | Kanreich [?] | 1 | 1878 | [Kanreich](kanreich) |
 | Kanter [?] | 1 | 1880 | [Kanter](kanter) |
@@ -703,44 +706,49 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Karliner [?] | 1 | 1880 | [Karliner](karliner) |
 | Karsch [?] | 1 | 1881 | [Karsch](karsch) |
 | Kastel [?] | 1 | 1883 | [Kastel](kastel) |
+| Kastelman [?] | 1 | 1885 | [Kastelman](kastelman) |
 | Kaster [?] | 1 | 1881 | [Kaster](kaster) |
 | Kastner [?] | 1 | 1880 | [Kastner](kastner) |
 | Katz [?] | 5 | 1880-1883 | [Katz](katz) |
 | Kaufthal [?] | 1 | 1880 | [Kaufthal](kaufthal) |
 | Keil [?] | 2 | 1880 | [Keil](keil) |
-| Keller [?] | 2 | 1879 | [Keller](keller) |
+| Keller [?] | 3 | 1879-1884 | [Keller](keller) |
 | Kellner [?] | 2 | 1877-1880 | [Kellner](kellner) |
 | Kerber [?] | 6 | 1877-1883 | [Kerber](kerber) |
 | Kereyn [?] | 1 | 1880 | [Kereyn](kereyn) |
 | Kestel [?] | 1 | 1877 | [Kestel](kestel) |
 | Kestelman [?] | 3 | 1879-1882 | [Kestelman](kestelman) |
-| Kestenbaum [?] | 3 | 1878-1882 | [Kestenbaum](kestenbaum) |
+| Kestenbaum [?] | 4 | 1878-1885 | [Kestenbaum](kestenbaum) |
 | Kichel [?] | 2 | 1880-1882 | [Kichel](kichel) |
 | Kichlman [?] | 1 | 1877 | [Kichlman](kichlman) |
 | Kiehl [?] | 2 | 1878-1881 | [Kiehl](kiehl) |
 | Kiling [?] | 2 | 1880-1881 | [Kiling](kiling) |
+| Kimel [?] | 1 | 1884 | [Kimel](kimel) |
 | Kimmel [?] | 1 | 1882 | [Kimmel](kimmel) |
 | Kin [?] | 1 | 1879 | [Kin](kin) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |
 | Kindersfreund [?] | 2 | 1879 | [Kindersfreund](kindersfreund) |
 | Kinsfeld [?] | 1 | 1880 | [Kinsfeld](kinsfeld) |
 | Kinslinger [?] | 1 | 1879 | [Kinslinger](kinslinger) |
+| Kirschenbaum | 1 | 1885 | [Kirschenbaum](kirschenbaum) |
 | Kirshberg [?] | 1 | 1881 | [Kirshberg](kirshberg) |
 | Kishon [?] | 1 | 1880 | [Kishon](kishon) |
 | Kitaj [?] | 1 | 1877 | [Kitaj](kitaj) |
 | Kitschel [?] | 1 | 1881 | [Kitschel](kitschel) |
 | Kittenberg [?] | 1 | 1881 | [Kittenberg](kittenberg) |
 | Klaarman [?] | 3 | 1878-1883 | [Klaarman](klaarman) |
-| Klausner [?] | 1 | 1882 | [Klausner](klausner) |
+| Klausner [?] | 3 | 1882-1885 | [Klausner](klausner) |
 | Klawoner [?] | 2 | 1878 | [Klawoner](klawoner) |
-| Klein | 29 | 1877-1883 | [Klein](klein) |
+| Klein | 40 | 1877-1885 | [Klein](klein) |
 | Kleiner | 2 | 1877 | [Kleiner](kleiner) |
-| Kleinhandler | 8 | 1877-1883 | [Kleinhandler](kleinhandler) |
-| Kleinman | 6 | 1877-1883 | [Kleinman](kleinman) |
-| Kleinzahler [?] | 2 | 1879-1882 | [Kleinzahler](kleinzahler) |
-| Klotzer [?] | 2 | 1877-1880 | [Klotzer](klotzer) |
+| Kleinhandler | 9 | 1877-1884 | [Kleinhandler](kleinhandler) |
+| Kleinman | 8 | 1877-1885 | [Kleinman](kleinman) |
+| Kleinzahler [?] | 3 | 1879-1885 | [Kleinzahler](kleinzahler) |
+| Klotz [?] | 1 | 1884 | [Klotz](klotz) |
+| Klotzer [?] | 3 | 1877-1885 | [Klotzer](klotzer) |
 | Knadrachstein [?] | 1 | 1882 | [Knadrachstein](knadrachstein) |
 | Knoblauch [?] | 2 | 1882-1883 | [Knoblauch](knoblauch) |
+| Knoller [?] | 1 | 1885 | [Knoller](knoller) |
 | Koban [?] | 1 | 1879 | [Koban](koban) |
 | Koch [?] | 1 | 1878 | [Koch](koch) |
 | Kock [?] | 1 | 1880 | [Kock](kock) |
@@ -753,37 +761,39 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Konigsdorf [?] | 3 | 1877-1883 | [Konigsdorf](konigsdorf) |
 | Kopf [?] | 3 | 1879 | [Kopf](kopf) |
 | Korall [?] | 1 | 1882 | [Korall](korall) |
-| Korbel [?] | 1 | 1878 | [Korbel](korbel) |
+| Korb [?] | 2 | 1884-1885 | [Korb](korb) |
+| Korbel [?] | 2 | 1878-1885 | [Korbel](korbel) |
 | Korcher [?] | 1 | 1882 | [Korcher](korcher) |
 | Koretz [?] | 1 | 1882 | [Koretz](koretz) |
-| Korn | 11 | 1877-1884 | [Korn](korn) |
+| Korn | 13 | 1877-1885 | [Korn](korn) |
 | Kornen [?] | 1 | 1880 | [Kornen](kornen) |
 | Korner [?] | 1 | 1877 | [Korner](korner) |
 | Kornfubner [?] | 1 | 1882 | [Kornfubner](kornfubner) |
 | Kornhauser | 1 | 1880 | [Kornhauser](kornhauser) |
-| Kornmehl [?] | 10 | 1878-1883 | [Kornmehl](kornmehl) |
+| Kornmehl [?] | 11 | 1878-1885 | [Kornmehl](kornmehl) |
 | Kortler [?] | 1 | 1880 | [Kortler](kortler) |
 | Kortyn [?] | 1 | 1881 | [Kortyn](kortyn) |
 | Kramer [?] | 2 | 1877-1878 | [Kramer](kramer) |
 | Krampf [?] | 8 | 1877-1884 | [Krampf](krampf) |
 | Krampfe [?] | 1 | 1881 | [Krampfe](krampfe) |
-| Krampfer [?] | 6 | 1877-1879 | [Krampfer](krampfer) |
+| Krampfer [?] | 7 | 1877-1884 | [Krampfer](krampfer) |
 | Kranenfeld [?] | 1 | 1881 | [Kranenfeld](kranenfeld) |
 | Kraner [?] | 1 | 1881 | [Kraner](kraner) |
-| Kranz [?] | 1 | 1878 | [Kranz](kranz) |
+| Kranz [?] | 2 | 1878-1884 | [Kranz](kranz) |
 | Kranzler [?] | 3 | 1880-1882 | [Kranzler](kranzler) |
 | Kranzoll [?] | 1 | 1878 | [Kranzoll](kranzoll) |
 | Kranzpisel [?] | 1 | 1879 | [Kranzpisel](kranzpisel) |
 | Kranzpisper [?] | 1 | 1879 | [Kranzpisper](kranzpisper) |
 | Krapfrolz [?] | 1 | 1881 | [Krapfrolz](krapfrolz) |
-| Krebs [?] | 2 | 1880-1881 | [Krebs](krebs) |
+| Krebs [?] | 3 | 1880-1885 | [Krebs](krebs) |
+| Kreis [?] | 1 | 1885 | [Kreis](kreis) |
 | Kreisner [?] | 1 | 1878 | [Kreisner](kreisner) |
 | Kremer [?] | 2 | 1877-1880 | [Kremer](kremer) |
 | Kreus [?] | 2 | 1878 | [Kreus](kreus) |
 | Krieger | 2 | 1877-1880 | [Krieger](krieger) |
 | Krimer [?] | 1 | 1877 | [Krimer](krimer) |
 | Krintz [?] | 1 | 1881 | [Krintz](krintz) |
-| Krohane [?] | 9 | 1877-1884 | [Krohane](krohane) |
+| Krohane [?] | 15 | 1877-1885 | [Krohane](krohane) |
 | Kronberg [?] | 1 | 1878 | [Kronberg](kronberg) |
 | Kronengold [?] | 2 | 1878-1880 | [Kronengold](kronengold) |
 | Kronkauf [?] | 1 | 1881 | [Kronkauf](kronkauf) |
@@ -795,16 +805,20 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Kuffer [?] | 1 | 1883 | [Kuffer](kuffer) |
 | Kugel [?] | 2 | 1877-1884 | [Kugel](kugel) |
 | Kugler [?] | 1 | 1880 | [Kugler](kugler) |
+| Kuhlenberg [?] | 1 | 1885 | [Kuhlenberg](kuhlenberg) |
 | Kuhmer [?] | 1 | 1884 | [Kuhmer](kuhmer) |
 | Kulfus [?] | 1 | 1881 | [Kulfus](kulfus) |
+| Kuller [?] | 1 | 1884 | [Kuller](kuller) |
 | Kulsberg [?] | 1 | 1882 | [Kulsberg](kulsberg) |
 | Kunig [?] | 1 | 1878 | [Kunig](kunig) |
 | Kunz [?] | 2 | 1877-1879 | [Kunz](kunz) |
 | Kunz czyli Kortz [as written] | 1 | 1880 | [Kunz czyli Kortz [as written]](kunz-czyli-kortz-as-written) |
+| Kuper [?] | 1 | 1884 | [Kuper](kuper) |
 | Kupferwagner [?] | 1 | 1882 | [Kupferwagner](kupferwagner) |
 | Kupper [?] | 1 | 1877 | [Kupper](kupper) |
 | Kupschier [?] | 1 | 1883 | [Kupschier](kupschier) |
-| Kurz [?] | 16 | 1877-1883 | [Kurz](kurz) |
+| Kurnberg [?] | 1 | 1885 | [Kurnberg](kurnberg) |
+| Kurz [?] | 18 | 1877-1884 | [Kurz](kurz) |
 | Kusner [?] | 1 | 1878 | [Kusner](kusner) |
 | Kussner [?] | 1 | 1878 | [Kussner](kussner) |
 | Kuttler [?] | 1 | 1877 | [Kuttler](kuttler) |
