@@ -37,7 +37,7 @@ jobs:
           export GNUPGHOME=$(mktemp -d)
           gpg --batch --import .github/signing-key.asc
           before="${{ github.event.before }}"
-          if [ -n "$before" ] && [ "$before" != "0000000000000000000000000000000000000000" ]; then
+          if [ -n "$before" ] && [ -n "${before//0/}" ]; then
             range="$before..${{ github.sha }}"
           else
             range="HEAD"
