@@ -5,7 +5,7 @@ description: "Index entries for the surname Korn in the Jewish civil registry of
 
 # Korn
 
-20 index entries, deaths 1877-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+21 index entries, deaths 1877-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -48,5 +48,6 @@ description: "Index entries for the surname Korn in the Jewish civil registry of
 | Meche | 1890 | 142 | 198 | 185 | given [?] | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 | Lea | 1890 | 143 | 204 | 185 |  | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 | niezywo urodzone (stillborn) | 1892 | 232 | 89 | 187 | surname [?] | [scan 78](../tarnow/55222/indexes/deaths-1877-1899/scan-078) | [scan 78](https://photos.szukajwarchiwach.gov.pl/415fc05294f62d8e6f07286fe5c0b14630f2eecb7998c900b16c3dfdebcd7ea2_max) |
+| Chaim | 1893 | 272 | 36 | 188 |  | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
 
 [Back to the surname list](index)

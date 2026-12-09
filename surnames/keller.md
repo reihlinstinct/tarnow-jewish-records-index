@@ -5,7 +5,7 @@ description: "Index entries for the surname Keller in the Jewish civil registry 
 
 # Keller
 
-9 index entries, deaths 1879-1890. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1879-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,6 @@ description: "Index entries for the surname Keller in the Jewish civil registry 
 | umarla bez imienia (died unnamed) | 1890 | 143 | 207 | 185 |  | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 | Mojzesz | 1890 | 149 | 240 | 185 |  | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 | Abraham Joel | 1890 | 157 | 290 | 185 |  | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
+| Jakob Isaak | 1893 | 291 | 145 | 189 | surname [?] given [?] | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
 
 [Back to the surname list](index)

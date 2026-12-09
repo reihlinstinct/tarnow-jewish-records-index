@@ -5,7 +5,7 @@ description: "Index entries for the surname Kleinhandler in the Jewish civil reg
 
 # Kleinhandler
 
-15 index entries, deaths 1877-1891. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+17 index entries, deaths 1877-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -43,5 +43,7 @@ description: "Index entries for the surname Kleinhandler in the Jewish civil reg
 | umarla bez imienia (died unnamed) | 1890 | 156 | 281 | 185 |  | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
 | Aleksander | 1891 | 185 | 162 | 186 |  | [scan 78](../tarnow/55222/indexes/deaths-1877-1899/scan-078) | [scan 78](https://photos.szukajwarchiwach.gov.pl/415fc05294f62d8e6f07286fe5c0b14630f2eecb7998c900b16c3dfdebcd7ea2_max) |
 | Chaim Hersz | 1891 | 209 | 303 | 187 |  | [scan 78](../tarnow/55222/indexes/deaths-1877-1899/scan-078) | [scan 78](https://photos.szukajwarchiwach.gov.pl/415fc05294f62d8e6f07286fe5c0b14630f2eecb7998c900b16c3dfdebcd7ea2_max) |
+| Helena (: Hinde :) | 1892 | 239 | 128 | 188 | given [?] | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
+| Gittel | 1893 | 275 | 48 | 189 | given [?] | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
 
 [Back to the surname list](index)

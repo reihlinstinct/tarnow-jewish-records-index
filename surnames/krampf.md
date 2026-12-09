@@ -5,7 +5,7 @@ description: "Index entries for the surname Krampf in the Jewish civil registry 
 
 # Krampf
 
-9 index entries, deaths 1877-1889. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+10 index entries, deaths 1877-1893. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -37,5 +37,6 @@ description: "Index entries for the surname Krampf in the Jewish civil registry 
 | Jozef | 1882 | 98 | 147 | 176 |  | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
 | Mojzesz | 1884 | 179 | 28 | 177 |  | [scan 73](../tarnow/55222/indexes/deaths-1877-1899/scan-073) | [scan 73](https://photos.szukajwarchiwach.gov.pl/401fbff28ccac3d3d8aa4104e6b55997a6977b82aac5bbaec4145c067384e492_max) |
 | Szygnca | 1889 | 74 | 98 | 184 | surname [?] given [?] | [scan 77](../tarnow/55222/indexes/deaths-1877-1899/scan-077) | [scan 77](https://photos.szukajwarchiwach.gov.pl/cfff296fd1db120357435d60faabac4da3bf936e03eae574647398446a23ab9d_max) |
+| Mayer Leib | 1893 | 277 | 65 | 189 | surname [?] given [?] | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
 
 [Back to the surname list](index)

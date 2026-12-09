@@ -5,7 +5,7 @@ description: "Index entries for the surname Klapholz in the Jewish civil registr
 
 # Klapholz
 
-1 index entry, deaths 1887-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+2 index entries, deaths 1887-1892. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,6 @@ description: "Index entries for the surname Klapholz in the Jewish civil registr
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Mojzesz | 1887 | 380 | 293 | 182 |  | [scan 76](../tarnow/55222/indexes/deaths-1877-1899/scan-076) | [scan 76](https://photos.szukajwarchiwach.gov.pl/8f98adc6f4d9caf23db3088157ebde60649bef2a5791f460924201a882243a63_max) |
+| Dawid | 1892 | 255 | 222 | 188 |  | [scan 79](../tarnow/55222/indexes/deaths-1877-1899/scan-079) | [scan 79](https://photos.szukajwarchiwach.gov.pl/c1e43c0c2e920f7f6d9c0dedb354a67deb37feaa4c6f84ff5122274ffffdfad5_max) |
 
 [Back to the surname list](index)
