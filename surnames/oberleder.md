@@ -5,7 +5,7 @@ description: "Index entries for the surname Oberleder in the Jewish civil regist
 
 # Oberleder
 
-4 index entries, deaths 1878-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1878-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Oberleder in the Jewish civil regist
 | niezywo urodzone (stillborn) (dto) | 1878 | 88 | 165 | 273 | surname [?] | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
 | umarla bez imienia (died unnamed) | 1881 | 42 | 195 | 273 |  | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
 | umarla bez imienia (died unnamed) | 1881 | 43 | 201 | 273 |  | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
+| Anna | 1887 | 364 | 196 | 274 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
 
 [Back to the surname list](index)

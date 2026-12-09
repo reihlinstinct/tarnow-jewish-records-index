@@ -5,7 +5,7 @@ description: "Index entries for the surname Osterweil in the Jewish civil regist
 
 # Osterweil
 
-7 index entries, deaths 1877-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+19 index entries, deaths 1877-1894. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -35,5 +35,17 @@ description: "Index entries for the surname Osterweil in the Jewish civil regist
 | Hersch | 1880 | 210 | 250 | 273 | given [?] | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
 | Feiga | 1881 | 37 | 167 | 273 |  | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
 | Feiga | 1882 | 101 | 163 | 273 |  | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
+| Joref | 1883 | 149 | 79 | 274 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Szymon | 1883 | 166 | 217 | 274 | given [?] pozycyj [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Rinda | 1885 | 267 | 170 | 274 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Juda | 1885 | 271 | 223 | 274 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Feiga | 1886 | 312 | 168 | 274 |  | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Rijutkin Mattha | 1887 | 369 | 228 | 274 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| niezywo urodzone (stillborn) | 1888 | 23 | 110 | 274 |  | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Samuel | 1888 | 34 | 194 | 275 | pozycyj [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Izak | 1889 | 71 | 80 | 275 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Aron | 1891 | 174 | 90 | 275 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Bert | 1892 | 222 | 30 | 275 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Lew | 1894 | 328 | 52 | 275 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
 
 [Back to the surname list](index)

@@ -5,7 +5,7 @@ description: "Index entries for the surname Ornstein in the Jewish civil registr
 
 # Ornstein
 
-4 index entries, deaths 1878-1880. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+7 index entries, deaths 1878-1895. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,8 @@ description: "Index entries for the surname Ornstein in the Jewish civil registr
 | Reisel | 1879 | 163 | 254 | 273 | given [?] | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
 | Mayer Hirsch | 1880 | 195 | 157 | 273 |  | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
 | Mojzesz | 1880 | 218 | 295 | 273 |  | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
+| Rachel | 1886 | 312 | 163 | 274 |  | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Rijutka | 1887 | 357 | 153 | 274 | given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
+| Pinkas | 1895 | 19 | 233 | 275 | given [?] pozycyj [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
 
 [Back to the surname list](index)

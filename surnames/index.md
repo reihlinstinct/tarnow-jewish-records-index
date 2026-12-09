@@ -1299,18 +1299,38 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Nusen [?] | 1 | 1890 | [Nusen](nusen) |
 | Nussbaum [?] | 2 | 1896-1897 | [Nussbaum](nussbaum) |
 | Nute [?] | 1 | 1890 | [Nute](nute) |
-| Oberleder [?] | 4 | 1878-1881 | [Oberleder](oberleder) |
+| Oberlander [?] | 1 | 1895 | [Oberlander](oberlander) |
+| Oberleder [?] | 5 | 1878-1887 | [Oberleder](oberleder) |
 | Obstler [?] | 1 | 1880 | [Obstler](obstler) |
+| Oeler [?] | 1 | 1884 | [Oeler](oeler) |
+| Oestreicher [?] | 1 | 1886 | [Oestreicher](oestreicher) |
+| Ofen [?] | 3 | 1883-1887 | [Ofen](ofen) |
+| Ofenberg [?] | 1 | 1888 | [Ofenberg](ofenberg) |
 | Ofer [?] | 1 | 1882 | [Ofer](ofer) |
 | Offenberg [?] | 1 | 1878 | [Offenberg](offenberg) |
+| Offner [?] | 2 | 1883-1891 | [Offner](offner) |
 | Oflattner [?] | 1 | 1883 | [Oflattner](oflattner) |
 | Oflaum [?] | 1 | 1883 | [Oflaum](oflaum) |
+| Ofner [?] | 3 | 1886-1893 | [Ofner](ofner) |
+| Olbaum [?] | 1 | 1887 | [Olbaum](olbaum) |
+| Oorschutzer [?] | 1 | 1889 | [Oorschutzer](oorschutzer) |
+| Oppenheim [?] | 1 | 1894 | [Oppenheim](oppenheim) |
+| Orgel [?] | 1 | 1895 | [Orgel](orgel) |
+| Orgiel [?] | 1 | 1894 | [Orgiel](orgiel) |
+| Orlaman [?] | 2 | 1895-1896 | [Orlaman](orlaman) |
 | Orler [?] | 1 | 1881 | [Orler](orler) |
-| Ormianer [?] | 1 | 1878 | [Ormianer](ormianer) |
-| Ornstein [?] | 4 | 1878-1880 | [Ornstein](ornstein) |
+| Ormian [?] | 1 | 1886 | [Ormian](ormian) |
+| Ormianer [?] | 2 | 1878-1892 | [Ormianer](ormianer) |
+| Ornstein [?] | 7 | 1878-1895 | [Ornstein](ornstein) |
 | Orschutzer [?] | 1 | 1877 | [Orschutzer](orschutzer) |
-| Osterweil | 7 | 1877-1882 | [Osterweil](osterweil) |
-| Owiele [?] | 4 | 1877-1882 | [Owiele](owiele) |
+| Osnowicz [?] | 1 | 1890 | [Osnowicz](osnowicz) |
+| Osnowitz [?] | 1 | 1893 | [Osnowitz](osnowitz) |
+| Osterman [?] | 3 | 1887-1891 | [Osterman](osterman) |
+| Osterweil | 19 | 1877-1894 | [Osterweil](osterweil) |
+| Ostler [?] | 1 | 1887 | [Ostler](ostler) |
+| Ostrowka [?] | 1 | 1888 | [Ostrowka](ostrowka) |
+| Owide [?] | 2 | 1893-1895 | [Owide](owide) |
+| Owiele [?] | 5 | 1877-1888 | [Owiele](owiele) |
 | Raach [?] | 1 | 1894 | [Raach](raach) |
 | Rabi [?] | 1 | 1895 | [Rabi](rabi) |
 | Rader | 1 | 1891 | [Rader](rader) |

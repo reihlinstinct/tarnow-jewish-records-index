@@ -5,7 +5,7 @@ description: "Index entries for the surname Owiele in the Jewish civil registry 
 
 # Owiele
 
-4 index entries, deaths 1877-1882. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+5 index entries, deaths 1877-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,6 @@ description: "Index entries for the surname Owiele in the Jewish civil registry 
 | umarla bez imienia (died unnamed) | 1878 | 66 | 32 | 273 |  | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
 | niezywo urodzone (stillborn) | 1878 | 107 | 277 | 273 |  | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
 | Lea | 1882 | 103 | 179 | 273 |  | [scan 107](../tarnow/55222/indexes/deaths-1877-1899/scan-107) | [scan 107](https://photos.szukajwarchiwach.gov.pl/00feaee5a70b803d6c663c528f35cd43fa597ad0330cadae88db6dc1c3c4e2aa_max) |
+| Roza Ma | 1888 | 29 | 196 | 275 | surname [?] given [?] | [scan 108](../tarnow/55222/indexes/deaths-1877-1899/scan-108) | [scan 108](https://photos.szukajwarchiwach.gov.pl/36ab1de80a453506b873fbd7496f31d2f99eb8b5e9ce0ccf124096f933706acc_max) |
 
 [Back to the surname list](index)
