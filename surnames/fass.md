@@ -5,7 +5,7 @@ description: "Index entries for the surname Fass in the Jewish civil registry of
 
 # Fass
 
-4 index entries, deaths 1877-1881. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+6 index entries, deaths 1877-1888. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -32,5 +32,7 @@ description: "Index entries for the surname Fass in the Jewish civil registry of
 | Nakle | 1880 | 237 | 409 | 81 | surname [?] given [?] | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
 | Ettel | 1880 | 237 | 412 | 81 | surname [?] | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
 | Mojzesz | 1881 | 39 | 180 | 82 | surname [?] | [scan 34](../tarnow/55222/indexes/deaths-1877-1899/scan-034) | [scan 34](https://photos.szukajwarchiwach.gov.pl/5f24969108273aa2df0ffb57d2358cd6929424109a84ef4b2de6316835e5204e_max) |
+| Kalmen | 1886 | 302 | 107 | 86 | surname [?] | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
+| Chaim | 1888 | 10 | 34 | 87 | surname [?] | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
 
 [Back to the surname list](index)

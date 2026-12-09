@@ -5,7 +5,7 @@ description: "Index entries for the surname Falk in the Jewish civil registry of
 
 # Falk
 
-2 index entries, deaths 1878-1879. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1878-1886. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -30,5 +30,6 @@ description: "Index entries for the surname Falk in the Jewish civil registry of
 |---|---|---|---|---|---|---|---|
 | umarla bez imienia (died unnamed) | 1878 | 112 | 307 | 80 |  | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
 | Samuel Berisch | 1879 | 134 | 80 | 80 | given [?] | [scan 33](../tarnow/55222/indexes/deaths-1877-1899/scan-033) | [scan 33](https://photos.szukajwarchiwach.gov.pl/8dff832ee18fbe94c060fff373e2209859abddb85c1a0bedda8d207eb5f8b795_max) |
+| Leizer | 1886 | 301 | 102 | 86 |  | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
 
 [Back to the surname list](index)

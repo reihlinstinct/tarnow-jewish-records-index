@@ -5,7 +5,7 @@ description: "Index entries for the surname Feit in the Jewish civil registry of
 
 # Feit
 
-1 index entry, deaths 1877-1877. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
+3 index entries, deaths 1877-1887. Spelling as written in the index; check the [surname list](index) for variants. Act number = karty (register page) / pozycyj (act). [?] = uncertain reading.
 
 
 <section class="table-guide" aria-labelledby="table-guide-heading">
@@ -29,5 +29,7 @@ description: "Index entries for the surname Feit in the Jewish civil registry of
 | Given name / note | Year | karty | pozycyj | Index page | Uncertain | Scan file | Original scan |
 |---|---|---|---|---|---|---|---|
 | Basia | 1877 | 59 | 350 | 79 |  | [scan 32](../tarnow/55222/indexes/deaths-1877-1899/scan-032) | [scan 32](https://photos.szukajwarchiwach.gov.pl/e35c1c8fdf8a3c7a205a696ecdbfa6c18d1ed804d2eaaa2aa0782e2b0d694b27_max) |
+| Leopold | 1887 | 355 | 143 | 86 |  | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
+| Abraham | 1887 | 375 | 263 | 86 |  | [scan 36](../tarnow/55222/indexes/deaths-1877-1899/scan-036) | [scan 36](https://photos.szukajwarchiwach.gov.pl/eadeb2d18f4f0cce2e497ac8502fc8394139fc1c03be2d0d17b5cd5335feaaca_max) |
 
 [Back to the surname list](index)
