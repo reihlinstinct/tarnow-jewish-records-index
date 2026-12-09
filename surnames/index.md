@@ -533,8 +533,25 @@ Every surname spelling as written in the index. Variants of one name stay separa
 | Guttenberg | 1 | 1898 | [Guttenberg](guttenberg) |
 | Guttfreund | 1 | 1899 | [Guttfreund](guttfreund) |
 | Gutwirth | 6 | 1879-1899 | [Gutwirth](gutwirth) |
+| Haber | 1 | 1878 | [Haber](haber) |
+| Halpern | 1 | 1877 | [Halpern](halpern) |
+| Hamer | 1 | 1878 | [Hamer](hamer) |
+| Hartman | 1 | 1877 | [Hartman](hartman) |
 | Hechel [?] | 1 | 1883 | [Hechel](hechel) |
+| Heller | 1 | 1877 | [Heller](heller) |
+| Henig | 1 | 1877 | [Henig](henig) |
+| Herszkowicz | 2 | 1877-1878 | [Herszkowicz](herszkowicz) |
+| Herz | 1 | 1877 | [Herz](herz) |
+| Hirsch | 1 | 1878 | [Hirsch](hirsch) |
 | Hoberman [?] | 1 | 1877 | [Hoberman](hoberman) |
+| Hofmeister | 1 | 1877 | [Hofmeister](hofmeister) |
+| Hofried [?] | 1 | 1878 | [Hofried](hofried) |
+| Hollander | 6 | 1877-1878 | [Hollander](hollander) |
+| Holman | 1 | 1878 | [Holman](holman) |
+| Holz [?] | 1 | 1877 | [Holz](holz) |
+| Horn | 4 | 1877-1878 | [Horn](horn) |
+| Hutmacher | 1 | 1877 | [Hutmacher](hutmacher) |
+| Huttner | 1 | 1877 | [Huttner](huttner) |
 | Jucher [?] | 1 | 1885 | [Jucher](jucher) |
 | Kinder | 1 | 1877 | [Kinder](kinder) |
 | Nadranysta [?] | 1 | 1892 | [Nadranysta](nadranysta) |
