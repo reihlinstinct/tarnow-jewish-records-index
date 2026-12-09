@@ -2,10 +2,126 @@
 
 Plain-text Markdown tables transcribed from the deaths index of the Jewish registry district of Tarnów (Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie), Archiwum Narodowe w Krakowie, Oddział w Tarnowie, signature 33/276/0/-/79.
 
-Transcribed so far (R block scans 120-124, S block from scan 125):
+The book is fully transcribed: 171 files covering scans 4-174 (scans 1-3 are front matter with no index content), 7,362 rows in 307 index-page tables. Uncertain readings are marked [?].
 
 | File | Scan | Index pages | Letters | Years |
 |---|---|---|---|---|
+| [scan-004.md](scan-004.md) | 4 | 1 | A | 1887-1889 |
+| [scan-005.md](scan-005.md) | 5 | 2-3 | A | 1889-1894 |
+| [scan-006.md](scan-006.md) | 6 | 4-5 | A | 1894-1899 |
+| [scan-007.md](scan-007.md) | 7 | 6-7 | B | 1895-1896 |
+| [scan-008.md](scan-008.md) | 8 | 8-9 | B | 1896-1897 |
+| [scan-009.md](scan-009.md) | 9 | 10-11 | B | 1897-1899 |
+| [scan-010.md](scan-010.md) | 10 | 12-13 | B | 1899 |
+| [scan-011.md](scan-011.md) | 11 | 17 | B | 1877-1878 |
+| [scan-012.md](scan-012.md) | 12 | 18-19 | B | 1878-1879 |
+| [scan-013.md](scan-013.md) | 13 | 20-21 | B | 1879-1880 |
+| [scan-014.md](scan-014.md) | 14 | 22-23 | B | 1880-1882 |
+| [scan-015.md](scan-015.md) | 15 | 24-25 | B | 1882-1884 |
+| [scan-016.md](scan-016.md) | 16 | 26-27 | B | 1884-1885 |
+| [scan-017.md](scan-017.md) | 17 | 28-29 | B | 1885-1887 |
+| [scan-018.md](scan-018.md) | 18 | 30-31 | B | 1887-1889 |
+| [scan-019.md](scan-019.md) | 19 | 32-33 | B | 1889-1890 |
+| [scan-020.md](scan-020.md) | 20 | 34-35 | B | 1890-1891 |
+| [scan-021.md](scan-021.md) | 21 | 36-37 | B | 1891-1893 |
+| [scan-022.md](scan-022.md) | 22 | 38-39 | B | 1893-1894 |
+| [scan-023.md](scan-023.md) | 23 | 40-41 | B, C | 1877-1895 |
+| [scan-024.md](scan-024.md) | 24 | 42-43 | C | 1886-1899 |
+| [scan-025.md](scan-025.md) | 25 | 49 | D | 1877-1880 |
+| [scan-026.md](scan-026.md) | 26 | 50-51 | D | 1880-1891 |
+| [scan-027.md](scan-027.md) | 27 | 52-53 | D | 1891-1899 |
+| [scan-028.md](scan-028.md) | 28 | 59 | E | 1877-1881 |
+| [scan-029.md](scan-029.md) | 29 | 60-61 | E | 1881-1888 |
+| [scan-030.md](scan-030.md) | 30 | 62-63 | E | 1888-1894 |
+| [scan-031.md](scan-031.md) | 31 | 64-65 | E | 1894-1899 |
+| [scan-032.md](scan-032.md) | 32 | 79 | F | 1877-1878 |
+| [scan-033.md](scan-033.md) | 33 | 80-81 | F | 1878-1881 |
+| [scan-034.md](scan-034.md) | 34 | 82-83 | F | 1881-1883 |
+| [scan-035.md](scan-035.md) | 35 | 84-85 | F | 1883-1885 |
+| [scan-036.md](scan-036.md) | 36 | 86-87 | F | 1885-1889 |
+| [scan-037.md](scan-037.md) | 37 | 88-89 | F | 1889-1891 |
+| [scan-038.md](scan-038.md) | 38 | 90-91 | F | 1891-1893 |
+| [scan-039.md](scan-039.md) | 39 | 92-93 | F | 1893-1895 |
+| [scan-040.md](scan-040.md) | 40 | 94-95 | F | 1895-1896 |
+| [scan-041.md](scan-041.md) | 41 | 96-97 | F | 1897-1899 |
+| [scan-042.md](scan-042.md) | 42 | 98-99 | F | 1898-1899 |
+| [scan-043.md](scan-043.md) | 43 | 103 | G | 1877-1878 |
+| [scan-044.md](scan-044.md) | 44 | 104-105 | G | 1878-1880 |
+| [scan-045.md](scan-045.md) | 45 | 106-107 | G | 1880-1881 |
+| [scan-046.md](scan-046.md) | 46 | 108-109 | G | 1881-1883 |
+| [scan-047.md](scan-047.md) | 47 | 110-111 | G | 1883-1885 |
+| [scan-048.md](scan-048.md) | 48 | 112-113 | G | 1885-1888 |
+| [scan-049.md](scan-049.md) | 49 | 114-115 | G | 1888-1890 |
+| [scan-050.md](scan-050.md) | 50 | 116-117 | G | 1890-1893 |
+| [scan-051.md](scan-051.md) | 51 | 118-119 | G | 1893-1895 |
+| [scan-052.md](scan-052.md) | 52 | 120-121 | G | 1895-1896 |
+| [scan-053.md](scan-053.md) | 53 | 122-123 | G | 1896-1898 |
+| [scan-054.md](scan-054.md) | 54 | 124 | G | 1898-1899 |
+| [scan-055.md](scan-055.md) | 55 | 127 | H | 1877-1878 |
+| [scan-056.md](scan-056.md) | 56 | 128-129 | H | 1878-1881 |
+| [scan-057.md](scan-057.md) | 57 | 130-131 | H | 1881-1884 |
+| [scan-058.md](scan-058.md) | 58 | 132-133 | H | 1884-1887 |
+| [scan-059.md](scan-059.md) | 59 | 134-135 | H | 1887-1890 |
+| [scan-060.md](scan-060.md) | 60 | 136-137 | H | 1890-1893 |
+| [scan-061.md](scan-061.md) | 61 | 138-139 | H | 1893-1895 |
+| [scan-062.md](scan-062.md) | 62 | 140-141 | H | 1895-1897 |
+| [scan-063.md](scan-063.md) | 63 | 142-143 | H | 1897-1899 |
+| [scan-064.md](scan-064.md) | 64 | 151 | I | 1877-1880 |
+| [scan-065.md](scan-065.md) | 65 | 152-153 | I | 1880-1885 |
+| [scan-066.md](scan-066.md) | 66 | 154-155 | I | 1886-1893 |
+| [scan-067.md](scan-067.md) | 67 | 156-157 | I | 1893-1899 |
+| [scan-068.md](scan-068.md) | 68 | 167 | K | 1877 |
+| [scan-069.md](scan-069.md) | 69 | 168-169 | K | 1877-1879 |
+| [scan-070.md](scan-070.md) | 70 | 170-171 | K | 1879-1880 |
+| [scan-071.md](scan-071.md) | 71 | 172-173 | K | 1879-1881 |
+| [scan-072.md](scan-072.md) | 72 | 174-175 | K | 1881-1882 |
+| [scan-073.md](scan-073.md) | 73 | 176-177 | K | 1882-1884 |
+| [scan-074.md](scan-074.md) | 74 | 178-179 | K | 1884-1885 |
+| [scan-075.md](scan-075.md) | 75 | 180-181 | K | 1885-1887 |
+| [scan-076.md](scan-076.md) | 76 | 182-183 | K | 1887-1889 |
+| [scan-077.md](scan-077.md) | 77 | 184-185 | K | 1889-1891 |
+| [scan-078.md](scan-078.md) | 78 | 186-187 | K | 1891-1892 |
+| [scan-079.md](scan-079.md) | 79 | 188-189 | K | 1892-1893 |
+| [scan-080.md](scan-080.md) | 80 | 190-191 | K | 1893-1896 |
+| [scan-081.md](scan-081.md) | 81 | 192-193 | K | 1895-1897 |
+| [scan-082.md](scan-082.md) | 82 | 194-195 | K | 1897-1898 |
+| [scan-083.md](scan-083.md) | 83 | 196-197 | K | 1898-1899 |
+| [scan-084.md](scan-084.md) | 84 | 205 | L | 1877-1878 |
+| [scan-085.md](scan-085.md) | 85 | 206-207 | L | 1878-1880 |
+| [scan-086.md](scan-086.md) | 86 | 208-209 | L | 1880-1881 |
+| [scan-087.md](scan-087.md) | 87 | 210-211 | L | 1881-1884 |
+| [scan-088.md](scan-088.md) | 88 | 212-213 | L | 1884-1886 |
+| [scan-089.md](scan-089.md) | 89 | 214-215 | L | 1886-1888 |
+| [scan-090.md](scan-090.md) | 90 | 216-217 | L | 1888-1891 |
+| [scan-091.md](scan-091.md) | 91 | 218-219 | L | 1891-1893 |
+| [scan-092.md](scan-092.md) | 92 | 220-221 | L | 1893-1896 |
+| [scan-093.md](scan-093.md) | 93 | 222-223 | L | 1895-1897 |
+| [scan-094.md](scan-094.md) | 94 | 224-225 | L | 1897-1899 |
+| [scan-095.md](scan-095.md) | 95 | 229 | M | 1877-1878 |
+| [scan-096.md](scan-096.md) | 96 | 230-231 | M | 1878-1881 |
+| [scan-097.md](scan-097.md) | 97 | 232-233 | M | 1881-1884 |
+| [scan-098.md](scan-098.md) | 98 | 234-235 | M | 1884-1887 |
+| [scan-099.md](scan-099.md) | 99 | 236-237 | M | 1887-1890 |
+| [scan-100.md](scan-100.md) | 100 | 238-239 | M | 1890-1892 |
+| [scan-101.md](scan-101.md) | 101 | 240-241 | M | 1892-1895 |
+| [scan-102.md](scan-102.md) | 102 | 242-243 | M | 1895-1897 |
+| [scan-103.md](scan-103.md) | 103 | 244-245 | M | 1898-1899 |
+| [scan-104.md](scan-104.md) | 104 | 253 | N | 1877-1882 |
+| [scan-105.md](scan-105.md) | 105 | 254-255 | N | 1883-1892 |
+| [scan-106.md](scan-106.md) | 106 | 256-257 | N | 1892-1899 |
+| [scan-107.md](scan-107.md) | 107 | 273 | O | 1877-1883 |
+| [scan-108.md](scan-108.md) | 108 | 274-275 | O | 1882-1896 |
+| [scan-109.md](scan-109.md) | 109 | 276 | O | 1896-1899 |
+| [scan-110.md](scan-110.md) | 110 | 281 | P | 1877-1882 |
+| [scan-111.md](scan-111.md) | 111 | 282-283 | P | 1882-1888 |
+| [scan-112.md](scan-112.md) | 112 | 284-285 | P | 1888-1895 |
+| [scan-113.md](scan-113.md) | 113 | 286-287 | P | 1895-1899 |
+| [scan-114.md](scan-114.md) | 114 | 299 | Q | 1880 |
+| [scan-115.md](scan-115.md) | 115 | 305 | R | 1877-1878 |
+| [scan-116.md](scan-116.md) | 116 | 306-307 | R | 1878-1880 |
+| [scan-117.md](scan-117.md) | 117 | 308-309 | R | 1880-1883 |
+| [scan-118.md](scan-118.md) | 118 | 310-311 | R | 1883-1886 |
+| [scan-119.md](scan-119.md) | 119 | 312-313 | R | 1886-1889 |
 | [scan-120.md](scan-120.md) | 120 | 314-315 | R | 1889-1892 |
 | [scan-121.md](scan-121.md) | 121 | 316-317 | R | 1892-1894 |
 | [scan-122.md](scan-122.md) | 122 | 318-319 | R | 1894-1896 |
@@ -61,5 +177,3 @@ Transcribed so far (R block scans 120-124, S block from scan 125):
 | [scan-172.md](scan-172.md) | 172 | 456 | Z | 1891-1899 |
 | [scan-173.md](scan-173.md) | 173 | cover (no index content) | - | - |
 | [scan-174.md](scan-174.md) | 174 | archive end card (no index content) | - | - |
-
-The full book has 174 scans. More will be added.

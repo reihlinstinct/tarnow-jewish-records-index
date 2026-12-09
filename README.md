@@ -8,7 +8,7 @@ Browse: https://reihlinstinct.github.io/tarnow-jewish-records-index/ (the same p
 
 | Book | Archive reference | Years | Status |
 |---|---|---|---|
-| Deaths index (Indeks zgonów) | zespół 33/276, signature 79, unit 5832228 | 1877-1899, 174 scans | scans 120-122 done (letter R, 1889-1896) |
+| Deaths index (Indeks zgonów) | zespół 33/276, signature 79, unit 5832228 | 1877-1899, 174 scans | complete: scans 4-174 transcribed, 7,362 rows |
 
 Source: Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie (Tarnów collection: https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/55222). Scans are public on szukajwarchiwach.gov.pl. Each file's header has the direct scan link and unit link. Related deaths books: 1887-1895 is unit 5832199, 1895-1898 is unit 5832200.
 
@@ -16,11 +16,9 @@ Source: Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Akta stanu cywilnego 
 
 The Pages site adds on top of the raw Markdown: a table guide on every scan and surname page giving the register's labels in the original language (Polish for this register, German for future German registers), English and Hebrew, with lang attributes for screen readers, and a client-side name search (search-index.json, generated, no external service).
 
-## Surnames covered so far
+## Surnames covered
 
-Deaths 1889-1896, letter R: Nadranysta, Raach, Rabi, Rader, Raider, Rais, Raiser, Raiski, Rames, Rapaport, Rassner, Rauch, Raucher, Rauchwerth, Raude, Rauner, Reich, Reichberg, Reicher, Reider, Reier, Reies, Reifer, Reifert, Reinbrand, Reiner, Reinhand, Reinhold, Reis, Renn, Ressler, Rester, Rettich, Riblinger, Rieder, Riegel, Riemer, Rifer, Ring, Rister, Rose, Rosenberg, Rosenblath, Rosenblatt, Rosenblut, Rosenbluth, Rosenfeld, Rosenstok, Rosenstrauch, Rosenthal, Rosenzweig, Rossner, Rotenberg, Roth, Rother, Rothkopf, Rothstein, Rottenberg, Rotter, Rottstein, Rozenrop, Rubi czyli Rubin, Rubin, Ruch, Rudner, Rupner, Rutz, Ryst, Ryx, Stoff.
-
-Spellings are as written in the index, so one family can appear under several spellings (Rosenberg, Rozenberg, Rosenbluth, Rosenblut). Search for variants.
+The deaths index 1877-1899 is transcribed in full, letters A-Z: see the [surname index](surnames/index.md), which links every spelling as written to the scan rows where it appears. Spellings are not normalised, so one family can appear under several spellings (Rosenberg, Rozenberg, Rosenbluth, Rosenblut). Search for variants.
 
 ## File format
 
