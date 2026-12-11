@@ -69,7 +69,7 @@ wklejki: 15-16, 177-178
 
 ...Tarnów [?]
 
-## Skan 4: poświadczenie c. k. Starostwa (https://photos.szukajwarchiwach.gov.pl/9310e11be4a5c9b04fe491670f65095c73dbb8d1b39dda719ce549d0e1a510aa_mid)
+## Skan 4: poświadczenie c. k. Starostwa (https://photos.szukajwarchiwach.gov.pl/53bb8105d085dd62cc91e3c8b71b51b99b8560cce5b119c6615de4488e24a161_max)
 
 L 1018/900 [?]
 
