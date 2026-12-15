@@ -26,7 +26,6 @@ jobs:
             echo "Scanned tracked text files for emails, phones, ID-like numbers and tokens; checked transcription rows carry no English glosses; ran unit tests."
           } >> "$GITHUB_STEP_SUMMARY"
   signed-commits:
-    if: github.event_name == 'push'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -34,29 +33,16 @@ jobs:
           persist-credentials: false
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 0
-      - name: Verify every commit is GPG-signed
+      - name: Check signed content and clean GitHub merge commits
+        env:
+          VERIFY_BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          VERIFY_AFTER: ${{ github.event.pull_request.head.sha || github.sha }}
+          VERIFY_EVENT: ${{ github.event_name }}
+          GIT_NO_REPLACE_OBJECTS: '1'
         run: |
-          # Offline verification: import the automation key shipped in the repo
-          # and check each commit in the pushed range locally. No API calls.
-          export GNUPGHOME=$(mktemp -d)
-          gpg --batch --import .github/signing-key.asc
-          before="${{ github.event.before }}"
-          if [ -n "$before" ] && [ -n "${before//0/}" ]; then
-            range="$before..${{ github.sha }}"
-          else
-            range="HEAD"
-          fi
-          bad=0
-          while read -r status sha; do
-            case "$status" in
-              G|U) : ;;
-              N) echo "unsigned: $sha"; bad=1 ;;
-              *) echo "bad signature ($status): $sha"; bad=1 ;;
-            esac
-          done < <(git log --format='%G? %H' "$range")
-          echo "### Signature check" >> "$GITHUB_STEP_SUMMARY"
-          echo "Every commit pushed to main must be signed by the repo's automation key (GitHub shows these as Verified)." >> "$GITHUB_STEP_SUMMARY"
-          exit $bad
+          git --version
+          python3 -m unittest discover -s tests -p test_verify_push_signatures.py -v
+          python3 tools/verify_push_signatures.py "$VERIFY_EVENT" "$VERIFY_BEFORE" "$VERIFY_AFTER"
 
   index-fresh:
     runs-on: ubuntu-24.04
