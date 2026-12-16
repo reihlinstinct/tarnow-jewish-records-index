@@ -69,6 +69,16 @@ class ActCheckTest(unittest.TestCase):
         problems, _ = self.problems(text=ACT.replace('| Nr aktu | 19/1902 |', '| Nr aktu | 18 |'))
         self.assertTrue(any('"Nr aktu" row' in p for p in problems))
 
+    def test_nr_aktu_explicit_year_mismatch_is_caught(self):
+        for row in ('19/1903', '19/1903 [adnotacja]'):
+            with self.subTest(row=row):
+                problems, _ = self.problems(text=ACT.replace('| Nr aktu | 19/1902 |', f'| Nr aktu | {row} |'))
+                self.assertTrue(any('does not match act 19/1902' in p for p in problems))
+
+    def test_nr_aktu_number_only_is_accepted(self):
+        problems, _ = self.problems(text=ACT.replace('| Nr aktu | 19/1902 |', '| Nr aktu | 19 |'))
+        self.assertEqual(problems, [])
+
     def test_missing_nr_aktu_row_is_caught(self):
         problems, _ = self.problems(text=ACT.replace('| Nr aktu | 19/1902 |\n', ''))
         self.assertTrue(any('no "Nr aktu" table row' in p for p in problems))

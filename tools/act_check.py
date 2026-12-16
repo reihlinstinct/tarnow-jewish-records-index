@@ -10,7 +10,8 @@ shape invariants every act page must keep:
    (non-act pages such as covers and front/back matter are identified by an
    explicit 'none (...)' act value or a *-matter file name and are checked
    for identity keys only);
-3. a "Nr aktu" table row exists whose leading number equals the act number;
+3. a "Nr aktu" table row exists whose leading number equals the act number
+   and whose year, if given, matches the act year;
 4. every table row has at least two cells ('||' inside a cell is the
    sub-entry separator, not a column break).
 
@@ -108,7 +109,7 @@ def check_file(path, root):
     if not ref:
         problems.append(f'{rel}: frontmatter act "{meta.get("act", "")}" is not N/YYYY or none (...)')
         return problems, advisories
-    number = ref.group(1)
+    number, year = ref.groups()
     name_number = act_number_from_name(path.stem)
     if name_number != number:
         problems.append(f'{rel}: file name act {name_number} != frontmatter act {number}')
@@ -127,9 +128,9 @@ def check_file(path, root):
     if nr_aktu is None:
         problems.append(f'{rel}: no "Nr aktu" table row')
     else:
-        row_ref = re.match(r'^(\d+)(?:/\d{4})?(?=\s*(?:\[|$))', nr_aktu)
-        if not row_ref or row_ref.group(1) != number:
-            problems.append(f'{rel}: "Nr aktu" row "{nr_aktu}" does not match act {number}')
+        row_ref = re.match(r'^(\d+)(?:/(\d{4}))?(?=\s*(?:\[|$))', nr_aktu)
+        if not row_ref or row_ref.group(1) != number or row_ref.group(2) not in (None, year):
+            problems.append(f'{rel}: "Nr aktu" row "{nr_aktu}" does not match act {number}/{year}')
     return problems, advisories
 
 
