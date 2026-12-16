@@ -113,10 +113,29 @@ class ActCheckTest(unittest.TestCase):
         self.assertTrue(any('"Nr aktu" row' in p for p in problems))
 
     def test_unterminated_frontmatter_is_caught(self):
-        text = ACT.replace('\n---\n', '\n', 1) if False else ACT
         broken = ACT.replace('act: 19/1902\n---\n', 'act: 19/1902\n')
         problems, _ = self.problems(text=broken)
         self.assertTrue(any('closing delimiter' in p for p in problems))
+
+    def test_body_rule_line_does_not_close_frontmatter(self):
+        broken = ACT.replace('act: 19/1902\n---\n', 'act: 19/1902\n')
+        problems, _ = self.problems(text=broken + '\n---\n')
+        self.assertTrue(any('closing delimiter' in p for p in problems))
+
+    def test_nr_aktu_bracketed_annotation_passes(self):
+        text = ACT.replace('| Nr aktu | 19/1902 |', '| Nr aktu | 19/1902 [uwaga do numeru] |')
+        problems, _ = self.problems(text=text)
+        self.assertEqual(problems, [])
+
+    def test_nr_aktu_digits_running_into_letter_fail(self):
+        text = ACT.replace('| Nr aktu | 19/1902 |', '| Nr aktu | 19a/1902 |')
+        problems, _ = self.problems(text=text)
+        self.assertTrue(any('"Nr aktu" row' in p for p in problems))
+
+    def test_parenthesised_act_with_trailing_text_fails(self):
+        for value in ('(19/1902) copy', 'none (19/1902) extra'):
+            problems, _ = self.problems(text=ACT.replace('act: 19/1902', f'act: {value}'))
+            self.assertTrue(any('cannot classify' in p for p in problems), value)
 
 
 if __name__ == '__main__':

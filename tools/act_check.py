@@ -29,8 +29,8 @@ REQUIRED_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_
 IDENTITY_ONLY_KEYS = ('archive', 'zespol', 'unit', 'book')
 SCAN_PAGE_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_url')
 ACT_REF = re.compile(r'^(\d+)/(\d{4})$')
-NON_ACT_ACT = re.compile(r'^(?:none |)\(')
-PAREN_ACT_REF = re.compile(r'^(?:none )?\(\d+/\d{4}\)$')
+NON_ACT_ACT = re.compile(r'^(?:none )?\(')
+PAREN_HAS_ACT_REF = re.compile(r'\d+/\d{4}')
 HEADER = re.compile(r'^\|\s*(?:Rubryka|Column)\s*\|')
 SEPARATOR = re.compile(r'^\|[\s:-]+\|')
 SINGLE_PIPE = re.compile(r'(?<!\|)\|(?!\|)')
@@ -42,15 +42,24 @@ BANNED = re.compile(
 
 
 def frontmatter(text):
+    """Parse the YAML-style front matter. The closing delimiter is the first
+    line that is exactly '---'; every line before it must be blank or a
+    key: value pair, so a rule line later in the body cannot close it."""
     if not text.startswith('---'):
         return {}
-    end = text.find('\n---', 3)
     out = {}
-    for line in text[3:end].splitlines():
-        if ':' in line:
-            key, _, value = line.partition(':')
-            out[key.strip()] = value.strip()
-    return out
+    for line in text.splitlines()[1:]:
+        if line.strip() == '---':
+            return out
+        if not line.strip():
+            continue
+        if ':' not in line:
+            if line[0] in ' \t':
+                continue  # folded-scalar continuation line
+            return {}
+        key, _, value = line.partition(':')
+        out[key.strip()] = value.strip()
+    return None
 
 
 def act_number_from_name(stem):
@@ -66,8 +75,8 @@ def is_act_page(path, meta):
     if ACT_REF.match(meta.get('act', '')):
         return True
     act_value = meta.get('act', '')
-    if PAREN_ACT_REF.match(act_value):
-        return None  # looks like a real act number in disguise; never downgrade silently
+    if NON_ACT_ACT.match(act_value) and PAREN_HAS_ACT_REF.search(act_value):
+        return None  # a parenthesised marker containing an act reference is never downgraded silently
     if path.stem.endswith('-matter') or 'pages' in meta or NON_ACT_ACT.match(act_value):
         return False
     return None
@@ -78,10 +87,10 @@ def check_file(path, root):
     advisories = []
     text = path.read_text(encoding='utf-8')
     rel = path.relative_to(root)
-    if text.startswith('---') and '\n---' not in text[3:]:
+    meta = frontmatter(text)
+    if meta is None or (text.startswith('---') and not meta and '\n---\n' not in text[:4]):
         problems.append(f'{rel}: frontmatter has no closing delimiter')
         return problems, advisories
-    meta = frontmatter(text)
     act_page = is_act_page(path, meta)
     if act_page is None:
         problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY nor an explicit non-act marker')
@@ -118,8 +127,8 @@ def check_file(path, root):
     if nr_aktu is None:
         problems.append(f'{rel}: no "Nr aktu" table row')
     else:
-        row_number = re.match(r'^(\d+)', nr_aktu)
-        if not row_number or row_number.group(1) != number:
+        row_ref = re.match(r'^(\d+)(?:/\d{4})?(?=\s*(?:\[|$))', nr_aktu)
+        if not row_ref or row_ref.group(1) != number:
             problems.append(f'{rel}: "Nr aktu" row "{nr_aktu}" does not match act {number}')
     return problems, advisories
 
