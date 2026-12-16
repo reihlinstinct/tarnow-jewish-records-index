@@ -20,6 +20,7 @@ jobs:
         run: |
           python3 tools/pii_scan.py
           python3 tools/gloss_check.py
+          python3 tools/act_check.py
           python3 -m unittest discover -s tests
           {
             echo "### PII scan and tests"

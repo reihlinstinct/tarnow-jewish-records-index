@@ -1,0 +1,106 @@
+"""Regression tests for tools/act_check.py.
+
+Covers the gap Pally flagged after the 1902 acts 7-12 delta review:
+index-fresh regenerates only the surname index from indexes/*/scan-*.md,
+so no CI check watched act-page structure. These fixtures pin the
+invariants act_check now gates on.
+"""
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
+
+import act_check
+
+ACT = '''---
+archive: A
+zespol: Z
+sygnatura: S
+unit: U
+book: B
+scan: 7
+scan_url: https://example.invalid/s
+unit_url: https://example.invalid/u
+act: 19/1902
+---
+
+# Book, act 19/1902
+
+| Rubryka | Wpis |
+|---|---|
+| Nr aktu | 19/1902 |
+| Imi\u0119 dziecka | Jozef Dawid |
+'''
+
+
+def write(root, rel, text):
+    path = Path(root) / rel
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding='utf-8')
+    return path
+
+
+class ActCheckTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = self.tmp.name
+        self.acts = 'tarnow/55222/acts/births-1902'
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def problems(self, rel='19.md', text=ACT):
+        path = write(self.root, f'{self.acts}/{rel}', text)
+        problems, advisories = act_check.check_file(path, Path(self.root))
+        return problems, advisories
+
+    def test_clean_act_page_passes(self):
+        problems, advisories = self.problems()
+        self.assertEqual(problems, [])
+        self.assertEqual(advisories, [])
+
+    def test_act_number_mismatch_is_caught(self):
+        problems, _ = self.problems(text=ACT.replace('act: 19/1902', 'act: 20/1902'))
+        self.assertTrue(any('file name act' in p for p in problems))
+
+    def test_nr_aktu_row_mismatch_is_caught(self):
+        problems, _ = self.problems(text=ACT.replace('| Nr aktu | 19/1902 |', '| Nr aktu | 18 |'))
+        self.assertTrue(any('"Nr aktu" row' in p for p in problems))
+
+    def test_missing_nr_aktu_row_is_caught(self):
+        problems, _ = self.problems(text=ACT.replace('| Nr aktu | 19/1902 |\n', ''))
+        self.assertTrue(any('no "Nr aktu" table row' in p for p in problems))
+
+    def test_missing_identity_key_is_caught(self):
+        problems, _ = self.problems(text=ACT.replace('scan_url: https://example.invalid/s\n', ''))
+        self.assertTrue(any('frontmatter missing scan_url' in p for p in problems))
+
+    def test_sub_entry_separator_is_not_a_column_break(self):
+        text = ACT.replace('| Imi\u0119 dziecka | Jozef Dawid |',
+                           '| (\u015bwiadkowie) | A w Tarnowie || B w Tarnowie |')
+        problems, _ = self.problems(text=text)
+        self.assertEqual(problems, [])
+
+    def test_english_gloss_is_advisory_not_failure(self):
+        text = ACT.replace('| Imi\u0119 dziecka | Jozef Dawid |',
+                           '| Dzieci nie\u017cywo urodzone | nie \u017cywo urodzone (stillborn) |')
+        problems, advisories = self.problems(text=text)
+        self.assertEqual(problems, [])
+        self.assertEqual(len(advisories), 1)
+
+    def test_non_act_cover_page_needs_no_act_number(self):
+        cover = ACT.replace('act: 19/1902\n', '').replace('scan: 7\n', 'scan: 1\npages: none\nletters: none\nyears: none\n')
+        path = write(self.root, f'{self.acts}/scan-001.md', cover)
+        problems, _ = act_check.check_file(path, Path(self.root))
+        self.assertEqual(problems, [])
+
+    def test_unclassifiable_page_is_caught(self):
+        text = ACT.replace('act: 19/1902', 'act: unclear')
+        problems, _ = self.problems(text=text)
+        self.assertTrue(any('cannot classify' in p for p in problems))
+
+
+if __name__ == '__main__':
+    unittest.main()
