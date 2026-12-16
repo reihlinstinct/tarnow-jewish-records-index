@@ -10,7 +10,7 @@ shape invariants every act page must keep:
    (non-act pages such as covers and front/back matter are identified by an
    explicit 'none (...)' act value or a *-matter file name and are checked
    for identity keys only);
-3. a "Nr aktu" table row exists and starts with the same act number;
+3. a "Nr aktu" table row exists whose leading number equals the act number;
 4. every table row has at least two cells ('||' inside a cell is the
    sub-entry separator, not a column break).
 
@@ -29,7 +29,8 @@ REQUIRED_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_
 IDENTITY_ONLY_KEYS = ('archive', 'zespol', 'unit', 'book')
 SCAN_PAGE_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_url')
 ACT_REF = re.compile(r'^(\d+)/(\d{4})$')
-NON_ACT_ACT = re.compile(r'^(?:none )?\(')
+NON_ACT_ACT = re.compile(r'^(?:none |)\(')
+PAREN_ACT_REF = re.compile(r'^(?:none )?\(\d+/\d{4}\)$')
 HEADER = re.compile(r'^\|\s*(?:Rubryka|Column)\s*\|')
 SEPARATOR = re.compile(r'^\|[\s:-]+\|')
 SINGLE_PIPE = re.compile(r'(?<!\|)\|(?!\|)')
@@ -64,7 +65,10 @@ def is_act_page(path, meta):
     through silently."""
     if ACT_REF.match(meta.get('act', '')):
         return True
-    if path.stem.endswith('-matter') or 'pages' in meta or NON_ACT_ACT.match(meta.get('act', '')):
+    act_value = meta.get('act', '')
+    if PAREN_ACT_REF.match(act_value):
+        return None  # looks like a real act number in disguise; never downgrade silently
+    if path.stem.endswith('-matter') or 'pages' in meta or NON_ACT_ACT.match(act_value):
         return False
     return None
 
@@ -73,8 +77,11 @@ def check_file(path, root):
     problems = []
     advisories = []
     text = path.read_text(encoding='utf-8')
-    meta = frontmatter(text)
     rel = path.relative_to(root)
+    if text.startswith('---') and '\n---' not in text[3:]:
+        problems.append(f'{rel}: frontmatter has no closing delimiter')
+        return problems, advisories
+    meta = frontmatter(text)
     act_page = is_act_page(path, meta)
     if act_page is None:
         problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY nor an explicit non-act marker')
@@ -110,8 +117,10 @@ def check_file(path, root):
             advisories.append(f'{rel}:{lineno}: advisory: English gloss or annotation in row')
     if nr_aktu is None:
         problems.append(f'{rel}: no "Nr aktu" table row')
-    elif not nr_aktu.startswith(number):
-        problems.append(f'{rel}: "Nr aktu" row "{nr_aktu}" does not start with act {number}')
+    else:
+        row_number = re.match(r'^(\d+)', nr_aktu)
+        if not row_number or row_number.group(1) != number:
+            problems.append(f'{rel}: "Nr aktu" row "{nr_aktu}" does not match act {number}')
     return problems, advisories
 
 

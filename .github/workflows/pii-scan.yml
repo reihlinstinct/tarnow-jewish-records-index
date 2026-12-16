@@ -24,7 +24,7 @@ jobs:
           python3 -m unittest discover -s tests
           {
             echo "### PII scan and tests"
-            echo "Scanned tracked text files for emails, phones, ID-like numbers and tokens; checked transcription rows carry no English glosses; ran unit tests."
+            echo "Scanned tracked text files for emails, phones, ID-like numbers and tokens; checked transcription rows carry no English glosses; checked act-page structure (frontmatter identity, act-number agreement, Nr aktu row, table shape); ran unit tests."
           } >> "$GITHUB_STEP_SUMMARY"
   signed-commits:
     runs-on: ubuntu-24.04

@@ -101,6 +101,23 @@ class ActCheckTest(unittest.TestCase):
         problems, _ = self.problems(text=text)
         self.assertTrue(any('cannot classify' in p for p in problems))
 
+    def test_parenthesised_act_number_is_not_a_non_act_marker(self):
+        for value in ('(19/1902)', 'none (19/1902)'):
+            problems, _ = self.problems(text=ACT.replace('act: 19/1902', f'act: {value}'))
+            self.assertTrue(any('cannot classify' in p for p in problems), value)
+
+    def test_nr_aktu_prefix_is_not_enough(self):
+        text = ACT.replace('act: 19/1902', 'act: 1/1902')
+        problems, _ = self.problems(rel='1.md', text=text)
+        self.assertFalse(any('file name act' in p for p in problems))
+        self.assertTrue(any('"Nr aktu" row' in p for p in problems))
+
+    def test_unterminated_frontmatter_is_caught(self):
+        text = ACT.replace('\n---\n', '\n', 1) if False else ACT
+        broken = ACT.replace('act: 19/1902\n---\n', 'act: 19/1902\n')
+        problems, _ = self.problems(text=broken)
+        self.assertTrue(any('closing delimiter' in p for p in problems))
+
 
 if __name__ == '__main__':
     unittest.main()
