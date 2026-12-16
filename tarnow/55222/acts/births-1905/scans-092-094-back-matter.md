@@ -40,4 +40,16 @@ Brak czytelnego tekstu.
 
 [Zdjęcie karty](https://photos.szukajwarchiwach.gov.pl/ed89cac8967ad347e5d24b89ec96f2f3b317670c256bc109442a1aed8f7ab781_max)
 
-KONIEC. Karta techniczna, nie akt księgi.
+Karta techniczna, nie akt księgi.
+
+```text
+Nr zespołu: 276
+Nr serii: 0
+Sygnatura jednostki archiwalnej: 19
+
+KONIEC
+
+Kontrola jakości wykonana przez:
+Daniel Florek, 13.08.2015 r.
+(osoba, data)
+```
