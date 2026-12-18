@@ -13,6 +13,7 @@ lang: de
 # Standesamt Berlin XIII a: Namensverzeichnis Sterberegister 1929, PDF-Seite 101
 
 Vollständige Abschrift der Hauptseite des Scans, ohne den schmalen Anschnitt der Nachbarseite. Das Namensverzeichnis verweist auf die Sterberegistereinträge; es ist keine Abschrift der Sterbeurkunden. Die Einträge unter „Bemerkungen“ stehen hier ohne weitere Deutung. `[?]` kennzeichnet eine unsichere Lesung; `./.` gibt einen Schrägstrich mit oder ohne erkennbare Punkte im Feld „Rel.“ wieder. Kürzel sind nicht aufgelöst.
+Ein Punkt nach einem Vornamen wird so wiedergegeben, wie er im Eintrag steht.
 
 ## Februar
 
