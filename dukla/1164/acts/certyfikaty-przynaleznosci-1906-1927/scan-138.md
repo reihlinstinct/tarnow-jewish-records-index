@@ -15,7 +15,7 @@ act: 57–58 (1926; odczyt częściowy)
 
 | Pozycja | L. | Imię i nazwisko | Urodzenia | Stan cywilny | Stosunki rodzinne i inne (wybrane pola) |
 |---|---|---|---|---|---|
-| 57 | 2131/26 | Abraham Südwarts | 21 sierpnia 1892 | wolny | Urodzony w ~~Dukli~~ Gorlicach syn Józefa Samuela i Sary Blimy |
+| 57 | 2131/26 | Abraham Südwarts | 21 sierpnia 1892 | wolny | Urodzony w [przekreślony zapis przed nazwą miejscowości; treść wstrzymana] Gorlicach syn Józefa Samuela i Sary Blimy |
 | 58 | 2192/26 | Dawid Südwarts | 26 stycznia 1894 | żonaty | Urodzony w Gorlicach. syn Józefa Samuela i Sary Blimy |
 
 Odczyt częściowy dwóch pozycji; bez uzupełnień genealogicznych. Oryginalny obraz pozostaje w archiwum pod adresem powyżej.
