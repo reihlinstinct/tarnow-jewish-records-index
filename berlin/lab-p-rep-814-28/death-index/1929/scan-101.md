@@ -35,7 +35,7 @@ Vollständige Abschrift der Hauptseite des Scans, ohne den schmalen Anschnitt de
 |---|---|---|---|---|
 | Schröder | Grete [?] | ./. | 448 | 2 |
 | Schmidt | Erna | ev. [?] | 466 | 7 |
-| Schmidt | Horst | ./. | 503 | 14 |
+| Schmidt | Horst. [?] | ./. | 503 | 14 |
 | Schleese [?] | männl. Totgeburt | ./. | 532 | 21 |
 | Schütz | Horst | ./. | 539 | 22. |
 | Schäbske [?] | Inge [?] | ev. | 542 | 22. |
