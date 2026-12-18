@@ -5,7 +5,7 @@ description: Searchable transcriptions of Jewish civil registry indexes from Tar
 
 # Tarnów Jewish records index
 
-Plain-text transcriptions of Jewish civil registry indexes from Tarnów (Tarnow), Poland. Each page is a table: surname, given name, year, register page and act number, with a link to the original scan.
+Plain-text transcriptions of Jewish civil registry indexes from Tarnów (Tarnow), Poland. Tarnów index pages list surnames, given names, years, register pages and act numbers, with links to the original scans. The site also includes selected historical transcriptions from related collections.
 
 ## Turka marriage register 1929 (Archiwum Głowne Akt Dawnych w Warszawie, 300/4098, Blatt 75)
 
@@ -15,6 +15,10 @@ Verbatim act transcriptions from the Trauungs-Matrix, Blatt 75:
 - [Act 6/1929, Weiss x Moritz, 30 styczen 1929](turka/300/acts/marriages-1929/act-6-1929)
 - [Act 7/1929, Sudwarts x Keller, 3 luty 1929](turka/300/acts/marriages-1929/act-7-1929)
 - [Act 8/1929, Ament x Beurer, 4 luty 1929](turka/300/acts/marriages-1929/act-8-1929)
+
+## Dukla certificates (1926)
+
+- [Scan 138, entries 57–58](dukla/1164/acts/certyfikaty-przynaleznosci-1906-1927/scan-138.html). Partial transcription of exactly two 1926 citizenship/municipal-affiliation certificate entries (57–58), scan 138 of the 1906–1927 protocol. State Archives in Rzeszów, Sanok Branch; shelfmark 60/1164/0/1/2, unit 22557793. The excerpt is not included in surname search.
 
 ## Deaths index 1877-1899 (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, 33/276/0/-/79)
 
