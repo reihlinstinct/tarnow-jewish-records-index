@@ -12,6 +12,10 @@ Browse: https://reihlinstinct.github.io/tarnow-jewish-records-index/ (the same p
 
 Source: Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Akta stanu cywilnego Izraelickiego Okręgu Metrykalnego w Tarnowie (Tarnów collection: https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/55222). Scans are public on szukajwarchiwach.gov.pl. Each file's header has the direct scan link and unit link. Related deaths books: 1887-1895 is unit 5832199, 1895-1898 is unit 5832200.
 
+## Dukla certificates (1926)
+
+[Dukla certificate protocol, scan 138](dukla/1164/acts/certyfikaty-przynaleznosci-1906-1927/scan-138.md). Partial transcription of exactly two 1926 citizenship/municipal-affiliation certificate entries (57–58), scan 138 of the 1906–1927 protocol. State Archives in Rzeszów, Sanok Branch; shelfmark 60/1164/0/1/2, unit 22557793. The excerpt is not included in surname search.
+
 ## Site features
 
 The Pages site adds on top of the raw Markdown: a table guide on every scan and surname page giving the register's labels in the original language (Polish for this register, German for future German registers), English and Hebrew, with lang attributes for screen readers, and a client-side name search (search-index.json, generated, no external service).
@@ -31,7 +35,7 @@ The deaths index 1877-1899 is transcribed in full, letters A-Z: see the [surname
 
 ## What is not here
 
-No living people and no personal data. These are 19th-century archive records. Corrections welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). To request removal of a record, use the private route in [SECURITY.md](SECURITY.md).
+The project publishes historical archival records from Tarnów and other collections, including the limited Dukla excerpt above. Transcriptions may include names, dates and family relationships from the original records. We do not publish information about living people or reproduce material marked as withheld. Corrections welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). To request removal of a record, use the private route in [SECURITY.md](SECURITY.md).
 
 ## Licence
 
