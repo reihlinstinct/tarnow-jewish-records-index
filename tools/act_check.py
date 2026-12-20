@@ -26,6 +26,7 @@ shape invariants every act page must keep:
    sub-entry separator, not a column break);
 5. an act identity has only one canonical file per unit; a duplicate
    printed act number can have multiple labelled tables in that file.
+   The documented /40 pair of literal 39s uses distinct scan-row identities.
 
 English glosses in row cells are reported as advisories only: the legacy
 books predate the no-gloss convention, and correcting them goes through the
@@ -36,6 +37,7 @@ Stdlib only. Exit 1 and print every structural violation on failure.
 import re
 import subprocess
 import sys
+from unicodedata import decimal
 from pathlib import Path
 
 REQUIRED_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_url', 'act')
@@ -56,6 +58,13 @@ MARRIAGE_29_NUMBER_LABEL = '1. Liczba porządkowa / Fortlaufende Zahl'
 UNNUMBERED_29_NAME = re.compile(r'^act-s(\d{3})-r([1-9]\d*)-(\d{4})$')
 UNNUMBERED_29_REF = re.compile(r'^bez numeru \((\d{4}), skan ([1-9]\d*), wiersz ([1-9]\d*)\)$')
 UNNUMBERED_29_GLYPH = '[przekreślona pętla]'
+MARRIAGE_40_DIR = ('tarnow', '55222', 'acts', 'marriages-1907')
+MARRIAGE_40_UNIT = '5832186'
+MARRIAGE_40_SHELF = '33/276/0/-/40'
+# Scan 17, manuscript pp. 28–29: original rows 2 and 3 both read 39.
+# Neither row may be published under a bare 39 or an inferred 38 identity.
+MARRIAGE_40_DUPLICATE_LOCATORS = {'act-s017-r2-1907.md': '17:2',
+                                  'act-s017-r3-1907.md': '17:3'}
 UNCERTAIN_ROW_REF = re.compile(r'^(\[\?\]\d+)(?:/(\d{4}))?(?=\s*(?:\[|$))')
 NON_ACT_ACT = re.compile(r'^(?:none )?\([^\n]+\)$')
 PAREN_HAS_ACT_REF = re.compile(r'\d+(?:\.| \[\?\])?/\d{4}')
@@ -129,6 +138,22 @@ def is_marriage_29(rel, meta):
             and meta.get('sygnatura') == '33/276/0/-/29')
 
 
+def decimal_identity(value):
+    """Compare decimal identities without changing their source spelling."""
+    return ''.join(str(decimal(digit)) for digit in value)
+
+
+def marriage_40_duplicate_locator(rel, meta):
+    ref = ordinary_act_ref(meta.get('act', ''))
+    if (rel.parts[:-1] == MARRIAGE_40_DIR
+            and meta.get('unit') == MARRIAGE_40_UNIT
+            and meta.get('sygnatura') == MARRIAGE_40_SHELF
+            and meta.get('scan') == '17'
+            and ref and ref.groups() == ('39', '1907')):
+        return MARRIAGE_40_DUPLICATE_LOCATORS.get(rel.name)
+    return None
+
+
 def matching_scan_name(match, scan, year):
     return (match and re.fullmatch(r'[1-9]\d*', scan)
             and match.group(1) == scan.zfill(3) and match.group(2) == year)
@@ -178,6 +203,14 @@ def check_file(path, root):
         if not meta.get(key):
             problems.append(f'{rel}: frontmatter missing {key}')
     value = meta.get('act', '')
+    duplicate_locator = marriage_40_duplicate_locator(rel, meta)
+    if rel.parts[:-1] == MARRIAGE_40_DIR and not duplicate_locator:
+        numeric = ordinary_act_ref(value) or DOTTED_ACT_REF.fullmatch(value)
+        if numeric and not all(part.isascii() for part in numeric.groups()):
+            problems.append(f'{rel}: /40 numeric act identities require ASCII digits')
+        elif UNNUMBERED_29_NAME.fullmatch(path.stem) or (numeric and numeric.group(2) == '1907'
+                                                         and numeric.group(1).lstrip('0') == '39'):
+            problems.append(f'{rel}: /40 act 39 requires one of the two documented scan-row identities')
     uncertain = uncertain_act_ref(value)
     inserted = inserted_act_ref(value)
     dotted = DOTTED_ACT_REF.fullmatch(value)
@@ -192,8 +225,8 @@ def check_file(path, root):
     else:
         ref = uncertain or inserted or dotted or ordinary_act_ref(value)
         number, year = ref.groups()
-    if unnumbered:
-        pass  # The scan-row locator replaces the numeric identity.
+    if unnumbered or duplicate_locator:
+        pass  # The file's scan-row locator is distinct from the written serial.
     elif uncertain:
         if not matching_scan_name(RETROSPECTIVE_NAME.fullmatch(path.stem), meta.get('scan', ''), year):
             problems.append(f'{rel}: uncertain retrospective act requires a matching scan-qualified file name and year')
@@ -222,6 +255,10 @@ def check_file(path, root):
     if unnumbered:
         if len(act_rows) != 1 or act_rows[0][1:] != (MARRIAGE_29_NUMBER_LABEL, UNNUMBERED_29_GLYPH):
             problems.append(f'{rel}: unnumbered act needs one literal /29 glyph row and no serial number')
+        return problems, advisories
+    if duplicate_locator:
+        if len(act_rows) != 1 or act_rows[0][1:] != ('Nr aktu', '39'):
+            problems.append(f'{rel}: /40 scan-row identity requires exactly one literal 39 rubric')
         return problems, advisories
     if not act_rows:
         label = f'"Nr aktu" or "{MARRIAGE_29_NUMBER_LABEL}"' if marriage_29 else '"Nr aktu"'
@@ -263,7 +300,8 @@ def duplicate_act_findings(files, root):
             _, scan, row = unnumbered.groups()
             identity = (f'scan {scan}, row {row}',)
         elif ref:
-            identity = (ref.group(1).lstrip('0') or '0', ref.group(2))
+            identity = (decimal_identity(ref.group(1)).lstrip('0') or '0',
+                        decimal_identity(ref.group(2)))
         else:
             ref = uncertain_act_ref(value) or inserted_act_ref(value)
             if not ref:
@@ -272,11 +310,14 @@ def duplicate_act_findings(files, root):
         if not unit:
             continue
         key = (unit, *identity)
-        if key in seen:
+        locator = marriage_40_duplicate_locator(path.relative_to(root), meta)
+        prior = seen.setdefault(key, [])
+        conflict = next((other for other, other_locator in prior
+                         if not locator or not other_locator or locator == other_locator), None)
+        if conflict is not None:
             yield (f'{path.relative_to(root)}: duplicate act identity {"/".join(identity)}'
-                   f' in unit {unit}, also in {seen[key].relative_to(root)}')
-        else:
-            seen[key] = path
+                   f' in unit {unit}, also in {conflict.relative_to(root)}')
+        prior.append((path, locator))
 
 
 def main(root='.'):

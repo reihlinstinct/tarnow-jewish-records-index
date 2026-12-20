@@ -56,6 +56,56 @@ class ActCheckTest(unittest.TestCase):
         problems, advisories = act_check.check_file(path, Path(self.root))
         return problems, advisories
 
+    def test_marriage_40_preserves_only_the_documented_pair_of_literal_39s(self):
+        root = Path(self.root)
+        base = 'tarnow/55222/acts/marriages-1907'
+        text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/40')
+                .replace('unit: U', 'unit: 5832186').replace('scan: 7', 'scan: 17')
+                .replace('act: 19/1902', 'act: 39/1907').replace('19/1902 |', '39 |'))
+        pair = [write(root, f'{base}/act-s017-r{r}-1907.md', text) for r in (2, 3)]
+        for path in pair:
+            self.assertEqual(act_check.check_file(path, root), ([], []))
+        self.assertEqual(list(act_check.duplicate_act_findings(pair, root)), [])
+        for name, body in (
+            ('act-39-1907.md', text), ('act-s017-r4-1907.md', text),
+            ('act-s018-r2-1907.md', text), ('act-s017-r2-1908.md', text),
+            ('act-s017-r2-1907.md', text.replace('scan: 17', 'scan: 18')),
+            ('act-s017-r2-1907.md', text.replace('unit: 5832186', 'unit: 5832185')),
+            ('act-s017-r2-1907.md', text.replace('0/-/40', '0/-/41')),
+            ('act-s017-r2-1907.md', text.replace('39/1907', '38/1907')),
+            ('act-s017-r2-1907.md', text.replace('39 |', '38 |')),
+            ('act-s017-r2-1907.md', text.replace('39 |', '39/1907 |')),
+            ('act-s017-r2-1907.md', text + '| Nr aktu | 39 |\n'),
+        ):
+            with self.subTest(name=name, body=body):
+                p = write(root, f'{base}/{name}', body)
+                self.assertTrue(act_check.check_file(p, root)[0])
+        pair = [write(root, f'{base}/act-s017-r{r}-1907.md', text) for r in (2, 3)]
+        alias = write(root, f'{base}/act-39-1907.md', text)
+        wrong_dir = write(root, 'tarnow/55222/acts/marriages-1908/act-s017-r2-1907.md', text)
+        self.assertTrue(act_check.check_file(wrong_dir, root)[0])
+        self.assertTrue(list(act_check.duplicate_act_findings(pair + [wrong_dir], root)))
+        conflicts = list(act_check.duplicate_act_findings(pair + [alias], root))
+        self.assertTrue(conflicts)
+        self.assertIn('duplicate act identity 39/1907', conflicts[0])
+
+    def test_marriage_40_detects_unicode_decimal_aliases_of_the_documented_pair(self):
+        root = Path(self.root)
+        base = 'tarnow/55222/acts/marriages-1907'
+        text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/40')
+                .replace('unit: U', 'unit: 5832186').replace('scan: 7', 'scan: 17')
+                .replace('act: 19/1902', 'act: 39/1907').replace('19/1902 |', '39 |'))
+        pair = [write(root, f'{base}/act-s017-r{r}-1907.md', text) for r in (2, 3)]
+        for digit, year in (('３９', '1907'), ('٠٣٩', '1907'), ('3９', '１９０７')):
+            with self.subTest(number=digit, year=year):
+                alias = write(root, f'{base}/act-{digit}-{year}.md',
+                              text.replace('39/1907', f'{digit}/{year}')
+                                  .replace('| 39 |', f'| {digit} |'))
+                self.assertTrue(act_check.check_file(alias, root)[0])
+                findings = list(act_check.duplicate_act_findings(pair + [alias], root))
+                self.assertTrue(findings)
+                self.assertIn('duplicate act identity 39/1907', findings[0])
+
     def test_clean_act_page_passes(self):
         problems, advisories = self.problems()
         self.assertEqual(problems, [])
