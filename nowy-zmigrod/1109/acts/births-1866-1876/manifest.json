@@ -1,0 +1,257 @@
+{
+  "state": "Source-compared transcription; explicit uncertainties remain",
+  "unit_url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764",
+  "fonds_url": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/157071",
+  "pages_without_surviving_images": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "table_page_count": 21,
+  "candidate_row_count": 440,
+  "candidate_rows_by_page": {
+    "1": 21,
+    "2": 21,
+    "3": 25,
+    "4": 25,
+    "5": 25,
+    "6": 24,
+    "7": 25,
+    "8": 24,
+    "9": 25,
+    "10": 24,
+    "11": 25,
+    "12": 21,
+    "13": 21,
+    "14": 15,
+    "15": 15,
+    "16": 19,
+    "21": 19,
+    "22": 16,
+    "23": 18,
+    "24": 18,
+    "25": 14
+  },
+  "scans": [
+    {
+      "scan": 1,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/6fe9b4c5fe2b7f4ac0503c0fdc2e7b57bf6cf6c8f6bcfd0a66aa0ecdbe086f9f_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639299&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {},
+      "notes": "materiał archiwalny"
+    },
+    {
+      "scan": 2,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/a3f5952eeaaf98cc2e7ea4bf01e5f81b36700b248b1d2b261ae5a34cd6ee5ba7_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639310&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {},
+      "notes": "okładka i materiały archiwalne"
+    },
+    {
+      "scan": 3,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/8fa2867639597bf96c52301ddcf59a4fd11bbf58c45da10aaf55e47a5d28194d_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639312&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {},
+      "notes": "materiał archiwalny"
+    },
+    {
+      "scan": 4,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/39c0add385d359b6f29747168af1df25eb2a92a41a7bd9d32b6945c13aafec28_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639313&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "1": "R"
+      },
+      "notes": "L: strona techniczna"
+    },
+    {
+      "scan": 5,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/b7174c16e9a2dd8d8ca5803e898c97612f936b111d1ba2613080cdc33d2ae1b1_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639314&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "2": "L",
+        "3": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 6,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/6eeed5311133b961adef4832c5815b75888411529ffba0cbc476b7647ef4b164_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639315&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "4": "L",
+        "5": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 7,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/a3a4032c32258f21549e1bfa52d0357e34f3d93fcff1ea9953a2940ab7da7457_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639316&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "6": "L",
+        "7": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 8,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/45bc86eeaf59afaccad21ef553abee38bbdf6d4a0255350f53d559110001d433_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639317&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "8": "L",
+        "9": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 9,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/faec1ce2ae27754d498007dfec01634658a83f911c8bacec6b03a234ef9a0d26_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639318&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "10": "L",
+        "11": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 10,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/88a30bdc6d1514cd039ca64db7830ca326fd49bf2d165190bfbd315fd1d72cd3_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639300&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "12": "L",
+        "13": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 11,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/144ad0e5e9baef2cda76462eedb127e48f56a07138ef03cc3da7962339249a5b_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639301&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "14": "L",
+        "15": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 12,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/bcbc0f755068e50d67871418e60ced04cdb6a1cd0198ded63e530c860ecfc9f1_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639302&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "16": "L"
+      },
+      "notes": "R: liniowana karta zastępcza z adnotacją o braku s. 17–20, prawdopodobnie zniszczonych; brak stwierdzono podczas prac renowacyjno-introligatorskich w czerwcu 1996 r. Dopisana liczba 17 nie oznacza zachowanej strony księgi."
+    },
+    {
+      "scan": 13,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/d79009a78e10ad6c996a62dddb39cc01998c80fce187cd06be91ed8eb3db6c8e_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639303&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "21": "R"
+      },
+      "notes": "L: pusta liniowana karta zastępcza z prześwitem, bez wpisów metrykalnych."
+    },
+    {
+      "scan": 14,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/2ee594c46c19de654343646c8db5636c34d49036106415abe1a02f86590ca867_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639304&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "22": "L",
+        "23": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 15,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/d6b341b6c0c5d89624bcfc79bd758206cb0fb6833bd152ad7f8c7eda99068250_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639305&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "24": "L",
+        "25": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 16,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/02c1ff7a5f814ea50c1e109be7757f44c3df0fad894c25a555fad14094e680ce_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639306&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "26": "L",
+        "27": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 17,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/235f1955950cdf9bc476189da89f4e2cfbbc3355ad2aad21728631beb72ed84a_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639307&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "28": "L",
+        "29": "R"
+      },
+      "notes": ""
+    },
+    {
+      "scan": 18,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/98716696c56b80f2d345afa83ca157bf5ee6614bbbedc6a947a7443002895360_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639308&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "30": "L",
+        "31": "R"
+      },
+      "notes": "s. 31: bez wpisów"
+    },
+    {
+      "scan": 19,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/efcc8ea29906f1869793701eeb63abf08d4494dd368ba11952109e9c78fe9103_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639309&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {
+        "96": "L"
+      },
+      "notes": "R: wewnętrzna strona okładki"
+    },
+    {
+      "scan": 20,
+      "image_url": "https://photos.szukajwarchiwach.gov.pl/e463a29dd2dc5c9c86bb91a1d62ba921fffcc1319e281c208786079b4df5c430_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=37639311&kolekcjaid=null&jednostkaid=22557764&idjednostkipliku=22557764&liczbawszystkichskanow=20&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557764&1763755230933=",
+      "page_sides": {},
+      "notes": "materiał archiwalny"
+    }
+  ],
+  "physical_text_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "blank_pages": [
+    31
+  ],
+  "additional_administrative_pages": [
+    96
+  ],
+  "numbering_note": "440 lokalizatorów wierszy; liczby w rubrykach Haus-Nro. i Familien-Nro. nie są numerami aktów ani liczbą osób. Zamknięcia roczników 1875 i 1876 podają inną wartość niż końcowe liczby ołówkowe."
+}
