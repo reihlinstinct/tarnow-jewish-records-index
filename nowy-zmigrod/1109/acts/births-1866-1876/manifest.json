@@ -141,7 +141,7 @@
       "page_sides": {
         "16": "L"
       },
-      "notes": "R: adnotacja archiwalna o braku s. 17–20"
+      "notes": "R: liniowana karta zastępcza z adnotacją o braku s. 17–20, prawdopodobnie zniszczonych; brak stwierdzono podczas prac renowacyjno-introligatorskich w czerwcu 1996 r. Dopisana liczba 17 nie oznacza zachowanej strony księgi."
     },
     {
       "scan": 13,
@@ -150,7 +150,7 @@
       "page_sides": {
         "21": "R"
       },
-      "notes": "L: karta zastępcza bez tekstu metrykalnego"
+      "notes": "L: pusta liniowana karta zastępcza z prześwitem, bez wpisów metrykalnych."
     },
     {
       "scan": 14,
@@ -253,5 +253,5 @@
   "additional_administrative_pages": [
     96
   ],
-  "numbering_note": "440 row locators, not verified act numbers or number of people"
+  "numbering_note": "440 lokalizatorów wierszy; liczby w rubrykach Haus-Nro. i Familien-Nro. nie są numerami aktów ani liczbą osób. Zamknięcia roczników 1875 i 1876 podają inną wartość niż końcowe liczby ołówkowe."
 }
