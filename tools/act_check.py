@@ -15,6 +15,7 @@ shape invariants every act page must keep:
    for identity keys only);
 3. a "Nr aktu" table row preserves the act number and matching year, if given;
    a single source-written trailing dot is allowed;
+   for an ordinary act, one struck numeric preface may precede the active act number;
    for a retrospective act with an uncertain prefix and readable digits,
    the scan-qualified file name, frontmatter and rubric must agree;
 4. every table row has at least two cells ('||' inside a cell is the
@@ -35,6 +36,7 @@ REQUIRED_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_
 IDENTITY_ONLY_KEYS = ('archive', 'zespol', 'unit', 'book')
 SCAN_PAGE_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_url')
 ACT_REF = re.compile(r'^(\d+)/(\d{4})$')
+STRUCK_ACT_PREFIX = re.compile(r'^~~(\d+)~~[ \t]+')
 DOTTED_ACT_REF = re.compile(r'^(\d+)\./(\d{4})$')
 DOTTED_ACT_ROW_REF = re.compile(r'^(\d+)\.(?=\s*(?:\[|$))')
 UNCERTAIN_ACT_REF = re.compile(r'^(\[\?\]\d+)/(\d{4})$')
@@ -171,7 +173,12 @@ def check_file(path, root):
         problems.append(f'{rel}: no "Nr aktu" table row')
     else:
         row_pattern = UNCERTAIN_ROW_REF if uncertain else DOTTED_ACT_ROW_REF if dotted else ACT_ROW_REF
-        row_ref = row_pattern.match(nr_aktu)
+        active_value = nr_aktu
+        if not uncertain and not dotted:
+            struck = STRUCK_ACT_PREFIX.match(nr_aktu)
+            if struck and struck.group(1) != number:
+                active_value = nr_aktu[struck.end():]
+        row_ref = row_pattern.match(active_value)
         row_year = row_ref.group(2) if row_ref and not dotted else None
         if not row_ref or row_ref.group(1) != number or row_year not in (None, year):
             problems.append(f'{rel}: "Nr aktu" row "{nr_aktu}" does not match act {number}/{year}')

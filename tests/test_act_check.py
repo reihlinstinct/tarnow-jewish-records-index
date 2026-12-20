@@ -151,6 +151,21 @@ class ActCheckTest(unittest.TestCase):
                 text = ACT.replace('| Nr aktu | 19/1902 |', f'| Nr aktu | {row} |')
                 self.assertEqual(not self.problems(text=text)[0], allowed)
 
+    def test_struck_numeric_preface_preserves_active_act_validation(self):
+        for row, allowed in [('~~25~~ 19', True), ('~~25~~ 19/1902 [note]', True),
+                             ('~~25~~ 18', False), ('~~25~~ 19/1903', False),
+                             ('~~25~~19', False), ('~~25~~', False),
+                             ('~~19~~ 19', False), ('~~note~~ 19', False),
+                             ('~~25~~ ~~19~~', False), ('~~25~~ 19x', False),
+                             ('~~25~~ ~~24~~ 19', False)]:
+            with self.subTest(row=row):
+                text = ACT.replace('| Nr aktu | 19/1902 |', f'| Nr aktu | {row} |')
+                errors, _ = self.problems(text=text)
+                if allowed:
+                    self.assertEqual(errors, [])
+                else:
+                    self.assertTrue(any('Nr aktu' in e for e in errors))
+
     def test_paired_quotes_on_ordinary_act_are_not_a_non_act_signal(self):
         for scalar in ('"19/1902"', "'19/1902'"):
             with self.subTest(scalar=scalar):
