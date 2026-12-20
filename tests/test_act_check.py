@@ -276,5 +276,74 @@ class ActCheckTest(unittest.TestCase):
             self.assertTrue(any('cannot classify' in p for p in problems), value)
 
 
+    def test_marriage_29_number_label_uses_existing_number_and_year_validation(self):
+        self.acts = 'tarnow/55222/acts/marriages-1877-1892'
+        label = '1. Liczba porządkowa / Fortlaufende Zahl'
+        text = (ACT.replace('19/1902', '19/1877').replace('sygnatura: S', 'sygnatura: 33/276/0/-/29')
+                .replace('unit: U', 'unit: 5832173')
+                .replace('| Nr aktu |', f'| {label} |'))
+        self.assertEqual(self.problems(rel='act-19-1877.md', text=text)[0], [])
+        for row in ('18', '19/1878', '19a', '19/1877x'):
+            with self.subTest(row=row):
+                changed = text.replace(f'| {label} | 19/1877 |', f'| {label} | {row} |')
+                self.assertTrue(any('does not match act 19/1877' in e for e in self.problems(text=changed)[0]))
+        self.assertTrue(any('does not match act 19/1877' in e for e in self.problems(
+            text=text+f'| {label} | 18 |\n')[0]))
+        for altered in (text.replace('5832173', '5832172'), text.replace('/-/29', '/-/28'),
+                        text.replace('Fortlaufende Zahl', 'Fortlaufende Nummer')):
+            self.assertTrue(any('no ' in e and 'table row' in e for e in self.problems(text=altered)[0]))
+        self.acts = 'tarnow/55222/acts/marriages-1849-1876'
+        self.assertTrue(any('no "Nr aktu"' in e for e in self.problems(text=text)[0]))
+
+
+    def test_unnumbered_marriage_29_requires_locator_and_literal_glyph(self):
+        self.acts = 'tarnow/55222/acts/marriages-1877-1892'
+        path = 'act-s060-r4-1883.md'
+        identity = 'bez numeru (1883, skan 60, wiersz 4)'
+        label = act_check.MARRIAGE_29_NUMBER_LABEL
+        glyph = act_check.UNNUMBERED_29_GLYPH
+        text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/29')
+                .replace('unit: U', 'unit: 5832173').replace('scan: 7', 'scan: 60')
+                .replace('act: 19/1902', f'act: {identity}')
+                .replace('| Nr aktu | 19/1902 |', f'| {label} | {glyph} |'))
+        self.assertEqual(self.problems(path, text)[0], [])
+        self.assertEqual(self.problems('act-s060-r5-1883.md', text.replace('wiersz 4', 'wiersz 5'))[0], [])
+        for name, body in (
+            ('act-s059-r4-1883.md', text), ('act-s060-r4-1884.md', text),
+            ('act-s060-r5-1883.md', text), ('act-4-1883.md', text),
+            (path, text.replace('scan: 60', 'scan: 59')),
+            (path, text.replace('5832173', '5832172')),
+            (path, text.replace('/-/29', '/-/28')),
+            (path, text.replace(identity, 'none (cover)')),
+            (path, text.replace(identity, '4/1883')),
+            (path, text.replace(glyph, '34')),
+            (path, text.replace(glyph, '')),
+            (path, text.replace(label, 'Nr aktu')),
+            (path, text + '| Nr aktu | 34 |\n'),
+            (path, text + f'| {label} | {glyph} |\n'),
+        ):
+            with self.subTest(name=name, body=body):
+                self.assertTrue(self.problems(name, body)[0])
+        first = write(self.root, f'{self.acts}/{path}', text)
+        second = write(self.root, f'{self.acts}/act-s060-r4-1884.md', text.replace('1883', '1884'))
+        self.assertTrue(list(act_check.duplicate_act_findings([first, second], Path(self.root))))
+        self.acts = 'tarnow/55222/acts/marriages-1849-1876'
+        self.assertTrue(self.problems(path, text)[0])
+
+
+    def test_scan_row_filename_keeps_existing_behavior_outside_marriage_29(self):
+        self.acts = 'tarnow/55222/acts/marriages-1849-1876'
+        path = 'act-s060-r4-1870.md'
+        text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/28')
+                .replace('unit: U', 'unit: 5832172').replace('scan: 7', 'scan: 60')
+                .replace('19/1902', '4/1870'))
+        self.assertEqual(self.problems(path, text)[0], [])
+        for marker in ('none (cover sheet)', '(inserted sheet)', 'none\npages: none'):
+            self.assertEqual(self.problems(path, text.replace('act: 4/1870', f'act: {marker}'))[0], [])
+        self.assertTrue(self.problems(path, text.replace('act: 4/1870',
+            'act: bez numeru (1870, skan 60, wiersz 4)'))[0])
+        self.assertTrue(self.problems(path, text.replace('| Nr aktu | 4/1870 |', '| Nr aktu | 5/1870 |'))[0])
+
+
 if __name__ == '__main__':
     unittest.main()
