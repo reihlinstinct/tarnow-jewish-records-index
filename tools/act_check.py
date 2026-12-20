@@ -6,12 +6,17 @@ nothing about act pages. This check closes that gap for the identity and
 shape invariants every act page must keep:
 
 1. frontmatter carries the source identity keys;
-2. frontmatter act is N/YYYY and matches the act number in the file name
+2. frontmatter act is N/YYYY (optionally paired-quoted) and matches the act number in the file name
+   (N./YYYY additionally requires the same literal dot in the rubric and
+   the numeric act-N-YYYY file name)
+   (except for a scan-qualified retrospective entry with an uncertain prefix)
    (non-act pages such as covers and front/back matter are identified by an
    explicit 'none (...)' act value or a *-matter file name and are checked
    for identity keys only);
-3. a "Nr aktu" table row exists whose leading number equals the act number
-   and whose year, if given, matches the act year;
+3. a "Nr aktu" table row preserves the act number and matching year, if given;
+   a single source-written trailing dot is allowed;
+   for a retrospective act with an uncertain prefix and readable digits,
+   the scan-qualified file name, frontmatter and rubric must agree;
 4. every table row has at least two cells ('||' inside a cell is the
    sub-entry separator, not a column break).
 
@@ -30,8 +35,14 @@ REQUIRED_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_
 IDENTITY_ONLY_KEYS = ('archive', 'zespol', 'unit', 'book')
 SCAN_PAGE_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_url')
 ACT_REF = re.compile(r'^(\d+)/(\d{4})$')
-NON_ACT_ACT = re.compile(r'^(?:none )?\(')
-PAREN_HAS_ACT_REF = re.compile(r'\d+/\d{4}')
+DOTTED_ACT_REF = re.compile(r'^(\d+)\./(\d{4})$')
+DOTTED_ACT_ROW_REF = re.compile(r'^(\d+)\.(?=\s*(?:\[|$))')
+UNCERTAIN_ACT_REF = re.compile(r'^(\[\?\]\d+)/(\d{4})$')
+RETROSPECTIVE_NAME = re.compile(r'^act-retrospektywny-s(\d{3})-(\d{4})$')
+ACT_ROW_REF = re.compile(r'^(\d+)(?:/(\d{4}))?\.?(?=\s*(?:\[|$))')
+UNCERTAIN_ROW_REF = re.compile(r'^(\[\?\]\d+)(?:/(\d{4}))?(?=\s*(?:\[|$))')
+NON_ACT_ACT = re.compile(r'^(?:none )?\([^\n]+\)$')
+PAREN_HAS_ACT_REF = re.compile(r'\d+\.?/\d{4}')
 HEADER = re.compile(r'^\|\s*(?:Rubryka|Column)\s*\|')
 SEPARATOR = re.compile(r'^\|[\s:-]+\|')
 SINGLE_PIPE = re.compile(r'(?<!\|)\|(?!\|)')
@@ -68,17 +79,38 @@ def act_number_from_name(stem):
     return m.group(1) if m else None
 
 
+def quoted_scalar(value):
+    # Unwrap only one pair of matching, outer YAML scalar quotes.
+    if len(value) >= 2 and value[0] in ('"', "'") and value[-1] == value[0]:
+        return value[1:-1]
+    return None
+
+
+def ordinary_act_ref(value):
+    scalar = quoted_scalar(value)
+    return ACT_REF.fullmatch(scalar if scalar is not None else value)
+
+
+def uncertain_act_ref(value):
+    # The uncertainty marker starts with a YAML flow delimiter, so the
+    # scalar must be quoted in frontmatter.
+    scalar = quoted_scalar(value)
+    return UNCERTAIN_ACT_REF.fullmatch(scalar) if scalar is not None else None
+
+
 def is_act_page(path, meta):
-    """Act pages carry an N/YYYY act number. Everything else is a non-act
-    page (cover, front/back matter, inserted sheet, scan metadata) and must
-    show an explicit non-act signal so a malformed act value cannot slip
-    through silently."""
-    if ACT_REF.match(meta.get('act', '')):
-        return True
+    """Return True for an act, False for explicit non-act metadata, or None
+    for malformed data. Non-act signals cannot mask a malformed act value."""
     act_value = meta.get('act', '')
-    if NON_ACT_ACT.match(act_value) and PAREN_HAS_ACT_REF.search(act_value):
-        return None  # a parenthesised marker containing an act reference is never downgraded silently
-    if path.stem.endswith('-matter') or 'pages' in meta or NON_ACT_ACT.match(act_value):
+    if uncertain_act_ref(act_value):
+        return True
+    if RETROSPECTIVE_NAME.fullmatch(path.stem):
+        return None
+    if ordinary_act_ref(act_value) or DOTTED_ACT_REF.fullmatch(act_value):
+        return True
+    if NON_ACT_ACT.fullmatch(act_value) and not PAREN_HAS_ACT_REF.search(act_value):
+        return False
+    if act_value in ('', 'none') and (path.stem.endswith('-matter') or 'pages' in meta):
         return False
     return None
 
@@ -94,7 +126,7 @@ def check_file(path, root):
         return problems, advisories
     act_page = is_act_page(path, meta)
     if act_page is None:
-        problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY nor an explicit non-act marker')
+        problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY, N./YYYY, a quoted uncertain retrospective act, nor an explicit non-act marker')
         return problems, advisories
     if not act_page:
         keys = IDENTITY_ONLY_KEYS if path.stem.endswith('-matter') else SCAN_PAGE_KEYS
@@ -105,14 +137,24 @@ def check_file(path, root):
     for key in REQUIRED_KEYS:
         if not meta.get(key):
             problems.append(f'{rel}: frontmatter missing {key}')
-    ref = ACT_REF.match(meta.get('act', ''))
-    if not ref:
-        problems.append(f'{rel}: frontmatter act "{meta.get("act", "")}" is not N/YYYY or none (...)')
-        return problems, advisories
+    value = meta.get('act', '')
+    uncertain = uncertain_act_ref(value)
+    dotted = DOTTED_ACT_REF.fullmatch(value)
+    ref = uncertain or dotted or ordinary_act_ref(value)
     number, year = ref.groups()
-    name_number = act_number_from_name(path.stem)
-    if name_number != number:
-        problems.append(f'{rel}: file name act {name_number} != frontmatter act {number}')
+    if uncertain:
+        named = RETROSPECTIVE_NAME.fullmatch(path.stem)
+        scan = meta.get('scan', '')
+        if not (named and re.fullmatch(r'[1-9]\d*', scan)
+                and named.group(1) == scan.zfill(3) and named.group(2) == year):
+            problems.append(f'{rel}: uncertain retrospective act requires a matching scan-qualified file name and year')
+    elif dotted:
+        if path.stem != f'act-{number}-{year}':
+            problems.append(f'{rel}: dotted frontmatter act requires the matching numeric act-{number}-{year} file name')
+    else:
+        name_number = act_number_from_name(path.stem)
+        if name_number != number:
+            problems.append(f'{rel}: file name act {name_number} != frontmatter act {number}')
     nr_aktu = None
     for lineno, line in enumerate(text.splitlines(), 1):
         if not line.startswith('|') or HEADER.match(line) or SEPARATOR.match(line):
@@ -128,8 +170,10 @@ def check_file(path, root):
     if nr_aktu is None:
         problems.append(f'{rel}: no "Nr aktu" table row')
     else:
-        row_ref = re.match(r'^(\d+)(?:/(\d{4}))?(?=\s*(?:\[|$))', nr_aktu)
-        if not row_ref or row_ref.group(1) != number or row_ref.group(2) not in (None, year):
+        row_pattern = UNCERTAIN_ROW_REF if uncertain else DOTTED_ACT_ROW_REF if dotted else ACT_ROW_REF
+        row_ref = row_pattern.match(nr_aktu)
+        row_year = row_ref.group(2) if row_ref and not dotted else None
+        if not row_ref or row_ref.group(1) != number or row_year not in (None, year):
             problems.append(f'{rel}: "Nr aktu" row "{nr_aktu}" does not match act {number}/{year}')
     return problems, advisories
 

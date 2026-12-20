@@ -142,6 +142,76 @@ class ActCheckTest(unittest.TestCase):
         problems, _ = self.problems(text=text)
         self.assertTrue(any('"Nr aktu" row' in p for p in problems))
 
+    def test_literal_dot_passes_only_after_matching_act(self):
+        for row, allowed in [('19.', True), ('19. [uwaga]', True),
+                             ('19/1902.', True), ('18.', False),
+                             ('19/1903.', False), ('19..', False),
+                             ('19.6', False), ('19.a', False)]:
+            with self.subTest(row=row):
+                text = ACT.replace('| Nr aktu | 19/1902 |', f'| Nr aktu | {row} |')
+                self.assertEqual(not self.problems(text=text)[0], allowed)
+
+    def test_paired_quotes_on_ordinary_act_are_not_a_non_act_signal(self):
+        for scalar in ('"19/1902"', "'19/1902'"):
+            with self.subTest(scalar=scalar):
+                text = ACT.replace('act: 19/1902', f'act: {scalar}\npages: test')
+                self.assertEqual(self.problems(text=text)[0], [])
+                self.assertTrue(any('file name act' in e for e in self.problems(rel='18.md', text=text)[0]))
+                self.assertTrue(any('Nr aktu' in e for e in self.problems(text=text.replace('19/1902 |', '18/1902 |'))[0]))
+
+    def test_non_act_signals_cannot_mask_malformed_frontmatter(self):
+        for value in ('19/1902.', '"19./1902"', '19/1902x', '19../1902',
+                      '"19/1902\'', '[?]6/1860', 'unclear', 'none (19./1902)',
+                      'none (cover) junk'):
+            for path, extra in (('19.md', '\npages: test'), ('front-matter.md', '')):
+                with self.subTest(value=value, path=path):
+                    text = ACT.replace('act: 19/1902', f'act: {value}{extra}')
+                    self.assertTrue(any('cannot classify' in e for e in self.problems(rel=path, text=text)[0]))
+
+    def test_explicit_non_act_metadata_remains_supported(self):
+        for marker in ('none', 'none (cover sheet)', '(inserted sheet)'):
+            with self.subTest(marker=marker):
+                text = ACT.replace('act: 19/1902', f'act: {marker}\npages: none')
+                self.assertEqual(self.problems(rel='scan-003.md', text=text)[0], [])
+
+    def test_literal_dotted_frontmatter_requires_numeric_filename_and_matching_rubric(self):
+        text = (ACT.replace('act: 19/1902', 'act: 19./1902')
+                .replace('| Nr aktu | 19/1902 |', '| Nr aktu | 19. |'))
+        self.assertEqual(self.problems(rel='act-19-1902.md', text=text)[0], [])
+        for path, raw in (
+            ('19.md', text), ('act-18-1902.md', text), ('act-19-1903.md', text),
+            ('act-19-1902.md', text.replace('19. |', '19 |')),
+            ('act-19-1902.md', text.replace('19. |', '18. |')),
+            ('act-19-1902.md', text.replace('19./1902', '19../1902')),
+            ('act-19-1902.md', text.replace('19./1902', '19../1902\npages: test')),
+            ('act-19-1902.md', text.replace('19./1902', '(19./1902)')),
+        ):
+            with self.subTest(path=path, text=raw):
+                self.assertTrue(self.problems(rel=path, text=raw)[0])
+
+    def test_uncertain_retrospective_requires_matching_scan_year_and_rubric(self):
+        path = 'act-retrospektywny-s032-1860.md'
+        text = (ACT.replace('act: 19/1902', 'act: "[?]6/1860"')
+                .replace('scan: 7', 'scan: 32')
+                .replace('| Nr aktu | 19/1902 |', '| Nr aktu | [?]6 [uwaga] |'))
+        self.assertEqual(self.problems(rel=path, text=text)[0], [])
+        for file, raw in [
+            ('46.md', text),
+            ('46.md', text.replace('"[?]6/1860"', '[?]6/1860\npages: test')),
+            ('act-retrospektywny-s033-1860.md', text),
+            ('act-retrospektywny-s032-1861.md', text),
+            (path, text.replace('scan: 32', 'scan: 31')),
+            (path, text.replace('"[?]6/1860"', '[?]6/1860')),
+            (path, text.replace('"[?]6/1860"', '46/1860')),
+            (path, text.replace('| [?]6 [uwaga]', '| 46 [uwaga]')),
+            (path, text.replace('| [?]6 [uwaga]', '| [?]7 [uwaga]')),
+            (path, text.replace('| [?]6 [uwaga]', '| [?]6/1861 [uwaga]')),
+            (path, text.replace('| [?]6 [uwaga]', '| [?]66 [uwaga]')),
+            (path, text.replace('unit: U\n', '')),
+        ]:
+            with self.subTest(file=file, text=raw):
+                self.assertTrue(self.problems(rel=file, text=raw)[0])
+
     def test_parenthesised_act_with_trailing_text_fails(self):
         for value in ('(19/1902) copy', 'none (19/1902) extra'):
             problems, _ = self.problems(text=ACT.replace('act: 19/1902', f'act: {value}'))
