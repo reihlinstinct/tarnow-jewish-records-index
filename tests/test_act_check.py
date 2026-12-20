@@ -151,6 +151,50 @@ class ActCheckTest(unittest.TestCase):
                 text = ACT.replace('| Nr aktu | 19/1902 |', f'| Nr aktu | {row} |')
                 self.assertEqual(not self.problems(text=text)[0], allowed)
 
+    def test_inserted_card_requires_quoted_uncertainty_matching_name_scan_and_row(self):
+        path = 'act-wkladka-s013-1854.md'
+        text = (ACT.replace('act: 19/1902', 'act: "26 [?]/1854"')
+                .replace('scan: 7', 'scan: 13')
+                .replace('| Nr aktu | 19/1902 |', '| Nr aktu | 26 [?] |'))
+        self.assertEqual(self.problems(rel=path, text=text)[0], [])
+        for name, body, expected in (
+            ('26.md', text, 'matching scan-qualified'),
+            ('act-wkladka-s014-1854.md', text, 'matching scan-qualified'),
+            ('act-wkladka-s013-1855.md', text, 'matching scan-qualified'),
+            (path, text.replace('scan: 13', 'scan: 0'), 'matching scan-qualified'),
+            (path, text.replace('scan: 13', 'scan: 013'), 'matching scan-qualified'),
+            (path, text.replace('"26 [?]/1854"', '26 [?]/1854'), 'cannot classify'),
+            (path, text.replace('"26 [?]/1854"', '26/1854'), 'cannot classify'),
+            ('26.md', text.replace('"26 [?]/1854"', 'none (26 [?]/1854)\npages: test'), 'cannot classify'),
+            (path, text.replace('26 [?] |', '26 |'), 'does not match'),
+            (path, text.replace('26 [?] |', '27 [?] |'), 'does not match'),
+            (path, text.replace('26 [?] |', '26 [?]/1855 |'), 'does not match'),
+        ):
+            with self.subTest(name=name, expected=expected):
+                self.assertTrue(any(expected in e for e in self.problems(rel=name, text=body)[0]))
+
+    def test_every_act_number_row_in_a_multitable_page_is_validated(self):
+        second = '\n## Second entry\n\n| Rubryka | Wpis |\n|---|---|\n| Nr aktu | 19 |\n'
+        self.assertEqual(self.problems(text=ACT+second)[0], [])
+        for text in (ACT.replace('19/1902 |', '18 |')+second, ACT+second.replace('19 |', '18 |')):
+            with self.subTest(text=text):
+                errors, _ = self.problems(text=text)
+                self.assertEqual(len(errors), 1)
+                self.assertIn('does not match act 19/1902', errors[0])
+
+    def test_duplicate_identity_is_per_unit_and_per_file(self):
+        original = write(self.root, f'{self.acts}/act-19-1902.md', ACT)
+        other_unit = write(self.root, f'{self.acts}/scan-19-1902.md', ACT.replace('unit: U', 'unit: V'))
+        duplicate = write(self.root, f'{self.acts}/alternate-19-1902.md', ACT.replace('act: 19/1902', 'act: "19/1902"'))
+        fn = act_check.duplicate_act_findings
+        self.assertEqual(list(fn([original, original, other_unit], Path(self.root))), [])
+        errors = list(fn([duplicate, original, other_unit], Path(self.root)))
+        self.assertEqual(len(errors), 1)
+        self.assertIn('duplicate act identity 19/1902 in unit U', errors[0])
+        self.assertIn('alternate-19-1902.md', errors[0])
+        duplicate.write_text(ACT.replace('act: 19/1902', 'act: 19./1902'), encoding='utf-8')
+        self.assertEqual(len(list(fn([duplicate, original], Path(self.root)))), 1)
+
     def test_paired_quotes_on_ordinary_act_are_not_a_non_act_signal(self):
         for scalar in ('"19/1902"', "'19/1902'"):
             with self.subTest(scalar=scalar):

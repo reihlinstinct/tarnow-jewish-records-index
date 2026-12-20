@@ -9,16 +9,19 @@ shape invariants every act page must keep:
 2. frontmatter act is N/YYYY (optionally paired-quoted) and matches the act number in the file name
    (N./YYYY additionally requires the same literal dot in the rubric and
    the numeric act-N-YYYY file name)
-   (except for a scan-qualified retrospective entry with an uncertain prefix)
+   (except for a scan-qualified retrospective entry with an uncertain prefix
+   or an inserted card with an uncertain whole number)
    (non-act pages such as covers and front/back matter are identified by an
    explicit 'none (...)' act value or a *-matter file name and are checked
    for identity keys only);
-3. a "Nr aktu" table row preserves the act number and matching year, if given;
+3. every "Nr aktu" table row preserves the act number and matching year, if given;
    a single source-written trailing dot is allowed;
    for a retrospective act with an uncertain prefix and readable digits,
    the scan-qualified file name, frontmatter and rubric must agree;
 4. every table row has at least two cells ('||' inside a cell is the
-   sub-entry separator, not a column break).
+   sub-entry separator, not a column break);
+5. an act identity has only one canonical file per unit; a duplicate
+   printed act number can have multiple labelled tables in that file.
 
 English glosses in row cells are reported as advisories only: the legacy
 books predate the no-gloss convention, and correcting them goes through the
@@ -37,12 +40,15 @@ SCAN_PAGE_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit
 ACT_REF = re.compile(r'^(\d+)/(\d{4})$')
 DOTTED_ACT_REF = re.compile(r'^(\d+)\./(\d{4})$')
 DOTTED_ACT_ROW_REF = re.compile(r'^(\d+)\.(?=\s*(?:\[|$))')
+INSERT_ACT_REF = re.compile(r'^(\d+ \[\?\])/(\d{4})$')
+INSERT_NAME = re.compile(r'^act-wkladka-s(\d{3})-(\d{4})$')
+INSERT_ROW_REF = re.compile(r'^(\d+ \[\?\])(?:/(\d{4}))?(?=\s*(?:\[|$))')
 UNCERTAIN_ACT_REF = re.compile(r'^(\[\?\]\d+)/(\d{4})$')
 RETROSPECTIVE_NAME = re.compile(r'^act-retrospektywny-s(\d{3})-(\d{4})$')
 ACT_ROW_REF = re.compile(r'^(\d+)(?:/(\d{4}))?\.?(?=\s*(?:\[|$))')
 UNCERTAIN_ROW_REF = re.compile(r'^(\[\?\]\d+)(?:/(\d{4}))?(?=\s*(?:\[|$))')
 NON_ACT_ACT = re.compile(r'^(?:none )?\([^\n]+\)$')
-PAREN_HAS_ACT_REF = re.compile(r'\d+\.?/\d{4}')
+PAREN_HAS_ACT_REF = re.compile(r'\d+(?:\.| \[\?\])?/\d{4}')
 HEADER = re.compile(r'^\|\s*(?:Rubryka|Column)\s*\|')
 SEPARATOR = re.compile(r'^\|[\s:-]+\|')
 SINGLE_PIPE = re.compile(r'(?<!\|)\|(?!\|)')
@@ -98,13 +104,23 @@ def uncertain_act_ref(value):
     return UNCERTAIN_ACT_REF.fullmatch(scalar) if scalar is not None else None
 
 
+def inserted_act_ref(value):
+    scalar = quoted_scalar(value)
+    return INSERT_ACT_REF.fullmatch(scalar) if scalar is not None else None
+
+
+def matching_scan_name(match, scan, year):
+    return (match and re.fullmatch(r'[1-9]\d*', scan)
+            and match.group(1) == scan.zfill(3) and match.group(2) == year)
+
+
 def is_act_page(path, meta):
     """Return True for an act, False for explicit non-act metadata, or None
     for malformed data. Non-act signals cannot mask a malformed act value."""
     act_value = meta.get('act', '')
-    if uncertain_act_ref(act_value):
+    if uncertain_act_ref(act_value) or inserted_act_ref(act_value):
         return True
-    if RETROSPECTIVE_NAME.fullmatch(path.stem):
+    if RETROSPECTIVE_NAME.fullmatch(path.stem) or INSERT_NAME.fullmatch(path.stem):
         return None
     if ordinary_act_ref(act_value) or DOTTED_ACT_REF.fullmatch(act_value):
         return True
@@ -126,7 +142,7 @@ def check_file(path, root):
         return problems, advisories
     act_page = is_act_page(path, meta)
     if act_page is None:
-        problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY, N./YYYY, a quoted uncertain retrospective act, nor an explicit non-act marker')
+        problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY, N./YYYY, a quoted uncertain retrospective or inserted-card act, nor an explicit non-act marker')
         return problems, advisories
     if not act_page:
         keys = IDENTITY_ONLY_KEYS if path.stem.endswith('-matter') else SCAN_PAGE_KEYS
@@ -139,15 +155,16 @@ def check_file(path, root):
             problems.append(f'{rel}: frontmatter missing {key}')
     value = meta.get('act', '')
     uncertain = uncertain_act_ref(value)
+    inserted = inserted_act_ref(value)
     dotted = DOTTED_ACT_REF.fullmatch(value)
-    ref = uncertain or dotted or ordinary_act_ref(value)
+    ref = uncertain or inserted or dotted or ordinary_act_ref(value)
     number, year = ref.groups()
     if uncertain:
-        named = RETROSPECTIVE_NAME.fullmatch(path.stem)
-        scan = meta.get('scan', '')
-        if not (named and re.fullmatch(r'[1-9]\d*', scan)
-                and named.group(1) == scan.zfill(3) and named.group(2) == year):
+        if not matching_scan_name(RETROSPECTIVE_NAME.fullmatch(path.stem), meta.get('scan', ''), year):
             problems.append(f'{rel}: uncertain retrospective act requires a matching scan-qualified file name and year')
+    elif inserted:
+        if not matching_scan_name(INSERT_NAME.fullmatch(path.stem), meta.get('scan', ''), year):
+            problems.append(f'{rel}: uncertain inserted-card act requires a matching scan-qualified file name and year')
     elif dotted:
         if path.stem != f'act-{number}-{year}':
             problems.append(f'{rel}: dotted frontmatter act requires the matching numeric act-{number}-{year} file name')
@@ -155,7 +172,7 @@ def check_file(path, root):
         name_number = act_number_from_name(path.stem)
         if name_number != number:
             problems.append(f'{rel}: file name act {name_number} != frontmatter act {number}')
-    nr_aktu = None
+    act_rows = []
     for lineno, line in enumerate(text.splitlines(), 1):
         if not line.startswith('|') or HEADER.match(line) or SEPARATOR.match(line):
             continue
@@ -164,17 +181,18 @@ def check_file(path, root):
             problems.append(f'{rel}:{lineno}: table row has {len(cells)} cell(s), expected at least 2')
             continue
         if cells[0] == 'Nr aktu':
-            nr_aktu = cells[1]
+            act_rows.append((lineno, cells[1]))
         if BANNED.search(cells[1]):
             advisories.append(f'{rel}:{lineno}: advisory: English gloss or annotation in row')
-    if nr_aktu is None:
+    if not act_rows:
         problems.append(f'{rel}: no "Nr aktu" table row')
-    else:
-        row_pattern = UNCERTAIN_ROW_REF if uncertain else DOTTED_ACT_ROW_REF if dotted else ACT_ROW_REF
+    row_pattern = (UNCERTAIN_ROW_REF if uncertain else INSERT_ROW_REF if inserted
+                   else DOTTED_ACT_ROW_REF if dotted else ACT_ROW_REF)
+    for lineno, nr_aktu in act_rows:
         row_ref = row_pattern.match(nr_aktu)
         row_year = row_ref.group(2) if row_ref and not dotted else None
         if not row_ref or row_ref.group(1) != number or row_year not in (None, year):
-            problems.append(f'{rel}: "Nr aktu" row "{nr_aktu}" does not match act {number}/{year}')
+            problems.append(f'{rel}:{lineno}: "Nr aktu" row "{nr_aktu}" does not match act {number}/{year}')
     return problems, advisories
 
 
@@ -187,11 +205,37 @@ def tracked_acts(root):
     return files
 
 
+def duplicate_act_findings(files, root):
+    seen = {}
+    for path in sorted(set(files)):
+        meta = frontmatter(path.read_text(encoding='utf-8')) or {}
+        raw_unit = meta.get('unit', '')
+        unit = quoted_scalar(raw_unit) or raw_unit
+        value = meta.get('act', '')
+        ref = ordinary_act_ref(value) or DOTTED_ACT_REF.fullmatch(value)
+        if ref:
+            identity = (ref.group(1).lstrip('0') or '0', ref.group(2))
+        else:
+            ref = uncertain_act_ref(value) or inserted_act_ref(value)
+            if not ref:
+                continue
+            identity = ref.groups()
+        if not unit:
+            continue
+        key = (unit, *identity)
+        if key in seen:
+            yield (f'{path.relative_to(root)}: duplicate act identity {identity[0]}/{identity[1]}'
+                   f' in unit {unit}, also in {seen[key].relative_to(root)}')
+        else:
+            seen[key] = path
+
+
 def main(root='.'):
     root = Path(root)
     bad = 0
     notes = 0
-    for path in tracked_acts(root):
+    paths = tracked_acts(root)
+    for path in paths:
         problems, advisories = check_file(path, root)
         for problem in problems:
             print(problem)
@@ -199,6 +243,9 @@ def main(root='.'):
         for advisory in advisories:
             print(advisory)
             notes += 1
+    for problem in duplicate_act_findings(paths, root):
+        print(problem)
+        bad += 1
     print('act check:', 'FAILED' if bad else 'clean',
           f'({bad} structural findings, {notes} legacy gloss advisories)')
     return 1 if bad else 0
