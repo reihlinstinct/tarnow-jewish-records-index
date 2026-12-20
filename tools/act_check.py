@@ -15,6 +15,9 @@ shape invariants every act page must keep:
    explicit 'none (...)' act value or a *-matter file name and are checked
    for identity keys only);
 3. every "Nr aktu" table row preserves the act number and matching year, if given;
+   the /29 marriage form may use its literal bilingual number label;
+   an unnumbered /29 entry preserves the source glyph and uses a matching
+   scan, row, and year locator as its identity, never a serial number;
    a single source-written trailing dot is allowed;
    for an ordinary act, one struck numeric preface may precede the active act number;
    for a retrospective act with an uncertain prefix and readable digits,
@@ -48,6 +51,11 @@ INSERT_ROW_REF = re.compile(r'^(\d+ \[\?\])(?:/(\d{4}))?(?=\s*(?:\[|$))')
 UNCERTAIN_ACT_REF = re.compile(r'^(\[\?\]\d+)/(\d{4})$')
 RETROSPECTIVE_NAME = re.compile(r'^act-retrospektywny-s(\d{3})-(\d{4})$')
 ACT_ROW_REF = re.compile(r'^(\d+)(?:/(\d{4}))?\.?(?=\s*(?:\[|$))')
+MARRIAGE_29_DIR = ('tarnow', '55222', 'acts', 'marriages-1877-1892')
+MARRIAGE_29_NUMBER_LABEL = '1. Liczba porządkowa / Fortlaufende Zahl'
+UNNUMBERED_29_NAME = re.compile(r'^act-s(\d{3})-r([1-9]\d*)-(\d{4})$')
+UNNUMBERED_29_REF = re.compile(r'^bez numeru \((\d{4}), skan ([1-9]\d*), wiersz ([1-9]\d*)\)$')
+UNNUMBERED_29_GLYPH = '[przekreślona pętla]'
 UNCERTAIN_ROW_REF = re.compile(r'^(\[\?\]\d+)(?:/(\d{4}))?(?=\s*(?:\[|$))')
 NON_ACT_ACT = re.compile(r'^(?:none )?\([^\n]+\)$')
 PAREN_HAS_ACT_REF = re.compile(r'\d+(?:\.| \[\?\])?/\d{4}')
@@ -111,15 +119,27 @@ def inserted_act_ref(value):
     return INSERT_ACT_REF.fullmatch(scalar) if scalar is not None else None
 
 
+def unnumbered_29_ref(value):
+    scalar = quoted_scalar(value)
+    return UNNUMBERED_29_REF.fullmatch(scalar if scalar is not None else value)
+
+
+def is_marriage_29(rel, meta):
+    return (rel.parts[:-1] == MARRIAGE_29_DIR and meta.get('unit') == '5832173'
+            and meta.get('sygnatura') == '33/276/0/-/29')
+
+
 def matching_scan_name(match, scan, year):
     return (match and re.fullmatch(r'[1-9]\d*', scan)
             and match.group(1) == scan.zfill(3) and match.group(2) == year)
 
 
-def is_act_page(path, meta):
+def is_act_page(path, meta, *, scan_row_name=None):
     """Return True for an act, False for explicit non-act metadata, or None
     for malformed data. Non-act signals cannot mask a malformed act value."""
     act_value = meta.get('act', '')
+    if scan_row_name or unnumbered_29_ref(act_value):
+        return True
     if uncertain_act_ref(act_value) or inserted_act_ref(act_value):
         return True
     if RETROSPECTIVE_NAME.fullmatch(path.stem) or INSERT_NAME.fullmatch(path.stem):
@@ -142,7 +162,9 @@ def check_file(path, root):
     if meta is None or (text.startswith('---') and not meta and '\n---\n' not in text[:4]):
         problems.append(f'{rel}: frontmatter has no closing delimiter')
         return problems, advisories
-    act_page = is_act_page(path, meta)
+    marriage_29 = is_marriage_29(rel, meta)
+    scan_row_name = UNNUMBERED_29_NAME.fullmatch(path.stem) if marriage_29 else None
+    act_page = is_act_page(path, meta, scan_row_name=scan_row_name)
     if act_page is None:
         problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY, N./YYYY, a quoted uncertain retrospective or inserted-card act, nor an explicit non-act marker')
         return problems, advisories
@@ -159,9 +181,20 @@ def check_file(path, root):
     uncertain = uncertain_act_ref(value)
     inserted = inserted_act_ref(value)
     dotted = DOTTED_ACT_REF.fullmatch(value)
-    ref = uncertain or inserted or dotted or ordinary_act_ref(value)
-    number, year = ref.groups()
-    if uncertain:
+    unnumbered = unnumbered_29_ref(value)
+    if unnumbered or scan_row_name:
+        if not marriage_29 or not unnumbered or not scan_row_name:
+            problems.append(f'{rel}: unnumbered act requires the /29 register and matching scan-row identity')
+            return problems, advisories
+        year, scan, row = unnumbered.groups()
+        if scan_row_name.groups() != (scan.zfill(3), row, year) or meta.get('scan') != scan:
+            problems.append(f'{rel}: unnumbered act requires agreement on scan, row and year')
+    else:
+        ref = uncertain or inserted or dotted or ordinary_act_ref(value)
+        number, year = ref.groups()
+    if unnumbered:
+        pass  # The scan-row locator replaces the numeric identity.
+    elif uncertain:
         if not matching_scan_name(RETROSPECTIVE_NAME.fullmatch(path.stem), meta.get('scan', ''), year):
             problems.append(f'{rel}: uncertain retrospective act requires a matching scan-qualified file name and year')
     elif inserted:
@@ -182,15 +215,20 @@ def check_file(path, root):
         if len(cells) < 2:
             problems.append(f'{rel}:{lineno}: table row has {len(cells)} cell(s), expected at least 2')
             continue
-        if cells[0] == 'Nr aktu':
-            act_rows.append((lineno, cells[1]))
+        if cells[0] == 'Nr aktu' or (marriage_29 and cells[0] == MARRIAGE_29_NUMBER_LABEL):
+            act_rows.append((lineno, cells[0], cells[1]))
         if BANNED.search(cells[1]):
             advisories.append(f'{rel}:{lineno}: advisory: English gloss or annotation in row')
+    if unnumbered:
+        if len(act_rows) != 1 or act_rows[0][1:] != (MARRIAGE_29_NUMBER_LABEL, UNNUMBERED_29_GLYPH):
+            problems.append(f'{rel}: unnumbered act needs one literal /29 glyph row and no serial number')
+        return problems, advisories
     if not act_rows:
-        problems.append(f'{rel}: no "Nr aktu" table row')
+        label = f'"Nr aktu" or "{MARRIAGE_29_NUMBER_LABEL}"' if marriage_29 else '"Nr aktu"'
+        problems.append(f'{rel}: no {label} table row')
     row_pattern = (UNCERTAIN_ROW_REF if uncertain else INSERT_ROW_REF if inserted
                    else DOTTED_ACT_ROW_REF if dotted else ACT_ROW_REF)
-    for lineno, nr_aktu in act_rows:
+    for lineno, label, nr_aktu in act_rows:
         active_value = nr_aktu
         if not uncertain and not inserted and not dotted:
             struck = STRUCK_ACT_PREFIX.match(nr_aktu)
@@ -199,7 +237,7 @@ def check_file(path, root):
         row_ref = row_pattern.match(active_value)
         row_year = row_ref.group(2) if row_ref and not dotted else None
         if not row_ref or row_ref.group(1) != number or row_year not in (None, year):
-            problems.append(f'{rel}:{lineno}: "Nr aktu" row "{nr_aktu}" does not match act {number}/{year}')
+            problems.append(f'{rel}:{lineno}: "{label}" row "{nr_aktu}" does not match act {number}/{year}')
     return problems, advisories
 
 
@@ -219,8 +257,12 @@ def duplicate_act_findings(files, root):
         raw_unit = meta.get('unit', '')
         unit = quoted_scalar(raw_unit) or raw_unit
         value = meta.get('act', '')
+        unnumbered = unnumbered_29_ref(value) if is_marriage_29(path.relative_to(root), meta) else None
         ref = ordinary_act_ref(value) or DOTTED_ACT_REF.fullmatch(value)
-        if ref:
+        if unnumbered:
+            _, scan, row = unnumbered.groups()
+            identity = (f'scan {scan}, row {row}',)
+        elif ref:
             identity = (ref.group(1).lstrip('0') or '0', ref.group(2))
         else:
             ref = uncertain_act_ref(value) or inserted_act_ref(value)
@@ -231,7 +273,7 @@ def duplicate_act_findings(files, root):
             continue
         key = (unit, *identity)
         if key in seen:
-            yield (f'{path.relative_to(root)}: duplicate act identity {identity[0]}/{identity[1]}'
+            yield (f'{path.relative_to(root)}: duplicate act identity {"/".join(identity)}'
                    f' in unit {unit}, also in {seen[key].relative_to(root)}')
         else:
             seen[key] = path
