@@ -151,6 +151,29 @@ class ActCheckTest(unittest.TestCase):
                 text = ACT.replace('| Nr aktu | 19/1902 |', f'| Nr aktu | {row} |')
                 self.assertEqual(not self.problems(text=text)[0], allowed)
 
+    def test_paired_quotes_on_ordinary_act_are_not_a_non_act_signal(self):
+        for scalar in ('"19/1902"', "'19/1902'"):
+            with self.subTest(scalar=scalar):
+                text = ACT.replace('act: 19/1902', f'act: {scalar}\npages: test')
+                self.assertEqual(self.problems(text=text)[0], [])
+                self.assertTrue(any('file name act' in e for e in self.problems(rel='18.md', text=text)[0]))
+                self.assertTrue(any('Nr aktu' in e for e in self.problems(text=text.replace('19/1902 |', '18/1902 |'))[0]))
+
+    def test_non_act_signals_cannot_mask_malformed_frontmatter(self):
+        for value in ('19/1902.', '"19./1902"', '19/1902x', '19../1902',
+                      '"19/1902\'', '[?]6/1860', 'unclear', 'none (19./1902)',
+                      'none (cover) junk'):
+            for path, extra in (('19.md', '\npages: test'), ('front-matter.md', '')):
+                with self.subTest(value=value, path=path):
+                    text = ACT.replace('act: 19/1902', f'act: {value}{extra}')
+                    self.assertTrue(any('cannot classify' in e for e in self.problems(rel=path, text=text)[0]))
+
+    def test_explicit_non_act_metadata_remains_supported(self):
+        for marker in ('none', 'none (cover sheet)', '(inserted sheet)'):
+            with self.subTest(marker=marker):
+                text = ACT.replace('act: 19/1902', f'act: {marker}\npages: none')
+                self.assertEqual(self.problems(rel='scan-003.md', text=text)[0], [])
+
     def test_literal_dotted_frontmatter_requires_numeric_filename_and_matching_rubric(self):
         text = (ACT.replace('act: 19/1902', 'act: 19./1902')
                 .replace('| Nr aktu | 19/1902 |', '| Nr aktu | 19. |'))

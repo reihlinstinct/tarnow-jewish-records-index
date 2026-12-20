@@ -6,7 +6,7 @@ nothing about act pages. This check closes that gap for the identity and
 shape invariants every act page must keep:
 
 1. frontmatter carries the source identity keys;
-2. frontmatter act is N/YYYY and matches the act number in the file name
+2. frontmatter act is N/YYYY (optionally paired-quoted) and matches the act number in the file name
    (N./YYYY additionally requires the same literal dot in the rubric and
    the numeric act-N-YYYY file name)
    (except for a scan-qualified retrospective entry with an uncertain prefix)
@@ -41,7 +41,7 @@ UNCERTAIN_ACT_REF = re.compile(r'^(\[\?\]\d+)/(\d{4})$')
 RETROSPECTIVE_NAME = re.compile(r'^act-retrospektywny-s(\d{3})-(\d{4})$')
 ACT_ROW_REF = re.compile(r'^(\d+)(?:/(\d{4}))?\.?(?=\s*(?:\[|$))')
 UNCERTAIN_ROW_REF = re.compile(r'^(\[\?\]\d+)(?:/(\d{4}))?(?=\s*(?:\[|$))')
-NON_ACT_ACT = re.compile(r'^(?:none )?\(')
+NON_ACT_ACT = re.compile(r'^(?:none )?\([^\n]+\)$')
 PAREN_HAS_ACT_REF = re.compile(r'\d+\.?/\d{4}')
 HEADER = re.compile(r'^\|\s*(?:Rubryka|Column)\s*\|')
 SEPARATOR = re.compile(r'^\|[\s:-]+\|')
@@ -79,34 +79,38 @@ def act_number_from_name(stem):
     return m.group(1) if m else None
 
 
-def uncertain_act_ref(value):
-    # The uncertainty marker starts with a YAML flow delimiter, so the
-    # scalar must be quoted in frontmatter. No general YAML unquoting here.
+def quoted_scalar(value):
+    # Unwrap only one pair of matching, outer YAML scalar quotes.
     if len(value) >= 2 and value[0] in ('"', "'") and value[-1] == value[0]:
-        return UNCERTAIN_ACT_REF.fullmatch(value[1:-1])
+        return value[1:-1]
     return None
 
 
-def value_looks_uncertain(value):
-    return value.lstrip('\"\'').startswith('[?]')
+def ordinary_act_ref(value):
+    scalar = quoted_scalar(value)
+    return ACT_REF.fullmatch(scalar if scalar is not None else value)
+
+
+def uncertain_act_ref(value):
+    # The uncertainty marker starts with a YAML flow delimiter, so the
+    # scalar must be quoted in frontmatter.
+    scalar = quoted_scalar(value)
+    return UNCERTAIN_ACT_REF.fullmatch(scalar) if scalar is not None else None
 
 
 def is_act_page(path, meta):
-    """Act pages carry an N/YYYY act number. Everything else is a non-act
-    page (cover, front/back matter, inserted sheet, scan metadata) and must
-    show an explicit non-act signal so a malformed act value cannot slip
-    through silently."""
+    """Return True for an act, False for explicit non-act metadata, or None
+    for malformed data. Non-act signals cannot mask a malformed act value."""
     act_value = meta.get('act', '')
-    if (ACT_REF.fullmatch(act_value) or DOTTED_ACT_REF.fullmatch(act_value)) and not RETROSPECTIVE_NAME.fullmatch(path.stem):
-        return True
     if uncertain_act_ref(act_value):
         return True
-    if (RETROSPECTIVE_NAME.fullmatch(path.stem) or value_looks_uncertain(act_value)
-            or re.match(r'^\d+\.', act_value)):
+    if RETROSPECTIVE_NAME.fullmatch(path.stem):
         return None
-    if NON_ACT_ACT.match(act_value) and PAREN_HAS_ACT_REF.search(act_value):
-        return None  # a parenthesised marker containing an act reference is never downgraded silently
-    if path.stem.endswith('-matter') or 'pages' in meta or NON_ACT_ACT.match(act_value):
+    if ordinary_act_ref(act_value) or DOTTED_ACT_REF.fullmatch(act_value):
+        return True
+    if NON_ACT_ACT.fullmatch(act_value) and not PAREN_HAS_ACT_REF.search(act_value):
+        return False
+    if act_value in ('', 'none') and (path.stem.endswith('-matter') or 'pages' in meta):
         return False
     return None
 
@@ -136,7 +140,7 @@ def check_file(path, root):
     value = meta.get('act', '')
     uncertain = uncertain_act_ref(value)
     dotted = DOTTED_ACT_REF.fullmatch(value)
-    ref = uncertain or dotted or ACT_REF.fullmatch(value)
+    ref = uncertain or dotted or ordinary_act_ref(value)
     number, year = ref.groups()
     if uncertain:
         named = RETROSPECTIVE_NAME.fullmatch(path.stem)
