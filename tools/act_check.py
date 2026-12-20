@@ -134,11 +134,11 @@ def matching_scan_name(match, scan, year):
             and match.group(1) == scan.zfill(3) and match.group(2) == year)
 
 
-def is_act_page(path, meta):
+def is_act_page(path, meta, *, scan_row_name=None):
     """Return True for an act, False for explicit non-act metadata, or None
     for malformed data. Non-act signals cannot mask a malformed act value."""
     act_value = meta.get('act', '')
-    if UNNUMBERED_29_NAME.fullmatch(path.stem) or unnumbered_29_ref(act_value):
+    if scan_row_name or unnumbered_29_ref(act_value):
         return True
     if uncertain_act_ref(act_value) or inserted_act_ref(act_value):
         return True
@@ -162,7 +162,9 @@ def check_file(path, root):
     if meta is None or (text.startswith('---') and not meta and '\n---\n' not in text[:4]):
         problems.append(f'{rel}: frontmatter has no closing delimiter')
         return problems, advisories
-    act_page = is_act_page(path, meta)
+    marriage_29 = is_marriage_29(rel, meta)
+    scan_row_name = UNNUMBERED_29_NAME.fullmatch(path.stem) if marriage_29 else None
+    act_page = is_act_page(path, meta, scan_row_name=scan_row_name)
     if act_page is None:
         problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY, N./YYYY, a quoted uncertain retrospective or inserted-card act, nor an explicit non-act marker')
         return problems, advisories
@@ -180,8 +182,6 @@ def check_file(path, root):
     inserted = inserted_act_ref(value)
     dotted = DOTTED_ACT_REF.fullmatch(value)
     unnumbered = unnumbered_29_ref(value)
-    scan_row_name = UNNUMBERED_29_NAME.fullmatch(path.stem)
-    marriage_29 = is_marriage_29(rel, meta)
     if unnumbered or scan_row_name:
         if not marriage_29 or not unnumbered or not scan_row_name:
             problems.append(f'{rel}: unnumbered act requires the /29 register and matching scan-row identity')

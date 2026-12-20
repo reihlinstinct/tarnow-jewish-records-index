@@ -331,5 +331,19 @@ class ActCheckTest(unittest.TestCase):
         self.assertTrue(self.problems(path, text)[0])
 
 
+    def test_scan_row_filename_keeps_existing_behavior_outside_marriage_29(self):
+        self.acts = 'tarnow/55222/acts/marriages-1849-1876'
+        path = 'act-s060-r4-1870.md'
+        text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/28')
+                .replace('unit: U', 'unit: 5832172').replace('scan: 7', 'scan: 60')
+                .replace('19/1902', '4/1870'))
+        self.assertEqual(self.problems(path, text)[0], [])
+        for marker in ('none (cover sheet)', '(inserted sheet)', 'none\npages: none'):
+            self.assertEqual(self.problems(path, text.replace('act: 4/1870', f'act: {marker}'))[0], [])
+        self.assertTrue(self.problems(path, text.replace('act: 4/1870',
+            'act: bez numeru (1870, skan 60, wiersz 4)'))[0])
+        self.assertTrue(self.problems(path, text.replace('| Nr aktu | 4/1870 |', '| Nr aktu | 5/1870 |'))[0])
+
+
 if __name__ == '__main__':
     unittest.main()
