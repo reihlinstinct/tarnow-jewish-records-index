@@ -37,6 +37,7 @@ Stdlib only. Exit 1 and print every structural violation on failure.
 import re
 import subprocess
 import sys
+from unicodedata import decimal
 from pathlib import Path
 
 REQUIRED_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_url', 'act')
@@ -137,6 +138,11 @@ def is_marriage_29(rel, meta):
             and meta.get('sygnatura') == '33/276/0/-/29')
 
 
+def decimal_identity(value):
+    """Compare decimal identities without changing their source spelling."""
+    return ''.join(str(decimal(digit)) for digit in value)
+
+
 def marriage_40_duplicate_locator(rel, meta):
     ref = ordinary_act_ref(meta.get('act', ''))
     if (rel.parts[:-1] == MARRIAGE_40_DIR
@@ -200,8 +206,10 @@ def check_file(path, root):
     duplicate_locator = marriage_40_duplicate_locator(rel, meta)
     if rel.parts[:-1] == MARRIAGE_40_DIR and not duplicate_locator:
         numeric = ordinary_act_ref(value) or DOTTED_ACT_REF.fullmatch(value)
-        if UNNUMBERED_29_NAME.fullmatch(path.stem) or (numeric and numeric.group(2) == '1907'
-                                                       and numeric.group(1).lstrip('0') == '39'):
+        if numeric and not all(part.isascii() for part in numeric.groups()):
+            problems.append(f'{rel}: /40 numeric act identities require ASCII digits')
+        elif UNNUMBERED_29_NAME.fullmatch(path.stem) or (numeric and numeric.group(2) == '1907'
+                                                         and numeric.group(1).lstrip('0') == '39'):
             problems.append(f'{rel}: /40 act 39 requires one of the two documented scan-row identities')
     uncertain = uncertain_act_ref(value)
     inserted = inserted_act_ref(value)
@@ -292,7 +300,8 @@ def duplicate_act_findings(files, root):
             _, scan, row = unnumbered.groups()
             identity = (f'scan {scan}, row {row}',)
         elif ref:
-            identity = (ref.group(1).lstrip('0') or '0', ref.group(2))
+            identity = (decimal_identity(ref.group(1)).lstrip('0') or '0',
+                        decimal_identity(ref.group(2)))
         else:
             ref = uncertain_act_ref(value) or inserted_act_ref(value)
             if not ref:
