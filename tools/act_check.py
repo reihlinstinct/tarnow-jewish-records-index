@@ -72,6 +72,8 @@ DEATH_51_UNNUMBERED_LOCATORS = {
                            'https://photos.szukajwarchiwach.gov.pl/bce0b93d1d5f054be42a98be749d108957db3cbf2a30ece83d435e9a6badd70a_max'),
     'act-s159-r1-1883.md': (('1883', '159', '1'), '312-313',
                            'https://photos.szukajwarchiwach.gov.pl/68cfe4d1f32cf80864e539be2db70f530f94f700133ea786e70b8a24b921dfc4_max'),
+    'act-s167-r5-1883.md': (('1883', '167', '5'), '328-329',
+                           'https://photos.szukajwarchiwach.gov.pl/f6b65be0680ff64a3c629f2a1d282aeab75a50f56fe384c60c5ff9019a0a27f5_max'),
 }
 DEATH_51_UNNUMBERED_GLYPH = '[przekreślona pętla]'
 
