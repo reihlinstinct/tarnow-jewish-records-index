@@ -41,6 +41,8 @@ import sys
 from unicodedata import decimal
 from pathlib import Path
 
+import dukla_pages
+
 REQUIRED_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_url', 'act')
 IDENTITY_ONLY_KEYS = ('archive', 'zespol', 'unit', 'book')
 SCAN_PAGE_KEYS = ('archive', 'zespol', 'unit', 'book', 'scan', 'scan_url', 'unit_url')
@@ -401,6 +403,18 @@ def main(root='.'):
         for advisory in advisories:
             print(advisory)
             notes += 1
+    dukla = dukla_pages.discover(root)
+    if dukla:
+        print(f'Dukla validation: {len(dukla)} page(s)')
+    for path in dukla:
+        text = path.read_text(encoding='utf-8')
+        for problem in dukla_pages.check_page(path, root, text, dukla_pages.frontmatter(text)):
+            print(problem)
+            bad += 1
+        for number, line in enumerate(text.splitlines(), 1):
+            if line.startswith('|') and BANNED.search(line):
+                print(f'{path.relative_to(root)}:{number}: advisory: English gloss or annotation in row')
+                notes += 1
     for problem in duplicate_act_findings(paths, root):
         print(problem)
         bad += 1
