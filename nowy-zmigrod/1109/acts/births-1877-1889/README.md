@@ -10,6 +10,10 @@ Zakres obejmuje 25 kolejnych stron rękopisu (numery ołówkiem 1–25), czyli p
 
 Druga partia dodaje 22 kolejne strony rękopisu (numery ołówkiem 26–47), tj. obie strony skanów 17–27. Obejmuje 50 numerowanych wierszy: akty 69–92 z 1877 r. i 6–31 z 1878 r. Zachowano także przekreślony, nienumerowany wiersz na skanie 17 i dwa fragmenty bez rozpoznanego numeru na prawej stronie skanu 22. Na przejściu ze skanu 22 do 23 nie widać aktów 1–5 z roku 1878. Ich położenia nie ustalono; nie znaczy to, że brak ich w całej jednostce. Danych z zasłoniętych rubryk nie odtwarzano z kolejności.
 
+## Trzecia partia odpisu: 1878–1879
+
+Strony oznaczone ołówkiem numerami 48–71 obejmują 22 strony pierwotnej księgi i dwie późniejsze wkładki (49 i 58), opisane bez przepisywania ich treści. Skan 29 jest drugim ujęciem rozkładówki ze skanu 28, a skan 34 drugim ujęciem rozkładówki ze skanu 33. Widać 42 numery aktów: 32 oraz 34–58 w serii 1878, i 1–16 w serii 1879. Numer i daty jednego dodatkowego wiersza zasłania wkładka w obu ujęciach. Po akcie 58 zapisano zamknięcie roku 1878, a następna rozkładówka rozpoczyna rok 1879. Dat nie uzgadniano z rokiem serii, jeśli zapis w rubryce wygląda inaczej.
+
 Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokalizatorami na stronie. `[leer]` oznacza puste pole, `[Strich]` i `[Punkt]` widoczne znaki, `[verdeckt]` tekst zasłonięty w oprawie, `[unleserlich]` odczyt nierozstrzygnięty, a `[?]` odczyt niepewny. `[hebräische Schrift]` oznacza rozpoznane pismo hebrajskie bez odczytu. Osobno oznaczono widoczne późniejsze dopiski bez włączania ich treści do odpisu. Treść odrębnych wpisów o nieustalonej chronologii także pominięto. `manifest.json` zestawia strony, numery aktów i odsyłacze. Plików obrazu tu nie ma.
 
 | Strona | Odpis | Skan i strona obrazu | Akty |
@@ -61,3 +65,27 @@ Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokaliz
 | 45 | [Odpis](p045.md) | [26 R](https://photos.szukajwarchiwach.gov.pl/dd4e51f338cb58420f8d4a65b977b94dea44441c5f239d2c05369ddc53b5ddb6_max) | 1878: 22–26 |
 | 46 | [Odpis](p046.md) | [27 L](https://photos.szukajwarchiwach.gov.pl/7e89c4b18009231b63495567afad8623b85c9a0985d9345ccfb7e43f6b95aa59_max) | 1878: 27–31 |
 | 47 | [Odpis](p047.md) | [27 R](https://photos.szukajwarchiwach.gov.pl/7e89c4b18009231b63495567afad8623b85c9a0985d9345ccfb7e43f6b95aa59_max) | 1878: 27–31 |
+| 48 | [Odpis](p048.md) | [28 L](https://photos.szukajwarchiwach.gov.pl/dd0f9c73fe3d636f0f53e886c3cb3c3cbd9c7feee951fc562d78e348665ab5be_max) | 1878: 32, 34–36; jeden wiersz z zasłoniętym numerem |
+| 49 | [Opis](p049.md) | [28 wkładka](https://photos.szukajwarchiwach.gov.pl/dd0f9c73fe3d636f0f53e886c3cb3c3cbd9c7feee951fc562d78e348665ab5be_max) | wkładka, bez odpisu |
+| 50 | [Odpis](p050.md) | [28 R](https://photos.szukajwarchiwach.gov.pl/dd0f9c73fe3d636f0f53e886c3cb3c3cbd9c7feee951fc562d78e348665ab5be_max) | 1878: 32, 34–36; jeden wiersz z zasłoniętym numerem |
+| 51 | [Odpis](p051.md) | [30 L](https://photos.szukajwarchiwach.gov.pl/3aa01e9b4aa053d56209dca687ac921680111cb8029e47388f507dc75912b790_max) | 1878: 37–41 |
+| 52 | [Odpis](p052.md) | [30 R](https://photos.szukajwarchiwach.gov.pl/3aa01e9b4aa053d56209dca687ac921680111cb8029e47388f507dc75912b790_max) | 1878: 37–41 |
+| 53 | [Odpis](p053.md) | [31 L](https://photos.szukajwarchiwach.gov.pl/c7d0925c1758dc9310e60c622d3568542aa5889bfbc31b2ef13de37b05c29cd6_max) | 1878: 42–45 |
+| 54 | [Odpis](p054.md) | [31 R](https://photos.szukajwarchiwach.gov.pl/c7d0925c1758dc9310e60c622d3568542aa5889bfbc31b2ef13de37b05c29cd6_max) | 1878: 42–45 |
+| 55 | [Odpis](p055.md) | [32 L](https://photos.szukajwarchiwach.gov.pl/abdaabac5f266dea99d834d790ae72c29567b47050663ba48d8603a58e74aa8d_max) | 1878: 46–49 |
+| 56 | [Odpis](p056.md) | [32 R](https://photos.szukajwarchiwach.gov.pl/abdaabac5f266dea99d834d790ae72c29567b47050663ba48d8603a58e74aa8d_max) | 1878: 46–49 |
+| 57 | [Odpis](p057.md) | [33 L](https://photos.szukajwarchiwach.gov.pl/36a41cb3529dca1a11fd9886804fbd2eae4c5c2ea4642c0e9fc21b96d07f2ce2_max) | 1878: 50–53 |
+| 58 | [Opis](p058.md) | [34 wkładka](https://photos.szukajwarchiwach.gov.pl/ce8740e2f167abb2ac1b409d55edb20024588e57bc6810489b4a1ae88bcd8ad4_max) | wkładka, bez odpisu |
+| 59 | [Odpis](p059.md) | [33 R](https://photos.szukajwarchiwach.gov.pl/36a41cb3529dca1a11fd9886804fbd2eae4c5c2ea4642c0e9fc21b96d07f2ce2_max) | 1878: 50–53 |
+| 60 | [Odpis](p060.md) | [35 L](https://photos.szukajwarchiwach.gov.pl/12af00dc2bebd54fecc54e92eb55538dc4498dbaa5ec3f30196fe80c90c5b443_max) | 1878: 54–57 |
+| 61 | [Odpis](p061.md) | [35 R](https://photos.szukajwarchiwach.gov.pl/12af00dc2bebd54fecc54e92eb55538dc4498dbaa5ec3f30196fe80c90c5b443_max) | 1878: 54–57 |
+| 62 | [Odpis](p062.md) | [36 L](https://photos.szukajwarchiwach.gov.pl/071e5451778351facfdcbf860ca71a35402e07f6464757c2c3ebd3acd9094da4_max) | 1878: 58 |
+| 63 | [Odpis](p063.md) | [36 R](https://photos.szukajwarchiwach.gov.pl/071e5451778351facfdcbf860ca71a35402e07f6464757c2c3ebd3acd9094da4_max) | 1878: 58 |
+| 64 | [Odpis](p064.md) | [37 L](https://photos.szukajwarchiwach.gov.pl/7be055799079c44318c94c3fc6afd4e703593497a89414e78c6dc7540fc61219_max) | 1879: 1–4 |
+| 65 | [Odpis](p065.md) | [37 R](https://photos.szukajwarchiwach.gov.pl/7be055799079c44318c94c3fc6afd4e703593497a89414e78c6dc7540fc61219_max) | 1879: 1–4 |
+| 66 | [Odpis](p066.md) | [38 L](https://photos.szukajwarchiwach.gov.pl/968062d1d07374f077439a76d7ad5a3d5d4726c789ae4b6e865d40adb6f35cf3_max) | 1879: 5–8 |
+| 67 | [Odpis](p067.md) | [38 R](https://photos.szukajwarchiwach.gov.pl/968062d1d07374f077439a76d7ad5a3d5d4726c789ae4b6e865d40adb6f35cf3_max) | 1879: 5–8 |
+| 68 | [Odpis](p068.md) | [39 L](https://photos.szukajwarchiwach.gov.pl/a258db19d517efd0c34a96c37d61a7615583d8adaae6507356ee5db4c9f4a0f5_max) | 1879: 9–12 |
+| 69 | [Odpis](p069.md) | [39 R](https://photos.szukajwarchiwach.gov.pl/a258db19d517efd0c34a96c37d61a7615583d8adaae6507356ee5db4c9f4a0f5_max) | 1879: 9–12 |
+| 70 | [Odpis](p070.md) | [40 L](https://photos.szukajwarchiwach.gov.pl/34ea06a1de1be0f91bac6e01d8add234a0e6594406624b9b3a3d617a88a19634_max) | 1879: 13–16 |
+| 71 | [Odpis](p071.md) | [40 R](https://photos.szukajwarchiwach.gov.pl/34ea06a1de1be0f91bac6e01d8add234a0e6594406624b9b3a3d617a88a19634_max) | 1879: 13–16 |
