@@ -18,6 +18,7 @@ shape invariants every act page must keep:
    the /29 marriage form may use its literal bilingual number label;
    an unnumbered /29 entry preserves the source glyph and uses a matching
    scan, row, and year locator as its identity, never a serial number;
+   the documented /51 death act at scan 136 row 5 has one exact locator;
    a single source-written trailing dot is allowed;
    for an ordinary act, one struck numeric preface may precede the active act number;
    for a retrospective act with an uncertain prefix and readable digits,
@@ -58,6 +59,16 @@ MARRIAGE_29_NUMBER_LABEL = '1. Liczba porządkowa / Fortlaufende Zahl'
 UNNUMBERED_29_NAME = re.compile(r'^act-s(\d{3})-r([1-9]\d*)-(\d{4})$')
 UNNUMBERED_29_REF = re.compile(r'^bez numeru \((\d{4}), skan ([1-9]\d*), wiersz ([1-9]\d*)\)$')
 UNNUMBERED_29_GLYPH = '[przekreślona pętla]'
+DEATH_51_DIR = ('tarnow', '55222', 'acts', 'deaths-1880-1887')
+DEATH_51_UNIT = '5832198'
+DEATH_51_SHELF = '33/276/0/-/51'
+# Manuscript pp. 266–267, between printed 22 and 23. The number cell has
+# a nonnumeric mark; the substantive entry must not inherit a serial.
+DEATH_51_UNNUMBERED_NAME = 'act-s136-r5-1883.md'
+DEATH_51_UNNUMBERED_LOCATION = ('1883', '136', '5')
+DEATH_51_UNNUMBERED_GLYPH = '[przekreślona pętla]'
+DEATH_51_UNNUMBERED_SCAN_URL = ('https://photos.szukajwarchiwach.gov.pl/'
+                                '764f756dab928a0430b75bc646534004ab292d2959410046988c587ce5f9f5cb_max')
 MARRIAGE_40_DIR = ('tarnow', '55222', 'acts', 'marriages-1907')
 MARRIAGE_40_UNIT = '5832186'
 MARRIAGE_40_SHELF = '33/276/0/-/40'
@@ -138,6 +149,11 @@ def is_marriage_29(rel, meta):
             and meta.get('sygnatura') == '33/276/0/-/29')
 
 
+def is_death_51(rel, meta):
+    return (rel.parts[:-1] == DEATH_51_DIR and meta.get('unit') == DEATH_51_UNIT
+            and meta.get('sygnatura') == DEATH_51_SHELF)
+
+
 def decimal_identity(value):
     """Compare decimal identities without changing their source spelling."""
     return ''.join(str(decimal(digit)) for digit in value)
@@ -188,7 +204,8 @@ def check_file(path, root):
         problems.append(f'{rel}: frontmatter has no closing delimiter')
         return problems, advisories
     marriage_29 = is_marriage_29(rel, meta)
-    scan_row_name = UNNUMBERED_29_NAME.fullmatch(path.stem) if marriage_29 else None
+    reserved_51_identity = rel.parts[:-1] == DEATH_51_DIR and rel.name == DEATH_51_UNNUMBERED_NAME
+    scan_row_name = UNNUMBERED_29_NAME.fullmatch(path.stem) if marriage_29 or reserved_51_identity else None
     act_page = is_act_page(path, meta, scan_row_name=scan_row_name)
     if act_page is None:
         problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY, N./YYYY, a quoted uncertain retrospective or inserted-card act, nor an explicit non-act marker')
@@ -215,9 +232,16 @@ def check_file(path, root):
     inserted = inserted_act_ref(value)
     dotted = DOTTED_ACT_REF.fullmatch(value)
     unnumbered = unnumbered_29_ref(value)
-    if unnumbered or scan_row_name:
+    if reserved_51_identity:
+        if (not is_death_51(rel, meta) or not unnumbered
+                or unnumbered.groups() != DEATH_51_UNNUMBERED_LOCATION
+                or meta.get('scan') != '136' or meta.get('pages') != '266-267'
+                or meta.get('scan_url') != DEATH_51_UNNUMBERED_SCAN_URL):
+            problems.append(f'{rel}: /51 unnumbered death act requires the documented scan 136, row 5, year 1883 identity and source scan')
+            return problems, advisories
+    elif unnumbered or scan_row_name:
         if not marriage_29 or not unnumbered or not scan_row_name:
-            problems.append(f'{rel}: unnumbered act requires the /29 register and matching scan-row identity')
+            problems.append(f'{rel}: unnumbered act requires a documented register and matching scan-row identity')
             return problems, advisories
         year, scan, row = unnumbered.groups()
         if scan_row_name.groups() != (scan.zfill(3), row, year) or meta.get('scan') != scan:
@@ -253,8 +277,11 @@ def check_file(path, root):
         if BANNED.search(cells[1]):
             advisories.append(f'{rel}:{lineno}: advisory: English gloss or annotation in row')
     if unnumbered:
-        if len(act_rows) != 1 or act_rows[0][1:] != (MARRIAGE_29_NUMBER_LABEL, UNNUMBERED_29_GLYPH):
-            problems.append(f'{rel}: unnumbered act needs one literal /29 glyph row and no serial number')
+        expected = (('Nr aktu', DEATH_51_UNNUMBERED_GLYPH) if reserved_51_identity
+                    else (MARRIAGE_29_NUMBER_LABEL, UNNUMBERED_29_GLYPH))
+        if len(act_rows) != 1 or act_rows[0][1:] != expected:
+            register = '/51' if reserved_51_identity else '/29'
+            problems.append(f'{rel}: unnumbered act needs one literal {register} glyph row and no serial number')
         return problems, advisories
     if duplicate_locator:
         if len(act_rows) != 1 or act_rows[0][1:] != ('Nr aktu', '39'):
@@ -294,7 +321,10 @@ def duplicate_act_findings(files, root):
         raw_unit = meta.get('unit', '')
         unit = quoted_scalar(raw_unit) or raw_unit
         value = meta.get('act', '')
-        unnumbered = unnumbered_29_ref(value) if is_marriage_29(path.relative_to(root), meta) else None
+        rel = path.relative_to(root)
+        unnumbered = unnumbered_29_ref(value) if is_marriage_29(rel, meta) or is_death_51(rel, meta) else None
+        if is_death_51(rel, meta) and unnumbered and unnumbered.groups()[1:] != DEATH_51_UNNUMBERED_LOCATION[1:]:
+            unnumbered = None
         ref = ordinary_act_ref(value) or DOTTED_ACT_REF.fullmatch(value)
         if unnumbered:
             _, scan, row = unnumbered.groups()
