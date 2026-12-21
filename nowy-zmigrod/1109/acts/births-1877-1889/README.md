@@ -4,7 +4,7 @@ Archiwum Państwowe w Rzeszowie, Oddział w Sanoku. [Zespół 60/1109/0](https:/
 
 ## Pierwsza partia odpisu z tej księgi: 1877
 
-Zakres obejmuje 25 kolejnych stron rękopisu (numery ołówkiem 1–25), czyli prawą stronę skanu 4 oraz obie strony skanów 5–16. Po lewej stronie skanu 4 widać okładkę od wewnątrz. Prawa strona skanu 4 zawiera trzy fragmenty wierszy bez widocznych numerów aktów. Dalej odpis zawiera 59 wierszy z numerami aktów 10–68. Jeden numerowany wiersz biegnie przez dwie strony: rubryki 1–6 są po lewej, 7–12 po prawej. Numeru aktu na prawej stronie użyto tylko jako odsyłacza do widocznego numeru z lewej strony. Kolejne strony są w drugiej partii poniżej. Odpis nie obejmuje całej księgi.
+Zakres obejmuje 25 kolejnych stron rękopisu (numery ołówkiem 1–25), czyli prawą stronę skanu 4 oraz obie strony skanów 5–16. Po lewej stronie skanu 4 widać okładkę od wewnątrz. Prawa strona skanu 4 zawiera trzy fragmenty wierszy bez widocznych numerów aktów. Dalej odpis zawiera 59 wierszy z numerami aktów 10–68. Jeden numerowany wiersz biegnie przez dwie strony: rubryki 1–6 są po lewej, 7–12 po prawej. Numeru aktu na prawej stronie użyto tylko jako odsyłacza do widocznego numeru z lewej strony. Kolejne strony są w dalszych partiach poniżej.
 
 ## Druga partia odpisu: 1877–1878
 
@@ -73,6 +73,10 @@ Numeracja ołówkowa 414–433 obejmuje 20 stron pierwotnej księgi. Skany 216�
 ## Osiemnasta partia odpisu: 1888–1889
 
 Numeracja ołówkowa 434–453 obejmuje 20 stron pierwotnej księgi. Skany 226–235 zawierają akty 69–72 z 1888 r. i 1–36 z 1889 r. Późniejszy zapis na marginesie skanu 226 z numerem 73 odnotowano bez odpisu, oddzielnie od wierszy pierwotnego formularza. W aktach 11 i 21 z 1889 r. brak imienia, a rubryka 11 zawiera zapis „nie żywo urodzone”. Skan 236 rozpoczyna następną partię od aktu 37 z 1889 r.
+
+## Dziewiętnasta partia odpisu: 1889 i koniec księgi
+
+Strony 454–475 (skany 236–246) obejmują akty 37–79 z 1889 r. Po akcie 79 zapisano zamknięcie z 31 grudnia 1889 r. Dopisek z numerem 80 i odwołaniem do pisma z 1914 r. odnotowano oddzielnie, bez przepisywania. Strona 476 (skan 247 L) zawiera oryginalne poświadczenie i nie ma wierszy urodzeń. [Skan 247 R](https://photos.szukajwarchiwach.gov.pl/6ecbddf774040a3403e40f69eb04b654a6c1b2642b83daba0c702a2561eb8167_max) to tylna okładka, a [skan 248](https://photos.szukajwarchiwach.gov.pl/a67dd7fce3fadfe1c101a4a20f60dcecb1161fa3d086a61744bfce65afcdd974_max) to współczesna karta końcowa. Żaden z nich nie jest następną numerowaną stroną. Zamknięto zakres widocznej numeracji ołówkowej 1–476, w tym 10 późniejszych wkładek; liczba 478 na poświadczeniu stanowi osobny zapis źródłowy, nie liczbę odpisanych stron.
 
 Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokalizatorami na stronie. `[leer]` oznacza puste pole, `[Strich]` i `[Punkt]` widoczne znaki, `[verdeckt]` tekst zasłonięty w oprawie, `[unleserlich]` odczyt nierozstrzygnięty, a `[?]` odczyt niepewny. `[hebräische Schrift]` oznacza rozpoznane pismo hebrajskie bez odczytu. Osobno oznaczono widoczne późniejsze dopiski bez włączania ich treści do odpisu. Treść odrębnych wpisów o nieustalonej chronologii także pominięto. `manifest.json` zestawia strony, numery aktów i odsyłacze. Plików obrazu tu nie ma.
 
@@ -531,3 +535,26 @@ Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokaliz
 | 451 | [Odpis](p451.md) | [234 R](https://photos.szukajwarchiwach.gov.pl/2824abd9ee0f4493317b315cae18a92e98fc59205cc17930b19facc0df8175eb_max) | 1889: 29–32 |
 | 452 | [Odpis](p452.md) | [235 L](https://photos.szukajwarchiwach.gov.pl/9673836d2d869215d7c965ed231478666bd7510a44b75022f7a6b26682fa078a_max) | 1889: 33–36 |
 | 453 | [Odpis](p453.md) | [235 R](https://photos.szukajwarchiwach.gov.pl/9673836d2d869215d7c965ed231478666bd7510a44b75022f7a6b26682fa078a_max) | 1889: 33–36 |
+| 454 | [Odpis](p454.md) | [236 L](https://photos.szukajwarchiwach.gov.pl/5c5747788e68ef4d1efe979afa8b35d445dc22309ef9f8ff76dc81e221a67be5_max) | 1889: 37–40 |
+| 455 | [Odpis](p455.md) | [236 R](https://photos.szukajwarchiwach.gov.pl/5c5747788e68ef4d1efe979afa8b35d445dc22309ef9f8ff76dc81e221a67be5_max) | 1889: 37–40 |
+| 456 | [Odpis](p456.md) | [237 L](https://photos.szukajwarchiwach.gov.pl/32b189d61d65c5ce3b67868566c9016745a0cc31e828a7792467ba4f40680408_max) | 1889: 41–44 |
+| 457 | [Odpis](p457.md) | [237 R](https://photos.szukajwarchiwach.gov.pl/32b189d61d65c5ce3b67868566c9016745a0cc31e828a7792467ba4f40680408_max) | 1889: 41–44 |
+| 458 | [Odpis](p458.md) | [238 L](https://photos.szukajwarchiwach.gov.pl/d7021f1bfdfc825886a9963231971be7bac5a1a52c606f633ef283be0982b57c_max) | 1889: 45–48 |
+| 459 | [Odpis](p459.md) | [238 R](https://photos.szukajwarchiwach.gov.pl/d7021f1bfdfc825886a9963231971be7bac5a1a52c606f633ef283be0982b57c_max) | 1889: 45–48 |
+| 460 | [Odpis](p460.md) | [239 L](https://photos.szukajwarchiwach.gov.pl/b11ce2011ef862a8e35e3a4888e9376a785e96a632f199bb5c108249dbe241f4_max) | 1889: 49–52 |
+| 461 | [Odpis](p461.md) | [239 R](https://photos.szukajwarchiwach.gov.pl/b11ce2011ef862a8e35e3a4888e9376a785e96a632f199bb5c108249dbe241f4_max) | 1889: 49–52 |
+| 462 | [Odpis](p462.md) | [240 L](https://photos.szukajwarchiwach.gov.pl/b11a56939b85a2a97dec1d7de231a911013281abd32e220f6fc4fd9f53835f61_max) | 1889: 53–56 |
+| 463 | [Odpis](p463.md) | [240 R](https://photos.szukajwarchiwach.gov.pl/b11a56939b85a2a97dec1d7de231a911013281abd32e220f6fc4fd9f53835f61_max) | 1889: 53–56 |
+| 464 | [Odpis](p464.md) | [241 L](https://photos.szukajwarchiwach.gov.pl/6d4539cbd40569690663c9a2273633daea5b33beb0e6ba458aa6b44431b4da64_max) | 1889: 57–60 |
+| 465 | [Odpis](p465.md) | [241 R](https://photos.szukajwarchiwach.gov.pl/6d4539cbd40569690663c9a2273633daea5b33beb0e6ba458aa6b44431b4da64_max) | 1889: 57–60 |
+| 466 | [Odpis](p466.md) | [242 L](https://photos.szukajwarchiwach.gov.pl/7a6ac262adbe9b9b1369a8acc125b5e7ec9cb09cc9af02e9d9acfd0927ff6fb8_max) | 1889: 61–64 |
+| 467 | [Odpis](p467.md) | [242 R](https://photos.szukajwarchiwach.gov.pl/7a6ac262adbe9b9b1369a8acc125b5e7ec9cb09cc9af02e9d9acfd0927ff6fb8_max) | 1889: 61–64 |
+| 468 | [Odpis](p468.md) | [243 L](https://photos.szukajwarchiwach.gov.pl/c389fde841ab067d17a3974a2f847cdd407725984ccea47bd130111842264c6c_max) | 1889: 65–68 |
+| 469 | [Odpis](p469.md) | [243 R](https://photos.szukajwarchiwach.gov.pl/c389fde841ab067d17a3974a2f847cdd407725984ccea47bd130111842264c6c_max) | 1889: 65–68 |
+| 470 | [Odpis](p470.md) | [244 L](https://photos.szukajwarchiwach.gov.pl/09857ecabfd36e1790398dfcb80fb0e792ca7383efd15700be7972ca0762a318_max) | 1889: 69–72 |
+| 471 | [Odpis](p471.md) | [244 R](https://photos.szukajwarchiwach.gov.pl/09857ecabfd36e1790398dfcb80fb0e792ca7383efd15700be7972ca0762a318_max) | 1889: 69–72 |
+| 472 | [Odpis](p472.md) | [245 L](https://photos.szukajwarchiwach.gov.pl/fe8c0cbd5507c63b248247821694cdfac1d9634e59a44dee8ec4764319cebf40_max) | 1889: 73–76 |
+| 473 | [Odpis](p473.md) | [245 R](https://photos.szukajwarchiwach.gov.pl/fe8c0cbd5507c63b248247821694cdfac1d9634e59a44dee8ec4764319cebf40_max) | 1889: 73–76 |
+| 474 | [Odpis](p474.md) | [246 L](https://photos.szukajwarchiwach.gov.pl/976f5f2b0c678285fab508241c7107346dcbf92007651a62f7c6ef796e2d4ffb_max) | 1889: 77–79 |
+| 475 | [Odpis](p475.md) | [246 R](https://photos.szukajwarchiwach.gov.pl/976f5f2b0c678285fab508241c7107346dcbf92007651a62f7c6ef796e2d4ffb_max) | 1889: 77–79 |
+| 476 | [Odpis](p476.md) | [247 L](https://photos.szukajwarchiwach.gov.pl/6ecbddf774040a3403e40f69eb04b654a6c1b2642b83daba0c702a2561eb8167_max) | Poświadczenie |
