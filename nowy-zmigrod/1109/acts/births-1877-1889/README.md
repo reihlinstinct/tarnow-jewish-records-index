@@ -22,6 +22,10 @@ Numeracja ołówkowa 72–96 obejmuje 22 strony pierwotnej księgi i trzy oznacz
 
 Numeracja ołówkowa 97–122 obejmuje 26 kolejnych stron pierwotnej księgi, bez wkładek w tej partii. Skany 55–67 zawierają 49 aktów: 61–77 z serii 1879 oraz 1–32 z serii 1880. Zamknięcie roku 1879 po akcie 77 zajmuje część rozkładówki 105/106 i nie jest aktem. Nie włączono skanu 68, który rozpoczyna się od aktu 33 z serii 1880.
 
+## Szósta partia odpisu: 1880
+
+Numeracja ołówkowa 123–146 obejmuje 24 kolejne strony pierwotnej księgi, bez wkładek w tej partii. Skany 68–78 zawierają 44 akty (33–76 z serii 1880). Skan 79 (strony 145–146) zawiera odrębne zamknięcie roku 1880, datowane 5 stycznia 1881; nie jest aktem. Nie włączono skanu 80, który rozpoczyna się od aktu 1 z serii 1881.
+
 Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokalizatorami na stronie. `[leer]` oznacza puste pole, `[Strich]` i `[Punkt]` widoczne znaki, `[verdeckt]` tekst zasłonięty w oprawie, `[unleserlich]` odczyt nierozstrzygnięty, a `[?]` odczyt niepewny. `[hebräische Schrift]` oznacza rozpoznane pismo hebrajskie bez odczytu. Osobno oznaczono widoczne późniejsze dopiski bez włączania ich treści do odpisu. Treść odrębnych wpisów o nieustalonej chronologii także pominięto. `manifest.json` zestawia strony, numery aktów i odsyłacze. Plików obrazu tu nie ma.
 
 | Strona | Odpis | Skan i strona obrazu | Akty |
@@ -148,3 +152,27 @@ Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokaliz
 | 120 | [Odpis](p120.md) | [66 R](https://photos.szukajwarchiwach.gov.pl/dad12a0105f1f9bb1764bb43241b4e3e12eeca1a59d1946a85185f5956dedff5_max) | 1880: 25–28 |
 | 121 | [Odpis](p121.md) | [67 L](https://photos.szukajwarchiwach.gov.pl/88b6be6c883e3c5fb2072f3f2c0a17d60d73c73feb3f63dbbfb848ba66778a6d_max) | 1880: 29–32 |
 | 122 | [Odpis](p122.md) | [67 R](https://photos.szukajwarchiwach.gov.pl/88b6be6c883e3c5fb2072f3f2c0a17d60d73c73feb3f63dbbfb848ba66778a6d_max) | 1880: 29–32 |
+| 123 | [Odpis](p123.md) | [68 L](https://photos.szukajwarchiwach.gov.pl/5fe002716aeb8c0f584641ae7c2167d419ece82f2075f31cb2f278bfa220f77b_max) | 1880: 33–36 |
+| 124 | [Odpis](p124.md) | [68 R](https://photos.szukajwarchiwach.gov.pl/5fe002716aeb8c0f584641ae7c2167d419ece82f2075f31cb2f278bfa220f77b_max) | 1880: 33–36 |
+| 125 | [Odpis](p125.md) | [69 L](https://photos.szukajwarchiwach.gov.pl/8907aa00d61ead7659db74a338209790c589b79793add041d7a31e23093d8f8b_max) | 1880: 37–40 |
+| 126 | [Odpis](p126.md) | [69 R](https://photos.szukajwarchiwach.gov.pl/8907aa00d61ead7659db74a338209790c589b79793add041d7a31e23093d8f8b_max) | 1880: 37–40 |
+| 127 | [Odpis](p127.md) | [70 L](https://photos.szukajwarchiwach.gov.pl/7da3fc16def0672807af514cccc71c5713de28b55de428a213234158f1a2dc2d_max) | 1880: 41–44 |
+| 128 | [Odpis](p128.md) | [70 R](https://photos.szukajwarchiwach.gov.pl/7da3fc16def0672807af514cccc71c5713de28b55de428a213234158f1a2dc2d_max) | 1880: 41–44 |
+| 129 | [Odpis](p129.md) | [71 L](https://photos.szukajwarchiwach.gov.pl/096c86b8690fe59d9e803e0792a9e8f02d946712caf6dd4ae99cd43d22e9273d_max) | 1880: 45–48 |
+| 130 | [Odpis](p130.md) | [71 R](https://photos.szukajwarchiwach.gov.pl/096c86b8690fe59d9e803e0792a9e8f02d946712caf6dd4ae99cd43d22e9273d_max) | 1880: 45–48 |
+| 131 | [Odpis](p131.md) | [72 L](https://photos.szukajwarchiwach.gov.pl/4f7c77915553e1797165628f7fbe28da6be0b70e8356f1d7d60da10e2c3e6569_max) | 1880: 49–52 |
+| 132 | [Odpis](p132.md) | [72 R](https://photos.szukajwarchiwach.gov.pl/4f7c77915553e1797165628f7fbe28da6be0b70e8356f1d7d60da10e2c3e6569_max) | 1880: 49–52 |
+| 133 | [Odpis](p133.md) | [73 L](https://photos.szukajwarchiwach.gov.pl/55b9326c63d414a2d10e66d042174b72b3e11dab06b1007248c23ead4e0e0229_max) | 1880: 53–56 |
+| 134 | [Odpis](p134.md) | [73 R](https://photos.szukajwarchiwach.gov.pl/55b9326c63d414a2d10e66d042174b72b3e11dab06b1007248c23ead4e0e0229_max) | 1880: 53–56 |
+| 135 | [Odpis](p135.md) | [74 L](https://photos.szukajwarchiwach.gov.pl/1a2347e2246fe94f3f33d48c2a55d6ef72d2fffca6227fd80419d32b96cfb1d3_max) | 1880: 57–60 |
+| 136 | [Odpis](p136.md) | [74 R](https://photos.szukajwarchiwach.gov.pl/1a2347e2246fe94f3f33d48c2a55d6ef72d2fffca6227fd80419d32b96cfb1d3_max) | 1880: 57–60 |
+| 137 | [Odpis](p137.md) | [75 L](https://photos.szukajwarchiwach.gov.pl/49d18f9276dd08323aef23c7e119f9fa197d9e3227c8f49499c98b0b760a14ba_max) | 1880: 61–64 |
+| 138 | [Odpis](p138.md) | [75 R](https://photos.szukajwarchiwach.gov.pl/49d18f9276dd08323aef23c7e119f9fa197d9e3227c8f49499c98b0b760a14ba_max) | 1880: 61–64 |
+| 139 | [Odpis](p139.md) | [76 L](https://photos.szukajwarchiwach.gov.pl/3d422865c650852e4aeda1730c82cc4547844e00f34508f615dcc67a15a009c6_max) | 1880: 65–68 |
+| 140 | [Odpis](p140.md) | [76 R](https://photos.szukajwarchiwach.gov.pl/3d422865c650852e4aeda1730c82cc4547844e00f34508f615dcc67a15a009c6_max) | 1880: 65–68 |
+| 141 | [Odpis](p141.md) | [77 L](https://photos.szukajwarchiwach.gov.pl/17c7a84a7aede8e4047a93bc0709925b4900df51b988e127e60ab7a0b16544cc_max) | 1880: 69–72 |
+| 142 | [Odpis](p142.md) | [77 R](https://photos.szukajwarchiwach.gov.pl/17c7a84a7aede8e4047a93bc0709925b4900df51b988e127e60ab7a0b16544cc_max) | 1880: 69–72 |
+| 143 | [Odpis](p143.md) | [78 L](https://photos.szukajwarchiwach.gov.pl/32e94fa58cd9344815f67b57f2071bf6fd22fdd589621a87b47dc1dac32232bf_max) | 1880: 73–76 |
+| 144 | [Odpis](p144.md) | [78 R](https://photos.szukajwarchiwach.gov.pl/32e94fa58cd9344815f67b57f2071bf6fd22fdd589621a87b47dc1dac32232bf_max) | 1880: 73–76 |
+| 145 | [Odpis](p145.md) | [79 L](https://photos.szukajwarchiwach.gov.pl/12a932edf920acb26253a63b832e4b313aaf2765fc90474f48d886fa6d9b80c0_max) | 1880: zamknięcie roku, bez aktu |
+| 146 | [Odpis](p146.md) | [79 R](https://photos.szukajwarchiwach.gov.pl/12a932edf920acb26253a63b832e4b313aaf2765fc90474f48d886fa6d9b80c0_max) | 1880: zamknięcie roku, bez aktu |
