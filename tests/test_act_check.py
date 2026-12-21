@@ -381,6 +381,47 @@ class ActCheckTest(unittest.TestCase):
         self.assertTrue(self.problems(path, text)[0])
 
 
+    def test_one_documented_unnumbered_death_51_act_only(self):
+        self.acts = 'tarnow/55222/acts/deaths-1880-1887'
+        path = 'act-s136-r5-1883.md'
+        identity = 'bez numeru (1883, skan 136, wiersz 5)'
+        glyph = '[przekreślona pętla]'
+        text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/51')
+                .replace('unit: U', 'unit: 5832198').replace('scan: 7', 'scan: 136\npages: 266-267')
+                .replace('act: 19/1902', f'act: "{identity}"')
+                .replace('scan_url: https://example.invalid/s',
+                         f'scan_url: {act_check.DEATH_51_UNNUMBERED_SCAN_URL}')
+                .replace('| Nr aktu | 19/1902 |', f'| Nr aktu | {glyph} |'))
+        self.assertEqual(self.problems(path, text)[0], [])
+        for other_path, body in (
+            ('act-s136-r4-1883.md', text.replace('wiersz 5', 'wiersz 4')),
+            ('act-s137-r5-1883.md', text.replace('skan 136', 'skan 137').replace('scan: 136', 'scan: 137')),
+            ('act-s136-r5-1884.md', text.replace('1883', '1884')),
+            ('act-5-1883.md', text),
+            (path, text.replace('unit: 5832198', 'unit: 5832197')),
+            (path, text.replace('/-/51', '/-/50')),
+            (path, text.replace('scan: 136', 'scan: 135')),
+            (path, text.replace('266-267', '264-265')),
+            (path, text.replace('wiersz 5', 'wiersz 6')),
+            (path, text.replace('1883', '1884')),
+            (path, text.replace(act_check.DEATH_51_UNNUMBERED_SCAN_URL, 'https://example.invalid/other')),
+            (path, text.replace(f'"{identity}"', '5/1883').replace(glyph, '5')),
+            (path, text.replace(f'"{identity}"', 'none (cover)')),
+            (path, text.replace(glyph, '23')),
+            (path, text.replace(glyph, '')),
+            (path, text.replace('Nr aktu', act_check.MARRIAGE_29_NUMBER_LABEL)),
+            (path, text + '| Nr aktu | 23 |\n'),
+            (path, text + f'| Nr aktu | {glyph} |\n'),
+        ):
+            with self.subTest(path=other_path, body=body):
+                self.assertTrue(self.problems(other_path, body)[0])
+        first = write(self.root, f'{self.acts}/{path}', text)
+        alias = write(self.root, f'{self.acts}/act-s136-r5-1884.md', text.replace('1883', '1884'))
+        self.assertTrue(list(act_check.duplicate_act_findings([first, alias], Path(self.root))))
+        self.acts = 'tarnow/55222/acts/deaths-1877-1880'
+        self.assertTrue(self.problems(path, text)[0])
+
+
     def test_scan_row_filename_keeps_existing_behavior_outside_marriage_29(self):
         self.acts = 'tarnow/55222/acts/marriages-1849-1876'
         path = 'act-s060-r4-1870.md'
