@@ -490,6 +490,8 @@ class ActCheckTest(unittest.TestCase):
              'https://photos.szukajwarchiwach.gov.pl/ccaadcb24672a124fd64f7384cef8e8e9f70ea006bf451bece04f06bfc602f3d_max'),
             ('134', '2', '1890', '262-263',
              'https://photos.szukajwarchiwach.gov.pl/561e11894c935b939b4b1ccebadc313d27ac7216cb48f87403b5c91b89d83b11_max'),
+            ('157', '1', '1890', '308-309',
+             'https://photos.szukajwarchiwach.gov.pl/e3721e572e6c6cc10543a5579279cdc304ee36224d264ba6494dc880377ef05b_max'),
         )
         originals = []
         for pos, (scan, row, year, pages, url) in enumerate(fixtures):
