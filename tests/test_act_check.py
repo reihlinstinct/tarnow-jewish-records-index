@@ -481,6 +481,33 @@ class ActCheckTest(unittest.TestCase):
         alias = write(root, f'{self.acts}/act-s159-r1-1884.md', text.replace('1883', '1884'))
         self.assertTrue(list(act_check.duplicate_act_findings([original, alias], root)))
 
+    def test_fourth_documented_unnumbered_death_51_act(self):
+        self.acts = 'tarnow/55222/acts/deaths-1880-1887'
+        path = 'act-s167-r5-1883.md'
+        text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/51')
+                .replace('unit: U', 'unit: 5832198').replace('scan: 7', 'scan: 167\npages: 328-329')
+                .replace('act: 19/1902', "act: 'bez numeru (1883, skan 167, wiersz 5)'")
+                .replace('https://example.invalid/s',
+                         'https://photos.szukajwarchiwach.gov.pl/f6b65be0680ff64a3c629f2a1d282aeab75a50f56fe384c60c5ff9019a0a27f5_max')
+                .replace('| Nr aktu | 19/1902 |', '| Nr aktu | [przekreślona pętla] |'))
+        self.assertEqual(self.problems(path, text)[0], [])
+        for filename, body in (
+            ('act-s167-r6-1883.md', text.replace('wiersz 5', 'wiersz 6')),
+            ('act-s168-r5-1883.md', text.replace('167', '168')),
+            ('act-s167-r5-1884.md', text.replace('1883', '1884')),
+            (path, text.replace('328-329', '330-331')),
+            (path, text.replace('f6b65be0', '18cfe4d1')),
+            (path, text.replace('[przekreślona pętla]', '206')),
+            (path, text.replace('skan 167, wiersz 5', 'skan 154, wiersz 6')),
+        ):
+            with self.subTest(path=filename):
+                self.assertTrue(self.problems(filename, body)[0])
+        root = Path(self.root)
+        original = write(root, f'{self.acts}/{path}', text)
+        alias = write(root, f'{self.acts}/act-s167-r5-1884.md', text.replace('1883', '1884'))
+        self.assertTrue(list(act_check.duplicate_act_findings([original, alias], root)))
+
+
 
     def test_scan_row_filename_keeps_existing_behavior_outside_marriage_29(self):
         self.acts = 'tarnow/55222/acts/marriages-1849-1876'
