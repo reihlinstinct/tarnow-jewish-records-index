@@ -381,16 +381,17 @@ class ActCheckTest(unittest.TestCase):
         self.assertTrue(self.problems(path, text)[0])
 
 
-    def test_one_documented_unnumbered_death_51_act_only(self):
+    def test_first_documented_unnumbered_death_51_act(self):
         self.acts = 'tarnow/55222/acts/deaths-1880-1887'
         path = 'act-s136-r5-1883.md'
+        url = 'https://photos.szukajwarchiwach.gov.pl/764f756dab928a0430b75bc646534004ab292d2959410046988c587ce5f9f5cb_max'
         identity = 'bez numeru (1883, skan 136, wiersz 5)'
         glyph = '[przekreślona pętla]'
         text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/51')
                 .replace('unit: U', 'unit: 5832198').replace('scan: 7', 'scan: 136\npages: 266-267')
                 .replace('act: 19/1902', f'act: "{identity}"')
                 .replace('scan_url: https://example.invalid/s',
-                         f'scan_url: {act_check.DEATH_51_UNNUMBERED_SCAN_URL}')
+                         f'scan_url: {url}')
                 .replace('| Nr aktu | 19/1902 |', f'| Nr aktu | {glyph} |'))
         self.assertEqual(self.problems(path, text)[0], [])
         for other_path, body in (
@@ -404,7 +405,7 @@ class ActCheckTest(unittest.TestCase):
             (path, text.replace('266-267', '264-265')),
             (path, text.replace('wiersz 5', 'wiersz 6')),
             (path, text.replace('1883', '1884')),
-            (path, text.replace(act_check.DEATH_51_UNNUMBERED_SCAN_URL, 'https://example.invalid/other')),
+            (path, text.replace(url, 'https://example.invalid/other')),
             (path, text.replace(f'"{identity}"', '5/1883').replace(glyph, '5')),
             (path, text.replace(f'"{identity}"', 'none (cover)')),
             (path, text.replace(glyph, '23')),
@@ -420,6 +421,65 @@ class ActCheckTest(unittest.TestCase):
         self.assertTrue(list(act_check.duplicate_act_findings([first, alias], Path(self.root))))
         self.acts = 'tarnow/55222/acts/deaths-1877-1880'
         self.assertTrue(self.problems(path, text)[0])
+
+
+    def test_second_documented_unnumbered_death_51_act(self):
+        self.acts = 'tarnow/55222/acts/deaths-1880-1887'
+        path = 'act-s154-r6-1883.md'
+        text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/51')
+                .replace('unit: U', 'unit: 5832198').replace('scan: 7', 'scan: 154\npages: 302-303')
+                .replace('act: 19/1902', "act: 'bez numeru (1883, skan 154, wiersz 6)'")
+                .replace('https://example.invalid/s',
+                         'https://photos.szukajwarchiwach.gov.pl/bce0b93d1d5f054be42a98be749d108957db3cbf2a30ece83d435e9a6badd70a_max')
+                .replace('| Nr aktu | 19/1902 |', '| Nr aktu | [przekreślona pętla] |'))
+        self.assertEqual(self.problems(path, text)[0], [])
+        for name, body in (
+            ('act-s154-r5-1883.md', text.replace('wiersz 6', 'wiersz 5')),
+            ('act-s155-r6-1883.md', text.replace('154', '155')),
+            ('act-s154-r6-1884.md', text.replace('1883', '1884')),
+            (path, text.replace('302-303', '300-301')),
+            (path, text.replace('bce0b93d', 'aae0b93d')),
+            (path, text.replace('[przekreślona pętla]', '131')),
+            (path, text.replace('skan 154, wiersz 6', 'skan 136, wiersz 5')),
+        ):
+            with self.subTest(name=name, body=body):
+                self.assertTrue(self.problems(name, body)[0])
+        first_url = 'https://photos.szukajwarchiwach.gov.pl/764f756dab928a0430b75bc646534004ab292d2959410046988c587ce5f9f5cb_max'
+        first = (text.replace('154', '136').replace('wiersz 6', 'wiersz 5').replace('302-303', '266-267')
+                 .replace('https://photos.szukajwarchiwach.gov.pl/bce0b93d1d5f054be42a98be749d108957db3cbf2a30ece83d435e9a6badd70a_max', first_url))
+        root = Path(self.root)
+        s136 = write(root, f'{self.acts}/act-s136-r5-1883.md', first)
+        s154 = write(root, f'{self.acts}/{path}', text)
+        self.assertEqual(list(act_check.duplicate_act_findings([s136, s154], root)), [])
+        alias = write(root, f'{self.acts}/act-s154-r6-1884.md', text.replace('1883', '1884'))
+        self.assertTrue(list(act_check.duplicate_act_findings([s154, alias], root)))
+
+
+    def test_third_documented_unnumbered_death_51_act(self):
+        self.acts = 'tarnow/55222/acts/deaths-1880-1887'
+        path = 'act-s159-r1-1883.md'
+        text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/51')
+                .replace('unit: U', 'unit: 5832198').replace('scan: 7', 'scan: 159\npages: 312-313')
+                .replace('act: 19/1902', "act: 'bez numeru (1883, skan 159, wiersz 1)'")
+                .replace('https://example.invalid/s',
+                         'https://photos.szukajwarchiwach.gov.pl/68cfe4d1f32cf80864e539be2db70f530f94f700133ea786e70b8a24b921dfc4_max')
+                .replace('| Nr aktu | 19/1902 |', '| Nr aktu | [przekreślona pętla] |'))
+        self.assertEqual(self.problems(path, text)[0], [])
+        for filename, body in (
+            ('act-s159-r2-1883.md', text.replace('wiersz 1', 'wiersz 2')),
+            ('act-s158-r1-1883.md', text.replace('159', '158')),
+            ('act-s159-r1-1884.md', text.replace('1883', '1884')),
+            (path, text.replace('312-313', '310-311')),
+            (path, text.replace('68cfe4d1', '78cfe4d1')),
+            (path, text.replace('[przekreślona pętla]', '155')),
+            (path, text.replace('skan 159, wiersz 1', 'skan 154, wiersz 6')),
+        ):
+            with self.subTest(path=filename):
+                self.assertTrue(self.problems(filename, body)[0])
+        root = Path(self.root)
+        original = write(root, f'{self.acts}/{path}', text)
+        alias = write(root, f'{self.acts}/act-s159-r1-1884.md', text.replace('1883', '1884'))
+        self.assertTrue(list(act_check.duplicate_act_findings([original, alias], root)))
 
 
     def test_scan_row_filename_keeps_existing_behavior_outside_marriage_29(self):
