@@ -80,7 +80,7 @@ DEATH_51_UNNUMBERED_GLYPH = '[przekreślona pętla]'
 DEATH_52_DIR = ('tarnow', '55222', 'acts', 'deaths-1887-1895')
 DEATH_52_UNIT = '5832199'
 DEATH_52_SHELF = '33/276/0/-/52'
-# Three independently verified physical bands. None has a numeric serial.
+# Independently verified physical bands. None has a numeric serial.
 DEATH_52_UNNUMBERED_LOCATORS = {
     'act-s035-r2-1888.md': (('1888', '35', '2'), '64-65',
                            'https://photos.szukajwarchiwach.gov.pl/43602edede38071ca0da637be72ea71f279fa98f39f37563a2c453322a4f719e_max'),
@@ -88,6 +88,8 @@ DEATH_52_UNNUMBERED_LOCATORS = {
                            'https://photos.szukajwarchiwach.gov.pl/ccaadcb24672a124fd64f7384cef8e8e9f70ea006bf451bece04f06bfc602f3d_max'),
     'act-s134-r2-1890.md': (('1890', '134', '2'), '262-263',
                            'https://photos.szukajwarchiwach.gov.pl/561e11894c935b939b4b1ccebadc313d27ac7216cb48f87403b5c91b89d83b11_max'),
+    'act-s157-r1-1890.md': (('1890', '157', '1'), '308-309',
+                           'https://photos.szukajwarchiwach.gov.pl/e3721e572e6c6cc10543a5579279cdc304ee36224d264ba6494dc880377ef05b_max'),
 }
 DEATH_52_UNNUMBERED_GLYPH = '⊖'
 
