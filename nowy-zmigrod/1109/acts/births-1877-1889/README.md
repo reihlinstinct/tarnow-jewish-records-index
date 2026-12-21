@@ -26,6 +26,10 @@ Numeracja ołówkowa 97–122 obejmuje 26 kolejnych stron pierwotnej księgi, be
 
 Numeracja ołówkowa 123–146 obejmuje 24 kolejne strony pierwotnej księgi, bez wkładek w tej partii. Skany 68–78 zawierają 44 akty (33–76 z serii 1880). Skan 79 (strony 145–146) zawiera odrębne zamknięcie roku 1880, datowane 5 stycznia 1881; nie jest aktem. Nie włączono skanu 80, który rozpoczyna się od aktu 1 z serii 1881.
 
+## Siódma partia odpisu: 1881
+
+Numeracja ołówkowa 147–172 obejmuje 26 kolejnych stron pierwotnej księgi, bez widocznych wkładek. Skany 80–92 zawierają 52 akty (1–52 z serii 1881). Wspólne wpisy w sąsiednich wierszach i dopiski wchodzące na inne rubryki opisano w odpisie. Nie włączono skanu 93, który zaczyna się od aktu 53.
+
 Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokalizatorami na stronie. `[leer]` oznacza puste pole, `[Strich]` i `[Punkt]` widoczne znaki, `[verdeckt]` tekst zasłonięty w oprawie, `[unleserlich]` odczyt nierozstrzygnięty, a `[?]` odczyt niepewny. `[hebräische Schrift]` oznacza rozpoznane pismo hebrajskie bez odczytu. Osobno oznaczono widoczne późniejsze dopiski bez włączania ich treści do odpisu. Treść odrębnych wpisów o nieustalonej chronologii także pominięto. `manifest.json` zestawia strony, numery aktów i odsyłacze. Plików obrazu tu nie ma.
 
 | Strona | Odpis | Skan i strona obrazu | Akty |
@@ -176,3 +180,29 @@ Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokaliz
 | 144 | [Odpis](p144.md) | [78 R](https://photos.szukajwarchiwach.gov.pl/32e94fa58cd9344815f67b57f2071bf6fd22fdd589621a87b47dc1dac32232bf_max) | 1880: 73–76 |
 | 145 | [Odpis](p145.md) | [79 L](https://photos.szukajwarchiwach.gov.pl/12a932edf920acb26253a63b832e4b313aaf2765fc90474f48d886fa6d9b80c0_max) | 1880: zamknięcie roku, bez aktu |
 | 146 | [Odpis](p146.md) | [79 R](https://photos.szukajwarchiwach.gov.pl/12a932edf920acb26253a63b832e4b313aaf2765fc90474f48d886fa6d9b80c0_max) | 1880: zamknięcie roku, bez aktu |
+| 147 | [Odpis](p147.md) | [80 L](https://photos.szukajwarchiwach.gov.pl/c9c11a99343169cef1740c81f1417d6ee4944e107e52d67f68a5b3d90ead3162_max) | 1881: 1–4 |
+| 148 | [Odpis](p148.md) | [80 R](https://photos.szukajwarchiwach.gov.pl/c9c11a99343169cef1740c81f1417d6ee4944e107e52d67f68a5b3d90ead3162_max) | 1881: 1–4 |
+| 149 | [Odpis](p149.md) | [81 L](https://photos.szukajwarchiwach.gov.pl/0fa3bb6e51111d1121c09b764fe8aa379f912a6113ca557319ef94ea0ee9003b_max) | 1881: 5–8 |
+| 150 | [Odpis](p150.md) | [81 R](https://photos.szukajwarchiwach.gov.pl/0fa3bb6e51111d1121c09b764fe8aa379f912a6113ca557319ef94ea0ee9003b_max) | 1881: 5–8 |
+| 151 | [Odpis](p151.md) | [82 L](https://photos.szukajwarchiwach.gov.pl/508bf11e5d821bc950b2e2f081b5996b6f82f356715d67955490d223014c2a61_max) | 1881: 9–12 |
+| 152 | [Odpis](p152.md) | [82 R](https://photos.szukajwarchiwach.gov.pl/508bf11e5d821bc950b2e2f081b5996b6f82f356715d67955490d223014c2a61_max) | 1881: 9–12 |
+| 153 | [Odpis](p153.md) | [83 L](https://photos.szukajwarchiwach.gov.pl/41f13f896ee9f1a58e7d2e543681fd240007be76006af68183d795c1eefbd51e_max) | 1881: 13–16 |
+| 154 | [Odpis](p154.md) | [83 R](https://photos.szukajwarchiwach.gov.pl/41f13f896ee9f1a58e7d2e543681fd240007be76006af68183d795c1eefbd51e_max) | 1881: 13–16 |
+| 155 | [Odpis](p155.md) | [84 L](https://photos.szukajwarchiwach.gov.pl/462491b779ccba9fee1d40764b4343830015265a1865da05e3b8b73724ea99ca_max) | 1881: 17–20 |
+| 156 | [Odpis](p156.md) | [84 R](https://photos.szukajwarchiwach.gov.pl/462491b779ccba9fee1d40764b4343830015265a1865da05e3b8b73724ea99ca_max) | 1881: 17–20 |
+| 157 | [Odpis](p157.md) | [85 L](https://photos.szukajwarchiwach.gov.pl/2ded4d5f1606352fcd5b7fc6921b1c9064ccabaaf96fd845776bb672cc33b93b_max) | 1881: 21–24 |
+| 158 | [Odpis](p158.md) | [85 R](https://photos.szukajwarchiwach.gov.pl/2ded4d5f1606352fcd5b7fc6921b1c9064ccabaaf96fd845776bb672cc33b93b_max) | 1881: 21–24 |
+| 159 | [Odpis](p159.md) | [86 L](https://photos.szukajwarchiwach.gov.pl/f80fc45fef732e24923c39605e17e644c00be4577caae6e0e66814e3b3e20d79_max) | 1881: 25–28 |
+| 160 | [Odpis](p160.md) | [86 R](https://photos.szukajwarchiwach.gov.pl/f80fc45fef732e24923c39605e17e644c00be4577caae6e0e66814e3b3e20d79_max) | 1881: 25–28 |
+| 161 | [Odpis](p161.md) | [87 L](https://photos.szukajwarchiwach.gov.pl/9bd4fa26e1cea6822c68c9e7a0c786490a6a4314c91ef466b5c35467460ce6d2_max) | 1881: 29–32 |
+| 162 | [Odpis](p162.md) | [87 R](https://photos.szukajwarchiwach.gov.pl/9bd4fa26e1cea6822c68c9e7a0c786490a6a4314c91ef466b5c35467460ce6d2_max) | 1881: 29–32 |
+| 163 | [Odpis](p163.md) | [88 L](https://photos.szukajwarchiwach.gov.pl/5ed8789673eb56aac93edfcc025d765761bdf4771f35422e832dc178b3c22210_max) | 1881: 33–36 |
+| 164 | [Odpis](p164.md) | [88 R](https://photos.szukajwarchiwach.gov.pl/5ed8789673eb56aac93edfcc025d765761bdf4771f35422e832dc178b3c22210_max) | 1881: 33–36 |
+| 165 | [Odpis](p165.md) | [89 L](https://photos.szukajwarchiwach.gov.pl/66e065d9d56dc0ee417035d363e2cc59051a44a33d84554d593db62e0903dc5f_max) | 1881: 37–40 |
+| 166 | [Odpis](p166.md) | [89 R](https://photos.szukajwarchiwach.gov.pl/66e065d9d56dc0ee417035d363e2cc59051a44a33d84554d593db62e0903dc5f_max) | 1881: 37–40 |
+| 167 | [Odpis](p167.md) | [90 L](https://photos.szukajwarchiwach.gov.pl/421fefd351f02135a6e4360d6d1dc9325fc2f7137af0e7b51bc61a4e051e39b1_max) | 1881: 41–44 |
+| 168 | [Odpis](p168.md) | [90 R](https://photos.szukajwarchiwach.gov.pl/421fefd351f02135a6e4360d6d1dc9325fc2f7137af0e7b51bc61a4e051e39b1_max) | 1881: 41–44 |
+| 169 | [Odpis](p169.md) | [91 L](https://photos.szukajwarchiwach.gov.pl/fbbc241fa9b12cfcfc13522ef2fe9a79f32c00c50b1852cfe5b35592be44cf14_max) | 1881: 45–48 |
+| 170 | [Odpis](p170.md) | [91 R](https://photos.szukajwarchiwach.gov.pl/fbbc241fa9b12cfcfc13522ef2fe9a79f32c00c50b1852cfe5b35592be44cf14_max) | 1881: 45–48 |
+| 171 | [Odpis](p171.md) | [92 L](https://photos.szukajwarchiwach.gov.pl/484e87ae8d344f389427e3fbf9a0baecfcff87aa002215f99020d915badae8be_max) | 1881: 49–52 |
+| 172 | [Odpis](p172.md) | [92 R](https://photos.szukajwarchiwach.gov.pl/484e87ae8d344f389427e3fbf9a0baecfcff87aa002215f99020d915badae8be_max) | 1881: 49–52 |
