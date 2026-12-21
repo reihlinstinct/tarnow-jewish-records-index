@@ -32,7 +32,8 @@
   }
 
   function render(query, rows) {
-    var he = 'תוצאות', en = 'results';
+    var he = rows.length === 1 ? 'תוצאה' : 'תוצאות';
+    var en = rows.length === 1 ? 'result' : 'results';
     status.textContent = rows.length + ' ' + en + ' · ' + rows.length + ' ' + he;
     if (!rows.length) { out.innerHTML = ''; return; }
     var pages = rows.filter(function (r) { return !!r.t; });

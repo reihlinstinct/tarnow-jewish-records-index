@@ -68,6 +68,15 @@ class DuklaPagesTest(unittest.TestCase):
                 self.assertTrue(dukla_pages.check_page(p, self.root, bad, dukla_pages.frontmatter(bad)))
                 self.assertNotEqual(act_check.main(self.root), 0)
 
+    def test_unknown_death_page_paths_do_not_silently_skip_validation(self):
+        paths = [self.put(self.acts + '/notes.md'),
+                 self.put(self.index.replace('1918', '1918-1920') + '/scan-007.md')]
+        self.assertEqual(dukla_pages.discover(self.root), paths)
+        for p in paths:
+            self.assertIn('unsupported Dukla death page path',
+                          dukla_pages.check_page(p, self.root, FIXTURE, dukla_pages.frontmatter(FIXTURE))[0])
+        self.assertNotEqual(act_check.main(self.root), 0)
+
     def test_untracked_pages_do_not_enter_public_search(self):
         subprocess.run(['git', 'init', '-q'], cwd=self.root, check=True)
         p = self.put(self.acts + '/scan-007.md')

@@ -22,7 +22,7 @@ def discover(root):
                              cwd=root, capture_output=True, text=True, check=False)
     files = (map(Path, filter(None, tracked.stdout.split('\0'))) if tracked.returncode == 0
              else (p.relative_to(root) for pattern in PATTERNS for p in root.glob(pattern)))
-    return sorted(root / p for p in files if PATH.fullmatch(p.as_posix()))
+    return sorted(root / p for p in files)
 
 
 def frontmatter(text):
@@ -51,7 +51,10 @@ def frontmatter(text):
 
 def check_page(path, root, text, meta):
     rel = path.relative_to(root)
-    section, year, stem = PATH.fullmatch(rel.as_posix()).groups()
+    match = PATH.fullmatch(rel.as_posix())
+    if not match:
+        return [f'{rel}: unsupported Dukla death page path']
+    section, year, stem = match.groups()
     required = KEYS if stem == 'index' else KEYS + ('scan', 'scan_url', 'pages')
     if any(not meta.get(key) for key in required):
         return [f'{rel}: Dukla metadata missing {key}' for key in required if not meta.get(key)]

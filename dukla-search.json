@@ -6,10 +6,18 @@ layout: null
 {%- assign pages = site.pages | sort: 'path' -%}
 {%- for item in pages -%}
   {%- assign parts = item.path | split: '/' -%}
-  {%- assign book = parts[3] | split: '-' -%}
-  {%- if parts.size == 5 and parts[0] == 'dukla' and book[0] == 'deaths' and item.year -%}
+  {%- assign book = 'deaths-' | append: item.year -%}
+  {%- assign file_prefix = parts[4] | slice: 0, 5 -%}
+  {%- assign extension = parts[4] | slice: -3, 3 -%}
+  {%- if parts.size == 5 and parts[0] == 'dukla' and parts[3] == book and item.year and extension == '.md' -%}
     {%- if parts[2] == 'acts' or parts[2] == 'indexes' -%}
-      {%- if item.kind == 'overview' or item.scan -%}
+      {%- assign eligible = false -%}
+      {%- if parts[4] == 'index.md' and item.kind == 'overview' -%}
+        {%- assign eligible = true -%}
+      {%- elsif file_prefix == 'scan-' and item.scan -%}
+        {%- assign eligible = true -%}
+      {%- endif -%}
+      {%- if eligible -%}
         {%- capture title -%}Dukla · deaths {{ item.year }} · {% if parts[2] == 'acts' %}register{% else %}index{% endif %}{% if item.scan %} · scan {{ item.scan }}{% if item.side %} {{ item.side }}{% endif %}{% else %} · overview{% endif %}{%- endcapture -%}
         {%- unless first -%},{%- endunless -%}
         {"t":{{ title | jsonify }},"u":{{ item.url | remove_first: '/' | jsonify }}}
