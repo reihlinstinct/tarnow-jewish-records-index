@@ -18,7 +18,7 @@ shape invariants every act page must keep:
    the /29 marriage form may use its literal bilingual number label;
    an unnumbered /29 entry preserves the source glyph and uses a matching
    scan, row, and year locator as its identity, never a serial number;
-   the documented unnumbered /51 death acts use exact source locators;
+   the documented unnumbered /51 and /52 death acts use exact source locators;
    a single source-written trailing dot is allowed;
    for an ordinary act, one struck numeric preface may precede the active act number;
    for a retrospective act with an uncertain prefix and readable digits,
@@ -76,6 +76,20 @@ DEATH_51_UNNUMBERED_LOCATORS = {
                            'https://photos.szukajwarchiwach.gov.pl/f6b65be0680ff64a3c629f2a1d282aeab75a50f56fe384c60c5ff9019a0a27f5_max'),
 }
 DEATH_51_UNNUMBERED_GLYPH = '[przekreślona pętla]'
+
+DEATH_52_DIR = ('tarnow', '55222', 'acts', 'deaths-1887-1895')
+DEATH_52_UNIT = '5832199'
+DEATH_52_SHELF = '33/276/0/-/52'
+# Three independently verified physical bands. None has a numeric serial.
+DEATH_52_UNNUMBERED_LOCATORS = {
+    'act-s035-r2-1888.md': (('1888', '35', '2'), '64-65',
+                           'https://photos.szukajwarchiwach.gov.pl/43602edede38071ca0da637be72ea71f279fa98f39f37563a2c453322a4f719e_max'),
+    'act-s039-r4-1888.md': (('1888', '39', '4'), '72-73',
+                           'https://photos.szukajwarchiwach.gov.pl/ccaadcb24672a124fd64f7384cef8e8e9f70ea006bf451bece04f06bfc602f3d_max'),
+    'act-s134-r2-1890.md': (('1890', '134', '2'), '262-263',
+                           'https://photos.szukajwarchiwach.gov.pl/561e11894c935b939b4b1ccebadc313d27ac7216cb48f87403b5c91b89d83b11_max'),
+}
+DEATH_52_UNNUMBERED_GLYPH = '⊖'
 
 MARRIAGE_40_DIR = ('tarnow', '55222', 'acts', 'marriages-1907')
 MARRIAGE_40_UNIT = '5832186'
@@ -162,6 +176,11 @@ def is_death_51(rel, meta):
             and meta.get('sygnatura') == DEATH_51_SHELF)
 
 
+def is_death_52(rel, meta):
+    return (rel.parts[:-1] == DEATH_52_DIR and meta.get('unit') == DEATH_52_UNIT
+            and meta.get('sygnatura') == DEATH_52_SHELF)
+
+
 def decimal_identity(value):
     """Compare decimal identities without changing their source spelling."""
     return ''.join(str(decimal(digit)) for digit in value)
@@ -213,7 +232,8 @@ def check_file(path, root):
         return problems, advisories
     marriage_29 = is_marriage_29(rel, meta)
     locator_51 = DEATH_51_UNNUMBERED_LOCATORS.get(rel.name) if rel.parts[:-1] == DEATH_51_DIR else None
-    scan_row_name = UNNUMBERED_29_NAME.fullmatch(path.stem) if marriage_29 or locator_51 else None
+    locator_52 = DEATH_52_UNNUMBERED_LOCATORS.get(rel.name) if rel.parts[:-1] == DEATH_52_DIR else None
+    scan_row_name = UNNUMBERED_29_NAME.fullmatch(path.stem) if marriage_29 or locator_51 or locator_52 else None
     act_page = is_act_page(path, meta, scan_row_name=scan_row_name)
     if act_page is None:
         problems.append(f'{rel}: cannot classify: act "{meta.get("act", "")}" is neither N/YYYY, N./YYYY, a quoted uncertain retrospective or inserted-card act, nor an explicit non-act marker')
@@ -240,12 +260,14 @@ def check_file(path, root):
     inserted = inserted_act_ref(value)
     dotted = DOTTED_ACT_REF.fullmatch(value)
     unnumbered = unnumbered_29_ref(value)
-    if locator_51:
-        identity, pages, scan_url = locator_51
-        if (not is_death_51(rel, meta) or not unnumbered or unnumbered.groups() != identity
+    if locator_51 or locator_52:
+        identity, pages, scan_url = locator_51 or locator_52
+        register = '/51' if locator_51 else '/52'
+        matches_register = is_death_51(rel, meta) if locator_51 else is_death_52(rel, meta)
+        if (not matches_register or not unnumbered or unnumbered.groups() != identity
                 or meta.get('scan') != identity[1] or meta.get('pages') != pages
                 or meta.get('scan_url') != scan_url):
-            problems.append(f'{rel}: /51 unnumbered death act requires the documented scan, row, year, pages and source scan')
+            problems.append(f'{rel}: {register} unnumbered death act requires the documented scan, row, year, pages and source scan')
             return problems, advisories
     elif unnumbered or scan_row_name:
         if not marriage_29 or not unnumbered or not scan_row_name:
@@ -285,10 +307,13 @@ def check_file(path, root):
         if BANNED.search(cells[1]):
             advisories.append(f'{rel}:{lineno}: advisory: English gloss or annotation in row')
     if unnumbered:
-        expected = (('Nr aktu', DEATH_51_UNNUMBERED_GLYPH) if locator_51
-                    else (MARRIAGE_29_NUMBER_LABEL, UNNUMBERED_29_GLYPH))
+        if locator_51:
+            register, expected = '/51', ('Nr aktu', DEATH_51_UNNUMBERED_GLYPH)
+        elif locator_52:
+            register, expected = '/52', ('Nr aktu', DEATH_52_UNNUMBERED_GLYPH)
+        else:
+            register, expected = '/29', (MARRIAGE_29_NUMBER_LABEL, UNNUMBERED_29_GLYPH)
         if len(act_rows) != 1 or act_rows[0][1:] != expected:
-            register = '/51' if locator_51 else '/29'
             problems.append(f'{rel}: unnumbered act needs one literal {register} glyph row and no serial number')
         return problems, advisories
     if duplicate_locator:
@@ -330,10 +355,11 @@ def duplicate_act_findings(files, root):
         unit = quoted_scalar(raw_unit) or raw_unit
         value = meta.get('act', '')
         rel = path.relative_to(root)
-        unnumbered = unnumbered_29_ref(value) if is_marriage_29(rel, meta) or is_death_51(rel, meta) else None
-        if (is_death_51(rel, meta) and unnumbered
-                and not any(unnumbered.groups()[1:] == v[0][1:]
-                            for v in DEATH_51_UNNUMBERED_LOCATORS.values())):
+        death_locators = (DEATH_51_UNNUMBERED_LOCATORS if is_death_51(rel, meta) else
+                          DEATH_52_UNNUMBERED_LOCATORS if is_death_52(rel, meta) else None)
+        unnumbered = unnumbered_29_ref(value) if is_marriage_29(rel, meta) or death_locators else None
+        if (death_locators and unnumbered
+                and not any(unnumbered.groups()[1:] == v[0][1:] for v in death_locators.values())):
             unnumbered = None
         ref = ordinary_act_ref(value) or DOTTED_ACT_REF.fullmatch(value)
         if unnumbered:

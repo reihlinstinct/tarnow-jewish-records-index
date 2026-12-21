@@ -481,6 +481,65 @@ class ActCheckTest(unittest.TestCase):
         alias = write(root, f'{self.acts}/act-s159-r1-1884.md', text.replace('1883', '1884'))
         self.assertTrue(list(act_check.duplicate_act_findings([original, alias], root)))
 
+    def test_exact_unnumbered_death_52_locators(self):
+        self.acts = 'tarnow/55222/acts/deaths-1887-1895'
+        fixtures = (
+            ('035', '2', '1888', '64-65',
+             'https://photos.szukajwarchiwach.gov.pl/43602edede38071ca0da637be72ea71f279fa98f39f37563a2c453322a4f719e_max'),
+            ('039', '4', '1888', '72-73',
+             'https://photos.szukajwarchiwach.gov.pl/ccaadcb24672a124fd64f7384cef8e8e9f70ea006bf451bece04f06bfc602f3d_max'),
+            ('134', '2', '1890', '262-263',
+             'https://photos.szukajwarchiwach.gov.pl/561e11894c935b939b4b1ccebadc313d27ac7216cb48f87403b5c91b89d83b11_max'),
+        )
+        originals = []
+        for pos, (scan, row, year, pages, url) in enumerate(fixtures):
+            path = f'act-s{scan}-r{row}-{year}.md'
+            scan_no = str(int(scan))
+            identity = f'bez numeru ({year}, skan {scan_no}, wiersz {row})'
+            text = (ACT.replace('sygnatura: S', 'sygnatura: 33/276/0/-/52')
+                    .replace('unit: U', 'unit: 5832199')
+                    .replace('scan: 7', f'scan: {scan_no}\npages: {pages}')
+                    .replace('act: 19/1902', f'act: "{identity}"')
+                    .replace('scan_url: https://example.invalid/s', f'scan_url: {url}')
+                    .replace('| Nr aktu | 19/1902 |', '| Nr aktu | ⊖ |'))
+            next_scan = str(int(scan) + 1)
+            next_row = str(int(row) + 1)
+            next_year = str(int(year) + 1)
+            other_scan, _, _, other_pages, other_url = fixtures[(pos + 1) % len(fixtures)]
+            with self.subTest(path=path):
+                self.assertEqual(self.problems(path, text)[0], [])
+                for name, bad in (
+                    (f'act-s{next_scan.zfill(3)}-r{row}-{year}.md',
+                     text.replace(f'skan {scan_no}', f'skan {next_scan}').replace(f'scan: {scan_no}', f'scan: {next_scan}')),
+                    (f'act-s{scan}-r{next_row}-{year}.md', text.replace(f'wiersz {row}', f'wiersz {next_row}')),
+                    (f'act-s{scan}-r{row}-{next_year}.md', text.replace(year, next_year)),
+                    ('act-17-' + year + '.md', text),
+                    (path, text.replace('5832199', '5832198')),
+                    (path, text.replace('/-/52', '/-/51')),
+                    (path, text.replace(f'scan: {scan_no}', f'scan: {int(other_scan)}')),
+                    (path, text.replace(pages, other_pages)),
+                    (path, text.replace(url, other_url)),
+                    (path, text.replace(f'wiersz {row}', f'wiersz {next_row}')),
+                    (path, text.replace(year, next_year)),
+                    (path, text.replace(f'"{identity}"', f'17/{year}').replace('⊖', '17')),
+                    (path, text.replace(f'"{identity}"', 'none (cover)')),
+                    (path, text.replace('⊖', '17')),
+                    (path, text.replace('⊖', '[przekreślona pętla]')),
+                    (path, text.replace('⊖', '')),
+                    (path, text + '| Nr aktu | ⊖ |\n'),
+                    (path, text + '| Nr aktu | 17 |\n'),
+                ):
+                    with self.subTest(name=name, bad=bad):
+                        self.assertTrue(self.problems(name, bad)[0])
+                original = write(self.root, f'{self.acts}/{path}', text)
+                alias = write(self.root, f'{self.acts}/act-s{scan}-r{row}-{next_year}.md',
+                              text.replace(year, next_year))
+                self.assertEqual(len(list(act_check.duplicate_act_findings([original, alias], Path(self.root)))), 1)
+                originals.append(original)
+                foreign = write(self.root, f'tarnow/55222/acts/deaths-1880-1887/{path}', text)
+                self.assertTrue(act_check.check_file(foreign, Path(self.root))[0])
+        self.assertEqual(list(act_check.duplicate_act_findings(originals, Path(self.root))), [])
+
     def test_fourth_documented_unnumbered_death_51_act(self):
         self.acts = 'tarnow/55222/acts/deaths-1880-1887'
         path = 'act-s167-r5-1883.md'
