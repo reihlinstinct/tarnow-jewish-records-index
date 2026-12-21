@@ -58,6 +58,10 @@ Numeracja ołówkowa 302–327 obejmuje 26 stron pierwotnej księgi, bez osobnyc
 
 Numeracja ołówkowa 328–353 obejmuje 26 stron pierwotnej księgi, bez osobnych wkładek. Skany 172–184 pokazują 13 rozkładówek: akty 73–85 z 1885 r. i 1–36 z 1886 r. Po akcie 85 trzy pola są przekreślone. Przy akcie 13 z 1886 r. wpisano określenie w rubryce dziecka nieżywo urodzonego; przy akcie 20 ta rubryka jest pusta. Skan 185 rozpoczyna następną partię od aktu 37 z 1886 r. Późniejsze dopiski oznaczono bez odpisu.
 
+## Piętnasta partia odpisu: 1886–1887
+
+Numeracja ołówkowa 354–383 obejmuje 28 stron pierwotnej księgi oraz dwie późniejsze wkładki (s. 363 i 364). Skany 185–200 zawierają 14 rozkładówek: akty 37–52 z 1886 r. oraz 1–40 z 1887 r. Skany 190 i 191 pokazują wkładki i powtórzoną rozkładówkę ze skanu 189; wiersze tej rozkładówki policzono tylko raz. Po akcie 52 zachowano wpis zamykający rok; późniejsze zapisy marginalne z widocznym numerem 53 i prawdopodobnym 54 oznaczono bez odpisu. Przy akcie 11 z 1887 r. określenie urodzenia nieżywego wpisano w rubryce 11. Przy akcie 17 brak imienia, a rubryka 11 zawiera jedynie kreskę z kropkami. Skan 201 rozpoczyna następną partię od aktu 41 z 1887 r.
+
 Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokalizatorami na stronie. `[leer]` oznacza puste pole, `[Strich]` i `[Punkt]` widoczne znaki, `[verdeckt]` tekst zasłonięty w oprawie, `[unleserlich]` odczyt nierozstrzygnięty, a `[?]` odczyt niepewny. `[hebräische Schrift]` oznacza rozpoznane pismo hebrajskie bez odczytu. Osobno oznaczono widoczne późniejsze dopiski bez włączania ich treści do odpisu. Treść odrębnych wpisów o nieustalonej chronologii także pominięto. `manifest.json` zestawia strony, numery aktów i odsyłacze. Plików obrazu tu nie ma.
 
 | Strona | Odpis | Skan i strona obrazu | Akty |
@@ -415,3 +419,33 @@ Zapis zachowuje język, pisownię, skróty i daty źródła. Wiersze są lokaliz
 | 351 | [Odpis](p351.md) | [183 R](https://photos.szukajwarchiwach.gov.pl/7239a33f9556cbb870902c913f1ad6a7fb58c9c6b399a69ae7f9e0682d6dfebb_max) | 1886: 29–32 |
 | 352 | [Odpis](p352.md) | [184 L](https://photos.szukajwarchiwach.gov.pl/a03d60dd905ebea30736cbda51ef67e6af07b84cf72ad9da45f81d5154a485c5_max) | 1886: 33–36 |
 | 353 | [Odpis](p353.md) | [184 R](https://photos.szukajwarchiwach.gov.pl/a03d60dd905ebea30736cbda51ef67e6af07b84cf72ad9da45f81d5154a485c5_max) | 1886: 33–36 |
+| 354 | [Odpis](p354.md) | [185 L](https://photos.szukajwarchiwach.gov.pl/d4e2f03d2e9bf1c5a44570eacd1d083bb5d18508240c8d4094f3287e91325226_max) | 1886: 37–40 |
+| 355 | [Odpis](p355.md) | [185 R](https://photos.szukajwarchiwach.gov.pl/d4e2f03d2e9bf1c5a44570eacd1d083bb5d18508240c8d4094f3287e91325226_max) | 1886: 37–40 |
+| 356 | [Odpis](p356.md) | [186 L](https://photos.szukajwarchiwach.gov.pl/f8c2688d7977515de4719f810282adb3f373e7d95f8fe3310057b7316975f87d_max) | 1886: 41–44 |
+| 357 | [Odpis](p357.md) | [186 R](https://photos.szukajwarchiwach.gov.pl/f8c2688d7977515de4719f810282adb3f373e7d95f8fe3310057b7316975f87d_max) | 1886: 41–44 |
+| 358 | [Odpis](p358.md) | [187 L](https://photos.szukajwarchiwach.gov.pl/eaec4ff791339abbd54988e1816bea58415b82b6a757bf508b87db524f48f8ff_max) | 1886: 45–48 |
+| 359 | [Odpis](p359.md) | [187 R](https://photos.szukajwarchiwach.gov.pl/eaec4ff791339abbd54988e1816bea58415b82b6a757bf508b87db524f48f8ff_max) | 1886: 45–48 |
+| 360 | [Odpis](p360.md) | [188 L](https://photos.szukajwarchiwach.gov.pl/4707eaa4a72e6e33c228fb3512cd28bad076cefbe345dbd2abf97b54c0c99046_max) | 1886: 49–52 |
+| 361 | [Odpis](p361.md) | [188 R](https://photos.szukajwarchiwach.gov.pl/4707eaa4a72e6e33c228fb3512cd28bad076cefbe345dbd2abf97b54c0c99046_max) | 1886: 49–52 |
+| 362 | [Odpis](p362.md) | [189 L](https://photos.szukajwarchiwach.gov.pl/e2aebcd0d98588594c8ac5f6485161c6edbedd12c7077becae70b5d1d0cb2603_max) | 1887: 1–4 |
+| 363 | [Odpis](p363.md) | [190](https://photos.szukajwarchiwach.gov.pl/4906e8b0e5b502052becba5b0d05da515da94f3c10a9096bce19874e20ab5966_max) | wkładka, bez odpisu |
+| 364 | [Odpis](p364.md) | [191](https://photos.szukajwarchiwach.gov.pl/bcc1df0d808e21b7a0767fdadd93a1202478c3beeb04f9d41c9ab0b99acb467e_max) | wkładka, bez odpisu |
+| 365 | [Odpis](p365.md) | [189 R](https://photos.szukajwarchiwach.gov.pl/e2aebcd0d98588594c8ac5f6485161c6edbedd12c7077becae70b5d1d0cb2603_max) | 1887: 1–4 |
+| 366 | [Odpis](p366.md) | [192 L](https://photos.szukajwarchiwach.gov.pl/21c0197bd9001408455f985d2cbc728bdfbe23d27446d54c3af5e2aa60db22d5_max) | 1887: 5–8 |
+| 367 | [Odpis](p367.md) | [192 R](https://photos.szukajwarchiwach.gov.pl/21c0197bd9001408455f985d2cbc728bdfbe23d27446d54c3af5e2aa60db22d5_max) | 1887: 5–8 |
+| 368 | [Odpis](p368.md) | [193 L](https://photos.szukajwarchiwach.gov.pl/62112b28f15fe0a807f846bffe1b7d88078841943f3d3547c638c5fe4167e70c_max) | 1887: 9–12 |
+| 369 | [Odpis](p369.md) | [193 R](https://photos.szukajwarchiwach.gov.pl/62112b28f15fe0a807f846bffe1b7d88078841943f3d3547c638c5fe4167e70c_max) | 1887: 9–12 |
+| 370 | [Odpis](p370.md) | [194 L](https://photos.szukajwarchiwach.gov.pl/efc51c2c880d8a456555aed02a126efb9bd5b2d7c3b34b82c43ecac9f066a3b1_max) | 1887: 13–16 |
+| 371 | [Odpis](p371.md) | [194 R](https://photos.szukajwarchiwach.gov.pl/efc51c2c880d8a456555aed02a126efb9bd5b2d7c3b34b82c43ecac9f066a3b1_max) | 1887: 13–16 |
+| 372 | [Odpis](p372.md) | [195 L](https://photos.szukajwarchiwach.gov.pl/0f8a76ba63543ce887e72b1e1e78e0b972cf188d4fd122d95695140def03934c_max) | 1887: 17–20 |
+| 373 | [Odpis](p373.md) | [195 R](https://photos.szukajwarchiwach.gov.pl/0f8a76ba63543ce887e72b1e1e78e0b972cf188d4fd122d95695140def03934c_max) | 1887: 17–20 |
+| 374 | [Odpis](p374.md) | [196 L](https://photos.szukajwarchiwach.gov.pl/1c9e28168d92f718b3dd440274a74ea7b3cc21636b71b22f6eeefa47d4ed91e5_max) | 1887: 21–24 |
+| 375 | [Odpis](p375.md) | [196 R](https://photos.szukajwarchiwach.gov.pl/1c9e28168d92f718b3dd440274a74ea7b3cc21636b71b22f6eeefa47d4ed91e5_max) | 1887: 21–24 |
+| 376 | [Odpis](p376.md) | [197 L](https://photos.szukajwarchiwach.gov.pl/479067891e9c92773cc0462523fa3058d19895e6cbd75d3e0c6480000d028636_max) | 1887: 25–28 |
+| 377 | [Odpis](p377.md) | [197 R](https://photos.szukajwarchiwach.gov.pl/479067891e9c92773cc0462523fa3058d19895e6cbd75d3e0c6480000d028636_max) | 1887: 25–28 |
+| 378 | [Odpis](p378.md) | [198 L](https://photos.szukajwarchiwach.gov.pl/22fa4b689c782119a379caf90a5630b5682241fae9785c73ea5e1d82481edbd6_max) | 1887: 29–32 |
+| 379 | [Odpis](p379.md) | [198 R](https://photos.szukajwarchiwach.gov.pl/22fa4b689c782119a379caf90a5630b5682241fae9785c73ea5e1d82481edbd6_max) | 1887: 29–32 |
+| 380 | [Odpis](p380.md) | [199 L](https://photos.szukajwarchiwach.gov.pl/1c3aff7ce3bcbd4fef280c3ddd9bfd5334633371d6038bf33622e9b1ad41f1df_max) | 1887: 33–36 |
+| 381 | [Odpis](p381.md) | [199 R](https://photos.szukajwarchiwach.gov.pl/1c3aff7ce3bcbd4fef280c3ddd9bfd5334633371d6038bf33622e9b1ad41f1df_max) | 1887: 33–36 |
+| 382 | [Odpis](p382.md) | [200 L](https://photos.szukajwarchiwach.gov.pl/afa4a1ff80ddf4078a3370e7139db278b914b139fa8ffb52264a86b874275150_max) | 1887: 37–40 |
+| 383 | [Odpis](p383.md) | [200 R](https://photos.szukajwarchiwach.gov.pl/afa4a1ff80ddf4078a3370e7139db278b914b139fa8ffb52264a86b874275150_max) | 1887: 37–40 |
