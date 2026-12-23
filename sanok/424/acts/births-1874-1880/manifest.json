@@ -1,0 +1,199 @@
+{
+  "state": "Odpis wszystkich zachowanych aktów, z zaznaczonymi miejscami niepewnymi",
+  "unit_url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570",
+  "fonds_url": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/156211",
+  "archive_scan_count": 12,
+  "transcribed_scans": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "non_entry_archive_scans": [
+    1,
+    2,
+    3,
+    12
+  ],
+  "non_entry_sources": [
+    {
+      "scan": 1,
+      "description": "karta digitalizacji",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/920cf1c93f12cee3929a668484e9e9a62284f0e1cc3023093f7708f38ec456bf_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470976&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933="
+    },
+    {
+      "scan": 2,
+      "description": "zamknięta okładka",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/79ad11be256e6b48929028a8b67a1c100ef05d9012667e64e5dda69532f3c320_mid",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470980&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933="
+    },
+    {
+      "scan": 3,
+      "description": "plansza POCZĄTEK",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/75fe73c9bf94ffc87f2d14184e701ddd575e7ab5dfd24021d80b1f40a9c97f95_min",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470978&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933="
+    },
+    {
+      "scan": 12,
+      "description": "plansza KONIEC",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/46041da2ca522fada56f6a6cd8c691e5d37d476a02d32713c3e9d1185d774a26_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470987&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933="
+    }
+  ],
+  "birth_entries": 18,
+  "certifications": 1,
+  "scans": [
+    {
+      "scan": 4,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/cbb61448a2fcd56a35319667cac1c7ddfd37aad01f9108072038400ffb91a3c7_mid",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470981&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933=",
+      "birth_entries": 0,
+      "certifications": 1,
+      "pages": [
+        {
+          "page": 1,
+          "side": "R",
+          "file": "p001.md"
+        }
+      ]
+    },
+    {
+      "scan": 5,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/5afd6eb1573e7b20a9be11e3e7a467efc53d4ef196fb42b180d85059ac837403_mid",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470979&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933=",
+      "birth_entries": 2,
+      "certifications": 0,
+      "pages": [
+        {
+          "page": 2,
+          "side": "L",
+          "file": "p002.md"
+        },
+        {
+          "page": 3,
+          "side": "R",
+          "file": "p003.md"
+        }
+      ]
+    },
+    {
+      "scan": 6,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/1ddbb6a50a4c13f0cb474b262144f16f0e258a41369970d8318c7a9a5e7b891c_mid",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470982&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933=",
+      "birth_entries": 2,
+      "certifications": 0,
+      "pages": [
+        {
+          "page": 4,
+          "side": "L",
+          "file": "p004.md"
+        },
+        {
+          "page": 5,
+          "side": "R",
+          "file": "p005.md"
+        }
+      ]
+    },
+    {
+      "scan": 7,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/c778e4787402bca16f7085dc002f100c6c7a08dde9da2521d084e1f6dd62c6a9_mid",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470983&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933=",
+      "birth_entries": 4,
+      "certifications": 0,
+      "pages": [
+        {
+          "page": 6,
+          "side": "L",
+          "file": "p006.md"
+        },
+        {
+          "page": 7,
+          "side": "R",
+          "file": "p007.md"
+        }
+      ]
+    },
+    {
+      "scan": 8,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/7a71541066f244ac0bfbce86600c6de795380289a94f09365d88d89c7e3731d9_mid",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470984&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933=",
+      "birth_entries": 2,
+      "certifications": 0,
+      "pages": [
+        {
+          "page": 8,
+          "side": "L",
+          "file": "p008.md"
+        },
+        {
+          "page": 9,
+          "side": "R",
+          "file": "p009.md"
+        }
+      ]
+    },
+    {
+      "scan": 9,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/6575306503eaafacb103df05cb00d5fe0f15efeaf89e5406ee1f379da9dc44b4_mid",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470985&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933=",
+      "birth_entries": 4,
+      "certifications": 0,
+      "pages": [
+        {
+          "page": 10,
+          "side": "L",
+          "file": "p010.md"
+        },
+        {
+          "page": 11,
+          "side": "R",
+          "file": "p011.md"
+        }
+      ]
+    },
+    {
+      "scan": 10,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/b1c6a9b458ec0b21cbd3b054713e9102267ce2a9f7affc8042419b2523c3e4cb_max",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470986&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933=",
+      "birth_entries": 1,
+      "certifications": 0,
+      "pages": [
+        {
+          "page": 12,
+          "side": "L",
+          "file": "p012.md"
+        },
+        {
+          "page": 13,
+          "side": "R",
+          "file": "p013.md"
+        }
+      ]
+    },
+    {
+      "scan": 11,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/6b74784764e447b500397a075e94b4ac43335901bc2d1c0865e6a4900f189cab_mid",
+      "viewer_url": "https://www.szukajwarchiwach.gov.pl/swa-slider/?plikid=45470988&kolekcjaid=null&jednostkaid=22425570&idjednostkipliku=22425570&liczbawszystkichskanow=12&user=null&jezyk=en_US&returnTo=https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425570&1763755230933=",
+      "birth_entries": 3,
+      "certifications": 0,
+      "pages": [
+        {
+          "page": 14,
+          "side": "L",
+          "file": "p014.md"
+        },
+        {
+          "page": 15,
+          "side": "R",
+          "file": "p015.md"
+        }
+      ]
+    }
+  ]
+}
