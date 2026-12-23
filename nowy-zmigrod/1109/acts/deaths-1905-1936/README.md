@@ -94,3 +94,25 @@ Archiwum Państwowe w Rzeszowie, Oddział w Sanoku. [Zespół 60/1109/0](https:/
 | 059 | L/R | [Odpis](p056.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/44f57ca6790e9c559afa54520cfea58d596ff8e64ecb8646d56a98c3aac9ef56_max) |
 | 060 | L/R | [Odpis](p057.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/10bee197574867c510a5e2d125daccfed2fdbd5d568633d1f7a187418f504c85_max) |
 | 061 | L/R | [Odpis](p058.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/6b712ea9caf00ff4f0ba871fa9f6e1df7dbc211083a3358bb6483de627d39130_max) |
+
+## Partia 6: skany 062–076
+
+25 stron lub kart na 15 skanach. Trzynaście aktów z 1928 i siedemnaście z 1929. Siedemnaście odsyłaczy miejscowego indeksu jest odrębnych od aktów. Na skanach 067–068 odnotowano 28 odsyłaczy do nieustalonej księgi; ich treści nie włączono do odpisu.
+
+| Skan | Strony księgi | Odpis | Źródło |
+|---:|---:|---|---|
+| 062 | L/R | [Odpis](p059.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/a0d9a4ac46dc061495b76dfe0d3b82bee0840ddeed9972a692eddbbc6509cd3b_max) |
+| 063 | L/R | [Odpis](p060.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/5eed3fa6dbd70ee4be73b4266cdf0d8d0f9a65f85f6123a6464448ba4f46f647_max) |
+| 064 | L/R | [Odpis](p061.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/d760f05ef7f35fdb3ccc370a2decce6036326cbf53a0d72e2b4f2cb749ba4576_max) |
+| 065 | L/R | [Odpis](p062.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/a25e7e213c83bdf49e4d394039a8fe00cd5c0ae7177f2f6bdb28d983d51e9af6_max) |
+| 066 | L/R | [Odpis](p063.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/61bf4633b5b51e9a8ea5d49106d260d45d94d45b1cc2e061415b70884844abbd_max) |
+| 067 | pojedyncza karta | [Odpis](p064.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/e0f2e106147f408a5e0fd0462abcaa6de4365338cb180bc3133c94f527b1469d_max) |
+| 068 | pojedyncza karta | [Odpis](p065.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/38f867dea13f4fc61901ff9f73fb48ff8ed4de2fb41d3b30bdf04541c32bc8da_max) |
+| 069 | pojedyncza karta | [Odpis](p066.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/a3352b0f83b99c0198a8c52e2b8bb236de8cdceba99d62dac913bf16349db3dd_max) |
+| 070 | pojedyncza karta | [Odpis](p067.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/3c5adfe0c6f72d528227c2eed36c980262b50a906dc1668c9b4e3af3208a474e_max) |
+| 071 | R | [Odpis](p068.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/ac47a9810d16c568d9423a676375d7011f9b20a5026d0a67887c43ff417f2a7d_max) |
+| 072 | L/R | [Odpis](p069.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/296414e9a8dac4da7ba8d3ec34f0035f3c226ef377606e72ad317c303755833e_max) |
+| 073 | L/R | [Odpis](p070.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/81d5669518a3351518f11402df9d3a6431d37dfcc15037141d389c4e9a1745dd_max) |
+| 074 | L/R | [Odpis](p071.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/84805a74a8604abb58d50f1058bffb83196b3233e725743bdd60338f96be1295_max) |
+| 075 | L/R | [Odpis](p072.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/c9dc2a2ce00a998c28b47f1fc6820b84c24425b1a28a3e60b4b3d4b8d8f4e02f_max) |
+| 076 | L/R | [Odpis](p073.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/3a4d89d943f3914e35aeb457f4d130007a06ca58ef42d163fa867328c4309484_max) |
