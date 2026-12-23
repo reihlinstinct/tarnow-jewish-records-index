@@ -154,3 +154,25 @@ Archiwum Państwowe w Rzeszowie, Oddział w Sanoku. [Zespół 60/1109/0](https:/
 | 098 | L/R | [Odpis](p095.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/511e50502c724b40a3f79709439606e3d3f69b2e5604f7bf640cdb4c9d7a7a97_max) |
 | 099 | L/R | [Odpis](p096.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/992b27983148c9d27302f8beec161233c381404ca669d6539c4a28119d6d11ed_max) |
 | 100 | L/R | [Odpis](p097.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/9afbfc4c84a07f7a46b933804916b55bda4398a4d37e7620bbaa90c8c1541017_max) |
+
+## Partia 9: skany 101–113
+
+21 stron księgi na 13 pozycjach katalogowych, w tym końcowy pusty formularz; dodatkowo opis czterech powierzchni oprawy, bez odpisu nowszych not. Jedenaście końcowych aktów z 1935 i 21 z 1936. Poświadczenie ze stycznia 1937 nie jest aktem.
+
+| Skan | Strony księgi | Odpis | Źródło |
+|---:|---:|---|---|
+| 101 | L/R | [Odpis](p098.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/979853ee68bec75a21a7f068d3eb8728ee32785ba3cbd5d473141bbda5d822e8_max) |
+| 102 | L/R | [Odpis](p099.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/ecc084f04bcc5fe877771fa2ccbe2bfef9acfa14e531373294628e384441c63b_max) |
+| 103 | L/R | [Odpis](p100.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/de98c50e25112648ce689115d44fabfdca519b82be9b0c25701ada465dbc4c04_max) |
+| 104 | L/R | [Odpis](p101.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/4591d92b23dd64c8e435718747eda6de387d1a61aad62dd01e41dae735004b4b_max) |
+| 105 | L/R | [Odpis](p102.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/a8fbd4008d05be116e0d0132ffe5dc440a05d2617b963ffb82b7071348ec80cd_max) |
+| 106 | L/R | [Odpis](p103.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/92f07815d36d5e8518812cea7f514705f38ccd86e3eba378b39e1c5765acc98d_max) |
+| 107 | L/R | [Odpis](p104.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/dc57193b83d773db92284da45211da5d28ad81308357010556c16ab3467fca75_max) |
+| 108 | L/R | [Odpis](p105.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/401c8f73543529f0733452479d5cf6c5cb3a87a77b18f3efbbb06e4a2994f033_max) |
+| 109 | L/R | [Odpis](p106.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/804dd2feccf96f8e19f14a3069dc98354ee8c5ad8bf44d7fe5b464ec4f034dac_max) |
+| 110 | L/R | [Odpis](p107.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/ac5d051028e195c34ba0bef96f24aafe32b2da15dd975c535fd44cda1f3b2df2_max) |
+| 111 | L | [Odpis](p108.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/48981b688305cf40b7a7784aaf1b08d671db37cc04ee7bf205e3e1b76d57b40c_max) |
+| 112 | L/R | [Odpis](p109.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/7d57aafc4b0c88d972af70b4bb6dc63e3f412ac744aa07eb7397a8da97ae234c_max) |
+| 113 | okładka | [Odpis](p110.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/28ce9a542417404a395cac6c7a3eefdfaef4635e643c47717c55d9af03e3e2c5_max) |
+
+Poza odpisem przejrzano początkowe pozycje [skan 1](https://photos.szukajwarchiwach.gov.pl/02dcd4ab97f051d0ef029a5beb163e054124b0e49fa8d0b05cf879010a098295_max), [skan 2](https://photos.szukajwarchiwach.gov.pl/0f372c2d125c872e556f6c5ff0976a15ad28395e07819b7acb5eecb372b0864d_max), [skan 3](https://photos.szukajwarchiwach.gov.pl/7abac46333faf82dd0f08eae06223c7c775a2981b40712d83557b6abb93f2fe1_max) (karta digitalizacyjna, okładka i pusty początek) oraz lewą kartę ochronną skanu 004. Łącznie przejrzano 113 pozycji katalogowych. Odpis opisuje 199 policzonych stron księgi (200 z lewą kartą ochronną), 246 aktów tabelarycznych i sześć wpisów prozą, 68 odsyłaczy w ustalonych indeksach oraz 28 odsyłaczy zatrzymanych do weryfikacji. Cztery powierzchnie oprawy końcowej opisano oddzielnie.
