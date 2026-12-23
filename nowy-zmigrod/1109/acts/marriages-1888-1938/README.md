@@ -199,3 +199,23 @@ Partia obejmuje 26 stron księgi na 14 skanach: sześć aktów na rozkładówkac
 | 129 | L/R | [Odpis](p126.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/a3f187a33524043723ee2742ee4b7a6a5da10d9fbce6c2d82c6b88dc1c3ec232_max) |
 | 130 | L/R | [Odpis](p127.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/3e743fa2394b6360bcbd8509b89cdb662040282449a047b0b119d178c5d5ddf6_max) |
 | 131 | L/R | [Odpis](p128.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/0418b68c940ae2030fe81e865f454aa4883d1b8266d35b3c4b9b7137dc2ac526_max) |
+
+## Partia 11: skany 132–142
+
+15 stron do końca zapisów i pięć powierzchni oprawy na 11 skanach. Szesnaście wpisów tabelarycznych z lat 1936 i 1938 oraz osobny wpis prozą o ślubie we Frankfurcie. Nie potwierdzono rocznika 1937; uszkodzonej karty tytułowej nie przypisano do tego roku.
+
+| Skan | Strony księgi | Odpis | Źródło |
+|---:|---:|---|---|
+| 132 | L/R | [Odpis](p129.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/1a7f24842e67056b1f96365ad7a43dc4efc8e5baeff22fc8cbd76a5d1438ba04_max) |
+| 133 | L/R | [Odpis](p130.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/5c107f8584846763571cb730840d2918a131a6a6d528b634d87655513ee14d2a_max) |
+| 134 | L/R | [Odpis](p131.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/ab71ff81522f79cace8b06ca2b227a0f0ac1f67f9b5a3716240d1455d182512b_max) |
+| 135 | L/R | [Odpis](p132.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/95620116b894841e32b4e125888db24dcd28b191902658754baa869716693c00_max) |
+| 136 | L/R | [Odpis](p133.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/7787aa82502dbbc30ef32b192d217875ccc4c0b9315d95cd20dd73fbbb93c840_max) |
+| 137 | R | [Odpis](p134.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/5d10d8dd89688851b2003f902c681d8233b7c60ce8a2d1d9f25754f5fd4784eb_max) |
+| 138 | L/R | [Odpis](p135.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/ef7f9530df535046b09c0e0593dc41a06b3f43461cd2db4d60a08920cb3ad1e7_max) |
+| 139 | L/R | [Odpis](p136.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/a4304a3bc1db33fe9068634132b418383f6d1226cd61d5e2e0ab81cc6cde3866_max) |
+| 140 | L/R | [Odpis](p137.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/3f8c32a978407074ee469702e204eab904d4c4062421a9a8d106dc7c6bcf7148_max) |
+| 141 | L/R | [Odpis](p138.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/577cd9c1e82401bb5815c87baf14a60adee68d43045117ea4b1417ce7e7d6449_max) |
+| 142 | okładka | [Odpis](p139.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/3634cc2d9f2f1185d36baea24741a3f05bc28fb8ef8504db1ddcd07e7ad08a1c_max) |
+
+Przejrzano też trzy początkowe pozycje poza odpisem: [skan 1](https://photos.szukajwarchiwach.gov.pl/a46e5174494e4f2a2ed0ed31a3bf81237651b849ef7c9cf6a391fbe0a66de0ec_max), [skan 2](https://photos.szukajwarchiwach.gov.pl/ca9bd83bac1f8cc83df710657b34a3f9ec3df341c45c6777740c3377920b13c4_max), [skan 3](https://photos.szukajwarchiwach.gov.pl/f736d309023b43686dcb2e69779d54545c52c5b872485f01f2c1331e611055c4_max) (karta digitalizacyjna, okładka i pusty początek). W całej jednostce: 142 pozycje katalogowe, 243 strony biegu księgi i pięć końcowych powierzchni oprawy opisanych osobno. W tabelach rozpoznano 180 różnych małżeństw (182 wystąpienia, w tym dwa dodatkowe odpisy; jeden odpis wstrzymano w partii 9). Cztery wpisy prozą o ślubach zagranicznych liczono osobno.
