@@ -61,3 +61,24 @@ Partia obejmuje 26 stron księgi na 14 skanach: sześć aktów na rozkładówkac
 | 40 | L/R | [Odpis](p037.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/322d893822ef16ad6edff97eaf82894ec3c59ce589459126eb334a2c2a71d0f9_max) |
 | 41 | L/R | [Odpis](p038.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/cdccc28d4d3ac0b876fc43bd9810af6adadf0bcf0fd8cfe47d7a3549e404119a_max) |
 | 42 | L/R | [Odpis](p039.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/496c46f6b489c92561ff00a2a8fd3ae6e06be8e6c760cc062873cfa5afe32967_max) |
+
+## Partia 4: skany 43–56
+
+22 strony lub karty na 14 skanach. Pięć aktów z lat 1908–1911. Pisma, poświadczenia i tytuły opisano osobno, bez liczenia ich jako aktów. Partię kończy wewnętrzna karta tytułowa rocznika 1914.
+
+| Skan | Strony księgi | Odpis | Źródło |
+|---:|---:|---|---|
+| 43 | R | [Odpis](p040.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/6a75131eb339039f987fccc2dc0f01d5ff06d4079b70c9a8810dd65d5d13f700_max) |
+| 44 | L/R | [Odpis](p041.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/e1f3fbb657d1bbe9c283aa9605e99106d653b0ab6fe036dfd0446a32e1fca01a_max) |
+| 45 | pojedyncza karta | [Odpis](p042.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/c2d65988764bc41fa59752e33f894a6a9156d647d1a3140d9ff4215e0dcc82f5_max) |
+| 46 | L/R | [Odpis](p043.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/2523f5e42ddd7e847e1d89b25925907ef1ebc17a55c46329bb8640c2405957b5_max) |
+| 47 | R | [Odpis](p044.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/4fe628d5c7a85117f3fc980899591f37bf793c02091c8eda6b349922196374f8_max) |
+| 48 | L/R | [Odpis](p045.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/a974ffc2c0e502ce993b5b2c341472ffdf15b0e11fab638f36182e54a16f2bf8_max) |
+| 49 | L/R | [Odpis](p046.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/659de1fbaef5778902a77870de38bdb331744803ef15cb4c5eb2f0c55a354092_max) |
+| 50 | L/R | [Odpis](p047.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/da51a6c6b5240da89e391415beae5218504e4354eb9ebe5e8d5d6aa2d78794c3_max) |
+| 51 | L/R | [Odpis](p048.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/32e54440f99326bb7e377f053f6401017c0e03e06f1215c60273a2366fc959cc_max) |
+| 52 | L/R | [Odpis](p049.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/ea1a6d4f5822ecf41392366e33b87c805bc3c7dc4de258a3d2b274bcc932a9ba_max) |
+| 53 | L/R | [Odpis](p050.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/d9062bc24262cfdce1c94f16996113b89939fbdaa5568e5686c7a11f84b38bdb_max) |
+| 54 | pojedyncza karta | [Odpis](p051.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/132c6e47a653faaaaa03f2e0920ad906a930ee70cd327f94abbe3b61b3ebb629_max) |
+| 55 | pojedyncza karta | [Odpis](p052.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/2cd4c88a8dc2e549e382a977cc49c57465a77fa024b1d601308dce8cc71a7439_max) |
+| 56 | pojedyncza karta | [Odpis](p053.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/13093cc4c83138636dc6ccf43b3b3d4b86f301cc0e669df48646181580ead6b6_max) |
