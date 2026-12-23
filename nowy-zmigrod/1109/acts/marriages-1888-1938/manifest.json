@@ -4,12 +4,12 @@
   "fonds": "60/1109/0",
   "fonds_url": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/157071",
   "unit_url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/36660794",
-  "batch": 7,
-  "physical_pages": 158,
-  "indexed_scan_positions": 91,
-  "identified_marriage_acts": 83,
+  "batch": 8,
+  "physical_pages": 181,
+  "indexed_scan_positions": 104,
+  "identified_marriage_acts": 109,
   "visible_numbered_page_range_complete": false,
-  "next_scan": 95,
+  "next_scan": 108,
   "pages": [
     {
       "page": 1,
@@ -1017,7 +1017,151 @@
       "path": "p091.md",
       "rows": 2,
       "section_year": 1926
+    },
+    {
+      "page": 92,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 95,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/7800aea4d1950a07451d024f80f7a2f5d7da1e834e0c688e2726974fcc2cd42c_max",
+      "path": "p092.md",
+      "rows": 0,
+      "section_year": null
+    },
+    {
+      "page": 93,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 96,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/9da45650549b01ba77e7b1891bceb0914cc6d2ee69d538a291c3ce585fdf5ef8_max",
+      "path": "p093.md",
+      "rows": 3,
+      "section_year": 1927
+    },
+    {
+      "page": 94,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 97,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/b368ef13d1d92bc7d4478362e707a494b31884d50142fa15ff325c9601bf6b6c_max",
+      "path": "p094.md",
+      "rows": 4,
+      "section_year": 1927
+    },
+    {
+      "page": 95,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 98,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/39d6fa33ecd265219c9204657a61563f50d224852dd47173e69f7ee4e17d31ea_max",
+      "path": "p095.md",
+      "rows": 1,
+      "section_year": 1927
+    },
+    {
+      "page": 96,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 99,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/f270e6dcd880f4ce5aaae606211edcb87a30de04fcea1d7f362b9050c735475c_max",
+      "path": "p096.md",
+      "rows": 0,
+      "section_year": null
+    },
+    {
+      "page": 97,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 100,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/715901a719c911ffdf0ae7b0d579efbb3939b0f1a84b6ac579299f19151aa291_max",
+      "path": "p097.md",
+      "rows": 4,
+      "section_year": 1928
+    },
+    {
+      "page": 98,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 101,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/c88658c307232d85e3476f1b09b364cfd2aed90539bb870a9788f6eb73c746c0_max",
+      "path": "p098.md",
+      "rows": 4,
+      "section_year": 1928
+    },
+    {
+      "page": 99,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 102,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/7892bacce0db0a655911517fa957c5d0679e608c63a8caf4698eb18458a47fc5_max",
+      "path": "p099.md",
+      "rows": 3,
+      "section_year": 1928
+    },
+    {
+      "page": 100,
+      "physical": true,
+      "register_faces": 1,
+      "scan": 103,
+      "scan_side": "pojedyncza karta",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/d118dd41d5a3ef92cc192c9afab22bf4c594386c0e5e1776725544630729b6e2_max",
+      "path": "p100.md",
+      "rows": 0,
+      "section_year": null
+    },
+    {
+      "page": 101,
+      "physical": true,
+      "register_faces": 1,
+      "scan": 104,
+      "scan_side": "pojedyncza karta",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/dd08d8508451a8c9082ddbfce25e60619de045fc2d41ce0bf7a8b365cce0901e_max",
+      "path": "p101.md",
+      "rows": 0,
+      "section_year": null,
+      "index_rows": 7
+    },
+    {
+      "page": 102,
+      "physical": true,
+      "register_faces": 1,
+      "scan": 105,
+      "scan_side": "pojedyncza karta",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/9b1c644969d7f900c4465356d56253ec6c426e63816dd550941822eec48d6387_max",
+      "path": "p102.md",
+      "rows": 0,
+      "section_year": null
+    },
+    {
+      "page": 103,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 106,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/c2fd90b5e2931f8c6d8aa20dedfc2f015db7c1179a3f4f8a54f082434ec76520_max",
+      "path": "p103.md",
+      "rows": 4,
+      "section_year": 1929
+    },
+    {
+      "page": 104,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 107,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/80b13138cf93c8257cd32bd366c1f9b59cbdc4fc97d6f89d34298f4a38171150_max",
+      "path": "p104.md",
+      "rows": 3,
+      "section_year": 1929
     }
   ],
-  "act_occurrences": 85
+  "act_occurrences": 111
 }

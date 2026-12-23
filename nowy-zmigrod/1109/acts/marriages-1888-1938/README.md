@@ -141,3 +141,23 @@ Partia obejmuje 26 stron księgi na 14 skanach: sześć aktów na rozkładówkac
 | 92 | L/R | [Odpis](p089.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/cc9354975cd63fc15c7c0d4c6f99659fabbdb8c2826bc90c500b901046a4dbbc_max) |
 | 93 | L/R | [Odpis](p090.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/f6fd623e54d69705d4d970e5433cd7e49aea627eb9d52cc2f2922059ad1b3d44_max) |
 | 94 | L/R | [Odpis](p091.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/7febb0a4c035a130e0cab1d5dc57cb115152b37a4be7a3f5a07ab9d2cb5ea3ee_max) |
+
+## Partia 8: skany 95–107
+
+23 strony lub karty na 13 skanach. Dwadzieścia sześć aktów z lat 1927–1929. Siedem odsyłaczy w indeksie 1929 nie zwiększa liczby aktów. Niezgodnego roku w ostatnim wierszu indeksu nie uzgodniono z treścią aktu. Uwagi odczytano częściowo.
+
+| Skan | Strony księgi | Odpis | Źródło |
+|---:|---:|---|---|
+| 95 | L/R | [Odpis](p092.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/7800aea4d1950a07451d024f80f7a2f5d7da1e834e0c688e2726974fcc2cd42c_max) |
+| 96 | L/R | [Odpis](p093.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/9da45650549b01ba77e7b1891bceb0914cc6d2ee69d538a291c3ce585fdf5ef8_max) |
+| 97 | L/R | [Odpis](p094.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/b368ef13d1d92bc7d4478362e707a494b31884d50142fa15ff325c9601bf6b6c_max) |
+| 98 | L/R | [Odpis](p095.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/39d6fa33ecd265219c9204657a61563f50d224852dd47173e69f7ee4e17d31ea_max) |
+| 99 | L/R | [Odpis](p096.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/f270e6dcd880f4ce5aaae606211edcb87a30de04fcea1d7f362b9050c735475c_max) |
+| 100 | L/R | [Odpis](p097.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/715901a719c911ffdf0ae7b0d579efbb3939b0f1a84b6ac579299f19151aa291_max) |
+| 101 | L/R | [Odpis](p098.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/c88658c307232d85e3476f1b09b364cfd2aed90539bb870a9788f6eb73c746c0_max) |
+| 102 | L/R | [Odpis](p099.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/7892bacce0db0a655911517fa957c5d0679e608c63a8caf4698eb18458a47fc5_max) |
+| 103 | pojedyncza karta | [Odpis](p100.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/d118dd41d5a3ef92cc192c9afab22bf4c594386c0e5e1776725544630729b6e2_max) |
+| 104 | pojedyncza karta | [Odpis](p101.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/dd08d8508451a8c9082ddbfce25e60619de045fc2d41ce0bf7a8b365cce0901e_max) |
+| 105 | pojedyncza karta | [Odpis](p102.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/9b1c644969d7f900c4465356d56253ec6c426e63816dd550941822eec48d6387_max) |
+| 106 | L/R | [Odpis](p103.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/c2fd90b5e2931f8c6d8aa20dedfc2f015db7c1179a3f4f8a54f082434ec76520_max) |
+| 107 | L/R | [Odpis](p104.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/80b13138cf93c8257cd32bd366c1f9b59cbdc4fc97d6f89d34298f4a38171150_max) |
