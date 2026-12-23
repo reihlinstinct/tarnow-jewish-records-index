@@ -181,3 +181,21 @@ Partia obejmuje 26 stron księgi na 14 skanach: sześć aktów na rozkładówkac
 | 118 | L/R | [Odpis](p115.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/b1adc5d8f67eb157969d8cb4e3bd5f430eb2dd84f4a95f4793de90d5bcbeb941_max) |
 | 119 | L/R | [Odpis](p116.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/bfc15fd1d257dee04fdc9b844034e0476dbd1a3f7316f6c13da2d71c7eb71576_max) |
 | 120 | L/R | [Odpis](p117.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/a5714c8941935ecd4932f74235692f559bfa09114cfca8e5f207a8f463402cc7_max) |
+
+## Partia 10: skany 121–131
+
+21 stron na 11 skanach. W tabelach jest 28 wpisów z lat 1933–1935. Ocalałe miejsca pisma przy uszkodzonych marginesach zostawiono bez uzupełnień. Zamknięcia i poświadczenia nie są datami zaślubin.
+
+| Skan | Strony księgi | Odpis | Źródło |
+|---:|---:|---|---|
+| 121 | L/R | [Odpis](p118.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/b8d4857f8918f6a7a839fbf4c163bcc47cb6be76955bc799e5100351d79888a1_max) |
+| 122 | L/R | [Odpis](p119.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/702f4db8b7559ee721385333518d843c191c56d19ea168a474bd580b34ba1fd6_max) |
+| 123 | L/R | [Odpis](p120.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/ae047e36e8e32cfec339c6c9aa7d172ac6c9a92c94d88902c1f10eeae1e9a974_max) |
+| 124 | L/R | [Odpis](p121.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/749a7a98ac1f0dfce03389427684941d6030ba5ef698dccc5e22916c3fdcae36_max) |
+| 125 | L/R | [Odpis](p122.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/9799739f4db7b4bef30a6aa7aa545513c197343df0a22fed3f6519fe220f64f6_max) |
+| 126 | L/R | [Odpis](p123.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/377fca1892508d83c458314b359aa02092ea80340a0bd2b7cf05ad107f139d20_max) |
+| 127 | R | [Odpis](p124.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/17c2e13d2a6d968d89365425fd63d99176d6025c5093c86c44ebc9215d8e4309_max) |
+| 128 | L/R | [Odpis](p125.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/2fcc731cb64ca66ab9ee3089a290316885b33da981cbbb94dd86788724d01f41_max) |
+| 129 | L/R | [Odpis](p126.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/a3f187a33524043723ee2742ee4b7a6a5da10d9fbce6c2d82c6b88dc1c3ec232_max) |
+| 130 | L/R | [Odpis](p127.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/3e743fa2394b6360bcbd8509b89cdb662040282449a047b0b119d178c5d5ddf6_max) |
+| 131 | L/R | [Odpis](p128.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/0418b68c940ae2030fe81e865f454aa4883d1b8266d35b3c4b9b7137dc2ac526_max) |

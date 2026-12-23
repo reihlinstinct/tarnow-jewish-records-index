@@ -4,12 +4,12 @@
   "fonds": "60/1109/0",
   "fonds_url": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/157071",
   "unit_url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/36660794",
-  "batch": 9,
-  "physical_pages": 207,
-  "indexed_scan_positions": 117,
-  "identified_marriage_acts": 136,
+  "batch": 10,
+  "physical_pages": 228,
+  "indexed_scan_positions": 128,
+  "identified_marriage_acts": 164,
   "visible_numbered_page_range_complete": false,
-  "next_scan": 121,
+  "next_scan": 132,
   "pages": [
     {
       "page": 1,
@@ -1306,9 +1306,130 @@
       "path": "p117.md",
       "rows": 1,
       "section_year": 1932
+    },
+    {
+      "page": 118,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 121,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/b8d4857f8918f6a7a839fbf4c163bcc47cb6be76955bc799e5100351d79888a1_max",
+      "path": "p118.md",
+      "rows": 0,
+      "section_year": null
+    },
+    {
+      "page": 119,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 122,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/702f4db8b7559ee721385333518d843c191c56d19ea168a474bd580b34ba1fd6_max",
+      "path": "p119.md",
+      "rows": 4,
+      "section_year": 1933
+    },
+    {
+      "page": 120,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 123,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/ae047e36e8e32cfec339c6c9aa7d172ac6c9a92c94d88902c1f10eeae1e9a974_max",
+      "path": "p120.md",
+      "rows": 3,
+      "section_year": 1933
+    },
+    {
+      "page": 121,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 124,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/749a7a98ac1f0dfce03389427684941d6030ba5ef698dccc5e22916c3fdcae36_max",
+      "path": "p121.md",
+      "rows": 0,
+      "section_year": null
+    },
+    {
+      "page": 122,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 125,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/9799739f4db7b4bef30a6aa7aa545513c197343df0a22fed3f6519fe220f64f6_max",
+      "path": "p122.md",
+      "rows": 4,
+      "section_year": 1934
+    },
+    {
+      "page": 123,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 126,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/377fca1892508d83c458314b359aa02092ea80340a0bd2b7cf05ad107f139d20_max",
+      "path": "p123.md",
+      "rows": 2,
+      "section_year": 1934
+    },
+    {
+      "page": 124,
+      "physical": true,
+      "register_faces": 1,
+      "scan": 127,
+      "scan_side": "R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/17c2e13d2a6d968d89365425fd63d99176d6025c5093c86c44ebc9215d8e4309_max",
+      "path": "p124.md",
+      "rows": 0,
+      "section_year": null
+    },
+    {
+      "page": 125,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 128,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/2fcc731cb64ca66ab9ee3089a290316885b33da981cbbb94dd86788724d01f41_max",
+      "path": "p125.md",
+      "rows": 4,
+      "section_year": 1935
+    },
+    {
+      "page": 126,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 129,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/a3f187a33524043723ee2742ee4b7a6a5da10d9fbce6c2d82c6b88dc1c3ec232_max",
+      "path": "p126.md",
+      "rows": 4,
+      "section_year": 1935
+    },
+    {
+      "page": 127,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 130,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/3e743fa2394b6360bcbd8509b89cdb662040282449a047b0b119d178c5d5ddf6_max",
+      "path": "p127.md",
+      "rows": 4,
+      "section_year": 1935
+    },
+    {
+      "page": 128,
+      "physical": true,
+      "register_faces": 2,
+      "scan": 131,
+      "scan_side": "L/R",
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/0418b68c940ae2030fe81e865f454aa4883d1b8266d35b3c4b9b7137dc2ac526_max",
+      "path": "p128.md",
+      "rows": 3,
+      "section_year": 1935
     }
   ],
-  "act_occurrences": 138,
+  "act_occurrences": 166,
   "foreign_marriage_rows": 3,
   "withheld_table_rows": 1
 }
