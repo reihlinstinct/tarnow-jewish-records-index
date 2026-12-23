@@ -25,6 +25,6 @@ pages: [31, 32]
 | 10. | Josef Elia Roth urodzony w Felszowie [?] kupiec zamieszkały w Krośnie syn Jutty Rifki Roth pryw w Starym Samborze | 27; 7 | wolny | Lea Goldman urodzona w Sztetlunku [?] córka Sary Goldman i Samuela Führera rabin w Krośnie | 27; 3 | wolna | 20; 4; 1923; Krosno | Samuel Führer rabin w Krośnie | Kiwe Hemerling kand. rabina; Elias Johannes pryw w Krośnie | I Metr. urodz. narz.; II „ „ narzecz; III Donies. rabina |
 | 11. | Jakób Bosak urodzony w Krakowie kup zam w Krośnie syn Zacharjasza Bosaka i Rifki z domu Bleicher kup. w Krakowie | 29; 2 | wolny | Eli Westreich urodzona w Dębicach córka Feiwla Westreicha i Blumy Sury z domu Bidner szynkarz w Krośnie | 24; 6 | wolna | 20; 5; 1923; Krosno | Samuel Führer rabin w Krośnie | Chaskel Schlanger kup; Elias Johanes pryw w Krośnie | I Metr. urodz. narz; II „ „ narzecz; III Zezw. St. miasto Kraków; IV Donies. rabina |
 
-### Wpis nr 12
+### Późniejsza adnotacja
 
-Wskutek polecenia tut. Starostwa z dnia 24 Kwietnia 1923 L 12304/3 i reskryptu Województwa Lwowskiego z dnia 29 marca 1923 L 1480/II/2 [?] wpisuje co następuje. Isak Altholz syn Leiby Altholza i Estery ur. Lembig [?] zawarł związek małżeński z Brandlą Propker [?] córką Esry Propker [?] i Estery ur. Altholz w Kopytowej w roku 1892.
+*[Późniejsza adnotacja obecna na skanie; tekst pominięty.]*
