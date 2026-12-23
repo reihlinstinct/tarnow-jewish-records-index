@@ -41,3 +41,23 @@ Partia obejmuje 26 stron księgi na 14 skanach: sześć aktów na rozkładówkac
 | 27 | L/R | [Odpis](p024.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/2a28bf6f2a062d5b57a3b54191ab16bd5833cf03ad7280bbe6f2452c28c8fb00_max) |
 | 28 | L/R | [Odpis](p025.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/dc11ff5d3111ed21527217075149ff96039f8ac0291de64ad82bb7190123b7e1_max) |
 | 29 | L/R | [Odpis](p026.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/0aa31b95fa76229af6e7f2788d55404575c0c29dca8f233371503c1481b5d7d9_max) |
+
+## Partia 3: skany 30–42
+
+20 stron lub kart na 13 skanach. Cztery małżeństwa z lat 1905–1907 w pięciu zapisach, w tym drugi odpis aktu 1/1905. Dwie powierzchnie okładkowe nie wchodzą do tej liczby. Późniejsze korekty wskazano osobno bez włączania ich treści do odpisu. Tytuł rocznika 1908 na skanie 42 nie zawiera aktu.
+
+| Skan | Strony księgi | Odpis | Źródło |
+|---:|---:|---|---|
+| 30 | pojedyncza karta | [Odpis](p027.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/6c600020b91504ffeb5e554a231f3a02d6eef441aa7275f2d035456f1a31ef40_max) |
+| 31 | R | [Odpis](p028.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/4610c99f3b9c1c90d7a3a5fe32d04343a95f682b3c93c6143d6d1d79e197e151_max) |
+| 32 | L/R | [Odpis](p029.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/0585d5db1a368b1c093ce025a7599ab655335863e59271076f9ce89e4d010b38_max) |
+| 33 | pojedyncza karta | [Odpis](p030.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/9cd3e169ca0e30252bdcbb721c253015f93437a2c4073feb032496197bb90fcd_max) |
+| 34 | pojedyncza karta | [Odpis](p031.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/894bc2106e1170417d42f066f14e953ff3b9bb3e893387a2f1bc39e26059da20_max) |
+| 35 | pojedyncza karta | [Odpis](p032.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/4b8e02b3f7832dd730cc2c30440b28b5a2b0c32066d4e90371f29bb3543c8be6_max) |
+| 36 | R | [Odpis](p033.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/4d120a937ea3ff7e855cd920b4658b191833b1dcb2db975370301fe582c31da6_max) |
+| 37 | L/R | [Odpis](p034.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/daa7ed0461b5a31be0e3b234d05b4abadea125bd8a397b37d15f37cc6b8ece57_max) |
+| 38 | L/R | [Odpis](p035.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/0d94a89474123b923a9c889d5c9304c1d946c6b87bd457d1350c42aac6c3d9e5_max) |
+| 39 | L/R | [Odpis](p036.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/ea840ca60d1752a590c7ee069eadc635316200b75e7e1e5bb8c9b3fa08d01914_max) |
+| 40 | L/R | [Odpis](p037.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/322d893822ef16ad6edff97eaf82894ec3c59ce589459126eb334a2c2a71d0f9_max) |
+| 41 | L/R | [Odpis](p038.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/cdccc28d4d3ac0b876fc43bd9810af6adadf0bcf0fd8cfe47d7a3549e404119a_max) |
+| 42 | L/R | [Odpis](p039.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/496c46f6b489c92561ff00a2a8fd3ae6e06be8e6c760cc062873cfa5afe32967_max) |
