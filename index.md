@@ -20,6 +20,10 @@ Verbatim act transcriptions from the Trauungs-Matrix, Blatt 75:
 
 - [Scan 138, entries 57–58](dukla/1164/acts/certyfikaty-przynaleznosci-1906-1927/scan-138.html). Partial transcription of exactly two 1926 citizenship/municipal-affiliation certificate entries (57–58), scan 138 of the 1906–1927 protocol. State Archives in Rzeszów, Sanok Branch; shelfmark 60/1164/0/1/2, unit 22557793. The excerpt is not included in surname search.
 
+## Dukla death register (1918)
+
+- [Official archive catalogue, unit 38662388](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/38662388#odsylacz_opis): 1918 printed range pp. 93–113 verified against the original scans: index pp. 93–96 (viewer scans 50–52), duplicate-register title p. 97 (scan 52), and 31 death entries pp. 98–113 (scans 53–60). Catalogue-only reference; this change adds no transcription of the register.
+
 ## Deaths index 1877-1899 (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, 33/276/0/-/79)
 
 Browse by surname: [surname index](surnames/) - one page per surname with years, act numbers and scan links.
