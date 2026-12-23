@@ -24,7 +24,7 @@ pages: [6, 7]
 
 | Liczba bieżąca | Urodzenia (dzień; miesiąc; rok; miejsce; nr domu) | Obrzezania lub nadania imienia (dzień; miesiąc; rok; miejsce; nr domu) | Imię; płeć | Ślubne, rzekomo ślubne lub nieślubne | Ojciec |
 | --- | --- | --- | --- | --- | --- |
-| 46 | 21; Styczeń; 1915; Rzeszow; 7 [dopisek w polu miejsca: Boguchwała] | 23; Styczeń; 1915; Rzeszow; w bożnicy | Chawa; żeńska | ślubne | Hersch Goldblatt żonaty handlarz w Boguchwale |
+| 46 | 21; Styczeń; 1915; ~~Rzeszow~~; 7 [Niepewna warstwa poprawki w polu miejsca urodzenia; bez odpisu, zob. skan.] | 23; Styczeń; 1915; Rzeszow; w bożnicy | Chawa; żeńska | ślubne | Hersch Goldblatt żonaty handlarz w Boguchwale |
 | 47 | 25; Kwiecień; 1915; Rzeszow; ul. Skromskiego [?] l. 8 | 1; Maj; 1915; Rzeszow; ul. Skromskiego [?] l. 8 | Samuel; męska | ślubne | Feiwel Perlberg żonaty, kupiec w Żabnie |
 | 48 | 23; Październik; 1915; Rzeszow; Rynek l. 23 | 30; Październik; 1915; Rzeszow; Beth-Hamydrosz | Natalia; żeńska | ślubne | Israel Mann żonaty, kupiec w Tarnowie |
 | 49 | 24; Październik; 1915; Cierpisz ad Rzeszow; 2 | 31; Październik; 1915; Cierpisz Dolny; 2 | Chaim Uscher Wolf; tr. im [?]; męska | ślubne | Mendel Kirschenblüth recte Rosiner; żonaty dzierżawca folwarku w Cierpiszu |

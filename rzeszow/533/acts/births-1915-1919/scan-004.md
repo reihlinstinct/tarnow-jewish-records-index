@@ -28,7 +28,7 @@ pages: [1]
 > izraelickiego okręgu metrykalnego w Rzeszowie, za\
 > wierającej [?] 318 stronic, dnia dzisiejszego nicią przeszytą\
 > i pieczęcią urzędową zaopatrzoną została.\
-> W Rzeszowie d. ~~8. września 1916 [?]~~ [nad skreśleniem: 13. stycznia 917.]\
+> W Rzeszowie d. ~~8. września 1916 [?]~~ [Niepewna warstwa poprawki nad skreśleniem daty; bez odpisu, zob. skan.]\
 > Kierownik c. k. Starostwa\
 > [pieczęć; podpis nieczytelny]
 > Z Bogiem
