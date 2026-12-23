@@ -20,3 +20,22 @@ Tekst odpisano w języku zapisu. Późniejsze dopiski oraz zapisy o niepewnej wa
 | 013 | [18, 19] | 4 | [Odpis](scan-013.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/f4eb6e82a0b8df7b5528b24892620be1afea1a23bf733bf88a68cf38977509ef_mid) |
 | 014 | [20, 21] | 4 | [Odpis](scan-014.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/35b970936ad78ddfe11d7db481e45fd0103be173c529bb85887f88b6be83963f_mid) |
 | 015 | [22, 23] | 4 | [Odpis](scan-015.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/f3a408f7042585af93e9e990992b8d17a7d2872ee7898a0ca0784107df6389f1_mid) |
+
+## Część 2: skany 016–027
+
+Druga część obejmuje strony 24–44: 20 stron z aktami oraz osobną wklejkę na stronie 28, bez dodatkowego aktu. Obejmuje 40 kolejnych aktów w części 1916, pozycje 13–52. Skany 017 i 018 zawierają lewe i prawe rubryki tych samych czterech aktów. Późniejszy zapis na wklejce oznaczono bez odpisu. Łącznie obie części obejmują 88 aktów urodzenia.
+
+| Skan | Strony | Akty urodzenia | Źródło |
+|---|---|---:|---|
+| 016 | [24, 25] | 4 | [Odpis](scan-016.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/a55cff19bf3d04e00f6e53fb7537ae6438edd7d370c8c1351fc0bedd2abd0aaa_mid) |
+| 017 | [26] | 4 | [Odpis](scan-017.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/18824cfa5858cb7dd9c351e0b7ad6a8024096fc695e07062108a8067a906041d_mid) |
+| 018 | [27] | 0 (ciąg dalszy skanu 017) | [Odpis](scan-018.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/516eab67f895cb396cc5940e13c2f34fb5b2af465e585a5506ddc86ac0991261_mid) |
+| 019 | [28] | 0 | [Odpis](scan-019.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/09fa738322dfc6a163f744ba5beb5fdebdda8f3f1be9859cb6a006e4af386678_mid) |
+| 020 | [29, 30] | 4 | [Odpis](scan-020.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/196ac98114eb70e5c38c4c02bc69403920db1b0f7f8cc9c04e02354d531de811_mid) |
+| 021 | [31, 32] | 4 | [Odpis](scan-021.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/b4c4523034f5fceabab9876935eecef111176f65534f3e55a326f0b85709b67b_mid) |
+| 022 | [33, 34] | 4 | [Odpis](scan-022.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/ce9af3800b07f6742b04922d6ce7535ee312aad0aa62311ad4ba98258c1788e7_mid) |
+| 023 | [35, 36] | 4 | [Odpis](scan-023.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/21a8de30605995ea54fda259d84b4c5897dc555aa8f27779204fee6d00cf3475_mid) |
+| 024 | [37, 38] | 4 | [Odpis](scan-024.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/bc3b1d72dd4919159689b49e2d350a8ed090e007981aeb0a91c989571c0d3a37_mid) |
+| 025 | [39, 40] | 4 | [Odpis](scan-025.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/55e5bcbfa989782654d369d37fbf12f032aaaedae745d3d4cd63c6ea683c5c50_mid) |
+| 026 | [41, 42] | 4 | [Odpis](scan-026.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/17f3b7b061a106636d332d366b87cc2028baec528bde073d15bff9788d4e38f9_mid) |
+| 027 | [43, 44] | 4 | [Odpis](scan-027.md) · [Skan archiwalny](https://photos.szukajwarchiwach.gov.pl/4e258e728b723d1ff174eb6cf46b4771c4e53ef253905a41c76d26ead17d6843_mid) |
