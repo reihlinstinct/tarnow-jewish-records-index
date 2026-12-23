@@ -19,3 +19,21 @@ Archiwum Państwowe w Rzeszowie, Oddział w Sanoku. [Zespół 60/1109/0](https:/
 | 012 | L/R | [Odpis](p009.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/b6060dbb90dc3812d2ea7d621a392fb4e8220b1fb1db523583e0cfc6e572bfcd_max) |
 | 013 | L/R | [Odpis](p010.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/26dd4f4a8c112bd0ce2c15009645af87cd551352a030c2631851209984a5ad29_max) |
 | 014 | L/R | [Odpis](p011.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/d0dc5571764b127b6a507569d141767683d958092a9e4c0448c2b6a378451f29_max) |
+
+## Partia 2: skany 015–025
+
+22 strony na 11 skanach. Z rocznika 1920: 14 pozycji tabelarycznych i trzy odrębne wpisy prozą. Z rocznika 1921: pierwszych 16 wpisów tabelarycznych. Daty karty oględzin, zgonu i pogrzebu pozostają odrębnymi polami. W odpisie Ż = Żmigród.
+
+| Skan | Strony księgi | Odpis | Źródło |
+|---:|---:|---|---|
+| 015 | L/R | [Odpis](p012.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/1de8a7c6e516bf7ea44f65b757a8510039cc1f29a290078adbe75ccdf5f08cd2_max) |
+| 016 | L/R | [Odpis](p013.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/db1789f280d9f707a28c39fa8186fcd6b4111252ca6ac066ec67762c63884f96_max) |
+| 017 | L/R | [Odpis](p014.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/b5cc5e74d93dfbc5a0afdc07e5343de4a309b9c622ec95d4d945e1aa253e46fd_max) |
+| 018 | L/R | [Odpis](p015.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/95303ecfcf60d31ef8d2e9c1e55445130ce87aac2a5d235121e768c970dc3a4e_max) |
+| 019 | L/R | [Odpis](p016.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/49e5993e3458d41d6bc50c5efc0db5933c89ab75b422b6c9d14c82fe085aa9c7_max) |
+| 020 | L/R | [Odpis](p017.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/4a8853a2dde75581133caf6035bf358f10e3df50108f092c2cd4c085d3b6653a_max) |
+| 021 | L/R | [Odpis](p018.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/0568d1e5a36070596ff9d9a4787dcf6ff9048d5acde8a3b4d0c2b358dd7c257e_max) |
+| 022 | L/R | [Odpis](p019.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/1541c211e3cddeafc1f89cbaf444a7018383126307f345c71330925c7910e101_max) |
+| 023 | L/R | [Odpis](p020.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/0fd4f952110a5494801258985578c9d847bcc36bb1a0cade462173f797228fab_max) |
+| 024 | L/R | [Odpis](p021.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/13804e09896e4ae7a4da60cbb946e4708d3f892b3698d8634e448d31b2b4cc23_max) |
+| 025 | L/R | [Odpis](p022.md) | [Skan archiwum](https://photos.szukajwarchiwach.gov.pl/e6fcd24d8bba20e4bc7ba75cfcc89fb6fda2fd91bccef3094aae0728c8790b59_max) |
