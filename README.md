@@ -16,6 +16,10 @@ Source: Archiwum Narodowe w Krakowie, Oddział w Tarnowie, Akta stanu cywilnego 
 
 [Dukla certificate protocol, scan 138](dukla/1164/acts/certyfikaty-przynaleznosci-1906-1927/scan-138.md). Partial transcription of exactly two 1926 citizenship/municipal-affiliation certificate entries (57–58), scan 138 of the 1906–1927 protocol. State Archives in Rzeszów, Sanok Branch; shelfmark 60/1164/0/1/2, unit 22557793. The excerpt is not included in surname search.
 
+## Sanok birth register (1864–1873)
+
+[Sanok birth register, archival unit 60/424/0/-/1](sanok/424/acts/births-1864-1873/README.md). Source-language transcription of 15 surviving retrospective birth entries on 14 numbered pages, plus a separate certification. The register is not a complete list of births in Sanok.
+
 ## Site features
 
 The Pages site adds on top of the raw Markdown: a table guide on every scan and surname page giving the register's labels in the original language (Polish for this register, German for future German registers), English and Hebrew, with lang attributes for screen readers, and a client-side name search (search-index.json, generated, no external service).
