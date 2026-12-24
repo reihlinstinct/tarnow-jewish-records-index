@@ -1,0 +1,598 @@
+{
+  "unit": 22425574,
+  "unit_url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22425574",
+  "inventory_url": "https://www.szukajwarchiwach.gov.pl/o/pliki-api/pliki/jednostka/22425574/0/999999",
+  "marriages_by_year": {
+    "1890": 3,
+    "1891": 3,
+    "1894": 2,
+    "1895": 1,
+    "1896": 4,
+    "1897": 2,
+    "1898": 1,
+    "1899": 5,
+    "1900": 12,
+    "1901": 5,
+    "1902": 8,
+    "1903": 7,
+    "1904": 3,
+    "1905": 8,
+    "1906": 8
+  },
+  "numbered_entries": 72,
+  "surviving_entries": 72,
+  "cancelled_numbered_entries": 0,
+  "provisional_numbers_without_act": 1,
+  "scans": [
+    {
+      "scan": 5,
+      "archive_image_id": 45471122,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/e181f736c4caf131f07d2216656472fa6694e4348acac62249084c3fba2c2282_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1890,
+      "numbered_entries": [
+        1,
+        2,
+        3
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 2,
+          "side": "L",
+          "file": "p002.md"
+        },
+        {
+          "page": 3,
+          "side": "R",
+          "file": "p003.md"
+        }
+      ]
+    },
+    {
+      "scan": 6,
+      "archive_image_id": 45471121,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/695846d3f386870725b27db57961dbb87276633aad460d9d7cb888b537582a58_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1891,
+      "numbered_entries": [
+        1,
+        2,
+        3
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 4,
+          "side": "L",
+          "file": "p004.md"
+        },
+        {
+          "page": 5,
+          "side": "R",
+          "file": "p005.md"
+        }
+      ]
+    },
+    {
+      "scan": 7,
+      "archive_image_id": 45471123,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/9c672f2a1acd4476f4b0a66d7a4da8eeda4c3ecc663b1404a5bdbaf85a456350_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1894,
+      "numbered_entries": [
+        1,
+        2
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 6,
+          "side": "L",
+          "file": "p006.md"
+        },
+        {
+          "page": 7,
+          "side": "R",
+          "file": "p007.md"
+        }
+      ]
+    },
+    {
+      "scan": 8,
+      "archive_image_id": 45471124,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/ec4781c9c78940f0bb9625560ab0b32def3b49c46fa511dab4f5cfcb637796f7_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1895,
+      "numbered_entries": [
+        1
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 8,
+          "side": "L",
+          "file": "p008.md"
+        },
+        {
+          "page": 9,
+          "side": "R",
+          "file": "p009.md"
+        }
+      ]
+    },
+    {
+      "scan": 9,
+      "archive_image_id": 45471126,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/6796d834fa443396ce9bd80877c3a975e9547b6ee142c9e922a575acd8cf32db_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1896,
+      "numbered_entries": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 10,
+          "side": "L",
+          "file": "p010.md"
+        },
+        {
+          "page": 11,
+          "side": "R",
+          "file": "p011.md"
+        }
+      ]
+    },
+    {
+      "scan": 10,
+      "archive_image_id": 45471125,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/629384257dfc8807b6d74cb33136f2bc92eb4a596321a04211ae008dacb1964c_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1897,
+      "numbered_entries": [
+        1,
+        2
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 12,
+          "side": "L",
+          "file": "p012.md"
+        },
+        {
+          "page": 13,
+          "side": "R",
+          "file": "p013.md"
+        }
+      ]
+    },
+    {
+      "scan": 11,
+      "archive_image_id": 45471128,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/a8c66a0db0740be5afb551a885ed42a8ee71a184d5cfd67af331bd6f9f9ef945_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1898,
+      "numbered_entries": [
+        1
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 14,
+          "side": "L",
+          "file": "p014.md"
+        },
+        {
+          "page": 15,
+          "side": "R",
+          "file": "p015.md"
+        }
+      ]
+    },
+    {
+      "scan": 12,
+      "archive_image_id": 45471127,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/c4ba0d4df1c427eefa5dd7452ad4ba4beeabf43694e8fe9150565c8b2f0bc887_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1899,
+      "numbered_entries": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 16,
+          "side": "L",
+          "file": "p016.md"
+        },
+        {
+          "page": 17,
+          "side": "R",
+          "file": "p017.md"
+        }
+      ]
+    },
+    {
+      "scan": 13,
+      "archive_image_id": 45471130,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/7a5b63a88f7eea98f673c880855907d4042fa87dbfae61562a450a45c513c525_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1900,
+      "numbered_entries": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 18,
+          "side": "L",
+          "file": "p018.md"
+        },
+        {
+          "page": 19,
+          "side": "R",
+          "file": "p019.md"
+        }
+      ]
+    },
+    {
+      "scan": 14,
+      "archive_image_id": 45471129,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/99b6e7e0afce907a8b6a261e5a269504e2095e081973cc6e36874884f6ca1239_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1900,
+      "numbered_entries": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 20,
+          "side": "L",
+          "file": "p020.md"
+        },
+        {
+          "page": 21,
+          "side": "R",
+          "file": "p021.md"
+        }
+      ]
+    },
+    {
+      "scan": 15,
+      "archive_image_id": 45471131,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/e63b439f0cb296ad0dd34e456f11b577cb2bc63e7f1de55019d80b1c10440c3a_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1901,
+      "numbered_entries": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 22,
+          "side": "L",
+          "file": "p022.md"
+        },
+        {
+          "page": 23,
+          "side": "R",
+          "file": "p023.md"
+        }
+      ]
+    },
+    {
+      "scan": 16,
+      "archive_image_id": 45471132,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/fe8593bc7b3883e91ce471e0093fa46b13df9a0a97d79779f1714aa7ffa7864a_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1902,
+      "numbered_entries": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 24,
+          "side": "L",
+          "file": "p024.md"
+        },
+        {
+          "page": 25,
+          "side": "R",
+          "file": "p025.md"
+        }
+      ]
+    },
+    {
+      "scan": 17,
+      "archive_image_id": 45471134,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/ec41bc98a8d7a1742f8036a131101201378e5d4b4cd9f86209b934a7f86c6295_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1902,
+      "numbered_entries": [
+        7,
+        8
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 26,
+          "side": "L",
+          "file": "p026.md"
+        },
+        {
+          "page": 27,
+          "side": "R",
+          "file": "p027.md"
+        }
+      ]
+    },
+    {
+      "scan": 18,
+      "archive_image_id": 45471133,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/fc15922fa1f9f3cb52b4bc26e25009e4983d693d687863e457db3d3cfe54b20e_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1903,
+      "numbered_entries": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 28,
+          "side": "L",
+          "file": "p028.md"
+        },
+        {
+          "page": 29,
+          "side": "R",
+          "file": "p029.md"
+        }
+      ]
+    },
+    {
+      "scan": 19,
+      "archive_image_id": 45471136,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/421d0bbc157205c74c100fcde0c1f2786eb88992b2f2bff6cf3ceed6c00d2883_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1904,
+      "numbered_entries": [
+        1,
+        2,
+        3
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 30,
+          "side": "L",
+          "file": "p030.md"
+        },
+        {
+          "page": 31,
+          "side": "R",
+          "file": "p031.md"
+        }
+      ]
+    },
+    {
+      "scan": 20,
+      "archive_image_id": 45471137,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/a5a6dd0828f739a951f2209989897d4c3aeadca3f7be69f976ff31eebc5bca8b_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1905,
+      "numbered_entries": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 32,
+          "side": "L",
+          "file": "p032.md"
+        },
+        {
+          "page": 33,
+          "side": "R",
+          "file": "p033.md"
+        }
+      ]
+    },
+    {
+      "scan": 21,
+      "archive_image_id": 45471138,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/9b712de923e761485b47ebeffcf8b59f175e23c252616b015804c163fcb55d11_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1905,
+      "numbered_entries": [
+        8
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [
+        9
+      ],
+      "pages": [
+        {
+          "page": 34,
+          "side": "L",
+          "file": "p034.md"
+        },
+        {
+          "page": 35,
+          "side": "R",
+          "file": "p035.md"
+        }
+      ]
+    },
+    {
+      "scan": 23,
+      "archive_image_id": 45471140,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/423014c2ca87d0f6d7af59b58ddd2927ebdf4f78efa1f21f2a350e7947a042a8_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1906,
+      "numbered_entries": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 36,
+          "side": "L",
+          "file": "p036.md"
+        },
+        {
+          "page": 37,
+          "side": "R",
+          "file": "p037.md"
+        }
+      ],
+      "supplementary_scan": 22,
+      "supplementary_scan_url": "https://photos.szukajwarchiwach.gov.pl/719d2256811ac466b0722e601d4107424e027ca09328bfe4badbce031e16bddb_max"
+    },
+    {
+      "scan": 24,
+      "archive_image_id": 45471141,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/69dd4368143a6f01c3786014d8d27be9b39b53df0a72ce3aa49a70223e1291e2_max",
+      "pixels": [
+        3500,
+        2985
+      ],
+      "marriage_year": 1906,
+      "numbered_entries": [
+        6,
+        7,
+        8
+      ],
+      "cancelled_numbered_entries": [],
+      "provisional_numbers_without_act": [],
+      "pages": [
+        {
+          "page": 38,
+          "side": "L",
+          "file": "p038.md"
+        },
+        {
+          "page": 39,
+          "side": "R",
+          "file": "p039.md"
+        }
+      ]
+    }
+  ]
+}
