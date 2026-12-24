@@ -1,6 +1,10 @@
 title: Tarnów Jewish records index
 description: Searchable transcriptions of Jewish civil registry indexes from Tarnów (Tarnow), Galicia, Poland.
 theme: jekyll-theme-minimal
+url: https://reihlinstinct.github.io
+baseurl: /tarnow-jewish-records-index
+plugins:
+  - jekyll-sitemap
 kramdown:
   # Keep source apostrophes literal; leave double-quote typography unchanged.
   smart_quotes: [39, 39, ldquo, rdquo]
