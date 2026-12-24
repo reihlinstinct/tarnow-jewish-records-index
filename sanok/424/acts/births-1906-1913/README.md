@@ -4,6 +4,8 @@
 
 Odpis uzgodniony, wersja 2. Obejmuje wyłącznie rocznik 1906: skany 005–017, strony 1–26, 77 aktów (nr 1–77). Roczniki 1907–1913 nie wchodzą w zakres tego odpisu.
 
+Granicę roczników sprawdzono na dwóch kolejnych rozkładówkach archiwum. Na skanie 017 (s. 25–26) kończy się rocznik 1906, aktem nr 77. Na [skanie 018](https://photos.szukajwarchiwach.gov.pl/23c954a147c2516bf30e6a9a1d1c79f3dc8fbb9ed0f30aed335e83ab2cea26be_max) strony 51–52 mają nagłówek „Rok 1907”, a numeracja zaczyna się od 1. Skan 018 wskazano wyłącznie jako źródło granicy; nie zawarto go w odpisie.
+
 Daty urodzenia odróżniono od dat późniejszych wpisów do księgi. Samodzielne wpisy retrospektywne odpisano jako akty. Odrębne dopiski i uwagi oznaczono bez odpisywania treści. Akt nr 29 zapisano poprzecznie w rubrykach rozkładówki; uwagi przy nim nie stanowią samodzielnych aktów. Nie zamieszczono obrazów skanów.
 
 `[?]` oznacza odczyt niepewny, `[nieczyt.]` fragment nieodczytany. Przy zwykłym wpisie oznaczenia L1 i P1 wskazują lewą i prawą część pierwszego wiersza; kolejne pary oznaczono tak samo. W akcie nr 29 podano rubryki.
