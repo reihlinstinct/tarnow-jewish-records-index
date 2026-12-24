@@ -24,6 +24,10 @@ Verbatim act transcriptions from the Trauungs-Matrix, Blatt 75:
 
 - [Official archive catalogue, unit 38662388](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/38662388#odsylacz_opis): 1918 printed range pp. 93–113 verified against the original scans: index pp. 93–96 (viewer scans 50–52), duplicate-register title p. 97 (scan 52), and 31 death entries pp. 98–113 (scans 53–60). Catalogue-only reference; this change adds no transcription of the register.
 
+## Dukla death register (1920)
+
+- [Source-language transcription, scans 072–080](dukla/1759/acts/deaths-1920/index.md): title and 32 numbered death acts, manuscript pp. 136–153, with the 31 December 1920 signed closure and direct links to the archive scans.
+
 ## Nowy Żmigród archival inventory
 
 - [Birth, marriage and death index, 1866–1952: inventory only](nowy-zmigrod/1109/indexes/births-marriages-deaths-1866-1952/README.md). Catalogue coverage and page ranges only. No names, individual entries, or transcription.
