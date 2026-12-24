@@ -1,6 +1,8 @@
-# Skany rocznika 1906
+# Skany roczników 1906–1907
 
 Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
+
+## 1906
 
 | Skan | Strony księgi | Numery aktów |
 |---|---|---|
@@ -17,3 +19,24 @@ Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
 | [015](https://photos.szukajwarchiwach.gov.pl/dde901e75683ad7e883838a77984c99edc82d4e7a2279b6ffd9dea8468a6b9f1_max) | [21](p021.md) i [22](p022.md) | 60–65 |
 | [016](https://photos.szukajwarchiwach.gov.pl/70b9608a255ef09e0e8c10c8713f189c25af7c43ae72c994ed6cd1093ea18b5e_max) | [23](p023.md) i [24](p024.md) | 66–71 |
 | [017](https://photos.szukajwarchiwach.gov.pl/15ed807c04dbdfd6da5491a9db88aacb487ca1f41ed4a77a3d1e3f3ec597b494_max) | [25](p025.md) i [26](p026.md) | 72–77 |
+
+## 1907
+
+| Skan | Strony księgi | Numery pozycji |
+|---|---|---|
+| [018](https://photos.szukajwarchiwach.gov.pl/23c954a147c2516bf30e6a9a1d1c79f3dc8fbb9ed0f30aed335e83ab2cea26be_max) | [51](p051.md) i [52](p052.md) | 1–6 |
+| [019](https://photos.szukajwarchiwach.gov.pl/493b411363ddc74c7fd5c9a96a5a0e03daefcaf475ac4f746d130ea232530b13_max) | [53](p053.md) i [54](p054.md) | 7–12 |
+| [020](https://photos.szukajwarchiwach.gov.pl/3ba27beb88aad6b8270c792af1f3cc870ff52e1480eff570caf92cf1fff0b2ef_max) | [55](p055.md) i [56](p056.md) | 13–18 |
+| [021](https://photos.szukajwarchiwach.gov.pl/aba59930ece03b97cf3f6ecf3358e521c39c4fd5443bb9db637c94d38c500db2_max) | [57](p057.md) i [58](p058.md) | 19–24 |
+| [022](https://photos.szukajwarchiwach.gov.pl/5a6f9b1be5bd58f332170db0867a1a577bf15fc2a4655ee650a99dc0b3b3eb0b_max) | [59](p059.md) i [60](p060.md) | 25–30 |
+| [023](https://photos.szukajwarchiwach.gov.pl/ac6fe8387168e8d1b13d5f985574a45f68614cf6fe179a8693042e2a79648399_max) | [61](p061.md) i [62](p062.md) | 31–36 |
+| [024](https://photos.szukajwarchiwach.gov.pl/45eed76eae539dfffeb1930102e53b33cc49481cf5e3c03243de80e925b15e70_max) | [63](p063.md) i [64](p064.md) | 37–42 |
+| [025](https://photos.szukajwarchiwach.gov.pl/8888f5446a3c747d8ed192b8cef5e14185675b3ac70f7b9c540d40ded7927255_max) | [65](p065.md) i [66](p066.md) | 43–48 |
+| [026](https://photos.szukajwarchiwach.gov.pl/3937ad638e3e7934edd9a2a2bcb996d3c3825bdf1a03f1fb30d8152129cbbce0_max) | [67](p067.md) i [68](p068.md) | 49–54 |
+| [027](https://photos.szukajwarchiwach.gov.pl/7968af5e383294b472bf745bf35df55e7c338c5507387c86f6fec9d866f829bc_max) | [69](p069.md) i [70](p070.md) | 55–60 |
+| [028](https://photos.szukajwarchiwach.gov.pl/2bf99a89aea241d25eb1560a99c7455281f63bfe239135019c20deed1080aa40_max) | [71](p071.md) i [72](p072.md) | 61–66 |
+| [029](https://photos.szukajwarchiwach.gov.pl/2e29399ef311ad4adda9ef33069440941ab9229d1352fe9f0ef1876806009009_max) | [73](p073.md) i [74](p074.md) | 67–72 |
+| [030](https://photos.szukajwarchiwach.gov.pl/f2a7574ded67426bf5ba86fa9ab6ed377772aa9721896822fc811aae430a3d2b_max) | [75](p075.md) i [76](p076.md) | 73–78 |
+| [031](https://photos.szukajwarchiwach.gov.pl/cdb4524931838eba7be0b9c7fd9b1f2e3a14d2227a50e22803ac69e09f6610d7_max) | [77](p077.md) i [78](p078.md) | 79–84 |
+| [032](https://photos.szukajwarchiwach.gov.pl/d3bb793aaf403508afa5f7f2ecf96e81dd6461fb63f8faaf607ce25df4dca5e3_max) | [79](p079.md) i [80](p080.md) | 85–90 |
+| [033](https://photos.szukajwarchiwach.gov.pl/b53ab6e17755a0db7641ac87ce96952f824d44e923a15e8f21978534b4ba537e_max) | [81](p081.md) i [82](p082.md) | 91–91 |
