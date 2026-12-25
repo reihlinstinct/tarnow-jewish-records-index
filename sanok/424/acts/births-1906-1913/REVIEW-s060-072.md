@@ -22,7 +22,7 @@ Odczyty robocze przygotowano względem `366d646b`. Partię dołączono do `45b89
 - Skan 068, s. 203, akt 8, wiersz 4: poprawiono `Cyvika` na `Cywika`, po tie-breaku A (średnia pewność) i zgodnie z korektą B.
 - Skan 068, s. 203, akt 11, wiersz 4: zachowano `Emer[?]`; tie-break A wskazał Emer przy niskiej pewności z powodu skompresowanego końcowego znaku, podczas gdy pierwsze B miało Emet.
 - Skan 069, s. 205, akt 17, wiersz 3 i s. 206, akt 17, wiersz 2: po tie-breaku A zapisano `Feiwczwicza[?]` w dopełniaczu i `Feiwczwicz[?]` w mianowniku; końcówka pozostaje niepewna.
-- Odrębnych późniejszych adnotacji nie włączono do treści akt. W odczycie A wskazano miejsca przy aktach 84, 89 i 92; odczyt B wskazuje osobne dopiski przy aktach 1, 2 i 4 oraz adnotacje w uwagach.
+- Odrębnych późniejszych adnotacji nie włączono do treści akt. Przy akcie 89 (skan 064, s. 179) zanotowano osobno nazwisko z późniejszej adnotacji jako `Rosler`, zachowując `Rösler` w treści aktu. W odczycie A wskazano miejsca przy aktach 84, 89 i 92; odczyt B wskazuje osobne dopiski przy aktach 1, 2 i 4 oraz adnotacje w uwagach.
 
 ## Świadectwa wejściowe
 
