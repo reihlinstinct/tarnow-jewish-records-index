@@ -20,11 +20,11 @@
     "1907": 90,
     "1908": 35,
     "1909": 97,
-    "1910": 35
+    "1910": 108
   },
-  "numbered_entries": 337,
-  "surviving_entries": 334,
-  "cancelled_numbered_entries": 3,
+  "numbered_entries": 411,
+  "surviving_entries": 407,
+  "cancelled_numbered_entries": 4,
   "scans": [
     {
       "scan": 5,
@@ -1811,6 +1811,353 @@
           "facing_page": 211
         }
       ]
+    },
+    {
+      "scan": 73,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/c1da89c4c789fa668da340dd4813ce765be01d7b65d583c02680b2fef1e983a4_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "pages": [
+        {
+          "page": 213,
+          "side": "L",
+          "file": "p213.md",
+          "facing_page": 214
+        },
+        {
+          "page": 214,
+          "side": "P",
+          "file": "p214.md",
+          "facing_page": 213
+        }
+      ]
+    },
+    {
+      "scan": 74,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/33eb544657730fe4748a8f1a7f1f10a0c1da5f48551f5995967bef1831499ded_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "pages": [
+        {
+          "page": 215,
+          "side": "L",
+          "file": "p215.md",
+          "facing_page": 216
+        },
+        {
+          "page": 216,
+          "side": "P",
+          "file": "p216.md",
+          "facing_page": 215
+        }
+      ]
+    },
+    {
+      "scan": 75,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/b1dfe16459966ace47abcb25e196313e4acfba340c8260827b582f1abd7ac321_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "pages": [
+        {
+          "page": 217,
+          "side": "L",
+          "file": "p217.md",
+          "facing_page": 218
+        },
+        {
+          "page": 218,
+          "side": "P",
+          "file": "p218.md",
+          "facing_page": 217
+        }
+      ]
+    },
+    {
+      "scan": 76,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/bbb23a3f900ba2abce9d5492bd115dc39a63825ea1e2031321fab924c611bf4a_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "pages": [
+        {
+          "page": 219,
+          "side": "L",
+          "file": "p219.md",
+          "facing_page": 220
+        },
+        {
+          "page": 220,
+          "side": "P",
+          "file": "p220.md",
+          "facing_page": 219
+        }
+      ]
+    },
+    {
+      "scan": 77,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/ea8f40728e8e86cd064ae8ac2ca21fcb29e4bb9c5e2d560e6d39744ed4857273_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "pages": [
+        {
+          "page": 221,
+          "side": "L",
+          "file": "p221.md",
+          "facing_page": 222
+        },
+        {
+          "page": 222,
+          "side": "P",
+          "file": "p222.md",
+          "facing_page": 221
+        }
+      ]
+    },
+    {
+      "scan": 78,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/74d71ea5589448bff5906d1f7f269e9dcd31ff65f11b996abd466d3957b9416d_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "pages": [
+        {
+          "page": 223,
+          "side": "L",
+          "file": "p223.md",
+          "facing_page": 224
+        },
+        {
+          "page": 224,
+          "side": "P",
+          "file": "p224.md",
+          "facing_page": 223
+        }
+      ]
+    },
+    {
+      "scan": 79,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/c504778f645b604fbf61a57e83991b79d4938f19cfd6bdf732f0633dfc525954_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "pages": [
+        {
+          "page": 225,
+          "side": "L",
+          "file": "p225.md",
+          "facing_page": 226
+        },
+        {
+          "page": 226,
+          "side": "P",
+          "file": "p226.md",
+          "facing_page": 225
+        }
+      ]
+    },
+    {
+      "scan": 80,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/da08e6128db79f1cc0ac20c351e165702fdfb8a17725d74fb62f4c1b923df95f_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "pages": [
+        {
+          "page": 227,
+          "side": "L",
+          "file": "p227.md",
+          "facing_page": 228
+        },
+        {
+          "page": 228,
+          "side": "P",
+          "file": "p228.md",
+          "facing_page": 227
+        }
+      ]
+    },
+    {
+      "scan": 81,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/001a83acc84ab9c6bbc583ab153ed8edf44367abff96699be14be15d14f379c0_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "pages": [
+        {
+          "page": 229,
+          "side": "L",
+          "file": "p229.md",
+          "facing_page": 230
+        },
+        {
+          "page": 230,
+          "side": "P",
+          "file": "p230.md",
+          "facing_page": 229
+        }
+      ]
+    },
+    {
+      "scan": 82,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/d3bd8f4fa14ff13a808aec347dd8492d6c4820f526d9d909790f5a8dd20de157_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "pages": [
+        {
+          "page": 231,
+          "side": "L",
+          "file": "p231.md",
+          "facing_page": 232
+        },
+        {
+          "page": 232,
+          "side": "P",
+          "file": "p232.md",
+          "facing_page": 231
+        }
+      ]
+    },
+    {
+      "scan": 83,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/28d0431e69b7f87c7887ae0e3f09d04d6a53b0cde56b813f6d3d882d111ffa89_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ],
+      "pages": [
+        {
+          "page": 233,
+          "side": "L",
+          "file": "p233.md",
+          "facing_page": 234
+        },
+        {
+          "page": 234,
+          "side": "P",
+          "file": "p234.md",
+          "facing_page": 233
+        }
+      ]
+    },
+    {
+      "scan": 84,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/8d43240a9acffee59d5732f98ddcf06b846f52b69ecf32efeeaee412a1cfbddf_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "pages": [
+        {
+          "page": 235,
+          "side": "L",
+          "file": "p235.md",
+          "facing_page": 236
+        },
+        {
+          "page": 236,
+          "side": "P",
+          "file": "p236.md",
+          "facing_page": 235
+        }
+      ]
+    },
+    {
+      "scan": 85,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/f40a5993b277dfc411c89a7fd2a807a04869d45f45ab9c3681deb4f9fedc073e_max",
+      "birth_year": 1910,
+      "numbered_entries": [
+        109,
+        110
+      ],
+      "pages": [
+        {
+          "page": 237,
+          "side": "L",
+          "file": "p237.md",
+          "facing_page": 238
+        },
+        {
+          "page": 238,
+          "side": "P",
+          "file": "p238.md",
+          "facing_page": 237
+        }
+      ]
     }
   ],
   "year_status": {
@@ -1830,6 +2177,21 @@
       "number": 10,
       "year_of_birth": 1913,
       "reason": "crossed out"
+    }
+  },
+  "notes_s073_085": {
+    "comparison_notes": "REVIEW-s073-085.md",
+    "pages": [
+      213,
+      238
+    ],
+    "positions": [
+      37,
+      110
+    ],
+    "cancelled_position_1910": {
+      "number": 39,
+      "counted_as_1910_birth": false
     }
   }
 }
