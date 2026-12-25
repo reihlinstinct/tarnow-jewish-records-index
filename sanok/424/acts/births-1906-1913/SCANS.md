@@ -1,4 +1,4 @@
-# Skany roczników 1906–1908 (1908, pierwsza partia)
+# Skany roczników 1906–1909 (roczniki 1908 i 1909 w partiach niepełnych)
 
 Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
 
@@ -53,3 +53,18 @@ Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
 | [039](https://photos.szukajwarchiwach.gov.pl/7e4993cea1542495de623e75dce625f9ed4d10f74292dccd76e69c6754f01f3d_max) | [111](p111.md) i [112](p112.md) | 31–36 |
 
 Rocznik 1908 jest niepełny; ta partia obejmuje strony 101–112 i pozycje 1–36.
+
+## 1909, pierwsza partia
+
+| Skan | Strony księgi | Numery pozycji |
+|---|---|---|
+| [050](https://photos.szukajwarchiwach.gov.pl/64cc3fd4cc353c5ab6b7cae06d1e6b3ffc67d68eef218466ba3ca7b133d692b0_max) | [151](p151.md) i [152](p152.md) | 1–5 |
+| [051](https://photos.szukajwarchiwach.gov.pl/a9bc54fdfb8fddf9b176b29d3b8399db144f8d2947411c3faa0212679e7178d1_max) | [153](p153.md) i [154](p154.md) | 6–11 |
+| [052](https://photos.szukajwarchiwach.gov.pl/7db60dcbbcc1cf7bed85a6ec092ab727dab595b4364c807b08f57de362ceae2d_max) | [155](p155.md) i [156](p156.md) | 12–17 |
+| [053](https://photos.szukajwarchiwach.gov.pl/87d2f2e8048513ef3e1271a01fef184ef11336cadb2f05f2f8f8a0269bb847b6_max) | [157](p157.md) i [158](p158.md) | 18–23 |
+| [054](https://photos.szukajwarchiwach.gov.pl/c53e085101c962bc877bf832b3aa441fb74ccde2843b5aceb006a53104d6fd11_max) | [159](p159.md) i [160](p160.md) | 24–29 |
+| [055](https://photos.szukajwarchiwach.gov.pl/79d871fa95e75080f434a8707c2b0986768a541db6d14827e634ce23b94b10a2_max) | [161](p161.md) i [162](p162.md) | 30–35 |
+| [056](https://photos.szukajwarchiwach.gov.pl/921dce2f9fa4be266dc08b2f89b176b2905ccd300ec928e105d755d940ad339f_max) | [163](p163.md) i [164](p164.md) | 36–41 |
+| [057](https://photos.szukajwarchiwach.gov.pl/36c0a9f27613d39dece35a2f0db1e1cec6a4bd6047e8a5fac63796595cc7b84d_max) | [165](p165.md) i [166](p166.md) | 42–47 |
+| [058](https://photos.szukajwarchiwach.gov.pl/adc3096a1ec5cff8670c450e08e64aed81c0cc7689944061c03f241b4344502e_max) | [167](p167.md) i [168](p168.md) | 48–53 |
+| [059](https://photos.szukajwarchiwach.gov.pl/11ff3514ddf2ec6cfe1f168bd1fcbfc86cfc445572edce379c6f1a99a564767b_max) | [169](p169.md) i [170](p170.md) | 54–59 |
