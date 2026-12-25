@@ -1,17 +1,35 @@
 # Sanok. Księga urodzeń 1906–1913, 60/424/0/-/7
 
-[Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/22425575) · [Wykaz skanów 005–033](SCANS.md). Archiwum Państwowe w Rzeszowie, Oddział w Sanoku.
+[Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/22425575) · [Wykaz skanów 005–039](SCANS.md). Archiwum Państwowe w Rzeszowie, Oddział w Sanoku.
 
-Odpis uzgodniony, wersja 2. Obejmuje roczniki 1906 i 1907. Roczniki 1908–1913 nie wchodzą w zakres tego odpisu.
+Odpis uzgodniony. Obejmuje pełne roczniki 1906 i 1907 oraz pierwszą partię rocznika 1908 (pozycje 1–36); roczniki 1909–1913 nie wchodzą w zakres tego odpisu. Rok 1908 pozostaje niepełny.
 
 - **1906:** skany 005–017, strony 1–26, 77 aktów (nr 1–77).
 - **1907:** skany 018–033, strony 51–82, 91 numerowanych pozycji (nr 1–91), w tym 90 nieskreślonych aktów urodzenia. Pozycję nr 50 przekreślono; zapisany w niej rok urodzenia to 1906. Nie wliczono jej do żadnego z tych roczników.
+- **1908, pierwsza partia:** skany 034–039, strony 101–112, pozycje 1–36. Jest 35 nieskreślonych wpisów z rokiem urodzenia 1908. Pozycję nr 2 przekreślono; zapisany w niej rok urodzenia to 1909. Nie wliczono jej do liczby urodzeń z 1908 roku. Pozostała część rocznika 1908 nie jest jeszcze odpisana.
 
 Na [skanie 018](https://photos.szukajwarchiwach.gov.pl/23c954a147c2516bf30e6a9a1d1c79f3dc8fbb9ed0f30aed335e83ab2cea26be_max) rocznik 1907 zaczyna się od aktu nr 1 na stronach 51–52. Rocznik kończy się aktem nr 91. Następny [skan 034](https://photos.szukajwarchiwach.gov.pl/a53c20cd1310e396648de0ec24e39d0b4953ad0bb3cd43fc3aeaedb26231ff77_max) rozpoczyna rocznik 1908 na stronach 101–102. Numery stron są numerami zapisanymi w księdze, nie numerami skanów.
 
-Daty urodzenia odróżniono od dat późniejszych wpisów do księgi. Samodzielne wpisy retrospektywne odpisano jako akty. Odrębne dopiski i uwagi oznaczono bez odpisywania treści. Nie zamieszczono obrazów skanów.
+Daty urodzenia odróżniono od dat późniejszych wpisów do księgi. Samodzielne wpisy retrospektywne odpisano jako akty. Odrębne dopiski i uwagi oznaczono bez odpisywania treści. Nie zamieszczono obrazów skanów. Nierozstrzygnięte odczyty liter i cyfr pozostawiono oznaczone jako niepewne lub nieczytelne.
 
-`[?]` oznacza odczyt niepewny, `[nieczyt.]` fragment nieodczytany. Oznaczenia L1 i P1 wskazują lewą i prawą część pierwszego wiersza; kolejne pary oznaczono tak samo. W poprzecznych wpisach nr 29 (1906) i nr 15 (1907) podano rubryki.
+## 1908, pierwsza partia
+
+| Strona | Skan | Odpis | Źródło |
+|---|---|---|---|
+| 101 | 034, lewa | [Odpis](p101.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/a53c20cd1310e396648de0ec24e39d0b4953ad0bb3cd43fc3aeaedb26231ff77_max) |
+| 102 | 034, prawa | [Odpis](p102.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/a53c20cd1310e396648de0ec24e39d0b4953ad0bb3cd43fc3aeaedb26231ff77_max) |
+| 103 | 035, lewa | [Odpis](p103.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/6f55672c03e523ff2000202c5cf6bcff873c2b6fd031477ba5c17a53aefb5c79_max) |
+| 104 | 035, prawa | [Odpis](p104.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/6f55672c03e523ff2000202c5cf6bcff873c2b6fd031477ba5c17a53aefb5c79_max) |
+| 105 | 036, lewa | [Odpis](p105.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/28a582dbb97abf1d45dc5affeb6b36bd30658b507de3e3b544b5a79e49a40088_max) |
+| 106 | 036, prawa | [Odpis](p106.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/28a582dbb97abf1d45dc5affeb6b36bd30658b507de3e3b544b5a79e49a40088_max) |
+| 107 | 037, lewa | [Odpis](p107.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/6289cf914649e8906a69ba49bc55adc2bf1ea7f187cd5d778d8ecf1caddfc9a3_max) |
+| 108 | 037, prawa | [Odpis](p108.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/6289cf914649e8906a69ba49bc55adc2bf1ea7f187cd5d778d8ecf1caddfc9a3_max) |
+| 109 | 038, lewa | [Odpis](p109.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/b4a2d5499591cee879d29a6fb3e329e41ec4b71fd984b3fb3693606b96ded6c4_max) |
+| 110 | 038, prawa | [Odpis](p110.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/b4a2d5499591cee879d29a6fb3e329e41ec4b71fd984b3fb3693606b96ded6c4_max) |
+| 111 | 039, lewa | [Odpis](p111.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/7e4993cea1542495de623e75dce625f9ed4d10f74292dccd76e69c6754f01f3d_max) |
+| 112 | 039, prawa | [Odpis](p112.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/7e4993cea1542495de623e75dce625f9ed4d10f74292dccd76e69c6754f01f3d_max) |
+
+`[?]` oznacza odczyt niepewny, `[nieczyt.]` fragment nieodczytany. Oznaczenia L1 i P1 wskazują lewą i prawą część pierwszego wiersza; kolejne pary oznaczono tak samo. W poprzecznych wpisach nr 29 (1906), nr 15 (1907) i nr 5 (1908) podano rubryki.
 
 ## 1906
 

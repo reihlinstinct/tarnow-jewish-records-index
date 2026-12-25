@@ -1,4 +1,4 @@
-# Skany roczników 1906–1907
+# Skany roczników 1906–1908 (1908, pierwsza partia)
 
 Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
 
@@ -40,3 +40,16 @@ Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
 | [031](https://photos.szukajwarchiwach.gov.pl/cdb4524931838eba7be0b9c7fd9b1f2e3a14d2227a50e22803ac69e09f6610d7_max) | [77](p077.md) i [78](p078.md) | 79–84 |
 | [032](https://photos.szukajwarchiwach.gov.pl/d3bb793aaf403508afa5f7f2ecf96e81dd6461fb63f8faaf607ce25df4dca5e3_max) | [79](p079.md) i [80](p080.md) | 85–90 |
 | [033](https://photos.szukajwarchiwach.gov.pl/b53ab6e17755a0db7641ac87ce96952f824d44e923a15e8f21978534b4ba537e_max) | [81](p081.md) i [82](p082.md) | 91–91 |
+
+## 1908, pierwsza partia
+
+| Skan | Strony księgi | Numery pozycji |
+|---|---|---|
+| [034](https://photos.szukajwarchiwach.gov.pl/a53c20cd1310e396648de0ec24e39d0b4953ad0bb3cd43fc3aeaedb26231ff77_max) | [101](p101.md) i [102](p102.md) | 1–6 |
+| [035](https://photos.szukajwarchiwach.gov.pl/6f55672c03e523ff2000202c5cf6bcff873c2b6fd031477ba5c17a53aefb5c79_max) | [103](p103.md) i [104](p104.md) | 7–12 |
+| [036](https://photos.szukajwarchiwach.gov.pl/28a582dbb97abf1d45dc5affeb6b36bd30658b507de3e3b544b5a79e49a40088_max) | [105](p105.md) i [106](p106.md) | 13–18 |
+| [037](https://photos.szukajwarchiwach.gov.pl/6289cf914649e8906a69ba49bc55adc2bf1ea7f187cd5d778d8ecf1caddfc9a3_max) | [107](p107.md) i [108](p108.md) | 19–24 |
+| [038](https://photos.szukajwarchiwach.gov.pl/b4a2d5499591cee879d29a6fb3e329e41ec4b71fd984b3fb3693606b96ded6c4_max) | [109](p109.md) i [110](p110.md) | 25–30 |
+| [039](https://photos.szukajwarchiwach.gov.pl/7e4993cea1542495de623e75dce625f9ed4d10f74292dccd76e69c6754f01f3d_max) | [111](p111.md) i [112](p112.md) | 31–36 |
+
+Rocznik 1908 jest niepełny; ta partia obejmuje strony 101–112 i pozycje 1–36.
