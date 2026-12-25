@@ -26,7 +26,7 @@ pages: [33, 34]
 | --- | --- | --- | --- | --- | --- |
 | 29 | 28; Kwiecień; 1916; Rzeszow; ul. Kazimierza l. 9 | 4; Maj; 1916; Rzeszow; bożnica ul. Grunwaldzka | Paulina; żeńska | ślubne | Wolf Gross żonaty, urzęd. prywatny w Rzeszowie |
 | 30 | 30; Kwiecień; 1916; w Rzeszowie / Mrowle; 202 | 7; Maj; 1916; Mrowle; 202 | Dawid Teuwel [?]; Dw. im.; męska | ślubne | Izak Schiffmann żonaty, handlarz w Mrowli |
-| 31 | 1; Maj; 1916; Rzeszow; ul. Konarskiego l. 8 | 2; Lipiec; 1916; Rzeszow; ul. Konarskiego l. 8 | Abraham Markus; Dw. im.; męska | ślubne | Izrael Reich żonaty, kupiec w Rzeszowie |
+| 31 | 1; Maj; 1916; Rzeszow; ul. Słowackiego l. 8 | 2; Lipiec; 1916; Rzeszow; ul. Słowackiego l. 8 | Abraham Markus; Dw. im.; męska | ślubne | Izrael Reich żonaty, kupiec w Rzeszowie |
 | 32 | 2; Maj; 1916; Rzeszow; ul. Kazimierza l. 29 | 4; Maj; 1916; Rzeszow; Klaus | Rebeka; żeńska | ślubne | Josel Reich żonaty kandydat rabinacki w Rzeszowie |
 
 ## Strona 34, rubryki 7–12
