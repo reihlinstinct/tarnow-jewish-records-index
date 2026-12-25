@@ -32,6 +32,10 @@ Verbatim act transcriptions from the Trauungs-Matrix, Blatt 75:
 
 - [Birth, marriage and death index, 1866–1952: inventory only](nowy-zmigrod/1109/indexes/births-marriages-deaths-1866-1952/README.md). Catalogue coverage and page ranges only. No names, individual entries, or transcription.
 
+## Sanok birth register (1906–1908, partial)
+
+- [Sanok /7, selected birth-register pages 1–26, 51–82 and 101–112](sanok/424/acts/births-1906-1913/README.md): full transcriptions for 1906 and 1907, plus the first checkpoint of 1908 (scans 034–039, pages 101–112, positions 1–36). The 1908 checkpoint has 35 unstruck 1908 births; position 2 is shown struck with a recorded 1909 birth year and excluded from that count. The rest of 1908 is not yet transcribed. Direct archive scan links are used; scan images are not hosted here.
+
 ## Deaths index 1877-1899 (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, 33/276/0/-/79)
 
 Browse by surname: [surname index](surnames/) - one page per surname with years, act numbers and scan links.
