@@ -1,4 +1,4 @@
-# Skany roczników 1906–1909 (roczniki 1908 i 1909 w partiach niepełnych)
+# Skany roczników 1906–1910 (roczniki 1908 i 1910 niepełne)
 
 Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
 
@@ -68,3 +68,28 @@ Rocznik 1908 jest niepełny; ta partia obejmuje strony 101–112 i pozycje 1–3
 | [057](https://photos.szukajwarchiwach.gov.pl/36c0a9f27613d39dece35a2f0db1e1cec6a4bd6047e8a5fac63796595cc7b84d_max) | [165](p165.md) i [166](p166.md) | 42–47 |
 | [058](https://photos.szukajwarchiwach.gov.pl/adc3096a1ec5cff8670c450e08e64aed81c0cc7689944061c03f241b4344502e_max) | [167](p167.md) i [168](p168.md) | 48–53 |
 | [059](https://photos.szukajwarchiwach.gov.pl/11ff3514ddf2ec6cfe1f168bd1fcbfc86cfc445572edce379c6f1a99a564767b_max) | [169](p169.md) i [170](p170.md) | 54–59 |
+
+## 1909, druga partia
+
+| Skan | Strony księgi | Numery pozycji |
+|---|---|---|
+| [060](https://photos.szukajwarchiwach.gov.pl/0ce2c9db6b3498352dfa0b06399720a1c4e9af40da88866d876b5b79e0006f17_max) | [171](p171.md) i [172](p172.md) | 60–65 |
+| [061](https://photos.szukajwarchiwach.gov.pl/4e42c5b30d4fcd61dbae95fa1c1dd5298af3af618e836e33c8eb5e5fcfe7d527_max) | [173](p173.md) i [174](p174.md) | 66–71 |
+| [062](https://photos.szukajwarchiwach.gov.pl/98cbeff3099454b57d65f2a2e8acd35b7931ff4dc974cf21fd2aacb7406e5217_max) | [175](p175.md) i [176](p176.md) | 72–77 |
+| [063](https://photos.szukajwarchiwach.gov.pl/27b4a3339a1ae4250b0b63ec40de77fcec2f449d2677b72d13c092e62928c991_max) | [177](p177.md) i [178](p178.md) | 78–83 |
+| [064](https://photos.szukajwarchiwach.gov.pl/3ada9638084da2532e4f092ad7fbfb3ad095387c6c81e23382de83d0e0a75a6a_max) | [179](p179.md) i [180](p180.md) | 84–89 |
+| [065](https://photos.szukajwarchiwach.gov.pl/9889f558dcf3193096ee3a823e432ad77f6da686227b5bf017971e5ddb407727_max) | [181](p181.md) i [182](p182.md) | 90–95 |
+| [066](https://photos.szukajwarchiwach.gov.pl/9c534e21dddf9e4756d3856cd35cce09415698ac574a5c5889ddea719e11dc68_max) | [183](p183.md) i [184](p184.md) | 96–97 |
+
+## 1910, pierwsza partia
+
+| Skan | Strony księgi | Numery pozycji |
+|---|---|---|
+| [067](https://photos.szukajwarchiwach.gov.pl/d8133bb3fd23934e758b46dd85aff7279e33b3d7c96a70d63806ada6b8dbb3c0_max) | [201](p201.md) i [202](p202.md) | 1–6 |
+| [068](https://photos.szukajwarchiwach.gov.pl/214a3aae71ddf43d2c0c86a8458568e033e470cd9203fc69cfbcd0b3b5c1d68d_max) | [203](p203.md) i [204](p204.md) | 7–12 |
+| [069](https://photos.szukajwarchiwach.gov.pl/f4a097d72dd7c7dc49d8863c48ea2761a8f4a41236aabf38f81012c3059f19db_max) | [205](p205.md) i [206](p206.md) | 13–18 |
+| [070](https://photos.szukajwarchiwach.gov.pl/9f3ff57c0b9c25708de075fa3f61a2dfcd1b7650e17fa082cd96facfaa3e345c_max) | [207](p207.md) i [208](p208.md) | 19–24 |
+| [071](https://photos.szukajwarchiwach.gov.pl/e62660c86035f6e486f0c3426f75250653074de9d96f88562abc0d5770898e31_max) | [209](p209.md) i [210](p210.md) | 25–30 |
+| [072](https://photos.szukajwarchiwach.gov.pl/bba5c01b531a66d2b8c130e1055f0b6568f381ed568e823e9d08908c64df1fe4_max) | [211](p211.md) i [212](p212.md) | 31–36 |
+
+Na granicy roczników, między skanami 066 i 067, paginacja rękopisu przechodzi ze s. 184 na s. 201. Sam skok paginacji nie dowodzi braku kart ani przerwy w numeracji aktów.

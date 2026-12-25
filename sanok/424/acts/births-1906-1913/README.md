@@ -1,13 +1,16 @@
 # Sanok. Księga urodzeń 1906–1913, 60/424/0/-/7
 
-[Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/22425575) · [Wykaz skanów 005–059](SCANS.md). Archiwum Państwowe w Rzeszowie, Oddział w Sanoku.
+[Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/22425575) · [Wykaz skanów 005–072](SCANS.md). Archiwum Państwowe w Rzeszowie, Oddział w Sanoku.
 
-Odpis uzgodniony. Obejmuje pełne roczniki 1906 i 1907 oraz pierwsze partie roczników 1908 (pozycje 1–36) i 1909 (pozycje 1–59). Oba te lata pozostają niepełne; roczniki 1910–1913 nie wchodzą w zakres tego odpisu.
+Odpis obejmuje pełne roczniki 1906, 1907 i 1909 oraz pierwsze partie roczników 1908 i 1910 (w obu przypadkach pozycje 1–36). Roczniki 1911–1913 nie wchodzą w zakres tego odpisu.
 
 - **1906:** skany 005–017, strony 1–26, 77 aktów (nr 1–77).
 - **1907:** skany 018–033, strony 51–82, 91 numerowanych pozycji (nr 1–91), w tym 90 nieskreślonych aktów urodzenia. Pozycję nr 50 przekreślono; zapisany w niej rok urodzenia to 1906. Nie wliczono jej do żadnego z tych roczników.
 - **1908, pierwsza partia:** skany 034–039, strony 101–112, pozycje 1–36. Jest 35 nieskreślonych wpisów z rokiem urodzenia 1908. Pozycję nr 2 przekreślono; zapisany w niej rok urodzenia to 1909. Nie wliczono jej do liczby urodzeń z 1908 roku. Pozostała część rocznika 1908 nie jest jeszcze odpisana.
-- **1909, pierwsza partia:** skany 050–059, strony 151–170, pozycje 1–59. Pozostała część rocznika 1909 nie jest jeszcze odpisana.
+- **1909:** skany 050–066, strony 151–184, pozycje 1–97. Pierwsza partia obejmuje pozycje 1–59; druga pozycje 60–97.
+- **1910, pierwsza partia:** skany 067–072, strony 201–212, pozycje 1–36. Pozycję nr 10 przekreślono; wpis dotyczy urodzenia w 1913 r. Nie wliczono jej do 35 urodzeń z 1910 r.
+
+Między skanami 066 i 067 rękopis przechodzi ze strony 184 na 201 przy zmianie rocznika. Skok paginacji nie świadczy o brakujących kartach ani przerwie w numeracji aktów. [Notatka porównawcza do skanów 060–072](REVIEW-s060-072.md).
 
 Na [skanie 018](https://photos.szukajwarchiwach.gov.pl/23c954a147c2516bf30e6a9a1d1c79f3dc8fbb9ed0f30aed335e83ab2cea26be_max) rocznik 1907 zaczyna się od aktu nr 1 na stronach 51–52. Rocznik kończy się aktem nr 91. Następny [skan 034](https://photos.szukajwarchiwach.gov.pl/a53c20cd1310e396648de0ec24e39d0b4953ad0bb3cd43fc3aeaedb26231ff77_max) rozpoczyna rocznik 1908 na stronach 101–102. [Skan 050](https://photos.szukajwarchiwach.gov.pl/64cc3fd4cc353c5ab6b7cae06d1e6b3ffc67d68eef218466ba3ca7b133d692b0_max) rozpoczyna odpis pierwszej partii rocznika 1909 na stronach 151–152. Numery stron są numerami zapisanymi w księdze, nie numerami skanów.
 
@@ -126,3 +129,39 @@ Daty urodzenia odróżniono od dat późniejszych wpisów do księgi. Samodzieln
 | 170 | 059, prawa | [Odpis](p170.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/11ff3514ddf2ec6cfe1f168bd1fcbfc86cfc445572edce379c6f1a99a564767b_max) |
 
 Rocznik 1909 pozostaje niepełny; ta partia obejmuje strony 151–170 i pozycje 1–59. Odczyt audytowy numerów 1–59, w tym odczyt „tom II” w poz. 1 potwierdzony przez trzech czytelników i niepewne nazwisko w poz. 53, znajduje się w [AUDIT-1909.md](AUDIT-1909.md).
+
+## 1909, druga partia
+
+| Strona | Skan | Odpis | Źródło |
+|---|---|---|---|
+| 171 | 060, lewa | [Odpis](p171.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/0ce2c9db6b3498352dfa0b06399720a1c4e9af40da88866d876b5b79e0006f17_max) |
+| 172 | 060, prawa | [Odpis](p172.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/0ce2c9db6b3498352dfa0b06399720a1c4e9af40da88866d876b5b79e0006f17_max) |
+| 173 | 061, lewa | [Odpis](p173.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/4e42c5b30d4fcd61dbae95fa1c1dd5298af3af618e836e33c8eb5e5fcfe7d527_max) |
+| 174 | 061, prawa | [Odpis](p174.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/4e42c5b30d4fcd61dbae95fa1c1dd5298af3af618e836e33c8eb5e5fcfe7d527_max) |
+| 175 | 062, lewa | [Odpis](p175.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/98cbeff3099454b57d65f2a2e8acd35b7931ff4dc974cf21fd2aacb7406e5217_max) |
+| 176 | 062, prawa | [Odpis](p176.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/98cbeff3099454b57d65f2a2e8acd35b7931ff4dc974cf21fd2aacb7406e5217_max) |
+| 177 | 063, lewa | [Odpis](p177.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/27b4a3339a1ae4250b0b63ec40de77fcec2f449d2677b72d13c092e62928c991_max) |
+| 178 | 063, prawa | [Odpis](p178.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/27b4a3339a1ae4250b0b63ec40de77fcec2f449d2677b72d13c092e62928c991_max) |
+| 179 | 064, lewa | [Odpis](p179.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/3ada9638084da2532e4f092ad7fbfb3ad095387c6c81e23382de83d0e0a75a6a_max) |
+| 180 | 064, prawa | [Odpis](p180.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/3ada9638084da2532e4f092ad7fbfb3ad095387c6c81e23382de83d0e0a75a6a_max) |
+| 181 | 065, lewa | [Odpis](p181.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/9889f558dcf3193096ee3a823e432ad77f6da686227b5bf017971e5ddb407727_max) |
+| 182 | 065, prawa | [Odpis](p182.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/9889f558dcf3193096ee3a823e432ad77f6da686227b5bf017971e5ddb407727_max) |
+| 183 | 066, lewa | [Odpis](p183.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/9c534e21dddf9e4756d3856cd35cce09415698ac574a5c5889ddea719e11dc68_max) |
+| 184 | 066, prawa | [Odpis](p184.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/9c534e21dddf9e4756d3856cd35cce09415698ac574a5c5889ddea719e11dc68_max) |
+
+## 1910, pierwsza partia
+
+| Strona | Skan | Odpis | Źródło |
+|---|---|---|---|
+| 201 | 067, lewa | [Odpis](p201.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/d8133bb3fd23934e758b46dd85aff7279e33b3d7c96a70d63806ada6b8dbb3c0_max) |
+| 202 | 067, prawa | [Odpis](p202.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/d8133bb3fd23934e758b46dd85aff7279e33b3d7c96a70d63806ada6b8dbb3c0_max) |
+| 203 | 068, lewa | [Odpis](p203.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/214a3aae71ddf43d2c0c86a8458568e033e470cd9203fc69cfbcd0b3b5c1d68d_max) |
+| 204 | 068, prawa | [Odpis](p204.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/214a3aae71ddf43d2c0c86a8458568e033e470cd9203fc69cfbcd0b3b5c1d68d_max) |
+| 205 | 069, lewa | [Odpis](p205.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/f4a097d72dd7c7dc49d8863c48ea2761a8f4a41236aabf38f81012c3059f19db_max) |
+| 206 | 069, prawa | [Odpis](p206.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/f4a097d72dd7c7dc49d8863c48ea2761a8f4a41236aabf38f81012c3059f19db_max) |
+| 207 | 070, lewa | [Odpis](p207.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/9f3ff57c0b9c25708de075fa3f61a2dfcd1b7650e17fa082cd96facfaa3e345c_max) |
+| 208 | 070, prawa | [Odpis](p208.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/9f3ff57c0b9c25708de075fa3f61a2dfcd1b7650e17fa082cd96facfaa3e345c_max) |
+| 209 | 071, lewa | [Odpis](p209.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/e62660c86035f6e486f0c3426f75250653074de9d96f88562abc0d5770898e31_max) |
+| 210 | 071, prawa | [Odpis](p210.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/e62660c86035f6e486f0c3426f75250653074de9d96f88562abc0d5770898e31_max) |
+| 211 | 072, lewa | [Odpis](p211.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/bba5c01b531a66d2b8c130e1055f0b6568f381ed568e823e9d08908c64df1fe4_max) |
+| 212 | 072, prawa | [Odpis](p212.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/bba5c01b531a66d2b8c130e1055f0b6568f381ed568e823e9d08908c64df1fe4_max) |
