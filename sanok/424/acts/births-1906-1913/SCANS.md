@@ -1,4 +1,4 @@
-# Skany roczników 1906–1910 (roczniki 1908 i 1910 niepełne)
+# Skany roczników 1906–1911 (roczniki 1908, 1910 i 1911 niepełne)
 
 Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
 
@@ -113,3 +113,36 @@ Na granicy roczników, między skanami 066 i 067, paginacja rękopisu przechodzi
 | [085](https://photos.szukajwarchiwach.gov.pl/f40a5993b277dfc411c89a7fd2a807a04869d45f45ab9c3681deb4f9fedc073e_max) | [237](p237.md) i [238](p238.md) | 106–110 |
 
 Pozycję nr 39 przekreślono; nie wliczono jej do urodzeń z 1910 r. Szczegóły późniejszego wpisu są wyłącznie w notatce porównawczej.
+
+## 1911, pierwsza partia
+
+| Strona | Skan | Odpis | Źródło |
+|---|---|---|---|
+| 251 | 086, lewa | [Odpis](p251.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/e338f75571bc5cd1418e1e89a0c41472bd5c5e500a158570cefaa4a373897617_max>) |
+| 252 | 086, prawa | [Odpis](p252.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/e338f75571bc5cd1418e1e89a0c41472bd5c5e500a158570cefaa4a373897617_max>) |
+| 253 | 087, lewa | [Odpis](p253.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/7a6169ab2267645afdff1f141fc14a0a12ef215c4b4208683357644d968e42b1_max>) |
+| 254 | 087, prawa | [Odpis](p254.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/7a6169ab2267645afdff1f141fc14a0a12ef215c4b4208683357644d968e42b1_max>) |
+| 255 | 088, lewa | [Odpis](p255.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/3b1192709628ea5c5cdb1e7c6eeac248ba1aef9d0da975c8ee0171e7e20c6fa1_max>) |
+| 256 | 088, prawa | [Odpis](p256.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/3b1192709628ea5c5cdb1e7c6eeac248ba1aef9d0da975c8ee0171e7e20c6fa1_max>) |
+| 257 | 089, lewa | [Odpis](p257.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/e682b69d20cbc6e676bd27533beddf9aa1900e6cc7797df97639a82ae09a9d0e_max>) |
+| 258 | 089, prawa | [Odpis](p258.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/e682b69d20cbc6e676bd27533beddf9aa1900e6cc7797df97639a82ae09a9d0e_max>) |
+| 259 | 090, lewa | [Odpis](p259.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/3bbb72db88bdb45b1d1a635122c2d96567ae64cbe008a4c72d260bfb0fcea06e_max>) |
+| 260 | 090, prawa | [Odpis](p260.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/3bbb72db88bdb45b1d1a635122c2d96567ae64cbe008a4c72d260bfb0fcea06e_max>) |
+| 261 | 091, lewa | [Odpis](p261.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/235553c33df45c942489699c6545ffb527f994040d1e2b124d9eb8efc10e4edf_max>) |
+| 262 | 091, prawa | [Odpis](p262.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/235553c33df45c942489699c6545ffb527f994040d1e2b124d9eb8efc10e4edf_max>) |
+| 263 | 092, lewa | [Odpis](p263.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/c7264c91270c86f8b0ebab5b8fe65cf4351187dedef705095277c13d66619197_max>) |
+| 264 | 092, prawa | [Odpis](p264.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/c7264c91270c86f8b0ebab5b8fe65cf4351187dedef705095277c13d66619197_max>) |
+| 265 | 093, lewa | [Odpis](p265.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/039756033762ee4c020a8c2e7e4491e29c57a1603dca071bb0dca3ce6675cd7e_max>) |
+| 266 | 093, prawa | [Odpis](p266.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/039756033762ee4c020a8c2e7e4491e29c57a1603dca071bb0dca3ce6675cd7e_max>) |
+| 267 | 094, lewa | [Odpis](p267.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/1eeed7d496f9f73859ddc28c0abb9da83f327b56cca79c112df7401fb2ae57ba_max>) |
+| 268 | 094, prawa | [Odpis](p268.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/1eeed7d496f9f73859ddc28c0abb9da83f327b56cca79c112df7401fb2ae57ba_max>) |
+| 269 | 095, lewa | [Odpis](p269.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/b6447dc9f4138101a73f0677b00bd65b94e71a80a5a9a3e20fab91b980a2c365_max>) |
+| 270 | 095, prawa | [Odpis](p270.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/b6447dc9f4138101a73f0677b00bd65b94e71a80a5a9a3e20fab91b980a2c365_max>) |
+| 271 | 096, lewa | [Odpis](p271.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/9d3cce50772f2b1d887e8c5f2a20076ec229db869103578aef7c0d4500903df6_max>) |
+| 272 | 096, prawa | [Odpis](p272.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/9d3cce50772f2b1d887e8c5f2a20076ec229db869103578aef7c0d4500903df6_max>) |
+| 273 | 097, lewa | [Odpis](p273.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/9dec273cfba1b1e000003ee799957c815d5de6a8f6ad55af70cfa8cc5c1cd23d_max>) |
+| 274 | 097, prawa | [Odpis](p274.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/9dec273cfba1b1e000003ee799957c815d5de6a8f6ad55af70cfa8cc5c1cd23d_max>) |
+| 275 | 098, lewa | [Odpis](p275.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/5eacdd77aebfdb2b61bbe7db40135abd3728c93b72553494b4b7e5fb3bbb73d7_max>) |
+| 276 | 098, prawa | [Odpis](p276.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/5eacdd77aebfdb2b61bbe7db40135abd3728c93b72553494b4b7e5fb3bbb73d7_max>) |
+
+Zakres obejmuje 13 zweryfikowanych skanów, 26 fizycznych stron i 78 numerowanych wpisów z rocznika 1911 (pozycje 1–78). Wpisy 1–78 są aktami urodzenia; treść zasłonięta przez wklejkę przy pozycji 74 pozostaje nieodtworzona.
