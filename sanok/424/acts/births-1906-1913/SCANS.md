@@ -103,13 +103,13 @@ Na granicy roczników, między skanami 066 i 067, paginacja rękopisu przechodzi
 | [075](https://photos.szukajwarchiwach.gov.pl/b1dfe16459966ace47abcb25e196313e4acfba340c8260827b582f1abd7ac321_max) | [217](p217.md) i [218](p218.md) | 49–54 |
 | [076](https://photos.szukajwarchiwach.gov.pl/bbb23a3f900ba2abce9d5492bd115dc39a63825ea1e2031321fab924c611bf4a_max) | [219](p219.md) i [220](p220.md) | 55–60 |
 | [077](https://photos.szukajwarchiwach.gov.pl/ea8f40728e8e86cd064ae8ac2ca21fcb29e4bb9c5e2d560e6d39744ed4857273_max) | [221](p221.md) i [222](p222.md) | 61–66 |
-| [078](https://photos.szukajwarchiwach.gov.pl/74d71ea5589448bff5906d1f7f269e9dcd31ff65f11b996abd466d3957b9416d_max) | [223](p223.md) i [224](p224.md) | 67–72 |
-| [079](https://photos.szukajwarchiwach.gov.pl/c504778f645b604fbf61a57e83991b79d4938f19cfd6bdf732f0633dfc525954_max) | [225](p225.md) i [226](p226.md) | 73–78 |
-| [080](https://photos.szukajwarchiwach.gov.pl/da08e6128db79f1cc0ac20c351e165702fdfb8a17725d74fb62f4c1b923df95f_max) | [227](p227.md) i [228](p228.md) | 79–84 |
-| [081](https://photos.szukajwarchiwach.gov.pl/001a83acc84ab9c6bbc583ab153ed8edf44367abff96699be14be15d14f379c0_max) | [229](p229.md) i [230](p230.md) | 85–90 |
-| [082](https://photos.szukajwarchiwach.gov.pl/d3bd8f4fa14ff13a808aec347dd8492d6c4820f526d9d909790f5a8dd20de157_max) | [231](p231.md) i [232](p232.md) | 91–96 |
-| [083](https://photos.szukajwarchiwach.gov.pl/28d0431e69b7f87c7887ae0e3f09d04d6a53b0cde56b813f6d3d882d111ffa89_max) | [233](p233.md) i [234](p234.md) | 97–102 |
-| [084](https://photos.szukajwarchiwach.gov.pl/8d43240a9acffee59d5732f98ddcf06b846f52b69ecf32efeeaee412a1cfbddf_max) | [235](p235.md) i [236](p236.md) | 103–108 |
-| [085](https://photos.szukajwarchiwach.gov.pl/f40a5993b277dfc411c89a7fd2a807a04869d45f45ab9c3681deb4f9fedc073e_max) | [237](p237.md) i [238](p238.md) | 109–110 |
+| [078](https://photos.szukajwarchiwach.gov.pl/74d71ea5589448bff5906d1f7f269e9dcd31ff65f11b996abd466d3957b9416d_max) | [223](p223.md) i [224](p224.md) | 67–71 |
+| [079](https://photos.szukajwarchiwach.gov.pl/c504778f645b604fbf61a57e83991b79d4938f19cfd6bdf732f0633dfc525954_max) | [225](p225.md) i [226](p226.md) | 72–77 |
+| [080](https://photos.szukajwarchiwach.gov.pl/da08e6128db79f1cc0ac20c351e165702fdfb8a17725d74fb62f4c1b923df95f_max) | [227](p227.md) i [228](p228.md) | 78–83 |
+| [081](https://photos.szukajwarchiwach.gov.pl/001a83acc84ab9c6bbc583ab153ed8edf44367abff96699be14be15d14f379c0_max) | [229](p229.md) i [230](p230.md) | 84–89 |
+| [082](https://photos.szukajwarchiwach.gov.pl/d3bd8f4fa14ff13a808aec347dd8492d6c4820f526d9d909790f5a8dd20de157_max) | [231](p231.md) i [232](p232.md) | 90–94 |
+| [083](https://photos.szukajwarchiwach.gov.pl/28d0431e69b7f87c7887ae0e3f09d04d6a53b0cde56b813f6d3d882d111ffa89_max) | [233](p233.md) i [234](p234.md) | 95–99 |
+| [084](https://photos.szukajwarchiwach.gov.pl/8d43240a9acffee59d5732f98ddcf06b846f52b69ecf32efeeaee412a1cfbddf_max) | [235](p235.md) i [236](p236.md) | 100–105 |
+| [085](https://photos.szukajwarchiwach.gov.pl/f40a5993b277dfc411c89a7fd2a807a04869d45f45ab9c3681deb4f9fedc073e_max) | [237](p237.md) i [238](p238.md) | 106–110 |
 
 Pozycję nr 39 przekreślono; nie wliczono jej do urodzeń z 1910 r. Szczegóły późniejszego wpisu są wyłącznie w notatce porównawczej.
