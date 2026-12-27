@@ -6,7 +6,7 @@ Odpis obejmuje pełne roczniki 1906, 1907 i 1909, pierwsze partie roczników 190
 
 - **1906:** skany 005–017, strony 1–26, 77 aktów (nr 1–77).
 - **1907:** skany 018–033, strony 51–82, 91 numerowanych pozycji (nr 1–91), w tym 90 nieskreślonych aktów urodzenia. Pozycję nr 50 przekreślono; zapisany w niej rok urodzenia to 1906. Nie wliczono jej do żadnego z tych roczników.
-- **1908, pierwsza partia:** skany 034–039, strony 101–112, pozycje 1–36. Jest 35 nieskreślonych wpisów z rokiem urodzenia 1908. Pozycję nr 2 przekreślono; zapisany w niej rok urodzenia to 1909. Nie wliczono jej do liczby urodzeń z 1908 roku. Pozostała część rocznika 1908 nie jest jeszcze odpisana.
+- **1908:** skany 034–040, strony 101–114, pozycje 1–48. Pozycje 1–36 to akta bieżące: 35 nieskreślonych wpisów z rokiem urodzenia 1908. Pozycję nr 2 przekreślono; zapisany w niej rok urodzenia to 1909. Nie wliczono jej do liczby urodzeń z 1908 roku. Pozycje 37–48 to wpisy retrospektywne z lat 1929–1933 dotyczące urodzeń z 1908 r.; datą w nagłówku jest data wpisu, nie urodzenia. Dalsza część rocznika 1908, od pozycji 49, nie jest jeszcze odpisana.
 - **1909:** skany 050–066, strony 151–184, pozycje 1–97. Pierwsza partia obejmuje pozycje 1–59; druga pozycje 60–97.
 - **1910:** skany 067–085, strony 201–238, pozycje 1–110. Pierwsza partia obejmuje pozycje 1–36; druga pozycje 37–110. Pozycje nr 10 i 39 przekreślono i nie wliczono ich do 108 urodzeń z 1910 r. Pozycja nr 10 dotyczy 1913 r.; re-entry pozycji 39 odnotowano wyłącznie w [notatce porównawczej do skanów 073–085](REVIEW-s073-085.md).
 - **1911, pierwsza partia:** skany 086–098, strony 251–276, pozycje 1–78 (78 wpisów urodzeń); zob. [notatkę porównawczą do skanów 086–098](REVIEW-s086-098.md).
@@ -17,7 +17,7 @@ Na [skanie 018](https://photos.szukajwarchiwach.gov.pl/23c954a147c2516bf30e6a9a1
 
 Daty urodzenia odróżniono od dat późniejszych wpisów do księgi. Samodzielne wpisy retrospektywne odpisano jako akty. Odrębne dopiski i uwagi oznaczono bez odpisywania treści. Nie zamieszczono obrazów skanów. Nierozstrzygnięte odczyty liter i cyfr pozostawiono oznaczone jako niepewne lub nieczytelne.
 
-## 1908, pierwsza partia
+## 1908
 
 | Strona | Skan | Odpis | Źródło |
 |---|---|---|---|
@@ -33,8 +33,10 @@ Daty urodzenia odróżniono od dat późniejszych wpisów do księgi. Samodzieln
 | 110 | 038, prawa | [Odpis](p110.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/b4a2d5499591cee879d29a6fb3e329e41ec4b71fd984b3fb3693606b96ded6c4_max) |
 | 111 | 039, lewa | [Odpis](p111.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/7e4993cea1542495de623e75dce625f9ed4d10f74292dccd76e69c6754f01f3d_max) |
 | 112 | 039, prawa | [Odpis](p112.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/7e4993cea1542495de623e75dce625f9ed4d10f74292dccd76e69c6754f01f3d_max) |
+| 113 | 040, lewa | [Odpis](p113.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/3fddf3bb931d673c009eb51201d4bfd8838969aa07a8f1a4539a02c4e116daad_max) |
+| 114 | 040, prawa | [Odpis](p114.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/3fddf3bb931d673c009eb51201d4bfd8838969aa07a8f1a4539a02c4e116daad_max) |
 
-`[?]` oznacza odczyt niepewny, `[nieczyt.]` fragment nieodczytany. Oznaczenia L1 i P1 wskazują lewą i prawą część pierwszego wiersza; kolejne pary oznaczono tak samo. W poprzecznych wpisach nr 29 (1906), nr 15 (1907) i nr 5 (1908) podano rubryki.
+`[?]` oznacza odczyt niepewny, `[nieczyt.]` fragment nieodczytany. Oznaczenia L1 i P1 wskazują lewą i prawą część pierwszego wiersza; kolejne pary oznaczono tak samo. W poprzecznych wpisach nr 29 (1906), nr 15 (1907) i nr 5 (1908) podano rubryki. W aktach 37–48 numeracja 37–42 pochodzi z kolumny „Liczba bieżąca”, a numery 43–48 wynikają z kolejności po stronie 113, ponieważ górna partia strony 114 zaczyna się wierszem nagłówkowym tabeli, a nie aktem.
 
 ## 1906
 

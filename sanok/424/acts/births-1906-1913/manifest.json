@@ -1149,6 +1149,43 @@
       ]
     },
     {
+      "scan": 40,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/3fddf3bb931d673c009eb51201d4bfd8838969aa07a8f1a4539a02c4e116daad_max",
+      "pixels": [
+        3500,
+        2913
+      ],
+      "birth_year": 1908,
+      "numbered_entries": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "pages": [
+        {
+          "page": 113,
+          "side": "L",
+          "file": "p113.md",
+          "facing_page": 114
+        },
+        {
+          "page": 114,
+          "side": "P",
+          "file": "p114.md",
+          "facing_page": 113
+        }
+      ]
+    },
+    {
       "scan": 50,
       "archive_image_id": 37662644,
       "scan_url": "https://photos.szukajwarchiwach.gov.pl/64cc3fd4cc353c5ab6b7cae06d1e6b3ffc67d68eef218466ba3ca7b133d692b0_max",
@@ -2600,5 +2637,18 @@
       "counted_as_1910_birth": false
     }
   },
-  "notes_s086_098": "REVIEW-s086-098.md"
+  "notes_s086_098": "REVIEW-s086-098.md",
+  "notes_s040_1908": {
+    "transcribed_pages": [
+      113,
+      114
+    ],
+    "positions": [
+      37,
+      48
+    ],
+    "character": "retrospective entries dated 1929-1933 registering 1908 births; header date is the entry date, not the birth date",
+    "births_by_year_1908_not_increased": "strikethrough status of positions 37-48 was not assessed, so the 1908 birth count in births_by_year was left unchanged",
+    "act_numbers": "37-42 read from the 'Liczba bieżąca' column; 43-48 assigned by sequence (top of page 114 is the printed column-heading row, not an act)"
+  }
 }
