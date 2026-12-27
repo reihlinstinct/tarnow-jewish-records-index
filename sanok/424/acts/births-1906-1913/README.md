@@ -1,8 +1,8 @@
 # Sanok. Księga urodzeń 1906–1913, 60/424/0/-/7
 
-[Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/22425575) · [Wykaz skanów 005–098](SCANS.md). Archiwum Państwowe w Rzeszowie, Oddział w Sanoku.
+[Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/22425575) · [Wykaz skanów 005–100](SCANS.md). Archiwum Państwowe w Rzeszowie, Oddział w Sanoku.
 
-Odpis obejmuje pełne roczniki 1906, 1907 i 1909, pierwsze partie roczników 1908 i 1911 oraz pozycje 1–110 rocznika 1910. Pozostałe pozycje rocznika 1908 i roczniki 1912–1913 nie wchodzą w zakres tego odpisu.
+Odpis obejmuje pełne roczniki 1906, 1907, 1909 i 1911, pierwszą partię rocznika 1908 oraz pozycje 1–110 rocznika 1910. Pozostałe pozycje rocznika 1908 i roczniki 1912–1913 nie wchodzą w zakres tego odpisu. Rocznik 1912 zaczyna się na skanie 105 i ma własną numerację aktów od nr 1.
 
 - **1906:** skany 005–017, strony 1–26, 77 aktów (nr 1–77).
 - **1907:** skany 018–033, strony 51–82, 91 numerowanych pozycji (nr 1–91), w tym 90 nieskreślonych aktów urodzenia. Pozycję nr 50 przekreślono; zapisany w niej rok urodzenia to 1906. Nie wliczono jej do żadnego z tych roczników.
@@ -10,6 +10,8 @@ Odpis obejmuje pełne roczniki 1906, 1907 i 1909, pierwsze partie roczników 190
 - **1909:** skany 050–066, strony 151–184, pozycje 1–97. Pierwsza partia obejmuje pozycje 1–59; druga pozycje 60–97.
 - **1910:** skany 067–085, strony 201–238, pozycje 1–110. Pierwsza partia obejmuje pozycje 1–36; druga pozycje 37–110. Pozycje nr 10 i 39 przekreślono i nie wliczono ich do 108 urodzeń z 1910 r. Pozycja nr 10 dotyczy 1913 r.; re-entry pozycji 39 odnotowano wyłącznie w [notatce porównawczej do skanów 073–085](REVIEW-s073-085.md).
 - **1911, pierwsza partia:** skany 086–098, strony 251–276, pozycje 1–78 (78 wpisów urodzeń); zob. [notatkę porównawczą do skanów 086–098](REVIEW-s086-098.md).
+- **1911, druga partia:** skan 100, strony 277–278, pozycje 79–84 (6 wpisów retrospektywnych z roku 1937). Skan 099 powtarza skan 098 (strony 275–276, pozycje 73–78) i nie został odpisany drugi raz; zob. [wykaz skanów](SCANS.md).
+- **1911, trzecia partia:** skany 101–104, strony 279–284, pozycje 85–99 (15 wpisów retrospektywnych z lat 1938–1939). Skan 104 powtarza skan 103 (strony 283–284), ale bez luźnej karty położonej na stronie 284, dzięki czemu widać dalszy ciąg aktu 99; nie wliczono go do liczby skanów partii. Rocznik 1911 jest odpisany w całości: 99 aktów.
 
 Między skanami 066 i 067 rękopis przechodzi ze strony 184 na 201 przy zmianie rocznika. Skok paginacji nie świadczy o brakujących kartach ani przerwie w numeracji aktów. [Notatka porównawcza do skanów 060–072](REVIEW-s060-072.md).
 
@@ -234,3 +236,27 @@ Druga partia obejmuje pozycje 37–110. Pozycję nr 39 przekreślono; nie wliczo
 | 276 | 098, prawa | [Odpis](p276.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/5eacdd77aebfdb2b61bbe7db40135abd3728c93b72553494b4b7e5fb3bbb73d7_max) |
 
 Notatka porównawcza: [skany 086–098](REVIEW-s086-098.md).
+
+## 1911, druga partia
+
+| Strona | Skan | Odpis | Źródło |
+|---|---|---|---|
+| 277 | 100, lewa | [Odpis](p277.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/ba16cc778696e65b5106ee080ebde23e61c09bbd092d43b2703953cdbba62ba5_max>) |
+| 278 | 100, prawa | [Odpis](p278.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/ba16cc778696e65b5106ee080ebde23e61c09bbd092d43b2703953cdbba62ba5_max>) |
+
+Druga partia rocznika 1911 obejmuje 1 skan, 2 fizyczne strony i 6 numerowanych wpisów (pozycje 79–84). Wszystkie są wpisami retrospektywnymi z roku 1937 dotyczącymi urodzeń z 1911 r.; datą w nagłówku jest data wpisu, nie urodzenia. Akt 84 jest skrótowy, a imię matki w nim nie zostało podane. W aktach 80, 82 i 84 dolna linia kratki wypadła poza kadr roboczy, więc końca formuły w tych trzech aktach nie odczytano. Skrót „AC.” w numeracji akt Starostwa odczytano w partii 086–098 jako „OA.”; oba zapisy dotyczą tej samej sygnatury i nie ujednolicano ich wstecznie.
+
+## 1911, trzecia partia
+
+| Strona | Skan | Odpis | Źródło |
+|---|---|---|---|
+| 279 | 101, lewa | [Odpis](p279.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/2737cc8ee4fb4c9ea6acd04967b8e17bae26b4759ac1b5a5100ed95b8900d87b_max>) |
+| 280 | 101, prawa | [Odpis](p280.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/2737cc8ee4fb4c9ea6acd04967b8e17bae26b4759ac1b5a5100ed95b8900d87b_max>) |
+| 281 | 102, lewa | [Odpis](p281.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/0d3ccb412694511c26e1431b9b451667ed64fd6182b9ecd20b5f6308bcead3ec_max>) |
+| 282 | 102, prawa | [Odpis](p282.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/0d3ccb412694511c26e1431b9b451667ed64fd6182b9ecd20b5f6308bcead3ec_max>) |
+| 283 | 103, lewa | [Odpis](p283.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/f2217048c6ff80929e8c3c542048e42787030d64746d93ea8fb4907b195e73b6_max>) |
+| 284 | 103, prawa | [Odpis](p284.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/f2217048c6ff80929e8c3c542048e42787030d64746d93ea8fb4907b195e73b6_max>) |
+
+Trzecia partia zamyka rocznik 1911: 4 skany, 6 stron, pozycje 85–99. Skan 104 pokazuje te same strony 283–284 bez luźnej karty położonej na stronie 284 i posłużył do odczytania dalszego ciągu aktu 99. Na stronie 284 leży też maszynopis Starostwa Powiatowego Sanockiego z 19 czerwca 1939; oznaczono go sygnaturą i datą, bez odpisywania treści, bo to dokument spoza księgi, a nie dopisek do aktu. W akcie 85 późniejszy dopisek czerwonym atramentem oznaczono bez odpisywania treści. W akcie 90 lewa strona podaje rok 1916, a prawa 1911; rozbieżności nie rozstrzygnięto.
+
+

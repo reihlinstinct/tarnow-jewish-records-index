@@ -147,3 +147,27 @@ Pozycję nr 39 przekreślono; nie wliczono jej do urodzeń z 1910 r. Szczegóły
 | 276 | 098, prawa | [Odpis](p276.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/5eacdd77aebfdb2b61bbe7db40135abd3728c93b72553494b4b7e5fb3bbb73d7_max>) |
 
 Zakres obejmuje 13 zweryfikowanych skanów, 26 fizycznych stron i 78 numerowanych wpisów z rocznika 1911 (pozycje 1–78). Wpisy 1–78 są aktami urodzenia; treść zasłonięta przez wklejkę przy pozycji 74 pozostaje nieodtworzona.
+
+Skan 099 (https://photos.szukajwarchiwach.gov.pl/eb05df59a0f2e1f84dc8de640e59d635520e8ae81f187139c927efecd02e94fe_max) jest powtórzeniem skanu 098: pokazuje te same strony 275–276 i te same pozycje 73–78. Nie odpisano go drugi raz i nie wliczono do liczby skanów partii.
+
+## 1911, druga partia
+
+| Skan | Strony księgi | Numery aktów |
+|---|---|---|
+| [100](https://photos.szukajwarchiwach.gov.pl/ba16cc778696e65b5106ee080ebde23e61c09bbd092d43b2703953cdbba62ba5_max) | [277](p277.md) i [278](p278.md) | 79–84 |
+
+Druga partia: 1 skan, 2 strony, pozycje 79–84 — wpisy retrospektywne z roku 1937 dotyczące urodzeń z 1911 r.
+
+## 1911, trzecia partia
+
+| Skan | Strony księgi | Numery aktów |
+|---|---|---|
+| [101](https://photos.szukajwarchiwach.gov.pl/2737cc8ee4fb4c9ea6acd04967b8e17bae26b4759ac1b5a5100ed95b8900d87b_max) | [279](p279.md) i [280](p280.md) | 85–90 |
+| [102](https://photos.szukajwarchiwach.gov.pl/0d3ccb412694511c26e1431b9b451667ed64fd6182b9ecd20b5f6308bcead3ec_max) | [281](p281.md) i [282](p282.md) | 91–96 |
+| [103](https://photos.szukajwarchiwach.gov.pl/f2217048c6ff80929e8c3c542048e42787030d64746d93ea8fb4907b195e73b6_max) | [283](p283.md) i [284](p284.md) | 97–99 |
+
+Skan 104 (https://photos.szukajwarchiwach.gov.pl/3683f411472d2f00c648d30c3abdb73ff5ae15decfddaebf06c72bf78d09ee03_max) jest drugim zdjęciem stron 283–284: pokazuje je bez luźnej karty położonej na stronie 284, dzięki czemu widać dalszy ciąg aktu 99. Nie odpisano go jako osobnej partii i nie wliczono do liczby skanów.
+
+Trzecia partia: 3 skany, 6 stron, pozycje 85–99 — wpisy retrospektywne z lat 1938–1939. Rocznik 1911 kończy się aktem 99 na stronie 284. Następny skan 105 otwiera rocznik 1912 z własną numeracją aktów od nr 1; rocznik ten nie jest odpisany.
+
+
