@@ -147,3 +147,14 @@ Pozycję nr 39 przekreślono; nie wliczono jej do urodzeń z 1910 r. Szczegóły
 | 276 | 098, prawa | [Odpis](p276.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/5eacdd77aebfdb2b61bbe7db40135abd3728c93b72553494b4b7e5fb3bbb73d7_max>) |
 
 Zakres obejmuje 13 zweryfikowanych skanów, 26 fizycznych stron i 78 numerowanych wpisów z rocznika 1911 (pozycje 1–78). Wpisy 1–78 są aktami urodzenia; treść zasłonięta przez wklejkę przy pozycji 74 pozostaje nieodtworzona.
+
+Skan 099 (https://photos.szukajwarchiwach.gov.pl/eb05df59a0f2e1f84dc8de640e59d635520e8ae81f187139c927efecd02e94fe_max) jest powtórzeniem skanu 098: pokazuje te same strony 275–276 i te same pozycje 73–78. Nie odpisano go drugi raz i nie wliczono do liczby skanów partii.
+
+## 1911, druga partia
+
+| Skan | Strony księgi | Numery aktów |
+|---|---|---|
+| [100](https://photos.szukajwarchiwach.gov.pl/ba16cc778696e65b5106ee080ebde23e61c09bbd092d43b2703953cdbba62ba5_max) | [277](p277.md) i [278](p278.md) | 79–84 |
+
+Druga partia: 1 skan, 2 strony, pozycje 79–84 — wpisy retrospektywne z roku 1937 dotyczące urodzeń z 1911 r.
+

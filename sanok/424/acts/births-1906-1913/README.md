@@ -1,6 +1,6 @@
 # Sanok. Księga urodzeń 1906–1913, 60/424/0/-/7
 
-[Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/22425575) · [Wykaz skanów 005–098](SCANS.md). Archiwum Państwowe w Rzeszowie, Oddział w Sanoku.
+[Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/22425575) · [Wykaz skanów 005–100](SCANS.md). Archiwum Państwowe w Rzeszowie, Oddział w Sanoku.
 
 Odpis obejmuje pełne roczniki 1906, 1907 i 1909, pierwsze partie roczników 1908 i 1911 oraz pozycje 1–110 rocznika 1910. Pozostałe pozycje rocznika 1908 i roczniki 1912–1913 nie wchodzą w zakres tego odpisu.
 
@@ -10,6 +10,7 @@ Odpis obejmuje pełne roczniki 1906, 1907 i 1909, pierwsze partie roczników 190
 - **1909:** skany 050–066, strony 151–184, pozycje 1–97. Pierwsza partia obejmuje pozycje 1–59; druga pozycje 60–97.
 - **1910:** skany 067–085, strony 201–238, pozycje 1–110. Pierwsza partia obejmuje pozycje 1–36; druga pozycje 37–110. Pozycje nr 10 i 39 przekreślono i nie wliczono ich do 108 urodzeń z 1910 r. Pozycja nr 10 dotyczy 1913 r.; re-entry pozycji 39 odnotowano wyłącznie w [notatce porównawczej do skanów 073–085](REVIEW-s073-085.md).
 - **1911, pierwsza partia:** skany 086–098, strony 251–276, pozycje 1–78 (78 wpisów urodzeń); zob. [notatkę porównawczą do skanów 086–098](REVIEW-s086-098.md).
+- **1911, druga partia:** skan 100, strony 277–278, pozycje 79–84 (6 wpisów retrospektywnych z roku 1937). Skan 099 powtarza skan 098 (strony 275–276, pozycje 73–78) i nie został odpisany drugi raz; zob. [wykaz skanów](SCANS.md).
 
 Między skanami 066 i 067 rękopis przechodzi ze strony 184 na 201 przy zmianie rocznika. Skok paginacji nie świadczy o brakujących kartach ani przerwie w numeracji aktów. [Notatka porównawcza do skanów 060–072](REVIEW-s060-072.md).
 
@@ -234,3 +235,13 @@ Druga partia obejmuje pozycje 37–110. Pozycję nr 39 przekreślono; nie wliczo
 | 276 | 098, prawa | [Odpis](p276.md) | [Skan](https://photos.szukajwarchiwach.gov.pl/5eacdd77aebfdb2b61bbe7db40135abd3728c93b72553494b4b7e5fb3bbb73d7_max) |
 
 Notatka porównawcza: [skany 086–098](REVIEW-s086-098.md).
+
+## 1911, druga partia
+
+| Strona | Skan | Odpis | Źródło |
+|---|---|---|---|
+| 277 | 100, lewa | [Odpis](p277.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/ba16cc778696e65b5106ee080ebde23e61c09bbd092d43b2703953cdbba62ba5_max>) |
+| 278 | 100, prawa | [Odpis](p278.md) | [Skan](<https://photos.szukajwarchiwach.gov.pl/ba16cc778696e65b5106ee080ebde23e61c09bbd092d43b2703953cdbba62ba5_max>) |
+
+Druga partia rocznika 1911 obejmuje 1 skan, 2 fizyczne strony i 6 numerowanych wpisów (pozycje 79–84). Wszystkie są wpisami retrospektywnymi z roku 1937 dotyczącymi urodzeń z 1911 r.; datą w nagłówku jest data wpisu, nie urodzenia. Akt 84 jest skrótowy, a imię matki w nim nie zostało podane. W aktach 80, 82 i 84 dolna linia kratki wypadła poza kadr roboczy, więc końca formuły w tych trzech aktach nie odczytano. Skrót „AC.” w numeracji akt Starostwa odczytano w partii 086–098 jako „OA.”; oba zapisy dotyczą tej samej sygnatury i nie ujednolicano ich wstecznie.
+

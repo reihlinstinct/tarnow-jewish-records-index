@@ -22,10 +22,10 @@
     "1908": 35,
     "1909": 97,
     "1910": 108,
-    "1911": 78
+    "1911": 84
   },
-  "numbered_entries": 489,
-  "surviving_entries": 485,
+  "numbered_entries": 495,
+  "surviving_entries": 491,
   "cancelled_numbered_entries": 4,
   "scans": [
     {
@@ -2600,6 +2600,37 @@
           "facing_page": 275
         }
       ]
+    },
+    {
+      "scan": 100,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/ba16cc778696e65b5106ee080ebde23e61c09bbd092d43b2703953cdbba62ba5_max",
+      "pixels": [
+        3500,
+        2881
+      ],
+      "birth_year": 1911,
+      "numbered_entries": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "pages": [
+        {
+          "page": 277,
+          "side": "L",
+          "file": "p277.md",
+          "facing_page": 278
+        },
+        {
+          "page": 278,
+          "side": "P",
+          "file": "p278.md",
+          "facing_page": 277
+        }
+      ]
     }
   ],
   "year_status": {
@@ -2650,5 +2681,33 @@
     "character": "retrospective entries dated 1929-1933 registering 1908 births; header date is the entry date, not the birth date",
     "births_by_year_1908_not_increased": "strikethrough status of positions 37-48 was not assessed, so the 1908 birth count in births_by_year was left unchanged",
     "act_numbers": "37-42 read from the 'Liczba bieżąca' column; 43-48 assigned by sequence (top of page 114 is the printed column-heading row, not an act)"
+  },
+  "notes_s099_duplicate": {
+    "scan": 99,
+    "scan_url": "https://photos.szukajwarchiwach.gov.pl/eb05df59a0f2e1f84dc8de640e59d635520e8ae81f187139c927efecd02e94fe_max",
+    "duplicates_scan": 98,
+    "pages": [
+      275,
+      276
+    ],
+    "positions": [
+      73,
+      78
+    ],
+    "note": "Skan 099 powtarza skan 098; nie odpisano go ponownie i nie wliczono do liczby skanów partii 1911."
+  },
+  "notes_s100_1911": {
+    "transcribed_pages": [
+      277,
+      278
+    ],
+    "positions": [
+      79,
+      84
+    ],
+    "character": "sześć wpisów retrospektywnych z roku 1937 dotyczących urodzeń z 1911 r.; data w nagłówku jest datą wpisu, nie urodzenia",
+    "act_numbers": "79–84 odczytane z kolumny „Liczba bieżąca” na stronie 277",
+    "unread": "w aktach 80, 82 i 84 dolna linia kratki wypadła poza kadr roboczy; końca formuły nie odczytano",
+    "births_by_year_1911_increased_to": 84
   }
 }
