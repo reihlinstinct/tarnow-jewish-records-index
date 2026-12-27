@@ -22,10 +22,10 @@
     "1908": 35,
     "1909": 97,
     "1910": 108,
-    "1911": 84
+    "1911": 99
   },
-  "numbered_entries": 495,
-  "surviving_entries": 491,
+  "numbered_entries": 510,
+  "surviving_entries": 506,
   "cancelled_numbered_entries": 4,
   "scans": [
     {
@@ -2631,6 +2631,96 @@
           "facing_page": 277
         }
       ]
+    },
+    {
+      "scan": 101,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/2737cc8ee4fb4c9ea6acd04967b8e17bae26b4759ac1b5a5100ed95b8900d87b_max",
+      "pixels": [
+        3500,
+        2886
+      ],
+      "birth_year": 1911,
+      "numbered_entries": [
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "pages": [
+        {
+          "page": 279,
+          "side": "L",
+          "file": "p279.md",
+          "facing_page": 280
+        },
+        {
+          "page": 280,
+          "side": "P",
+          "file": "p280.md",
+          "facing_page": 279
+        }
+      ]
+    },
+    {
+      "scan": 102,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/0d3ccb412694511c26e1431b9b451667ed64fd6182b9ecd20b5f6308bcead3ec_max",
+      "pixels": [
+        3500,
+        2882
+      ],
+      "birth_year": 1911,
+      "numbered_entries": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "pages": [
+        {
+          "page": 281,
+          "side": "L",
+          "file": "p281.md",
+          "facing_page": 282
+        },
+        {
+          "page": 282,
+          "side": "P",
+          "file": "p282.md",
+          "facing_page": 281
+        }
+      ]
+    },
+    {
+      "scan": 103,
+      "scan_url": "https://photos.szukajwarchiwach.gov.pl/f2217048c6ff80929e8c3c542048e42787030d64746d93ea8fb4907b195e73b6_max",
+      "pixels": [
+        3500,
+        2885
+      ],
+      "birth_year": 1911,
+      "numbered_entries": [
+        97,
+        98,
+        99
+      ],
+      "pages": [
+        {
+          "page": 283,
+          "side": "L",
+          "file": "p283.md",
+          "facing_page": 284
+        },
+        {
+          "page": 284,
+          "side": "P",
+          "file": "p284.md",
+          "facing_page": 283
+        }
+      ]
     }
   ],
   "year_status": {
@@ -2709,5 +2799,34 @@
     "act_numbers": "79–84 odczytane z kolumny „Liczba bieżąca” na stronie 277",
     "unread": "w aktach 80, 82 i 84 dolna linia kratki wypadła poza kadr roboczy; końca formuły nie odczytano",
     "births_by_year_1911_increased_to": 84
+  },
+  "notes_s104_duplicate": {
+    "scan": 104,
+    "scan_url": "https://photos.szukajwarchiwach.gov.pl/3683f411472d2f00c648d30c3abdb73ff5ae15decfddaebf06c72bf78d09ee03_max",
+    "duplicates_scan": 103,
+    "pages": [
+      283,
+      284
+    ],
+    "note": "Skan 104 to drugie zdjęcie stron 283–284 bez luźnej karty położonej na stronie 284; posłużył do odczytania dalszego ciągu aktu 99. Nie wliczono go do liczby skanów partii."
+  },
+  "notes_s101_104_1911": {
+    "transcribed_pages": [
+      279,
+      280,
+      281,
+      282,
+      283,
+      284
+    ],
+    "positions": [
+      85,
+      99
+    ],
+    "character": "piętnaście wpisów retrospektywnych z lat 1938–1939 dotyczących urodzeń z 1911 r.; data w nagłówku jest datą wpisu, nie urodzenia",
+    "act_numbers": "85–99 odczytane z kolumny „Liczba bieżąca”",
+    "year_1911_complete": "rocznik 1911 kończy się aktem 99 na stronie 284",
+    "unresolved": "w akcie 90 lewa strona podaje rok 1916, prawa 1911; w akcie 85 późniejszy dopisek czerwonym atramentem oznaczono bez odpisywania treści",
+    "loose_sheet": "na stronie 284 leży maszynopis Starostwa Powiatowego Sanockiego z 19 czerwca 1939 (L. AC. 2/134/39), odpisany jako dokument"
   }
 }
