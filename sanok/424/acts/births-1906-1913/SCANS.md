@@ -41,7 +41,7 @@ Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
 | [032](https://photos.szukajwarchiwach.gov.pl/d3bb793aaf403508afa5f7f2ecf96e81dd6461fb63f8faaf607ce25df4dca5e3_max) | [79](p079.md) i [80](p080.md) | 85–90 |
 | [033](https://photos.szukajwarchiwach.gov.pl/b53ab6e17755a0db7641ac87ce96952f824d44e923a15e8f21978534b4ba537e_max) | [81](p081.md) i [82](p082.md) | 91–91 |
 
-## 1908, pierwsza partia
+## 1908
 
 | Skan | Strony księgi | Numery pozycji |
 |---|---|---|
@@ -51,8 +51,9 @@ Numery skanów odpowiadają kolejności obrazów cyfrowych w jednostce.
 | [037](https://photos.szukajwarchiwach.gov.pl/6289cf914649e8906a69ba49bc55adc2bf1ea7f187cd5d778d8ecf1caddfc9a3_max) | [107](p107.md) i [108](p108.md) | 19–24 |
 | [038](https://photos.szukajwarchiwach.gov.pl/b4a2d5499591cee879d29a6fb3e329e41ec4b71fd984b3fb3693606b96ded6c4_max) | [109](p109.md) i [110](p110.md) | 25–30 |
 | [039](https://photos.szukajwarchiwach.gov.pl/7e4993cea1542495de623e75dce625f9ed4d10f74292dccd76e69c6754f01f3d_max) | [111](p111.md) i [112](p112.md) | 31–36 |
+| [040](https://photos.szukajwarchiwach.gov.pl/3fddf3bb931d673c009eb51201d4bfd8838969aa07a8f1a4539a02c4e116daad_max) | [113](p113.md) i [114](p114.md) | 37–48 |
 
-Rocznik 1908 jest niepełny; ta partia obejmuje strony 101–112 i pozycje 1–36.
+Rocznik 1908 jest niepełny; odpis obejmuje strony 101–114 i pozycje 1–48.
 
 ## 1909, pierwsza partia
 
