@@ -2,7 +2,7 @@
 
 Zakres: cztery karty lewe — 55 (skan 32), 63 (skan 36), 87 (skan 48), 91 (skan 50). Zmiany dotyczą wyłącznie pól `[Wiek]` i not stron; opisy osób, daty i rubryki 4–7 bez zmian. Strony prawe (p056, p064, p088, p092) nie wchodzą do nośnika.
 
-Powód: przegląd wieku wszystkich stron czytanych pierwotnie na pasmach geometrii ze skanów 7–27. Cztery karty wymagały poprawki, pozostałe rozkładówki tego zakresu (skany 28–50) zgadzają się ze skanem.
+Powód: przegląd wieku kart skanów 28–50, których opisy geometrii pochodzą jeszcze z pasm ze skanów 7–27. Cztery karty wymagały poprawki; pozostałe rozkładówki skanów 28–50 zgadzają się ze skanem.
 
 ## Karta 55 (skan 32), akt 6, narzeczona
 
@@ -19,7 +19,7 @@ Akt 8: obie komórki wieku były w pierwszym przebiegu nieodczytane. W pełnej r
 
 ## Karta 87 (skan 48), akt 27, narzeczona
 
-Pierwszy przebieg uznał całą komórkę za nieodczytaną. Na skanie komórka roku zawiera **26**, a komórka miesiąca tylko nikły ślad bez cyfry. W odpisie: `26 l.[?] (miesiąc nieodczytany — w komórce Miesiąc tylko nikły ślad, bez cyfry)`.
+Pierwszy przebieg opisał komórkę roku jako dopisek pisany zamiast cyfr, bez odpisu treści, i nie podał żadnej wartości — komórka pozostała więc nieodczytana. Na skanie komórka roku zawiera **26**, a komórka miesiąca tylko nikły ślad bez cyfry. W odpisie: `26 l.[?] (miesiąc nieodczytany — w komórce Miesiąc tylko nikły ślad, bez cyfry)`.
 
 Rok oznaczono `[?]`, bo przy pierwszym, zmniejszonym kadrze cyfra czytała się jak 20; w kadrze pełnej rozdzielczości dolna pętla i wznosząca kreska wskazują 6. Zapisane bez uzgadniania z niczym innym — w akcie nie ma daty urodzenia, do której można by rok odnieść.
 
