@@ -1,0 +1,28 @@
+# Sanok, księga małżeństw 60/424/0/-/9 — skany 135–144 (karty 259–278)
+
+Jednostka: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/34524529
+
+Zakres: skany 135–144 archiwum, czyli karty odpisu 259–278, razem 20 stron księgi i **30 aktów**: 4 akty kończące rocznik 1933 (skan 135), 16 aktów rocznika 1934 (skany 136–142) i 8 pierwszych aktów rocznika 1935 (skany 143–144).
+
+Liczba aktów liczona z komórek numeru porządkowego, nie z drukowanej siatki: 4 + 3 + 1 + 4 + 4 + 4 + 4 + 3 + 4 + 4 = 35 komórek, z czego 5 to wiersze bez aktu (puste i noty późniejsze) — 30 aktów.
+
+Zawartość:
+- p259–p260 (skan 135): **akty 13–16 rocznika 1933** — 14 czerwca, 17 lipca, 2 i 27 sierpnia 1933; wszystkie w Sanoku.
+- p261–p262 (skan 136): akty 17–19 — 22 sierpnia, 7 i 10 września 1933. Akt 17: miejsce `Zahutyń[?]`. Akt 19: narzeczony `wdowiec`, narzeczona `wdowa`. Wiersz 4: nota późniejsza z okrągłą pieczęcią, oznaczona bez odpisu treści.
+- p263–p264 (skan 137): akt 20 (12 listopada 1933) w wierszu 2; wiersz 1 to nota późniejsza przez całą szerokość, wiersze 3–4 puste. **Rocznik 1933 zamyka się na akcie 20.** Stan narzeczonej czytany `wolny[?]`.
+- p265–p266 (skan 138): **akty 1–4 rocznika 1934** — numeracja od nowa; 21 stycznia, 30 lipca, 15 marca i 4 października 1934; wszystkie w Sanoku.
+- p267–p268 (skan 139): akty 5–8 — 25 i 24 maja, 14 sierpnia, 21 grudnia 1934. Akt 8: oboje `wdowiec` / `wdowa`.
+- p269–p270 (skan 140): akty 9–12 — 9, 29 i 31 lipca oraz 30 sierpnia 1934.
+- p271–p272 (skan 141): akty 13–16 — 3 i 22 września oraz 4 i 29 października 1934. Akt 14: narzeczony `wdowiec`.
+- p273–p274 (skan 142): akty 17–19 — 4 listopada oraz 20 i 23 grudnia 1934; wiersz 4 bez aktu, z notą późniejszą i pieczęcią (bez odpisu treści). **Rocznik 1934 zamyka się na akcie 19.**
+- p275–p276 (skan 143): **akty 1–4 rocznika 1935** — numeracja od nowa; 4, 15 i 29 stycznia oraz 10 lutego 1935.
+- p277–p278 (skan 144): akty 5–8 — 8, 10, 17 i 22 lutego 1935.
+
+Uwagi odczytu:
+- Kolumna 4 czytana po jednej komórce na akt, po obrocie o 270°, z kontrolą zgodności słowa dnia z cyfrą w kratce.
+- Kolumna „Wiek” podaje datę urodzenia (Rok + Miesiąc), nie wiek; miesiąc według słowa, cyfra bywa mylna.
+- `[?]` odczyt niepewny, `…[?]` miejsce nieodczytane, `[brak]` miejsce puste w księdze.
+- Opisy w kolumnach 2–3 oraz rubryki 5–6 nieodczytane w tym przebiegu (pierwszy przebieg).
+- Noty późniejsze i wpisy uwierzytelniające są oznaczone, bez odpisu treści.
+
+Do sprawdzenia po stronie archiwum: karta jednostki podaje sumaryczną liczbę aktów; rocznik 1933 zamyka się na akcie 20, co warto porównać z kartą.
