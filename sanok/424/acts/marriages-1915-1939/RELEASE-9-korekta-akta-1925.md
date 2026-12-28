@@ -1,0 +1,27 @@
+# Sanok, księga małżeństw 60/424/0/-/9 — korekta numeracji aktów, karty 153–158 (skany 82–84)
+
+Jednostka: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/34524529
+
+Zakres: karty 153–158, czyli skany 82–84, rocznik 1925. Korekta dotyczy **wyłącznie numerów porządkowych aktów**
+w kolumnie 1 oraz numeracji w nagłówkach stron; treść rubryk pozostaje bez zmian.
+
+Co było błędne: pierwszy przebieg odczytał numery porządkowych z obróconych kadrów wąskiej kolumny i przyjął, że numeracja
+rocznika 1925 biegnie dalej od aktu 24, czyli że skan 82 to akty 25–28, skan 83 to 29–32, a skan 84 to 33–36.
+
+Co mówi skan: w kolumnie 1 (nagłówek „Liczba porządkowa” / „Fortlaufende Postzahl”) pierwszy wiersz skanu 82 ma **„1.”**,
+skanu 83 **„5.”**, a skanu 84 **„9.”**, a rubryka Rok / Jahr podaje w tych wierszach 1925. Numeracja rocznika zaczyna się
+więc od nowa od aktu 1, tak jak w rocznikach 1923 i 1924.
+
+Poprawione numery:
+- skan 82 (karty 153–154): akty 1–4
+- skan 83 (karty 155–156): akty 5–8
+- skan 84 (karty 157–158): akty 9–12
+
+Zawartość: p153–p158 (6 stron) + README.md + ten plik.
+
+Uwagi:
+- Odczyty numerów wykonano teraz z narożnego kadru karty w naturalnej orientacji, nie z obróconego paska kolumny;
+  obrót dawał mylne odczyty (np. „13” zamiast „1.”).
+- Rocznik 1925 liczy 12 aktów na skanach 82–84; akt 13 (jeżeli istnieje) leży na skanie 85 i zostanie rozstrzygnięty
+  w oknie 85–94 razem z granicą rocznika 1926.
+- Pozostałe pola kart 153–158 nadal mają status pierwszego przebiegu.
