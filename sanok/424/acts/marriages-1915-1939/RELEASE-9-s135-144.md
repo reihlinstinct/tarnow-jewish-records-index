@@ -11,7 +11,7 @@ Zawartość:
 - p261–p262 (skan 136): akty 17–19 — 22 sierpnia, 7 i 10 września 1933. Akt 17: miejsce `Zahutyń[?]`. Akt 19: narzeczony `wdowiec`, narzeczona `wdowa`. Wiersz 4: nota późniejsza z okrągłą pieczęcią, oznaczona bez odpisu treści.
 - p263–p264 (skan 137): akt 20 (12 listopada 1933) w wierszu 2; wiersz 1 to nota późniejsza przez całą szerokość, wiersze 3–4 puste. **Rocznik 1933 zamyka się na akcie 20.** Stan narzeczonej czytany `wolny[?]`.
 - p265–p266 (skan 138): **akty 1–4 rocznika 1934** — numeracja od nowa; 21 stycznia, 30 lipca, 15 marca i 4 października 1934; wszystkie w Sanoku.
-- p267–p268 (skan 139): akty 5–8 — 25 i 24 maja, 14 sierpnia, 21 grudnia 1934. Akt 8: oboje `wdowiec` / `wdowa`.
+- p267–p268 (skan 139): akty 5–8 — 25 i 24 maja, 17 sierpnia, 21 grudnia 1934. Akt 8: oboje `wdowiec` / `wdowa`.
 - p269–p270 (skan 140): akty 9–12 — 9, 29 i 31 lipca oraz 30 sierpnia 1934.
 - p271–p272 (skan 141): akty 13–16 — 3 i 22 września oraz 4 i 29 października 1934. Akt 14: narzeczony `wdowiec`.
 - p273–p274 (skan 142): akty 17–19 — 4 listopada oraz 20 i 23 grudnia 1934; wiersz 4 bez aktu, z notą późniejszą i pieczęcią (bez odpisu treści). **Rocznik 1934 zamyka się na akcie 19.**
