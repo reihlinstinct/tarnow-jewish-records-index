@@ -13,7 +13,7 @@ Zawartość:
 - p245–p246 (skan 128): **akty 1–4 rocznika 1932** — numeracja od nowa; 31, 17 i 10 stycznia oraz 28 stycznia 1932; rok w kratce `|:1932:|` w każdym wierszu.
 - p247–p248 (skan 129): akty 5–8 — 24 czerwca, 20 lipca, 21 i 26 września 1932. W aktach 7 i 8 miejsce zaślubin czytane jako `Ostrowce[?]`.
 - p249–p250 (skan 130): akty 9–12 — 30 października, 13 i 18 grudnia 1932 oraz 24 stycznia 1932. W wierszu 4 czerwona nota późniejsza, oznaczona bez odpisu.
-- p251–p252 (skan 131): **rozkładówka zamykająca rocznik 1932**. Wszystkie cztery wiersze bez aktu; w wierszu 1 na karcie lewej wpis zamykający rocznik z datą „W Sanoku, dnia 31 grudnia 1932”, podpisem przewodniczącego urzędu metrykalnego i okrągłą pieczęcią z orłem (bez odpisu), a na karcie prawej w wierszu 1, w kolumnie Uwaga, uwierzytelnienie Starostwa z datą „Sanok, dnia 9 marca 1932”[?], podpisem „Za Starostę” i wpisanym imieniem i nazwiskiem Mikołaj Zeglin. **Rocznik 1932 zamyka się na akcie 12.**
+- p251–p252 (skan 131): **rozkładówka zamykająca rocznik 1932**. Wszystkie cztery wiersze bez aktu; w wierszu 1 na karcie lewej wpis zamykający rocznik z datą „W Sanoku, dnia 31 grudnia 1932”, podpisem przewodniczącego urzędu metrykalnego i okrągłą pieczęcią z orłem (bez odpisu), a na karcie prawej w wierszu 1, w kolumnie Uwaga, uwierzytelnienie Starostwa z datą „Sanok, dnia 9 marca 1933”, podpisem „Za Starostę” i wpisanym imieniem i nazwiskiem Mikołaj Zeglin. **Rocznik 1932 zamyka się na akcie 12.**
 - p253–p254 (skan 132): **akty 1–4 rocznika 1933** — numeracja od nowa; 24 stycznia, 15 i 15 lutego oraz 2 marca 1933; rok w kratce `|:1933:|` w każdym wierszu. W akcie 4 miejsce zaślubin czytane jako `Jordanów`.
 - p255–p256 (skan 133): akty 5–8 — 8, 14 i 19 marca oraz 23 listopada 1933.
 - p257–p258 (skan 134): akty 9–12 — 9 i 29 maja oraz 5 i 4 czerwca 1933. W akcie 10 oboje zapisani jako owdowiali (`wdowiec`, `wdowa`).
@@ -28,6 +28,7 @@ Uwagi o odczycie:
 - Komórki puste w kolumnie Wiek: akt 18 rocznika 1931 (narzeczona — rok i miesiąc `[brak]`) oraz rocznik 1933: akt 10 (narzeczona — miesiąc `[brak]`), akt 9 (narzeczony — miesiąc `[brak]`) i akt 11 (narzeczony i narzeczona — miesiąc `[brak]`).
 - Kolumna Stan jest czytelna w całym oknie: „wolny” u narzeczonych i „wolna” u narzeczonych, z wyjątkiem aktu 10 rocznika 1933, gdzie wpisano „wdowiec” i „wdowa”.
 - **Miejsce w kartach wcześniejszych.** Miejsce zaślubin czytane jest tylko w tym oknie. W kartach p001–p238 wyraz „Sanoka” wpisano bez odczytu z karty; osobna korekta ma to poprawić, a ta nota nie twierdzi, że miejsce zostało tam sprawdzone.
+- **Drugi odczyt skanu 131.** Uwierzytelnienie Starostwa w kolumnie Uwaga nosi datę „Sanok, dnia 9 marca 1933”; w pierwszym przebiegu rok czytano jako 1932[?], bo ostatnia cyfra jest przecięta linią kolumny. Data jest spójna z wpisem zamykającym rocznik 1932 z 31 grudnia 1932.
 - Noty późniejsze są oznaczone bez odpisywania treści: wpis zamykający i uwierzytelnienie na skanie 127, wpis zamykający i uwierzytelnienie na skanie 131 oraz czerwona nota w wierszu 4 skanu 130.
 - Opisy w kolumnach 2–3 (narzeczony, narzeczona) nieodczytane w tym przebiegu; rubryki 5–6 (rabin, świadkowie) nieodczytane w całym oknie.
 
