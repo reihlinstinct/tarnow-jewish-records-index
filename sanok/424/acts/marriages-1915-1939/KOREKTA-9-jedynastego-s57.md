@@ -7,6 +7,7 @@ Zmienione pliki: p104.md, p102.md (zdjęty `[?]` z kratki roku w akcie 28 po pon
 ## Co się zmieniło
 
 - **p104.md**, akty 29 i 30: „Jedenasłego” → **„Jedynastego”**, w wierszu Zaślubiny i w nocie pierwszego przebiegu pod kartą.
+- **p102.md**, akt 28: zdjęty `[?]` z kratki roku — ponowny odczyt z 28 XII 2026 potwierdził `|:1922:|`, stopka karty to zapisuje; daty i miejsca bez zmian.
 - **README.md**: dopisany akapit tego okna.
 
 ## Sprawdzone bez zmian

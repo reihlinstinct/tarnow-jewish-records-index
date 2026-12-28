@@ -1,15 +1,16 @@
 # Korekta 9 — pisownia dnia w aktach 29–30 (karta 104, skan 57)
 
-Carrier zawiera dwa pliki: poprawioną kartę 104 i README z akapitem tego okna. Nie zastępuje wydania okna, w którym karta 104 była wydana; podmienia ten jeden plik kart.
+Carrier zawiera poprawioną kartę 104, kartę 102 (zdjęty `[?]` z kratki roku w akcie 28) i README z akapitem tego okna. Nie zastępuje wydania okna, w którym te karty były wydane; podmienia dwa pliki kart.
 
 ## Co się zmieniło
 
 1. **p104.md** — akty 29 i 30 niosą na skanie „Jedynastego”, nie „Jedenasłego”. Poprawka w obu wierszach Zaślubiny i w nocie pierwszego przebiegu pod kartą.
-2. **README.md** — dopisany akapit korekty skanów 56–57: co potwierdzono ponownym odczytem i skąd brało się mylne wrażenie, że każdy wiersz kończy się tą samą datą.
+2. **p102.md** — w akcie 28 zdjęty `[?]` z kratki roku: ponowny odczyt z 28 XII 2026 potwierdził w niej `|:1922:|`, a stopka karty to zapisuje. Daty i miejsca na karcie 102 bez zmian.
+3. **README.md** — dopisany akapit korekty skanów 56–57: co potwierdzono ponownym odczytem i skąd brało się mylne wrażenie, że każdy wiersz kończy się tą samą datą.
 
 ## Bez zmian
 
-- **Karta 102** (akty 25–28) — daty potwierdzone ponownym odczytem komórka po komórce: 25 grudnia, 29 grudnia, 2 lipca i 7 lipca 1922.
+- **Karta 102** (akty 25–28) — daty i miejsca bez zmian: 25 grudnia, 29 grudnia, 2 lipca i 7 lipca 1922, `|:1922:|` w każdym wierszu po ponownym odczycie. Zmieniona tylko kratka roku w akcie 28 (zdjęty `[?]`).
 - **Karta 104** — daty aktów 29–32 bez zmian: 11, 11, 12 i 24 lipca 1922.
 - Numery aktów, rubryki 5–7, wpisy zamykające, uwierzytelnienia i noty późniejsze. Treści not nie są odpisywane.
 
