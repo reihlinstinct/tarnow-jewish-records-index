@@ -1,0 +1,24 @@
+# Korekta 9 — pisownia dnia w aktach 29–30, karta 104 (skan 57)
+
+Powód korekty: pierwszy przebieg odczytał słowo dnia w aktach 29 i 30 jako „Jedenasłego”. Na skanie stoi „Jedynastego”, przez „y”. Kadr: podkolumna Dzień/Tag karty 104, wiersz 1 (akt 29), obrót 270°, powiększenie 4×; litera po „d” ma wydłużoną linię schodzącą pod linię pisma, czyli „y”, a nie „e”. Kratka obok słowa niesie `|:11:|`, miesiąc „lipca”, rok `|:1922:|`, miejsce „Sanoka” — reszta wiersza bez zmian. Wiersz 2 (akt 30) ma to samo słowo w tym samym zapisie.
+
+Zmienione pliki: p104.md, README.md.
+
+## Co się zmieniło
+
+- **p104.md**, akty 29 i 30: „Jedenasłego” → **„Jedynastego”**, w wierszu Zaślubiny i w nocie pierwszego przebiegu pod kartą.
+- **README.md**: dopisany akapit tego okna.
+
+## Sprawdzone bez zmian
+
+- **p102.md** (skan 56, akty 25–28): 25 grudnia, 29 grudnia, 2 lipca i 7 lipca 1922. Dzień odczytany słownie i potwierdzony cyfrą w kratce (`|:25:|`, `|:29:|`, `|:2:|`, `|:7:|`), miesiąc „grudnia” w wierszach 1–2 i „lipca” w wierszach 3–4.
+- **p104.md** (skan 57, akty 29–32): 11, 11, 12 i 24 lipca 1922 — daty zgodne z odpisem; zmieniona tylko pisownia dnia w aktach 29 i 30.
+- Numery aktów, rubryki 5–7, wpisy zamykające i uwierzytelnienia bez zmian. Treści not późniejszych nie są odpisywane.
+
+## Uwaga o kadrze
+
+Na skanach 56 i 57 podkolumny rubryki 4 (Dzień/Tag, Miesiąc/Monat, Rok/Jahr) biegną wzdłuż osi X, a wiersze aktów wzdłuż osi Y. Pasmo obejmujące samą podkolumnę roku daje w każdym wierszu ten sam napis „tysiąc dziewięćset dwudziestego drugiego” i kratkę `|:1922:|` — to rok, nie data dnia. Dzień i miesiąc leżą w pasmach o niższym X.
+
+## Otwarte
+
+Kolejność numeracji w tym odcinku księgi: akty 21–26 mają daty 18 listopada oraz 25 i 29 grudnia 1922, a akty 27–36 daty lipca i sierpnia 1922, przy kratce roku `|:1922:|` w każdym z tych wierszy. Daty zapisane tak, jak stoją na skanie. Do sprawdzenia pozostaje rocznik i numeracja na kartach 100, 120 i 122.
