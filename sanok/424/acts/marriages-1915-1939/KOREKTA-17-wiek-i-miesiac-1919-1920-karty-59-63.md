@@ -1,7 +1,7 @@
 # Korekta 17 — Sanok /9, karty 059 i 063 (roczniki 1919-1920)
 
 Zakres: komórki Wiek (podkolumny Rok i Miesiąc) na lewych liściach skanów 34 i 36, akty 13-15 (k. 059) i 5-8 (k. 063).
-Podstawa: `main` = c141e60d (korekta 15 zmergowana). Wydane wartości sprawdzone w repo na tym commicie.
+Podstawa: `main` = `0e73f417` (bezpośredni rodzic commita tej korekty, korekta 16 zmergowana). W pierwszej wersji noty stało `c141e60d`, czyli merge korekty 15 — o jedną korektę za daleko. Wydane wartości sprawdzone w repo na tym commicie.
 Powód: pierwszy przebieg był robiony przy powiększeniu 2,2x i gubił ułamki w komórkach miesiąca; dodatkowo w komórkach, gdzie miesiąc jest pusty, brano znacznik Stan za cyfrę miesiąca.
 
 | karta | akt | rubryka | wydane | nowe | podstawa odczytu |
@@ -22,7 +22,7 @@ W tym układzie komórka miesiąca i podkolumny Stan są rozdzielone grubą lini
 
 ## Komórki świadomie bez zmiany
 - p061 akt 4, oboje: komórki Wiek zamazane grubą czarną kreską (u narzeczonego prześwituje 55 l. 1 m., u narzeczonej dwie ukośne linie przez rok i miesiąc). Ślad celowego zamazania, nie zwykłego pisma — wydane „liczby przekreślone, nieczytelne” zostaje.
-- p063 akt 7, narzeczony: rok czyta się 28 albo 29; przy 10x dolna połowa glifu nie rozstrzyga. Zostaje `28 l. [?] m.` z `[?]`.
+- p063 akt 7, narzeczony: rok czyta się 28 albo 29; przy 10x dolna połowa glifu nie rozstrzyga. Zostaje `28 l. [brak] m.[?]` z `[?]`.
 - p049 akt 7, narzeczona: rok czyta się 24, wydane 34; przy 9x pod cyfrą jest dodatkowa kreska i nie da się rozstrzygnąć 2 czy 3. Zostaje 34.
 - p051: na karcie nie ma żadnych figurek w komórkach Wiek, tylko późniejszy tekst poświadczeniowy w górnych wierszach. Bez zmian.
 

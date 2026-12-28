@@ -7,7 +7,7 @@ Powód: pierwszy przebieg był robiony przy powiększeniu 2,2x i gubił ułamki 
 | karta | akt | rubryka | wydane | nowe | podstawa odczytu |
 |---|---|---|---|---|---|
 | p053 | 2 | narzeczony, miesiąc | 9 m. | 9½ m. | 10x: po cyfrze 9 stoi ułamek ½ |
-| p055 | 5 | narzeczony, miesiąc | 5 m. | 5⅔ m. | 11x: 5 + ⅔ |
+| p055 | 5 | narzeczony, miesiąc | 5 m. | 5⅓ m. | 13x: 5 + ⅓; licznik to pojedyncza kreska „1”, nie pętla jak w „2” roku „26” w tym samym wierszu (przy 11x odczytano ⅔ — poprawione) |
 | p055 | 6 | narzeczony, miesiąc | 11 m. | 4⅔[?] m. | 8x: jedna cyfra 4 + ułamek; licznik zawinięty (2 albo 9), mianownik 3. Wartości 11 w komórce nie ma |
 | p057 | 9 | narzeczony, miesiąc | 10 m. | 10½ m. | 11x: 10 + ½ |
 | p057 | 10 | narzeczony, miesiąc | 6 m. | 6½ m. | 11x: 6 + ½ |
