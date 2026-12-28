@@ -2,7 +2,7 @@
 
 Powód korekty: pierwszy przebieg odczytał słowo dnia w aktach 29 i 30 jako „Jedenasłego”. Na skanie stoi „Jedynastego”, przez „y”. Kadr: podkolumna Dzień/Tag karty 104, wiersz 1 (akt 29), obrót 270°, powiększenie 4×; litera po „d” ma wydłużoną linię schodzącą pod linię pisma, czyli „y”, a nie „e”. Kratka obok słowa niesie `|:11:|`, miesiąc „lipca”, rok `|:1922:|`, miejsce „Sanoka” — reszta wiersza bez zmian. Wiersz 2 (akt 30) ma to samo słowo w tym samym zapisie.
 
-Zmienione pliki: p104.md, README.md.
+Zmienione pliki: p104.md, p102.md (zdjęty `[?]` z kratki roku w akcie 28 po ponownym odczycie), README.md.
 
 ## Co się zmieniło
 
