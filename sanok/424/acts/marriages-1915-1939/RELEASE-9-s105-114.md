@@ -12,7 +12,7 @@ Zawartość:
 - p207–p208 (skan 109): akty 39–42 — 9 maja, 2, 10 i 24 czerwca 1928.
 - p209–p210 (skan 110): akty 43–46 — 24 i 20 listopada, 17 lipca, 19 sierpnia 1928.
 - p211–p212 (skan 111): akty 47–50, ostatnie akty rocznika 1928 — 29 września (akty 47, 48 i 49) i 27 listopada 1928.
-- p213–p214 (skan 112): **rozkładówka bez wpisów oryginalnych**. Uwierzytelnienia leżą na karcie **lewej**: w wierszu 1 wpis uwierzytelniający z datą „Sanok, dnia 31 grudnia 1928”, podpisem referenta metrykalnego i pieczęcią „Przewodniczący Metryki Izraelickiej w Sanoku” (pod podpisem dodatkowy znacznik roku czytany jako 1929[?]), w wierszu 2 wpis poświadczający zgodność z oryginałem z datą czytaną jako „Sanok, 12/IV 1929”[?] i fioletową pieczęcią Starostwa Powiatowego w Sanoku z orłem. Wiersze 3 i 4 puste, karta prawa pusta w rubrykach 1–7. **Rocznik 1928 zamyka się na akcie 50.**
+- p213–p214 (skan 112): **rozkładówka bez wpisów oryginalnych**. Uwierzytelnienia leżą na karcie **lewej**: w wierszu 1 wpis uwierzytelniający z datą „Sanok, dnia 31 grudnia 1930”, podpisem referenta metrykalnego i pieczęcią „Przewodniczący Metryki Izraelickiej w Sanoku” (pod podpisem dodatkowy znacznik roku czytany jako 1929[?]), w wierszu 2 wpis poświadczający zgodność z oryginałem z datą czytaną jako „Sanok, 12/IV 1929”[?] i fioletową pieczęcią Starostwa Powiatowego w Sanoku z orłem. Wiersze 3 i 4 puste, karta prawa pusta w rubrykach 1–7. **Rocznik 1928 zamyka się na akcie 50.**
 - p215–p216 (skan 113): **akty 1–4 nowego rocznika** — numeracja od nowa; 16 i 20 stycznia (dwa akty) oraz 19 lutego. Komórki roku w rubryce 4: `|:1930:|`.
 - p217–p218 (skan 114): akty 5–8 — 3 marca (akty 5 i 6), 15 stycznia i 21 stycznia; rok `|:1930:|`.
 
