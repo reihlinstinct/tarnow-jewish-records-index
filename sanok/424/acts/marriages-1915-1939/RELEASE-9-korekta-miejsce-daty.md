@@ -1,4 +1,4 @@
-# Korekta 9 — miejsce zaślubin i daty (skany 58–80, karty 106–150)
+# Korekta 9 — miejsce zaślubin i daty (skany 58–80, karty 106–150, plus karta 178 ze skanu 94)
 
 Carrier zawiera wyłącznie poprawione pliki. Nie zastępuje wydania okien, których dotyczą; podmienia trzynaście plików kart i README, z czego dziewięć kart niesie zmianę miejsca zaślubin (106, 118, 124, 128, 130, 140, 144, 148, 178), a cztery (137, 138, 142, 150) zmiany numeracji, struktury i dat opisane w osobnych notach tego okna.
 
