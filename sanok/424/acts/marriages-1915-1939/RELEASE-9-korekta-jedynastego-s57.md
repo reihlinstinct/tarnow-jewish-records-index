@@ -17,6 +17,6 @@ Carrier zawiera dwa pliki: poprawioną kartę 104 i README z akapitem tego okna.
 
 Jeden czytelnik, pierwszy przebieg z poprawką. Bez twierdzenia o wersji 2.
 
-## Otwarte
+## Kolejność numeracji (sprawdzone)
 
-Kolejność numeracji w tym odcinku: akty 21–26 mają daty listopada i grudnia 1922, akty 27–36 daty lipca i sierpnia 1922, przy kracie roku `|:1922:|`. Do sprawdzenia na kartach 100, 120 i 122 — osobny odczyt, nie zmienia dat zapisanych na skanie.
+Akty 21–26 mają daty listopada i grudnia 1922, akty 27–36 daty lipca i sierpnia 1922, przy kratce roku `|:1922:|` w każdym sprawdzonym wierszu (karty 100 i 102). Rocznik 1922 zamyka akt 61 z 28 grudnia 1922 (karta 120), a rocznik 1923 otwiera akt 1 z 3 stycznia 1923 (karta 122). Sprzeczność jest w samej księdze: numeracja idzie za kolejnością wpisu, nie za datą. Daty bez zmian, zapisane tak, jak stoją na skanie.

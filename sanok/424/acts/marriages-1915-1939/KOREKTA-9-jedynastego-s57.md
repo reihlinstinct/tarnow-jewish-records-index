@@ -19,6 +19,6 @@ Zmienione pliki: p104.md, README.md.
 
 Na skanach 56 i 57 podkolumny rubryki 4 (Dzień/Tag, Miesiąc/Monat, Rok/Jahr) biegną wzdłuż osi X, a wiersze aktów wzdłuż osi Y. Pasmo obejmujące samą podkolumnę roku daje w każdym wierszu ten sam napis „tysiąc dziewięćset dwudziestego drugiego” i kratkę `|:1922:|` — to rok, nie data dnia. Dzień i miesiąc leżą w pasmach o niższym X.
 
-## Otwarte
+## Kolejność numeracji w tym odcinku (sprawdzone)
 
-Kolejność numeracji w tym odcinku księgi: akty 21–26 mają daty 18 listopada oraz 25 i 29 grudnia 1922, a akty 27–36 daty lipca i sierpnia 1922, przy kratce roku `|:1922:|` w każdym z tych wierszy. Daty zapisane tak, jak stoją na skanie. Do sprawdzenia pozostaje rocznik i numeracja na kartach 100, 120 i 122.
+Akty 21–26 niosą daty 18 listopada oraz 25 i 29 grudnia 1922, a akty 27–36 daty lipca i sierpnia 1922, więc numeracja nie biegnie za datą. Kratka roku w każdym sprawdzonym wierszu (karta 100, akty 21–24; karta 102, akty 25–28) niesie `|:1922:|`, a słowo roku w zdaniu to „tysiąc dziewięćset dwudziestego drugiego”. Granice rocznika są pewne: akt 61 (karta 120) to 28 grudnia 1922 i ostatni akt rocznika 1922, a rocznik 1923 otwiera akt 1 z 3 stycznia 1923 (karta 122). Sprzeczność jest więc w samej księdze, nie w odpisie: akty lipcowe i sierpniowe 1922 wpisano po aktach listopadowych i grudniowych, czyli numeracja idzie za kolejnością wpisu, nie za datą zaślubin. Daty zostają zapisane tak, jak stoją na skanie; nic do poprawy.
