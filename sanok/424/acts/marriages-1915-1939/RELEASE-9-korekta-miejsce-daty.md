@@ -13,6 +13,10 @@ Carrier zawiera wyłącznie poprawione pliki. Nie zastępuje wydania okien, któ
 
 Numery aktów poza skanem 74, rubryki 5–7, wpisy zamykające i uwierzytelnienia. Treści not późniejszych nadal nie są odpisywane — podany jest tylko ich rodzaj i położenie.
 
+## Zakres
+
+Daty poprawiono wyłącznie na kartach 140, 142, 144, 148 i 150. Daty na pozostałych kartach zakresu 58–80 nie są potwierdzone tą korektą; drugi odczyt kolumny 4 pokazał już, że na skanach 58–60 rok to 1923, a nie 1922 — osobny carrier w drodze.
+
 ## Status
 
 Jeden czytelnik, pierwszy przebieg z poprawką. Bez twierdzenia o wersji 2.

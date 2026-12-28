@@ -34,6 +34,10 @@ Daty w oknach 105–134 były czytane osobną, późniejszą metodą (jedna kom�
 - **p146.md** (skan 78, akty 13–16): daty 21 kwietnia, 2 maja, 20 maja i 2 lipca 1924 — zgodne z ponownym odczytem, bez zmian.
 - **p152.md** (skan 81): rozkładówka bez wpisów oryginalnych — bez zmian.
 
+## Zakres poprawionych dat
+
+Ta korekta poprawia daty kolumny 4 tylko na kartach 140, 142, 144, 148 i 150 (skany 75, 76, 77, 79 i 80). Daty na pozostałych kartach zakresu 58–80 nie są tą korektą potwierdzone. Drugi odczyt kolumny 4 wykazał już, że na skanach 58–60 (akty 33–44) rok to 1923, a nie 1922, i że większość miesięcy jest inna; poprawka przyjdzie osobnym carrierem.
+
 ## Status
 
 Jeden czytelnik, pierwszy przebieg z poprawką. Bez twierdzenia o wersji 2. Kolumna 4 starszej partii (karty 1–138) jest w trakcie pełnego ponownego odczytu; kolejne poprawki pójdą osobnymi carrierami.
