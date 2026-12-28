@@ -2,7 +2,7 @@
 
 ## Co się zmieniło
 
-1. Karty 144, 148 i 150 — daty i miejsca 1924 poprawione na odczyt z powiększenia 2x: 6, 6, 6 i 9 kwietnia; 3 i 8 lipca, 17 sierpnia `Zagórz`, 14 września; 30 października, 5, 30 listopada, 28 grudnia.
+1. Karty 144, 148 i 150 — daty 1924 poprawione na odczyt z powiększenia 2x (a na kartach 144 i 148 także miejsca: `Broda Szlachecka` w akcie 11 i `Zagórz` w akcie 19): 6, 6, 6 i 9 kwietnia; 3 i 8 lipca, 17 sierpnia `Zagórz`, 14 września; 30 października, 5, 30 listopada, 28 grudnia.
 2. Karta 146 — zgodna z odpisem, bez zmian; wymieniona tylko dla porządku.
 3. README.md — akapit tego okna poprawiony (karta 142, karty 140, 144, 148, 150).
 

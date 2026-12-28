@@ -14,7 +14,7 @@ Rocznik 1922 (wszystkie karty 106–120 niosą rok `|:1922:|`):
 - **p112.md** (skan 61, akty 45–48): 20 października, 20 października, 3 listopada, 4 listopada.
 - **p114.md** (skan 62, akty 49–52): 7 listopada, 8 listopada, 19 listopada, 19 listopada.
 - **p116.md** (skan 63, akty 53–56): 20 listopada, 21 listopada, 3 grudnia, 3 grudnia.
-- **p118.md** (skan 64, akty 57–60): 14 grudnia, 23 grudnia, 27 grudnia, 27 grudnia; akty 59 i 60 — `Zagórz`.
+- **p118.md** (skan 64, akty 57–60): 14 grudnia, 26 grudnia, 27 grudnia, 27 grudnia; akty 59 i 60 — `Zagórz`. [Poprawka 28 XII 2026: akt 58 czytany wcześniej jako 23 grudnia, a w pierwszym przebiegu jako 21; na skanie słowo i cyfra w kratce dają 26.]
 - **p120.md** (skan 65): jedyny akt rozkładówki — **28 grudnia 1922** (było 23 grudnia), wpis zamykający rocznik na karcie prawej. Rocznik 1922 zamyka się na tym akcie.
 
 Rocznik 1923:

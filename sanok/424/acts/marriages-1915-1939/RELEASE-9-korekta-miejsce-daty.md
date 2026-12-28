@@ -4,7 +4,7 @@ Carrier zawiera wyłącznie poprawione pliki. Nie zastępuje wydania okien, któ
 
 ## Co się zmieniło
 
-1. **Miejsce zaślubin** — sześć kart dostaje wyraz inny niż Sanoka: Zagórz na skanach 58 (akt 33), 64 (akt 60), 67 (akt 5) i 79 (akt 19), Broda Szlachecka na skanach 75 (akt 2) i 77 (akt 11).
+1. **Miejsce zaślubin** — dziewięć kart dostaje wyraz inny niż Sanoka: Zagórz na skanach 58 (akt 33), 64 (akty 59 i 60), 67 (akt 5), 70 (akty 17, 19 i 20), 79 (akt 19) i 94 (akt 20); Broda Szlachecka na skanach 75 (akt 2) i 77 (akt 11); na skanach 69 i 70 miejsca `Zakrzów[?]`, `Dobra Szlachecka[?]` i `Dolina[?]` były przesunięte o wiersz i wracają do właściwych aktów.
 2. **Daty zaślubin** — pięć kart starszej partii miało daty czytane pasmowo z kolumny, a nie z komórki wiersza: p140, p142, p144, p148 i p150. Daty poprawione; słowo dnia zgodne z cyfrą w kratce.
 3. **Numery aktów** — skan 74: usunięty nieistniejący akt 35; rocznik 1923 zamyka się na akcie 34, numer 35 zarezerwowany i pusty.
 4. README.md — dopisany akapit tego okna.

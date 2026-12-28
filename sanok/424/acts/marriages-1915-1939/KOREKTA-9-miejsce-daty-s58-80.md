@@ -7,7 +7,7 @@ Zmienione pliki: p106.md, p118.md, p124.md, p128.md, p130.md, p137.md, p138.md, 
 ## Miejsce zaślubin
 
 - **p106.md** (skan 58, akty 33–36): akt 33 — `Zagórz[?]`; akty 34–36 — Sanoka.
-- **p118.md** (skan 64, akty 57–60): akt 60 — `Zagórz`; akty 57–59 — Sanoka.
+- **p118.md** (skan 64, akty 57–60): akty 59 i 60 — `Zagórz`; akty 57 i 58 — Sanoka. [Poprawka 28 XII 2026: wcześniejszy wpis podawał Zagórz tylko dla aktu 60.]
 - **p124.md** (skan 67, akty 5–8): akt 5 — `Zagórz` (6 marca); akty 6–8 — Sanoka.
 - **p140.md** (skan 75, akty 1–4): akt 2 — `Broda Szlachecka`; akty 1, 3, 4 — Sanoka.
 - **p144.md** (skan 77, akty 9–12): akt 11 — `Broda Szlachecka`; akty 9, 10, 12 — Sanoka.
@@ -20,7 +20,7 @@ Zmienione pliki: p106.md, p118.md, p124.md, p128.md, p130.md, p137.md, p138.md, 
 
 Daty w oknach 105–134 były czytane osobną, późniejszą metodą (jedna komórka na akt) i zgadzają się z ponownym odczytem — sprawdzone na skanie 134 (akty 9–12: 9 i 29 maja, 5 i 4 czerwca 1933). Błędne są karty starszej partii, pisane odczytem pasmowym kolumny.
 
-- **p140.md** (skan 75, akty 1–4): było 18, 11, 18 stycznia i 7 lutego; jest `Pierwszego[?]` 1 stycznia, `Ósmego` 8 stycznia, `Czternastego` 14 stycznia, `Siódmego` 7 lutego 1924. Słowo dnia w akcie 1 czytane niepewnie (kształt zbliżony także do „Piętnastego”), cyfra w kratce `|:1:|` wyraźna.
+- **p140.md** (skan 75, akty 1–4): było 18, 11, 18 stycznia i 7 lutego; jest `Pierwszego` 1 stycznia, `Ósmego` 8 stycznia, `Czternastego` 14 stycznia, `Siódmego` 7 lutego 1924. Słowo dnia w akcie 1 czytane niepewnie (kształt zbliżony także do „Piętnastego”), cyfra w kratce `|:1:|` wyraźna.
 - **p142.md** (skan 76, akty 5–8): było 20, 21 lutego i 23, 27 marca; jest 19 lutego, **26** lutego, 25 marca, 27 marca 1924. [Poprawka 28 XII 2026: ten odczyt podał wiersz 2 jako 28 lutego; po ponownym odczycie kratki przy powiększeniu 4× jest tam **26** lutego — patrz KOREKTA-9-karta142-akty5-8.md.]
 - **p144.md** (skan 77, akty 9–12): było 2, 2, 2 i 10 kwietnia; jest 6, 6, 6 i 9 kwietnia 1924.
 - **p148.md** (skan 79, akty 17–20): było 3 marca, 2 lipca, 15 sierpnia i 18 stycznia; jest 3 lipca, 8 lipca, 17 sierpnia i 14 września 1924.
