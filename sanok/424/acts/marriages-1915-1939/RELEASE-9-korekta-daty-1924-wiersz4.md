@@ -10,7 +10,7 @@ Opisy wpisów w wierszu 4 rozkładówek zamykających roczniki 1933 i 1934 nie s
 
 ## Bez zmian
 
-Karta 152 i karty 251–260, 265–272 nie wymagały zmian w tym oknie.
+Karta 152 nie wymagała zmian w tym oknie. Karty 251–260 i 265–272 należą do innego okna i nie są częścią tego PR.
 
 ## Status
 

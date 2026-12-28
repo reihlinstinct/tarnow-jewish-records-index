@@ -15,7 +15,7 @@ Numery aktów poza skanem 74, rubryki 5–7, wpisy zamykające i uwierzytelnieni
 
 ## Zakres
 
-Daty poprawiono wyłącznie na kartach 140, 142, 144, 148 i 150. Daty na pozostałych kartach zakresu 58–80 nie są potwierdzone tą korektą; drugi odczyt kolumny 4 pokazał już, że na skanach 58–60 rok to 1923, a nie 1922 — osobny carrier w drodze.
+Ta korekta zmienia miejsca zaślubin na kartach 106, 118, 124, 128, 130, 137, 138, 140, 142, 144, 148, 150 i 178; daty na tych kartach poprawia druga korekta tego samego okna (KOREKTA-9-daty-kolumna4-s58-81.md i KOREKTA-9-daty-1924-i-wiersz4.md). Skan 58–60 (karty 106, 108, 110) niesie rok `|:1922:|` w każdym akcie — potwierdzone w drugim odczycie kolumny 4 i zgodne z odpisem.
 
 ## Status
 
