@@ -13,8 +13,9 @@ Co się zmieniło:
 - Ten sam zapis występuje na kartach 89–118 (skany 49–64), gdzie został odczytany już w pierwszym przebiegu.
 - Znaczenia cyfr nie ustalono z samego zapisu: brak słownego „Wolny” / „Wdowiec”, więc nie przesądzamy, czy „1” znaczy
   wolny, a „0” wdowiec. Odczyty niepewne oznaczone `[?]`.
-- W części wierszy komórka Stan jest przecięta notą późniejszą (skany 66, 67, 68, 69, 70, 71, 73, 74); noty pozostają oznaczone
-  bez odpisu treści, zgodnie z zasadą dla warstw późniejszych.
+- Nota późniejsza przecina komórkę Stan tylko w oznaczonych wierszach, wymienionych na stronach i w README: skan 66 akt 4,
+  skan 67 akt 6, skan 68 akt 11, skan 69 akt 15, skan 70 akt 24, skan 71 akt 22, skan 73 akt 32, skan 74 akt 35.
+  Skan 72 (karta 133) nie ma takiej noty — wcześniejsza, ogólna informacja o „części wierszy” była nieprecyzyjna.
 
 Zawartość: p121–p138 (18 stron) + README.md + ten plik.
 
