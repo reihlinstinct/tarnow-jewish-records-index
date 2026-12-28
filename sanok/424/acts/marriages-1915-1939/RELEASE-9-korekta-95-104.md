@@ -1,5 +1,12 @@
 # Korekta do nośnika 95–104 (skany 095–104, karty 179–198)
 
+> **Nota częściowo nieaktualna — akt 16.** Zdanie o `[brak]` zarezerwowanym dla komórek naprawdę
+> pustych „jak w aktach 15 i 16 na tej samej karcie”, liczba „jeden marker” oraz lista kobiet
+> „akty 15 i 16 (skan 102)” opisują stan po pierwszej korekcie. Druga korekta
+> (`RELEASE-9-korekta-95-104-v2.md`) ustaliła, że w akcie 16 komórka miesiąca narzeczonej jest
+> wypełniona, ale nieczytelna, więc znacznik na karcie to `…[?]`, a nie `[brak]`. Aktualne są
+> `p193.md`, `README.md`, `RELEASE-9-s095-104.md` i nota v2.
+
 Korekta po recenzji #465. Strony i odczyty zostają bez zmian poza jednym markerem; poprawione są dwa zdania podsumowujące i jedno zdanie w karcie 193, które nie zgadzały się z zapisem na kartach.
 
 ## Co się zmienia

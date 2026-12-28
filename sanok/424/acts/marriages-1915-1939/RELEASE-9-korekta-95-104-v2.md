@@ -2,6 +2,11 @@
 
 Korekta po recenzji Pally na #466 (FAIL: niezgodność między znacznikami na karcie 193 a zdaniami w stopce, README i nocie wydania) oraz po drugim przebiegu dat i dat urodzenia na skanach 95–104.
 
+Nota v1 (`RELEASE-9-korekta-95-104.md`) zostaje w drzewie jako zapis pierwszej korekty; jej zdania
+o akcie 16 i o „jednym markerze” są nieaktualne i nota v1 odsyła teraz do tej noty.
+„Drugi przebieg” w tej nocie i w stopkach `p184.md` i `p197.md` to ponowne odczytanie tych samych
+skanów przez tego samego transkrybenta, nie druga osoba.
+
 ## Co się zmienia
 
 1. **p193 (skan 102), akty 15 i 16, narzeczona.** Karta miała w akcie 15 `[brak]`, a w akcie 16 `…[?]`, ale stopka, `README.md` i `RELEASE-9-s095-104.md` opisywały oba akty jako wpis z samym rokiem bez miesiąca. Zdania poprawione: w akcie 15 narzeczona ma wpisany sam rok bez miesiąca, a w akcie 16 komórka miesiąca jest **wypełniona, ale nieczytelna** (`…[?]`). Znaczniki na karcie zostają bez zmian. Transkrybent oznacza przy tym `[brak]` w akcie 15 jako niepewny: komórka jest pusta w odpisie, ale nie ma pewności, czy w księdze nie ma w niej wpisu pod notą.
