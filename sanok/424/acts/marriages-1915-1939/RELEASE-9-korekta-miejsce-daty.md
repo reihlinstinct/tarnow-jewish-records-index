@@ -1,0 +1,18 @@
+# Korekta 9 — miejsce zaślubin i daty (skany 58–80, karty 106–150)
+
+Carrier zawiera wyłącznie poprawione pliki. Nie zastępuje wydania okien, których dotyczą; podmienia dziesięć plików kart i README.
+
+## Co się zmieniło
+
+1. **Miejsce zaślubin** — sześć kart dostaje wyraz inny niż Sanoka: Zagórz na skanach 58 (akt 33), 64 (akt 60), 67 (akt 5) i 79 (akt 19), Broda Szlachecka na skanach 75 (akt 2) i 77 (akt 11).
+2. **Daty zaślubin** — pięć kart starszej partii miało daty czytane pasmowo z kolumny, a nie z komórki wiersza: p140, p142, p144, p148 i p150. Daty poprawione; słowo dnia zgodne z cyfrą w kratce.
+3. **Numery aktów** — skan 74: usunięty nieistniejący akt 35; rocznik 1923 zamyka się na akcie 34, numer 35 zarezerwowany i pusty.
+4. README.md — dopisany akapit tego okna.
+
+## Bez zmian
+
+Numery aktów poza skanem 74, rubryki 5–7, wpisy zamykające i uwierzytelnienia. Treści not późniejszych nadal nie są odpisywane — podany jest tylko ich rodzaj i położenie.
+
+## Status
+
+Jeden czytelnik, pierwszy przebieg z poprawką. Bez twierdzenia o wersji 2.
