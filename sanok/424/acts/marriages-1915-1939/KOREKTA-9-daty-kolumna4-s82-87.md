@@ -20,3 +20,7 @@ Karty 140, 144, 148 i 150 (bez zmian): akt 1 — 1 stycznia, akt 2 — 8 styczni
 ## Status
 
 Jeden czytelnik, pierwszy przebieg z poprawką. Roczniki 1915–1926 mają rubrykę 4 przejrzaną do skanu 87; dalsze skany (88–124) idą kolejnymi kawałkami.
+
+## Karta 138 (skan 74) — akt 35 usunięty (28 XII 2026)
+
+Karta 138 niosła wiersz aktu 35 z datą 14 listopada 1923, powtórzoną za aktami 33 i 34. Nowy odczyt skanu 74 pokazuje, że wiersz 3 zajmuje zaświadczenie o zgodności odpisu (Sanok, 31 grudnia 1923), a wiersz 4 — sam numer 35. w kolumnie 1 karty lewej i notę polską późniejszą ręką, bez wpisu oryginalnego. Rocznik 1923 zamyka się na akcie 34. Odpis karty 138 poprawiony zgodnie z kartą 137.
