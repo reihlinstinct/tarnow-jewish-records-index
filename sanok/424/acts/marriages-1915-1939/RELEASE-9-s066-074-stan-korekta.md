@@ -14,7 +14,7 @@ Co się zmieniło:
 - Znaczenia cyfr nie ustalono z samego zapisu: brak słownego „Wolny” / „Wdowiec”, więc nie przesądzamy, czy „1” znaczy
   wolny, a „0” wdowiec. Odczyty niepewne oznaczone `[?]`.
 - Nota późniejsza przecina komórkę Stan tylko w oznaczonych wierszach, wymienionych na stronach i w README: skan 66 akt 4,
-  skan 67 akt 6, skan 68 akt 11, skan 69 akt 15, skan 70 akt 24, skan 71 akt 22, skan 73 akt 32, skan 74 akt 35.
+  skan 67 akt 6, skan 68 akt 11, skan 69 akt 15, skan 70 akt 20, skan 71 akt 22, skan 73 akt 32, skan 74 akt 35.
   Skan 72 (karta 133) nie ma takiej noty — wcześniejsza, ogólna informacja o „części wierszy” była nieprecyzyjna.
 
 Zawartość: p121–p138 (18 stron) + README.md + ten plik.
@@ -24,3 +24,10 @@ Uwagi:
   121–138 nadal mają status pierwszego przebiegu.
 - Do dalszych przebiegów zostają: opisy w kolumnach 2–3, rubryki 5–6, rozstrzygnięcie znaczenia cyfr w kolumnie Stan
   oraz pięć komórek Wiek oznaczonych jako nieodczytane.
+
+## Poprawka numeracji aktu (trzeci przewóz)
+
+W drugim przewozie stopka karty 129 (skan 70, akty 17–20) podawała notę przecinającą komórkę Stan jako „wiersz 24 (akt 24)”,
+choć akt 24 leży na skanie 71 (karta 131). Sprawdzone na skanie: notę późniejszą przecinającą komórkę Stan ma na skanie 70
+**wiersz 4, czyli akt 20** — i ten wiersz jest teraz oznaczony w linii aktu oraz w stopce. Numer aktu poprawiony w stopce,
+w README i w tym pliku; lista skanów objętych notą (66, 67, 68, 69, 70, 71, 73, 74) bez zmian.
