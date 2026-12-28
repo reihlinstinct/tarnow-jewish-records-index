@@ -2,7 +2,7 @@
 
 Powód korekty: karty starszej partii mają daty zaślubin czytane w pierwszym przebiegu pasmem kolumny, a nie komórką jednego wiersza. Pasmo obejmuje sąsiednie wiersze, więc dzień i miesiąc trafiały do niewłaściwego aktu. Przy ponownym odczycie — jedna komórka na akt, obrót 270°, linia pozioma wiersza jako granica kadru — słowo dnia zgadza się z cyfrą wpisaną w kratkę, co potwierdza poprawność kadru. Ten sam błąd dał wcześniej złe miejscowości (korekta „miejsce-daty”, skany 58–80), dlatego kolumna 4 jest przejrzana w całej starszej partii.
 
-Zmienione pliki: p106.md, p108.md, p110.md, p112.md, p114.md, p116.md, p118.md, p120.md, p124.md, p126.md, p128.md, p130.md, p132.md, p134.md, p136.md, p138.md, p142.md oraz README.md.
+Zmienione pliki: p106.md, p108.md, p110.md, p114.md, p116.md, p118.md, p120.md, p124.md, p126.md, p128.md, p130.md, p132.md, p134.md, p136.md, p137.md, p138.md, p140.md, p142.md, p144.md, p148.md, p150.md, p178.md oraz README.md.
 
 ## Daty (kolumna 4)
 
@@ -40,7 +40,7 @@ Miejsca na skanach 69 i 70 były w poprzedniej korekcie podane wstępnie i zosta
 
 ## Bez zmian
 
-Karty 140, 144, 146, 148, 150 i 152 (skany 75, 77, 78, 79, 80 i 81) — daty i miejsca zgodne z ponownym odczytem. Skan 81 (karty 151–152) bez wpisów oryginalnych. Numery aktów, rubryki 5–7, wpisy zamykające i uwierzytelnienia bez zmian; treści not późniejszych nadal nie są odpisywane — podany jest tylko ich rodzaj i położenie.
+Karty 112 (skan 61), 122 (skan 66), 146 (skan 78) i 152 (skan 81) — daty i miejsca zgodne z ponownym odczytem. Karty 140, 144, 148 i 150 są zmienione w tym samym oknie (KOREKTA-9-daty-1924-i-wiersz4.md), a karta 178 (skan 94) w korekcie miejsca. Skan 81 (karty 151–152) bez wpisów oryginalnych. Numery aktów, rubryki 5–7, wpisy zamykające i uwierzytelnienia bez zmian; treści not późniejszych nadal nie są odpisywane — podany jest tylko ich rodzaj i położenie.
 
 ## Status
 

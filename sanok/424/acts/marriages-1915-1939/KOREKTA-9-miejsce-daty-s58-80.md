@@ -2,13 +2,13 @@
 
 Powód korekty: przegląd kolumny „Miejsce / Ort” i kolumny 4 w całym roczniku wykazał, że odczyt pierwszego przebiegu brał pasmo kolumny zamiast pojedynczej komórki wiersza. Wiersz w tej księdze to jeden akt, a wyraz miejscowości jest w każdym wierszu jeden — dwa wyrazy obok siebie w pasmie to dwa sąsiednie wiersze, nie dwie połowy jednego aktu. Przy ponownym odczycie jedna komórka na akt, z obrotem o 270° i linią poziomą wiersza jako granicą, wychodzą zarówno inne wyrazy miejscowości, jak i inne daty. Słowo dnia jest przy tym zgodne z cyfrą wpisaną w kratkę, co potwierdza poprawność kadru.
 
-Zmienione pliki: p106.md, p118.md, p124.md, p137.md, p138.md, p140.md, p142.md, p144.md, p148.md, p150.md oraz README.md.
+Zmienione pliki: p106.md, p118.md, p124.md, p128.md, p130.md, p137.md, p138.md, p140.md, p142.md, p144.md, p148.md, p150.md, p178.md oraz README.md.
 
 ## Miejsce zaślubin
 
 - **p106.md** (skan 58, akty 33–36): akt 33 — `Zagórz[?]`; akty 34–36 — Sanoka.
 - **p118.md** (skan 64, akty 57–60): akt 60 — `Zagórz`; akty 57–59 — Sanoka.
-- **p124.md** (skan 67, akty 5–8): akt 5 — `Zagórz[?]` (10 marca); akty 6–8 — Sanoka.
+- **p124.md** (skan 67, akty 5–8): akt 5 — `Zagórz` (6 marca); akty 6–8 — Sanoka.
 - **p140.md** (skan 75, akty 1–4): akt 2 — `Broda Szlachecka`; akty 1, 3, 4 — Sanoka.
 - **p144.md** (skan 77, akty 9–12): akt 11 — `Broda Szlachecka`; akty 9, 10, 12 — Sanoka.
 - **p148.md** (skan 79, akty 17–20): akt 19 — `Zagórz`; akty 17, 18, 20 — Sanoka.
@@ -29,7 +29,7 @@ Daty w oknach 105–134 były czytane osobną, późniejszą metodą (jedna kom�
 
 ## Bez zmian
 
-- **p128.md** (skan 69) i **p130.md** (skan 70): miejsca inne niż Sanok odczytane wstępnie; zostają poza carrierem do potwierdzenia wierszem.
+- **p128.md** (skan 69) i **p130.md** (skan 70): miejsca inne niż Sanok potwierdzone wierszem i poprawione w tym samym oknie — patrz KOREKTA-9-daty-kolumna4-s58-81.md.
 - **p132.md** (skan 71), **p134.md** (skan 72), **p136.md** (skan 73): wszystkie cztery wiersze Sanoka — bez zmian.
 - **p146.md** (skan 78, akty 13–16): daty 21 kwietnia, 2 maja, 20 maja i 2 lipca 1924 — zgodne z ponownym odczytem, bez zmian.
 - **p152.md** (skan 81): rozkładówka bez wpisów oryginalnych — bez zmian.

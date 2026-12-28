@@ -1,6 +1,6 @@
 # Korekta 9 — daty w kolumnie 4 (skany 58–81, karty 106–152)
 
-Carrier zawiera wyłącznie poprawione pliki. Nie zastępuje wydania okien, których dotyczy; podmienia siedemnaście plików kart i README.
+Carrier zawiera wyłącznie poprawione pliki. Nie zastępuje wydania okien, których dotyczy; podmienia dwadzieścia dwa pliki kart i README.
 
 ## Co się zmieniło
 
@@ -12,7 +12,7 @@ Carrier zawiera wyłącznie poprawione pliki. Nie zastępuje wydania okien, któ
 
 ## Bez zmian
 
-Karty 140, 144, 146, 148, 150, 152. Numery aktów, rubryki 5–7, wpisy zamykające i uwierzytelnienia. Treści not późniejszych nie są odpisywane.
+Karty 112, 122, 146 i 152. Numery aktów, rubryki 5–7, wpisy zamykające i uwierzytelnienia. Treści not późniejszych nie są odpisywane.
 
 ## Status
 
