@@ -7,12 +7,11 @@ Skan 105, wiersz 2 (karty 199 i 200), bez aktu i bez numeru porządkowego:
 - karta lewa (p199.md): wpis poświadczający zgodność z oryginałem, data „Sanok, dnia 11 marca 1929”, podpis i fioletowa okrągła pieczęć Starostwa Powiatowego w Sanoku z orłem.
 
 Skan 112 (rozkładówka bez aktów, karta lewa; p213.md), karta prawa pusta (p214.md):
-- wiersz 1: wpis uwierzytelniający z datą „Sanok, dnia 31 grudnia 1930”, podpis referenta metrykalnego, pieczęć „Przewodniczący Metryki Izraelickiej w Sanoku”; pod podpisem dodatkowy znacznik roku czytany jako 1929[?].
-- wiersz 2: wpis poświadczający zgodność z oryginałem, data „Sanok, dnia 11 marca 1929”, podpis i fioletowa okrągła pieczęć Starostwa Powiatowego w Sanoku z orłem.
+- wiersz 1: wpis uwierzytelniający z datą „Sanok, dnia 31 grudnia 1930”, podpis referenta metrykalnego, pieczęć „Przewodniczący Metryki Izraelickiej w Sanoku”. Rok jest w tym wpisie pisany dwukrotnie i za każdym razem czyta się 1930; osobnego znacznika roku 1929 w tym wpisie nie ma.
+- wiersz 2: wpis poświadczający zgodność z oryginałem, data czytana jako „Sanok, 12/IV 1929”[?], podpis i fioletowa okrągła pieczęć Starostwa Powiatowego w Sanoku z orłem. Znacznik `[?]` zostaje.
 - wiersze 3 i 4: puste.
-- Wcześniejsza data roczna „1930” była odczytem błędnym; wpisy mają daty 31 grudnia 1930 i 1929[?].
 
-Zmienione pliki: p199.md, p200.md, p213.md, README.md (akapit okna 105–114), RELEASE-9-s105-114.md (opis skanów 105 i 112 oraz uwagi o przełomie roczników i o notach późniejszych). p214.md bez zmian.
+Zmienione pliki: p200.md, p213.md, README.md (akapit okna 105–114), RELEASE-9-s105-114.md (opis skanów 105 i 112 oraz uwagi o przełomie roczników i o notach późniejszych), KOREKTA-9-s105-114.md. p199.md i p214.md bez zmian.
 
 Sprawdzenie pozostałych wierszy zamykających i pustych: żaden inny odpis nie opisuje wiersza jako „tylko pieczęć”. Wpisy zamykające na skanach 121, 127 i 131 oraz uwierzytelnienia na skanie 112 były już opisane jako wpisy z podpisem i pieczęcią. Poza skanem 105 nie ma w odpisie wiersza oznaczonego jako sama pieczęć.
 
@@ -27,8 +26,8 @@ Powód: uwaga recenzenta do PR #467. Ponowny odczyt skanów przy powiększeniu 4
 - Skan 112, wiersz 2 (p213.md): data czytana jako **„Sanok, 12/IV 1929”**[?]; wcześniej podawano samą datę roczną 1929[?]. Znacznik niepewności zostaje.
 - Skan 105, karta prawa (p200.md): data „Sanok, dnia 31 grudnia 1930” potwierdzona przy powiększeniu.
 
-Zmienione pliki: p199.md, p200.md, p213.md, README.md (akapit okna 105–114), RELEASE-9-s105-114.md, KOREKTA-9-s105-114.md.
+Zmienione pliki: p200.md, p213.md, README.md (akapit okna 105–114), RELEASE-9-s105-114.md, KOREKTA-9-s105-114.md. p199.md bez zmian.
 
 Status: poprawka pierwszego przebiegu; nadal jeden czytelnik, bez twierdzenia o wersji 2.
 
-**Poprawka 28 XII 2026 — rok uwierzytelnienia na skanie 112.** Wiersz 1 karty 213 ma datę „Sanok, dnia 31 grudnia 1930”, nie 1928. Rok jest w tym wpisie pisany dwukrotnie — w pierwszym wierszu i po „grudnia” — i za każdym razem kończy się pojedynczą pętlą (0), a cyfra dziesiątek jest otwartą, zaokrągloną trójką. Dla porównania: w tym samym ręku na skanie 105 (karta 200) cyfra 8 w dacie „31. grudnia 1928” jest dwiema zamkniętymi pętlami. Wpis nie ma więc „dodatkowego znacznika roku 1929” — to drugie zapisanie roku 1930. Poświadczenie Starostwa Powiatowego w wierszu 2 ma datę 12/IV 1929.
+**Poprawka 28 XII 2026 — rok uwierzytelnienia na skanie 112.** Wiersz 1 karty 213 ma datę „Sanok, dnia 31 grudnia 1930”; w pierwszym przebiegu czytano tam 1928. Rok jest w tym wpisie pisany dwukrotnie — w pierwszym wierszu i po „grudnia” — i za każdym razem kończy się pojedynczą pętlą (0), a cyfra dziesiątek jest otwartą, zaokrągloną trójką. Dla porównania: na skanie 105 (karta 200) ta sama data ma na końcu cyfrę z dwiema zamkniętymi pętlami, czyli 8 — i tam pierwszy przebieg czytał „31. grudnia 1928” poprawnie, a poprawka 28 XII 2026 zmienia ją na 1930. Wpis nie ma więc „dodatkowego znacznika roku 1929” — to drugie zapisanie roku 1930. Poświadczenie Starostwa Powiatowego w wierszu 2 ma datę 12/IV 1929.
