@@ -29,7 +29,7 @@ Rocznik 1923:
 
 Rocznik 1924:
 
-- **p142.md** (skan 76, akty 19–22): akt 20 — **26 lutego** (było 28 lutego); akty 19, 21 i 22 bez zmian.
+- **p142.md** (skan 76, akty 5–8): akt 5 — **19 lutego** (było 20), akt 6 — **26 lutego** (było 28), akty 7 i 8 — 25 marca i 27 marca bez zmian. [Poprawka 28 XII 2026: wpis podawał wcześniej numer aktów „19–22” i „akt 20”; karta 142 niesie akty 5–8, a zmieniony wiersz to akt 6 — patrz KOREKTA-9-karta142-akty5-8.md.]
 
 ## Miejsce (karty 128 i 130 — potwierdzenie wierszem)
 
