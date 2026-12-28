@@ -8,7 +8,7 @@ Skan 105, wiersz 2 (karty 199 i 200), bez aktu i bez numeru porządkowego:
 
 Skan 112 (rozkładówka bez aktów, karta lewa; p213.md), karta prawa pusta (p214.md):
 - wiersz 1: wpis uwierzytelniający z datą „Sanok, dnia 31 grudnia 1930”, podpis referenta metrykalnego, pieczęć „Przewodniczący Metryki Izraelickiej w Sanoku”; pod podpisem dodatkowy znacznik roku czytany jako 1929[?].
-- wiersz 2: wpis poświadczający zgodność z oryginałem, data „Sanok, dnia 11 marca 1929”, podpis i fioletowa okrągła pieczęć Starostwa Powiatowego w Sanoku z orłem.
+- wiersz 2: wpis poświadczający zgodność z oryginałem, data czytana jako „Sanok, 12/IV 1929”[?], podpis i fioletowa okrągła pieczęć Starostwa Powiatowego w Sanoku z orłem.
 - wiersze 3 i 4: puste.
 - Data roczna 1930 w wierszu 1 jest poprawna: potwierdzona przy powiększeniu, wpisana dwukrotnie. Wpisy mają daty 31 grudnia 1930 i 1929[?].
 
