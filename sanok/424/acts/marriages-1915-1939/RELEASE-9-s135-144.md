@@ -2,9 +2,9 @@
 
 Jednostka: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/34524529
 
-Zakres: skany 135–144 archiwum, czyli karty odpisu 259–278, razem 20 stron księgi i **30 aktów**: 4 akty kończące rocznik 1933 (skan 135), 16 aktów rocznika 1934 (skany 136–142) i 8 pierwszych aktów rocznika 1935 (skany 143–144).
+Zakres: skany 135–144 archiwum, czyli karty odpisu 259–278, razem 20 stron księgi i **35 aktów**: 8 aktów kończących rocznik 1933 — akty 13–20 (skany 135–137), 19 aktów rocznika 1934 — akty 1–19 (skany 138–142) i 8 pierwszych aktów rocznika 1935 — akty 1–8 (skany 143–144).
 
-Liczba aktów liczona z komórek numeru porządkowego, nie z drukowanej siatki: 4 + 3 + 1 + 4 + 4 + 4 + 4 + 3 + 4 + 4 = 35 komórek, z czego 5 to wiersze bez aktu (puste i noty późniejsze) — 30 aktów.
+Liczba aktów liczona z komórek numeru porządkowego, nie z drukowanej siatki: 4 + 3 + 1 + 4 + 4 + 4 + 4 + 3 + 4 + 4 = 35 aktów; wiersze bez aktu (puste i noty późniejsze) nie wchodzą do tej sumy.
 
 Zawartość:
 - p259–p260 (skan 135): **akty 13–16 rocznika 1933** — 14 czerwca, 17 lipca, 2 i 27 sierpnia 1933; wszystkie w Sanoku.
