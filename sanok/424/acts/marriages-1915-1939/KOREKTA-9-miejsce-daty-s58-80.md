@@ -12,6 +12,9 @@ Zmienione pliki: p106.md, p118.md, p124.md, p128.md, p130.md, p137.md, p138.md, 
 - **p140.md** (skan 75, akty 1–4): akt 2 — `Broda Szlachecka`; akty 1, 3, 4 — Sanoka.
 - **p144.md** (skan 77, akty 9–12): akt 11 — `Broda Szlachecka`; akty 9, 10, 12 — Sanoka.
 - **p148.md** (skan 79, akty 17–20): akt 19 — `Zagórz`; akty 17, 18, 20 — Sanoka.
+- **p128.md** (skan 69, akty 13–16): akt 13 — `Zakrzów[?]`, akt 16 — `Dobra Szlachecka[?]`; akty 14 i 15 — Sanoka. Poprzedni zapis przesuwał te miejsca o wiersz; szczegóły w KOREKTA-9-daty-kolumna4-s58-81.md.
+- **p130.md** (skan 70, akty 17–20): akt 17 — `Zagórz`, akt 18 — `Dolina[?]`, akty 19 i 20 — `Zagórz`. Poprzedni zapis przesuwał te miejsca o wiersz.
+- **p178.md** (skan 94, akty 17–20): akt 20 — `Zagórz`, nie Sanoka; wyraz podkreślony później czerwonym ołówkiem.
 
 ## Daty zaślubin (kolumna 4)
 

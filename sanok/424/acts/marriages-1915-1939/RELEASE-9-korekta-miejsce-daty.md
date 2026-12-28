@@ -1,6 +1,6 @@
 # Korekta 9 — miejsce zaślubin i daty (skany 58–80, karty 106–150)
 
-Carrier zawiera wyłącznie poprawione pliki. Nie zastępuje wydania okien, których dotyczą; podmienia trzynaście plików kart i README.
+Carrier zawiera wyłącznie poprawione pliki. Nie zastępuje wydania okien, których dotyczą; podmienia trzynaście plików kart i README, z czego dziewięć kart niesie zmianę miejsca zaślubin (106, 118, 124, 128, 130, 140, 144, 148, 178), a cztery (137, 138, 142, 150) zmiany numeracji, struktury i dat opisane w osobnych notach tego okna.
 
 ## Co się zmieniło
 
@@ -15,7 +15,7 @@ Numery aktów poza skanem 74, rubryki 5–7, wpisy zamykające i uwierzytelnieni
 
 ## Zakres
 
-Ta korekta zmienia miejsca zaślubin na kartach 106, 118, 124, 128, 130, 137, 138, 140, 142, 144, 148, 150 i 178; daty na tych kartach poprawia druga korekta tego samego okna (KOREKTA-9-daty-kolumna4-s58-81.md i KOREKTA-9-daty-1924-i-wiersz4.md). Skan 58–60 (karty 106, 108, 110) niesie rok `|:1922:|` w każdym akcie — potwierdzone w drugim odczycie kolumny 4 i zgodne z odpisem.
+Ta korekta zmienia miejsca zaślubin na dziewięciu kartach: 106, 118, 124, 128, 130, 140, 144, 148 i 178; daty na tych kartach poprawia druga korekta tego samego okna (KOREKTA-9-daty-kolumna4-s58-81.md i KOREKTA-9-daty-1924-i-wiersz4.md). Skan 58–60 (karty 106, 108, 110) niesie rok `|:1922:|` w każdym akcie — potwierdzone w drugim odczycie kolumny 4 i zgodne z odpisem.
 
 ## Status
 
