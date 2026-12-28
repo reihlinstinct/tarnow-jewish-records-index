@@ -22,7 +22,7 @@ Uwagi o odczycie:
 - **Daty w rubryce 4 nie idą w porządku numeracji aktów.** Numer aktu jest kolejnością wpisu, a data jest datą zaślubin. Odwrócenia w tym oknie: akt 45 z 17 lipca po aktach 43–44 z listopada 1928, akty 7 i 8 z 15 i 21 stycznia 1930 po aktach 5 i 6 z 3 marca 1930. Trzy akty mogą mieć tę samą datę (akty 47–49 — 29 września 1928).
 - Numeracja porządkowa czytana z komórek na dole wiersza. Na skanie 105 wiersze 2 i 4 nie mają numeru; na skanie 112 nie ma żadnego numeru. Na skanie 113 numeracja biegnie od nowa od 1.
 - Kolumna Wiek podaje **datę urodzenia** (Rok + Miesiąc), nie wiek. Miesiąc jest pisany słownie obok cyfry rzymskiej; cyfra bywa mylna, więc miesiąc czytano ze słowa. Daty urodzenia odczytano dla wszystkich 34 aktów; nieodczytane komórki miesiąca oznaczone `…[?]` (akty 27, 28, 33, 34, 38, 41, 42, 44, 46, 47, 49, 50, 8).
-- Sam miesiąc bez dnia mają: akt 30 (narzeczona — Maj), akty 2 i 3 nowego rocznika (narzeczona — lipiec i październik), akt 5 (narzeczony — grudzień) i akt 7 (narzeczona — maj).
+- Sam miesiąc bez dnia mają: akt 30 (narzeczona — Maj), akt 2 nowego rocznika (narzeczona — lipiec), akt 5 (narzeczony — grudzień) i akt 7 (narzeczona — maj).
 - Kolumna Stan jest czytelna w całym oknie: „wolny” u narzeczonych i „wolna” u narzeczonych; w tym oknie nie ma wpisów „kawaler”, „wdowiec” ani „wdowa”.
 - Noty późniejsze są oznaczone bez odpisywania treści. Dotyczy to wpisów zamykających i uwierzytelnienia na skanie 112 oraz długiej noty pisanej pionowo w kolumnie uwag w wierszu 2 skanu 106 (akt 28).
 - Opisy w kolumnach 2–3 (narzeczony, narzeczona) nieodczytane w tym przebiegu; rubryki 5–6 (rabin, świadkowie) nieodczytane w całym oknie.
