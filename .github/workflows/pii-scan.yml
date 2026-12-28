@@ -45,6 +45,22 @@ jobs:
           python3 -m unittest discover -s tests -p test_verify_push_signatures.py -v
           python3 tools/verify_push_signatures.py "$VERIFY_EVENT" "$VERIFY_BEFORE" "$VERIFY_AFTER"
 
+  sitemap-fresh:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Regenerate the sitemap index and fail on drift
+        run: |
+          python3 tools/build_sitemap.py
+          git diff --exit-code -- 'sitemap.xml' 'sitemap-*.xml'
+          {
+            echo "### Sitemap index freshness"
+            echo "Regenerated sitemap.xml and its child sitemaps; any diff fails the build."
+          } >> "$GITHUB_STEP_SUMMARY"
+
   index-fresh:
     runs-on: ubuntu-24.04
     steps:
