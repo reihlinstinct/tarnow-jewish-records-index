@@ -4,7 +4,7 @@ Korekta po recenzji Pally na #466 (FAIL: niezgodność między znacznikami na ka
 
 ## Co się zmienia
 
-1. **p193 (skan 102), akty 15 i 16, narzeczona.** Karta miała w akcie 15 `[brak]`, a w akcie 16 `…[?]`, ale stopka, `README.md` i `RELEASE-9-s095-104.md` opisywały oba akty jako wpis z samym rokiem bez miesiąca. Zdania poprawione: w akcie 15 narzeczona ma wpisany sam rok bez miesiąca, a w akcie 16 komórka miesiąca jest **wypełniona, ale nieczytelna** (`…[?]`). Znaczniki na karcie zostają bez zmian.
+1. **p193 (skan 102), akty 15 i 16, narzeczona.** Karta miała w akcie 15 `[brak]`, a w akcie 16 `…[?]`, ale stopka, `README.md` i `RELEASE-9-s095-104.md` opisywały oba akty jako wpis z samym rokiem bez miesiąca. Zdania poprawione: w akcie 15 narzeczona ma wpisany sam rok bez miesiąca, a w akcie 16 komórka miesiąca jest **wypełniona, ale nieczytelna** (`…[?]`). Znaczniki na karcie zostają bez zmian. Transkrybent oznacza przy tym `[brak]` w akcie 15 jako niepewny: komórka jest pusta w odpisie, ale nie ma pewności, czy w księdze nie ma w niej wpisu pod notą.
 
 2. **p184 (skan 97), akt 32 — data.** W drugim przebiegu dzień zapisany słownie jest czytelny jako „piątego” i zgadza się z cyfrą w kratce (25), więc odpis podaje `Dwudziestego piątego |:25:| grudnia` bez `[?]`. Zdanie w stopce o dniu „25 lub 29” zastąpione zdaniem o zgodności słowa i cyfry. W `README.md` wiersz skanu 97 podaje teraz 17, 25, 27 i 25 grudnia 1927 (akty 30 i 32 mają tę samą datę).
 
@@ -28,3 +28,7 @@ Wszystkie 40 komórek rubryki 4 odczytano ponownie z osobnych kadrów wiersza. D
 - `README.md` — wiersz skanu 97 oraz lista aktów z samym rokiem urodzenia.
 - `RELEASE-9-s095-104.md` — to samo zdanie o samym roku urodzenia.
 - `RELEASE-9-korekta-95-104-v2.md` — ta nota.
+
+## Uwagi po recenzji (poprawki redakcyjne)
+
+Trzy zdania w `RELEASE-9-s095-104.md` i jedno w tej nocie poprawiono bezpośrednio po recenzji Muse na #466, bez zmiany żadnego odpisu: podsumowanie skanu 97 podawało dzień jako niepewny (25 lub 29), choć odpis, `README.md` i ta nota mówią 25 grudnia 1927; podsumowanie skanu 104 pomijało miesiąc urodzenia narzeczonego zakryty notą czerwoną w akcie 21; a ta nota nie zapisywała zastrzeżenia transkrybenta do `[brak]` w akcie 15.
