@@ -18,5 +18,5 @@ Razem 7 komórek. Zgodne z wydaniem i bez zmiany wartości, `[?]` zdjęte: narze
 
 ## Uwagi
 - Rok 34[?] w akcie 20 zostaje z `[?]`: cyfra jest pisana szybko i atrament jest gęsty, ale jej budowa jest czwórkowa, nie dziewiątkowa. Jeśli przy kolejnym przebiegu ktoś odczyta inaczej, wartość do ponownego rozstrzygnięcia — nie traktować jako pewnika.
-- **Rok aktu 20 nie został zmieniony w odpisie.** Wydane 29[?] zostaje: przy powtórnym kadrze druga cyfra czyta się jak czwórka, ale pierwsza jest sporna — autor odpisu czyta 34, niezależny odczyt 24. Do rozstrzygnięcia przy kolejnym przebiegu; miesiąc 6 m. jest w odpisie zmieniony.
+- **Rok aktu 20 rozstrzygnięty porównaniem kształtów, nie samym kadrem.** Wydane 29[?] było błędne w drugiej cyfrze: to czwórka. Pierwsza cyfra ma budowę dwójki — porównana z „25” z tego samego wiersza (ta sama ręka) wypada jak dwójka, a nie jak trójka z „33”, która ma rozwidlony wierzch. W odpisie jest więc 24[?] l. 6 m. `[?]` zostaje, bo odczyt powtórny podał 34; oba odczyty i kadry porównawcze są w PR #494 i w recenzji.
 - Nota karty podawała „miesiące 5 i 2 w aktach 18 i 19, w aktach 17 i 20 nieodczytane” oraz lata 33[?], 40, 32 i 29; zdanie poprawione.
