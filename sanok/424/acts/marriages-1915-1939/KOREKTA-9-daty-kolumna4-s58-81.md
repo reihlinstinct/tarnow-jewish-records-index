@@ -45,3 +45,7 @@ Karty 140, 144, 146, 148, 150 i 152 (skany 75, 77, 78, 79, 80 i 81) — daty i m
 ## Status
 
 Jeden czytelnik, pierwszy przebieg z poprawką. Bez twierdzenia o wersji 2. Roczniki 1915–1924 mają kolumnę 4 przejrzaną; kolejne okna starszej partii (skany 82–124) idą osobno.
+
+## Wyrównanie stopek (28 XII 2026)
+
+Po korekcie komórek wyrównano stopki stron, które nadal opisywały odczyt pierwszego przebiegu: karty 106, 108, 110, 114, 116 i 118 — daty przy numerach aktów w stopce przepisane na wartości z odpisu powyżej; karta 120 — data aktu 61 na 28 grudnia 1922; karta 124 — miejsce aktu 5 na „Zagórz” (akty 6–8 „Sanoka”); karta 128 — kolejność miejsc przy aktach 13–16; karta 130 — kolejność miejsc przy aktach 17–20. Zmiany dotyczą wyłącznie stopek; odpisy pozostają bez zmian.
