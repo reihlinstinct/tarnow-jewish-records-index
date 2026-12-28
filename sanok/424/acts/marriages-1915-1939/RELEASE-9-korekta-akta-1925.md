@@ -30,7 +30,7 @@ Uwagi:
 
 Pierwszy przewóz korekty poprawił nagłówki i opisy aktów na stronach lewych, ale zostawił stare zakresy w trzech miejscach:
 w wierszu wprowadzającym stron prawych (p154, p156, p158: stare zakresy aktów, od 25 do 28, od 29 do 32 i od 33 do 36) oraz w nocie wydania
-okna 75–84. Poprawione: p154 → akty 1–4, p156 → akty 5–8, p158 → akty 9–12, a nota wydania podaje nowe numery z adnotacją,
+okna 75–84. Poprawione: p154 → akty 1–4, p156 → akty 5–8, p158 → akty 9–12, a nota wydania podaje nowe numery z adnotacją, a zdanie o liczbie aktów w oknie mówi teraz wprost, że 36 to suma całego okna 75–84 (24 akty rocznika 1924 i 12 aktów rocznika 1925), a nie numer ostatniego aktu rocznika 1925,
 że zastąpiły pierwotne. W tym samym przewozie usunięto też dwa zdania w stopkach, które powtarzały stare twierdzenie:
 stopka p153 (stare numery i twierdzenie o ciągłości od aktu 24) oraz stopka p154 (numer porządkowy liczony dalej od aktu 24). Obie mówią
 teraz, że numeracja rocznika 1925 zaczyna się od nowa od aktu 1, zgodnie z nagłówkami aktów na tych stronach.
