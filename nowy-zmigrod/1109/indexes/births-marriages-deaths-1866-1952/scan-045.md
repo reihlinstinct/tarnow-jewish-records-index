@@ -12,14 +12,10 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/cf1e8392fb3ca1ed88b1aaeddb17b01
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: N, O
 years: 1868-1957
-verification: first reading only, recheck pending
+verification: second pass redone 29.12.2026 (v crops both pages, row by row; 2 rows changed)
 ---
 
 # Skorowidz alfabetyczny, skan 45, strony 85–86 (folio 78–79)
-
-> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
-> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
-> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Skan 45](https://photos.szukajwarchiwach.gov.pl/cf1e8392fb3ca1ed88b1aaeddb17b01d1bb1c7e863465957539d1a03ee66ba77_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -51,9 +47,9 @@ Lp. od 1, wpisy z 14.06.1996 (Lp. 1) i 17.06.1996 (Lp. 4). Lp. 1–7 w kolumnie 
 |---|---|---|---|---|---|---|
 | 1 | 14.06.1996 | Ochwet Meier | 5/1868/A | | | |
 | 2 | -"- | Ochwet Mendel | 18/1870/A | | | akt nr. zniszczony |
-| 3 | -"- | Oman Jabra [?] | 3/1871/A | | | |
+| 3 | -"- | Oman Dobra | 3/1871/A | | | |
 | 4 | 17.06.1996 | Ornstein Abraham [?] | 29/1872/A | | | |
-| 5 | -"- | Ochwet Feige | 1/1873/A | | | |
+| 5 | -"- | Ochwet Feiga | 1/1873/A | | | |
 | 6 | -"- | Ochwet Zeujamir Wolf [?] | 10/1876/A | | | |
 | 7 | -"- | Orenstein Marcus | 11/1877/A | | | |
 | 8 | -"- | Orgler Chaim | 25/1882/B | | | |
@@ -78,4 +74,4 @@ Lp. od 1, wpisy z 14.06.1996 (Lp. 1) i 17.06.1996 (Lp. 4). Lp. 1–7 w kolumnie 
 - Lp. 13–15: numer podwójny, górny z literą E, dolny przekreślony z literą B.
 - Nazwiska Ochwet / Ochwat / Okhwet zapisane niejednolicie; zachowano zapis z każdego wiersza.
 - Lp. 20 (Orgler Mats) ma numer 99/1957, czyli rok późniejszy niż zakres ksiąg urodzeń 1866–1952; numer przepisany bez poprawiania, oznaczony [?].
-- Drugi przebieg (kadry v/045*) wykonany; poprawiono kadrowanie prawej strony i potwierdzono numery aktów Lp. 1–20.
+- Drugi przebieg (kadry v/045*) wykonany; poprawiono kadrowanie prawej strony i potwierdzono numery aktów Lp. 1–20. Przy powtórnym przebiegu (29.12.2026) poprawiono imię Lp. 3 z „Jabra” na „Dobra” i Lp. 5 z „Feige” na „Feiga”; sprawdzono też dolną połowę lewej strony — pusta, żadnych wierszy nie pominięto.
