@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/043568f6a558dd921d08a0470a1d248
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1892-1940
-verification: second pass redone 29.12.2026 (v crops both pages + column-header check and 300-450% zooms on Lp. 134, 15, 22, 149; 27 rows changed)
+verification: second pass redone 29.12.2026 (v crops both pages + column-header check and 300-450% zooms on Lp. 134, 15, 22, 149; 27 rows changed in the column re-audit, plus 2 further rows in the double-number audit — Lp. 132 act, Lp. 140 M slot — 29 rows changed in total)
 ---
 
 # Skorowidz alfabetyczny, skan 51, strony 97–98 (folio 88–89)
@@ -103,6 +103,6 @@ Lp. 1–25, wpisy z 26.06.1996. Małżeństwa do Lp. 9, od Lp. 10 zgony. Na praw
 - Formy Rosner / Rosenhan / Rosenica / Rosenstock oraz Riemer / Reiner występują obocznie; zachowano zapis z każdego wiersza.
 - Numery odręczne w narożnikach: strona 97 „88” i „132”, strona 98 „89” i „133”.
 - Drugi przebieg (kadry v/051*) wykonany przy powiększeniu 2,4x; numery Lp. odczytane z podglądu całej strony, bo lewa krawędź kadru je obcina.
-- Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn przy pełnej rozdzielczości. Zmiany: 25 wierszy przeniesiono do właściwej kolumny — strona 97 Lp. 135–150 (małżeństwa, poprzednio wpisane w kolumnie Z) i strona 98 Lp. 1–9 (małżeństwa, poprzednio w kolumnie U). Poprawiono też: Lp. 134 „8/1940/C nad 8/1940/B” → „8/1940/C nad 8/1940/D”; Lp. 15 (strona 98) imię „Perta [?]” → „Perla [?]”; numery narożne „122 / 135” → „132 / 133”. Razem 27 wierszy.
+- Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn przy pełnej rozdzielczości. Zmiany: 25 wierszy przeniesiono do właściwej kolumny — strona 97 Lp. 135–150 (małżeństwa, poprzednio wpisane w kolumnie Z) i strona 98 Lp. 1–9 (małżeństwa, poprzednio w kolumnie U). Poprawiono też: Lp. 134 „8/1940/C nad 8/1940/B” → „8/1940/C nad 8/1940/D”; Lp. 15 (strona 98) imię „Perta [?]” → „Perla [?]”; numery narożne „122 / 135” → „132 / 133”. Razem 27 wierszy w tym przebiegu; z dwoma wierszami z audytu numerów podwójnych (Lp. 132 i Lp. 140) łącznie 29 wierszy.
 - Przy audycie podwójnych numerów (29.12.2026) odczytano każdy slot osobno w pasmach z Lp. + nazwiskiem: Lp. 132 „3/1938/C nad 3/1938/D” → „2/1938/C nad 2/1938/D” (cyfra to 2, nie 3); pozostałe wiersze Lp. 126–134 zgodne z plikiem.
 - Kolumna M, Lp. 139–140 (podwójne numery): Lp. 140 „1/1905 nad 1/1905” → „11/1905 nad 1/1905” (górny slot to 11, dolny 1); Lp. 139 „11/1905 nad 1/1905” zgodne z odczytem.
