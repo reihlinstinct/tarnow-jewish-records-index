@@ -4,7 +4,9 @@ zespol: 60/1109/0
 sygnatura: 60/1109/0/-/3
 unit: 22557766
 book: Skorowidz alfabetyczny do ksiąg urodzeń, małżeństw i zgonów 1866–1952
-pages: 65-66
+pages: 71-72
+book_folio: 64-65
+book_page: 184-185
 scan: 38
 scan_url: https://photos.szukajwarchiwach.gov.pl/37ae2693aa89a54b09035d0fdbdb37b9c161a214ec071703dcbaf163788abb0a_max
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
@@ -12,13 +14,15 @@ letters: K, L
 years: 1866-1950
 ---
 
-# Skorowidz alfabetyczny, skan 38, strony 65–66
+# Skorowidz alfabetyczny, skan 38, strony 71–72 (folio 64–65)
 
 [Skan 38](https://photos.szukajwarchiwach.gov.pl/37ae2693aa89a54b09035d0fdbdb37b9c161a214ec071703dcbaf163788abb0a_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
-## Strona 65 — litera K (koniec)
+## Strona 71 — litera K (koniec)
 
-Ołówkowa numeracja strony: „64” i „184”. Wpisy z 26.06.1996. Numery aktów w kolumnie Z (zgony), z wyjątkiem Lp. 388.
+Numeracja robocza (kolejność skanów). Na stronie odręczne numery: folio „64”, strona „184”.
+
+Wpisy z 26.06.1996. Numery aktów w kolumnie Z (zgony), z wyjątkiem Lp. 388.
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
@@ -43,9 +47,11 @@ Ołówkowa numeracja strony: „64” i „184”. Wpisy z 26.06.1996. Numery ak
 
 Koniec litery K na Lp. 393; poniżej wiersze puste.
 
-## Strona 66 — litera L (początek)
+## Strona 72 — litera L (początek)
 
-Ołówkowa numeracja strony: „65” i „83”. Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (od Lp. 18: 17.06.1996). Numery aktów w kolumnie U (urodzenia) z literą księgi „A” po numerze roku.
+Numeracja robocza. Na stronie odręczne numery: folio „65”, strona „185”.
+
+Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (od Lp. 18: 17.06.1996). Numery aktów w kolumnie U (urodzenia) z literą księgi „A” po numerze roku.
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
@@ -77,10 +83,10 @@ Ołówkowa numeracja strony: „65” i „83”. Numeracja Lp. zaczyna się od 
 
 ## Uwagi
 
-- Strona 65 kończy literę K (Lp. 376–393, ostatnie wiersze puste). Na stronie 66 numeracja Lp. zaczyna się od nowa: litera L.
+- Strona 71 kończy literę K (Lp. 376–393, ostatnie wiersze puste). Na stronie 72 numeracja Lp. zaczyna się od nowa: litera L.
 - Od litery L numery aktów urodzeń mają po numerze roku literę księgi, tu „A” (np. 11/1866/A).
 - Lp. 13 i 16: w księdze „akt nr. zniszczony”.
 - Lp. 2 i 10 to dwie różne osoby „Leht Ellias” (13/1866 i 40/1868); Lp. 3 „Lang Ellias” to trzecia osoba.
 - Lp. 12 i 15 to dwie różne osoby „Lang Simon” (33/1869 i 13/1870).
 - Lp. 6: drugie imię zapisane „Chaja Jtte”; odczyt „Itte” niepewny.
-- Na prawym marginesie strony 66 widoczne są zakładki literowe (indeks palcowy) A–Z wycięte w bloku kart.
+- Na prawym marginesie strony 72 widoczne są zakładki literowe (indeks palcowy) A–Z wycięte w bloku kart.
