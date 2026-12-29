@@ -39,7 +39,7 @@ Lp. 126–150, wpisy z 21.06.1996. Kolumny mieszane: urodzenia (U) do Lp. 134, o
 | 129 | -"- | Reiss Chawa | 6/1933/E nad 6/1933/B | | | |
 | 130 | -"- | Rosenhan Nusen | 14/1935/E nad 14/1935/B | | | |
 | 131 | -"- | Rubinfeld Süsia [?] | 12/1936/E nad 12/1936/B | | | |
-| 132 | -"- | Rosenhan Matla | 3/1938/C nad 3/1938/D | | | |
+| 132 | -"- | Rosenhan Matla | 2/1938/C nad 2/1938/D | | | |
 | 133 | -"- | Rosenhan Chaim | 10/1939/C nad 10/1939/B | | | |
 | 134 | -"- | Rawicki Izak | 8/1940/C nad 8/1940/D | | | |
 | 135 | -"- | Rosenhan Löwi | | 1/1892 | | |
@@ -47,7 +47,7 @@ Lp. 126–150, wpisy z 21.06.1996. Kolumny mieszane: urodzenia (U) do Lp. 134, o
 | 137 | -"- | Rosenhan Ryfka | | 1/1897 | | |
 | 138 | -"- | Rotenberg Majer | | 1/1902 | | |
 | 139 | -"- | Rotenberg Chaim | | 11/1905 nad 1/1905 | | akt może. poprawiony [?] |
-| 140 | -"- | Reichman vel Reinstok Sasia [?] | | 1/1905 nad 1/1905 | | akt może. poprawiony [?] |
+| 140 | -"- | Reichman vel Reinstok Sasia [?] | | 11/1905 nad 1/1905 | | akt może. poprawiony [?] |
 | 141 | -"- | Reich Pasta [?] | | 1/1907 | | |
 | 142 | -"- | Rosenthal Mincha | | 2/1911 | | |
 | 143 | -"- | Riemer Tobiasz | | 2/1921 | | |
@@ -104,3 +104,5 @@ Lp. 1–25, wpisy z 26.06.1996. Małżeństwa do Lp. 9, od Lp. 10 zgony. Na praw
 - Numery odręczne w narożnikach: strona 97 „88” i „132”, strona 98 „89” i „133”.
 - Drugi przebieg (kadry v/051*) wykonany przy powiększeniu 2,4x; numery Lp. odczytane z podglądu całej strony, bo lewa krawędź kadru je obcina.
 - Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn przy pełnej rozdzielczości. Zmiany: 25 wierszy przeniesiono do właściwej kolumny — strona 97 Lp. 135–150 (małżeństwa, poprzednio wpisane w kolumnie Z) i strona 98 Lp. 1–9 (małżeństwa, poprzednio w kolumnie U). Poprawiono też: Lp. 134 „8/1940/C nad 8/1940/B” → „8/1940/C nad 8/1940/D”; Lp. 15 (strona 98) imię „Perta [?]” → „Perla [?]”; numery narożne „122 / 135” → „132 / 133”. Razem 27 wierszy.
+- Przy audycie podwójnych numerów (29.12.2026) odczytano każdy slot osobno w pasmach z Lp. + nazwiskiem: Lp. 132 „3/1938/C nad 3/1938/D” → „2/1938/C nad 2/1938/D” (cyfra to 2, nie 3); pozostałe wiersze Lp. 126–134 zgodne z plikiem.
+- Kolumna M, Lp. 139–140 (podwójne numery): Lp. 140 „1/1905 nad 1/1905” → „11/1905 nad 1/1905” (górny slot to 11, dolny 1); Lp. 139 „11/1905 nad 1/1905” zgodne z odczytem.
