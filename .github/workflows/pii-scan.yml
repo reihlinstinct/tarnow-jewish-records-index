@@ -19,12 +19,13 @@ jobs:
       - name: Scan for personal data patterns and run tests
         run: |
           python3 tools/pii_scan.py
+          python3 tools/check_root_layout.py
           python3 tools/gloss_check.py
           python3 tools/act_check.py
           python3 -m unittest discover -s tests
           {
             echo "### PII scan and tests"
-            echo "Scanned tracked text files for emails, phones, ID-like numbers and tokens; checked transcription rows carry no English glosses; checked act-page structure (frontmatter identity, act-number agreement, Nr aktu row, table shape); ran unit tests."
+            echo "Scanned tracked text files for emails, phones, ID-like numbers and tokens; checked the repository root carries no XML files; checked transcription rows carry no English glosses; checked act-page structure (frontmatter identity, act-number agreement, Nr aktu row, table shape); ran unit tests."
           } >> "$GITHUB_STEP_SUMMARY"
   signed-commits:
     runs-on: ubuntu-24.04
@@ -55,10 +56,10 @@ jobs:
       - name: Regenerate the sitemap index and fail on drift
         run: |
           python3 tools/build_sitemap.py
-          git diff --exit-code -- 'sitemap.xml' 'sitemap-*.xml'
+          git diff --exit-code -- 'sitemap.xml' 'sitemap-*.xml' 'sitemap/*.xml'
           {
             echo "### Sitemap index freshness"
-            echo "Regenerated sitemap.xml and its child sitemaps; any diff fails the build."
+            echo "Regenerated sitemap/sitemap.xml and its child sitemaps; any diff fails the build."
           } >> "$GITHUB_STEP_SUMMARY"
 
   index-fresh:

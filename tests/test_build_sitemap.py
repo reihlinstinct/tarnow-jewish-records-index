@@ -78,13 +78,14 @@ class SplitTest(unittest.TestCase):
             build_sitemap.write_index(root, children, base)
             self.assertEqual(sum(count for _, count in children), len(urls))
             self.assertTrue(all(count <= build_sitemap.MAX_URLS_PER_CHILD for _, count in children))
-            index = ET.parse(root / 'sitemap.xml').getroot()
+            index = ET.parse(root / build_sitemap.SITEMAP_DIR / 'sitemap.xml').getroot()
             listed = [node.find(NS + 'loc').text for node in index.findall(NS + 'sitemap')]
             self.assertEqual(len(listed), len(children))
+            self.assertTrue(all('/site/sitemap/' in url for url in listed))
             seen = set()
             for url in listed:
                 name = url.rsplit('/', 1)[1]
-                tree = ET.parse(root / name).getroot()
+                tree = ET.parse(root / build_sitemap.SITEMAP_DIR / name).getroot()
                 for node in tree.findall(NS + 'url'):
                     seen.add(node.find(NS + 'loc').text)
             self.assertEqual(seen, set(urls))
@@ -94,13 +95,31 @@ class SplitTest(unittest.TestCase):
             root = pathlib.Path(tmp)
             (root / '_config.yml').write_text('url: https://example.test\n', encoding='utf-8')
             write(root, 'keep.md')
-            write(root, 'sitemap-gone.xml', '<urlset/>')
+            stale = root / build_sitemap.SITEMAP_DIR / 'sitemap-gone.xml'
+            stale.parent.mkdir(parents=True, exist_ok=True)
+            stale.write_text('<urlset/>', encoding='utf-8')
             urls = build_sitemap.collect(root)
             base, _ = build_sitemap.config(root / '_config.yml')
             children = build_sitemap.write_children(root, urls, base)
             build_sitemap.write_index(root, children, base)
             build_sitemap.prune(root, children)
-            self.assertFalse((root / 'sitemap-gone.xml').exists())
+            self.assertFalse(stale.exists())
+
+    def test_root_xml_left_by_an_old_branch_is_removed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            (root / '_config.yml').write_text('url: https://example.test\n', encoding='utf-8')
+            write(root, 'keep.md')
+            write(root, 'sitemap.xml', '<sitemapindex/>')
+            write(root, 'sitemap-tarnow-1.xml', '<urlset/>')
+            urls = build_sitemap.collect(root)
+            base, _ = build_sitemap.config(root / '_config.yml')
+            children = build_sitemap.write_children(root, urls, base)
+            build_sitemap.write_index(root, children, base)
+            build_sitemap.prune(root, children)
+            self.assertFalse((root / 'sitemap.xml').exists())
+            self.assertFalse((root / 'sitemap-tarnow-1.xml').exists())
+            self.assertTrue((root / build_sitemap.SITEMAP_DIR / 'sitemap.xml').exists())
 
     def test_urls_are_xml_escaped(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -109,7 +128,7 @@ class SplitTest(unittest.TestCase):
             urls = ['https://example.test/a?b=1&c=2']
             base, _ = build_sitemap.config(root / '_config.yml')
             children = build_sitemap.write_children(root, urls, base)
-            tree = ET.parse(root / children[0][0]).getroot()
+            tree = ET.parse(root / build_sitemap.SITEMAP_DIR / children[0][0]).getroot()
             self.assertEqual(tree.find(NS + 'url').find(NS + 'loc').text, urls[0])
 
 
