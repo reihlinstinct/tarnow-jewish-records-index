@@ -18,6 +18,10 @@ Katalog zawiera 71 skanów. W spisie fizycznym wyróżniono 138 pozycji: strony 
 
 L i P oznaczają lewą i prawą stronę skanu. Granice odnoszą się do całych stron, nie do pozycji w tabeli. Skan 70 P zawiera adnotację kontrolną po ostatniej numerowanej stronie; skan 71 jest końcowym obrazem technicznym.
 
+## Folio robocze a numery ołówkowe na kartach
+
+Pole `book_folio` w plikach skanów to nasza robocza etykieta folio, prowadzona od początku jednostki. Od co najmniej skanu 060 jest ona o 2 wyższa od numerów ołówkowych zapisanych w rogu karty. Opublikowanych plików nie przenumerowujemy: etykieta robocza zostaje bez zmian, a numery archiwum są zachowane w polu `page_number_as_written`. Przy cytowaniu karty należy podawać numer widoczny na skanie, nie `book_folio`.
+
 ## Budowa tabeli
 
 Tabela jest ułożona alfabetycznie. Zawiera liczbę porządkową, datę wpisu, pole na nazwisko i imię (imiona), trzy rubryki „Nr aktu” oznaczone literami U (urodzenia), M (małżeństwa), Z (zgony) oraz rubrykę „Uwagi”. Data zapisana w skorowidzu nie jest datą urodzenia, małżeństwa ani zgonu.
