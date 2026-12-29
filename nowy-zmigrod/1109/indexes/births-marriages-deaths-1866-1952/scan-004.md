@@ -41,30 +41,30 @@ Nagłówek: `Urząd Stanu Cywilnego w Nowym Żmigrodzie`. Kolumny jak w druku: L
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 1 | 14.06.1896 | Aumann Neche [?] | 23/1906/A [?] | | | |
-| 2 | -"- | Altholz Jankiel Henoch | 20/1895/A | | | akt na luźnej kartce |
+| 1 | 14.06.1896 | Aumann Neche | 23/1866/A | | | |
+| 2 | -"- | Altholz Jankiel Henoch | 20/1866/A | | | akt na luźnej kartce |
 | 3 | -"- | Altholz Elias | 9/1867/A | | | |
-| 4 | -"- | Attes Josef Marcus | 24/1830/A [?] | | | |
-| 5 | 17.06.1896 | Artyczyk [?] Michael | 31/1877/A | | | |
+| 4 | -"- | Atles Josef Marcus | 24/1870/A | | | |
+| 5 | 17.06.1896 | Artyszyft [?] Michael | 31/1871/A | | | |
 | 6 | -"- | Attas Dawid | 23/1872/A | | | |
 | 7 | -"- | Auman Ester | 38/1872/A | | | |
 | 8 | -"- | Auman Chaje Ziwje [?] | 38/1872/A | | | |
-| 9 | -"- | Ascher Sinkas [?] | 51/1872/A | | | |
-| 10 | -"- | Ascher Golde Riwa [?] | 10/1875/A | | | |
-| 11 | -"- | Ascher Hersch | 20/1874/B | | | |
-| 12 | -"- | Aszer Chaim | 21/1872/B | | | |
-| 13 | -"- | Alster (bezinienne) | 25/1877/B | | | |
+| 9 | -"- | Ascher Sündes [?] | 51/1872/A | | | |
+| 10 | -"- | Ascher Golde Riwe [?] | 10/1875/A | | | |
+| 11 | -"- | Ascher Hersch | 20/1877/B | | | |
+| 12 | -"- | Aszer Chaim | 21/1877/B | | | |
+| 13 | -"- | Alster (bezimienne) | 29/1877/B | | | |
 | 14 | -"- | Aumann Hersch | 52/1878/B | | | |
 | 15 | -"- | Alster Rachel | 10/1879/B | | | |
 | 16 | -"- | Auman Efraim Hersch | 11/1879/B | | | |
-| 17 | -"- | Auman Sprince | 23/1880/B | | | |
+| 17 | -"- | Auman Sperince [?] | 23/1880/B | | | |
 | 18 | -"- | Aumana [?] Hudes | 49/1881/B | | | |
-| 19 | -"- | Alster (bezinienne) | 53/1882/B | | | |
+| 19 | -"- | Alster (bezimienne) | 43/1882/B | | | |
 | 20 | -"- | Aumann Selig | 16/1883/B | | | |
 | 21 | -"- | Auman Beile | 9/1885/B | | | |
-| 22 | -"- | Alster (bezinienne) | 13/1886/B | | | |
-| 23 | -"- | Alster (beiznienne) | 54/1888/B | | | |
-| 24 | -"- | Affel [?] Seli | 5/1915/E / 5/1915/B | | | |
-| 25 | -"- | Adler Jose [?] | 11/1915/E / 11/1915/B | | | |
+| 22 | -"- | Alster (bezimienne) | 13/1886/B | | | |
+| 23 | -"- | Alster (bezimienne) | 29/1888/B | | | |
+| 24 | -"- | Apfel Selig | 5/1915/E / 5/1915/B | | | |
+| 25 | -"- | Adler Moses | 1/1915/E / 1/1915/B | | | |
 
 Wiersze 24–25 mają w rubryce `Nr aktu U` po dwa zapisy jeden pod drugim; przepisano oba.

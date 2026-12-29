@@ -20,7 +20,7 @@ years: 1889-1939
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 76 | 19.06.1896 | Bernstein Sinkas [?] | 26/1889/B | | | |
+| 76 | 19.06.1896 | Bernstein Sünkes [?] | 26/1889/B | | | |
 | 77 | -"- | Beck Nüche [?] | 29/1889/B | | | |
 | 78 | -"- | Bogaczewski Bernhard | 1/1924/E | | | |
 | 79 | -"- | Bergman Hersch | 20/1914/E / 20/1914/B | | | |
@@ -30,23 +30,23 @@ years: 1889-1939
 | 83 | -"- | Beer Leiser | 12/1917/E / 12/1917/B | | | |
 | 84 | -"- | Berger Mendel | 10/1918/E / 10/1918/B | | | |
 | 85 | -"- | Bergman Chaskel | 16/1918/E / 16/1918/B | | | |
-| 86 | -"- | Bobker Golda | 22/1918/E / 22/1918/B | | | |
+| 86 | -"- | Bobker Golda | 21/1918/E / 21/1918/B [?] | | | |
 | 87 | -"- | Bobker Chaskel | 22/1918/E [?] / 22/1918/B [?] | | | |
 | 88 | -"- | Berger Jacheta | 12/1920/E / 12/1920/B | | | |
 | 89 | -"- | Blaugrund Israel | 1/1921/E / 1/1921/B | | | |
-| 90 | -"- | Brand Abraham | 15/1921/E / 15/1921/B | | | |
+| 90 | -"- | Brand Abraham | 19/1921/E / 19/1921/B [?] | | | |
 | 91 | -"- | Bergman Feige | 23/1921/E / 23/1921/B | | | |
-| 92 | -"- | Blaugrund Jüdel [?] | 7/1923/E / 7/1923/B | | | |
+| 92 | -"- | Blaugrund Jüdel [?] | 14/1923/E / 14/1923/B [?] | | | |
 | 93 | -"- | Bergman Chaskiel | 18/1923/E / 18/1923/B | | | |
 | 94 | -"- | Berger Scheindla | 20/1924/E / 20/1924/B | | | |
 | 95 | -"- | Bobker Golda | 6/1925/E / 6/1925/B | | | |
 | 96 | -"- | Bergman Moses | 22/1925/E / 22/1925/B | | | |
-| 97 | -"- | Bobker Manie [?] | 11/1926/E / 11/1926/B | | | |
+| 97 | -"- | Bobker Mania [?] | 11/1926/E / 11/1926/B | | | |
 | 98 | -"- | Berger Majer | 2/1927/E / 2/1927/B | | | |
-| 99 | -"- | Brand Mechel | 24/1934/E / 24/1934/B | | | |
-| 100 | -"- | Bobker Mendel | 6/1936/E / 6/1936/B | | | |
+| 99 | -"- | Brand Mechel | 24/1937/E / 24/1937/B | | | |
+| 100 | -"- | Bobker Mendel | 6/1938/E / 6/1938/B | | | |
 
-Wiersz 99 ma nad zapisem numeru aktu dopisek piórem, nieczytelny w tej rozdzielczości.
+Wiersz 99 ma nad nazwiskiem dopisek piórem, nieczytelny.
 
 ## Strona 8 — tabela, litera B (ciąg dalszy)
 
