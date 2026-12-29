@@ -1,0 +1,193 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 13 (p013) — AKTY 1–6 ROKU 1893 (nowa sekcja roku, numeracja od 1)
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 13 (p013), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/1c9fd31803ad510423c879b78bc2fa032f5d8ec695bb7bfcb45d87e1a7af5a9c_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 199 (x199), plik _max (nagłówek „1893”,
+    stempel strony „377”, ołówkiem „376”):
+    https://photos.szukajwarchiwach.gov.pl/5fe2bb24b6a6c9c26559d2fd48dc94a27a2b44c74d8eae20dea0463466efc274_max
+
+NUMERACJA I UKŁAD STRONY — odczytane wprost z kolumny 1 obu kopii
+  p013 (PL) to ROZKŁADÓWKA: lewa strona = kolumny osobowe, prawa strona = data, rejent,
+  świadkowie, Uwaga. Kolumna nr aktów czyta się 1, 2, 3, 4, 5, 6 — numeracja ZACZYNA SIĘ OD NOWA.
+  Wszystkie daty na tej karcie to styczeń 1893. Kopia DE x199 ma w kolumnie Jahr wpisane „1893”
+  i te same sześć aktów pod numerami 1–6.
+  SKUTEK: p013 jest pierwszą kartą roku 1893. Rok 1892 kończy się na akcie 94 (p012: akt 94
+  i pusty wiersz 6). Etykieta „akty 95+” była błędna i została wycofana.
+  Numeracja przyjęta za zgodą redakcji (main, 30 XII): 1893 nr 1–6 jako nowa sekcja roku.
+
+UWAGI O SKANIE I RĘCE
+  Kolumny prawej strony p013: 4 = data zaślubin, 5 = podpis rejenta, 6 = podpisy świadków
+  z zajęciem, 7 = Uwaga.
+  UWAGA O STANIE CYWILNYM: w tej księdze pisze się „wolny”/„wolna”, nie „kawaler”/„panna”.
+  UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („32 / 7” = 32 lata 7 miesięcy).
+  UWAGA O ŚWIADKACH: w kopii polskiej podpisy leżą wyżej niż linie stołu — świadków przypisano
+    do aktu po odczytaniu całej komórki, nie po linii wiersza.
+  UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki, nie drugie
+    nazwisko osoby.
+  UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu, nazwisku lub zawodzie,
+    w pliku podano OBA brzmienia i wskazano kopię — nie wybierano jednego.
+  UWAGA O UWADZE: kolumna 7 na tej karcie to długie, blade adnotacje późniejsze (ważność aktu
+    małżeństwa, metryki, daty 1891–1892), czytelne tylko częściowo przy rozdzielczości skanu.
+    Podano odczyt częściowy; nie uzupełniano domysłem.
+
+====================================================================
+AKT 1 — data: 3 stycznia 1893 — miejsce: Tarnów
+Młody: Israel Marder[?]
+  urodzony w Rzeszowie
+  zawód: przekupień[?]
+  zamieszkały w Rzeszowie
+  ojciec: Izydor[?] Marder[?], handlarz[?], w Rzeszowie (kopia DE czyta imię ojca jako
+    „Moses[?]”, w pierwszym przebiegu czytane „Josef[?]” — różnica PL/DE, imię do rozstrzygnięcia)
+  matka: Gitla[?] z domu Margulies[?], w Rzeszowie
+  wiek: 29; stan: wolny
+Panna młoda: Pyrrha[?] Schein[?]
+  (oba odpisy czytają nazwisko tak samo; imię niepewne w obu)
+  rodem w Tarnowie
+  ojciec: Józef[?] Schein[?], dorożkarz[?], w Tarnowie (kopia DE oddaje zajęcie niezrozumiale,
+    brzmienie „dürftig[?]” — różnica PL/DE, zawód do sprawdzenia)
+  matka: Fejga[?] z domu Ritter[?], w Tarnowie
+  wiek: 32 lata 7 miesięcy; stan: wolna
+Rejent: Salomon Josef Herz, religijny urzędnik[?] (PL gloss częściowo nieczytelny), w Tarnowie
+  (kopia DE: „Getraut von Salomon Josef Herz, Relig. Beamter, Tarnów”)
+Świadkowie: Moses Neugasser (sługa miejski[?] w Tarnowie; DE „städt. Diener[?]”),
+  Mayer Arzt (kantor[?] w Tarnowie; PL gloss czytany też jako „nauczyciel bóżniczy[?]”)
+Uwaga (odczyt częściowy): „Ważność aktu małżeństwa … Tarn. d. 31/XII 25[?] … przez
+  prowadzącego[?] metryki … 29/11 1892 … świadectwo … wystawiony[?]”.
+  Nota ołówkiem pod podpisem rejenta: „m. Tarn. 9.6/11. 04[?]”.
+
+====================================================================
+AKT 2 — data: 15 stycznia 1893 — miejsce: Tarnów
+Młody: Salomon Weber
+  urodzony w Brzesku[?]
+  zawód: prywatny[?]
+  zamieszkały w Tarnowie
+  ojciec: Józef Weber, nauczyciel[?], w Brzesku[?] (kopia DE: „Schullehrer[?]” = nauczyciel)
+  matka: Süssli[?] z domu Siegel, w Brzesku[?]
+  wiek: 29 lat 11 miesięcy[?] (kopia DE podaje samo „29” — różnica PL/DE w miesiącach)
+  stan: wolny
+Panna młoda: Rejza[?] Mayer
+  rodem w Tarnowie
+  ojciec: Berek[?] Mayer, kupiec[?], w Tarnowie
+  matka: Chaja[?] z domu …[?] (nazwisko panieńskie matki nieczytelne w obu kopiach), w Tarnowie
+  wiek: 31 lat 9 miesięcy; stan: wolna
+Rejent: Naftali Goldberg, w Tarnowie
+  (kopia DE: „Getraut von Naftali Goldberg, Relig. Beamter, Tarnów”)
+Świadkowie: Schiya[?] Offenberg[?] (kopia DE czyta nazwisko inaczej: „Sergys[?] Weisberg[?]” —
+    ROZBIEŻNOŚĆ KOPII, brzmienie nieustalone), Tarnów;
+  Lewi Bild, pisarz gminny sądowy, w Tarnowie
+Uwaga (odczyt częściowy): „…metryka … 1891 … poz. 268 … przez … w Chrzanowie[?] 7/9 1892 …
+  świadectwo … 19/7 892 …”.
+
+====================================================================
+AKT 3 — data: 15 stycznia 1893 — miejsce: Tarnów
+Młody: Albe[?] Gerstenzweig[?]
+  urodzony w Tarnowie
+  zawód: prywatny[?]
+  zamieszkały w Tarnowie pod L. 759
+  ojciec: Gerson[?] Gerstenzweig[?], piekarz[?], w Tarnowie
+  matka: Ruchla[?] z domu Perl[?], w Tarnowie
+  wiek: 39; stan: wolny
+Panna młoda: Hena[?] Finder[?]
+  rodem w Międzyrzeczu[?]
+  ojciec: Gel[?] Finder[?], w Międzyrzeczu[?]
+  matka: nie podano
+  wiek: 34; stan: wolna
+Rejent: Naftali Goldberg, w Tarnowie
+Świadkowie: Lewi Bild, pisarz gminny sądowy, w Tarnowie;
+  Joel[?] Bienenholz[?], kupiec galanteryjny[?], w Tarnowie
+  (kopia DE: „Galanteriewaarenhändler” = kupiec galanteryjny — zgodne)
+Uwaga (odczyt częściowy): „…Tarn. d. … 2/3 … 29/9 1892 …”.
+
+====================================================================
+AKT 4 — data: 15 stycznia 1893 — miejsce: Tarnów
+  (dzień w kolumnie daty poprawiany w kopii PL; kopia DE podaje 15)
+Młody: Adolf[?] Brzeskower[?]
+  urodzony w Brzesku[?]
+  zawód: kupiec
+  zamieszkały w Tarnowie pod L. 18
+  ojciec: Abraham Brzeskower[?], kupiec[?], w Brzesku[?]
+  matka: Rechla[?] z domu Vogel, w Brzesku[?]
+  wiek: 34; stan: wolny
+Panna młoda: Hena[?] Singer[?]
+  rodem w Tarnowie
+  ojciec: Alfred[?] Singer[?], kupiec[?], w Tarnowie
+  matka: Chana[?] z domu Stern[?], w Tarnowie
+  wiek: 34; stan: wolna
+Rejent: Naftali Goldberg, w Tarnowie
+Świadkowie: Lewi Bild, pisarz gminny sądowy, w Tarnowie;
+  Józef Kimmel[?] (kopia DE: „Jozef Kinnel[?]” — różnica w nazwisku), zajęcie nieczytelne
+  w obu kopiach (DE czytane jako „Gm. Diener[?]” = sługa gminny[?]), w Tarnowie
+Uwaga (odczyt częściowy): „…z d. 8/1 1881 L. 83 … 8/7 1881 …”.
+
+====================================================================
+AKT 5 — data: 22 stycznia 1893 — miejsce: Tarnów
+Młody: Samuel Mayer
+  urodzony w Tarnowie
+  zawód: kupiec[?] (kopia DE czyta „Mehlhändler[?]” = handlarz mąki — ROZBIEŻNOŚĆ KOPII,
+    zawód do rozstrzygnięcia)
+  zamieszkały w Tarnowie pod L. 8
+  ojciec: Salomon Mayer, kupiec[?], w Tarnowie
+  matka: Tauba[?] z domu Gutman[?], w Tarnowie
+  wiek: 33 lata 8 miesięcy; stan: wolny
+Panna młoda: Chaja[?] Perel[?] Mühlhändler[?]
+  (nazwisko w drugiej linii komórki; kopia DE czyta je tak samo: „Mühlhändler[?]” — zgodne)
+  rodem w Tarnowie
+  ojciec: Samuel Mühlhändler[?], egzekutor handlowy[?], w Tarnowie
+    (kopia DE: „…rungsbeamten[?]”, prawdopodobnie „Vollstreckungsbeamter[?]” = egzekutor)
+  matka: Estera[?] z domu Herz[?] (kopia DE: „Esther geb. Herz Nowick[?]”), w Mielcu[?]
+  wiek: 23; stan: wolna
+Rejent: Naftali Goldberg, w Tarnowie
+Świadkowie: Lewi Bild, pisarz gminny sądowy, w Tarnowie;
+  Salomon Manasche[?], kupiec[?], w Tarnowie
+Uwaga: „Zezwolenie ojca[?] małoletniego[?] na zawarcie małżeństwa …ego[?] Tarn. d. 5/6 1892.”
+
+====================================================================
+AKT 6 — data: 24 stycznia 1893 — miejsce: Tarnów
+Młody: Bernhard[?] Weisberger[?]
+  urodzony w Przemyślu[?]
+  zawód: c.k. Oberjäger[?] (stopień wojskowy)
+  zamieszkały w Tarnowie
+  ojciec: Dawid[?] Weisberger[?], rzeźnik[?], w Przemyślu[?]
+  matka: Gitla[?] z domu Winter[?], w Przemyślu[?]
+  wiek: 25 lat 6 miesięcy; stan: wolny
+Panna młoda: Sendel[?] Peliwasser[?]
+  (kopia DE czyta nazwisko inaczej: „Sandel[?] Fellmann[?]”, ojciec „Jakob Fellmann[?]” —
+   ROZBIEŻNOŚĆ KOPII, brzmienie nieustalone)
+  rodem w Tarnowie
+  ojciec: Jakób Peliwasser[?], nauczyciel[?] gminy[?], w Tarnowie
+  matka: Chawa[?] z domu Heisch[?], w Tarnowie
+  zamieszkała w Tarnowie pod L. 124 Gr.[?]
+  wiek: 27 lat 11 miesięcy; stan: wolna
+Rejent: Naftali Goldberg, w Tarnowie
+  (PL gloss w kolumnie 5 czytany tu wyraźniej: „zastępca Rabina w Tarnowie”;
+   w aktach 2–5 ta sama linia nieczytelna — patrz DO SPRAWDZENIA 8)
+Świadkowie: Abraham Reier[?], komisant[?], w Tarnowie;
+  Naftali Buchholz[?], mleczarz[?], w Tarnowie (kopia DE: „Milchhändler” = handlarz mleka)
+Uwaga: „Ważność aktu małżeństwa Tarn. z d. 1892 [poz.] 79, wydana przez prowadzącego[?]
+  metryki w Bochni[?] z d. 9/3 1891 [?] 180; [zezwolenie?] c.k. [Galicji?] [okręgowej?]
+  z dnia 19/2 1892 do zawarcia aktu [niniejszego?].”
+
+====================================================================
+DO SPRAWDZENIA (p013 / x199)
+
+ 1. NUMERACJA (rozstrzygnięta): akty 1–6 roku 1893, nowa sekcja roku. Rok 1892 zamyka się
+    na akcie 94. Etykieta „95+” wycofana.
+ 2. Akt 2, świadek 1: PL „Schiya[?] Offenberg[?]” vs DE „Sergys[?] Weisberg[?]”. Obie kopie
+    niepewne, brzmienie nazwiska nieustalone.
+ 3. Akt 6, panna młoda: PL „Sendel[?] Peliwasser[?]” vs DE „Sandel[?] Fellmann[?]”.
+ 4. Akt 5, zawód młodego: PL „kupiec[?]” vs DE „Mehlhändler[?]”.
+ 5. Akt 1, imię ojca młodego: PL „Izydor[?]” vs DE „Josef[?]”.
+ 6. Akt 1, zawód ojca panny młodej: PL „dorożkarz[?]” vs DE brzmienie niezrozumiałe.
+ 7. Akt 2, wiek młodego: PL „29 / 11” vs DE „29”.
+ 8. Akty 2–5, godność rejenta w kolumnie 5: gloss tylko częściowo czytelny; w akcie 6 czyta się
+    „zastępca Rabina w Tarnowie”, w aktach 2–5 ta sama linia nieczytelna (możliwe „nauczyciel …”).
+ 9. Kolumna Uwaga (akty 1–6): długie, blade adnotacje późniejsze (ważność aktu, metryki, daty
+    1891–1892), czytelne tylko częściowo. Do ponownego odczytu z lepszego skanu albo do
+    kwerendy archiwalnej.
+10. Akt 4, świadek 2: PL „Józef Kimmel[?]” vs DE „Jozef Kinnel[?]”, zajęcie nieczytelne w obu.
+11. Akty 1, 2, 3, 4, 6: imiona i nazwiska oznaczone [?] wymagają jeszcze jednego odczytu
+    przy 7x (komórki osobowe czytane dotąd przy 2,7–2,8x).

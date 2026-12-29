@@ -1,0 +1,23 @@
+# 1893 marriages — unverified drafts, not published
+
+Working drafts of the Tarnów 1893 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-6 so far.
+
+1893 is its own year section and its own folder: the register numbers each year from act 1, so mixing years in one file would make the act numbers ambiguous. The 1892 drafts live in `_drafts/1892-marriages/` and end at act 94.
+
+**Status: unverified. Nothing in this folder is a published transcription.** The files are the transcriber's current versions, stored as delivered so they are not lost and so the work is in git. They have not been checked against the scans in a second independent pass, and several readings inside them are marked uncertain by the transcriber's own notation (`[?]`, `X[?]/Y[?]`, `…[?]`).
+
+They sit under `_drafts/`, which Jekyll does not build and which the sitemap and surname-index tools skip, so nothing here renders on the site, appears in a sitemap, or enters `search-index.json`. Publishing them means converting them into `tarnow/*/acts/**/*.md` pages through the normal verification and review path, not moving this folder.
+
+## Files
+
+| File | Acts |
+| --- | --- |
+| `1893_akty1-6-060d58fd.txt` | 1–6 (first full version, scan 13, DE copy x199 as control) |
+
+The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here.
+
+## Notes carried in the file
+
+- p013 (the Polish copy, scan 13) is the first card of 1893: the act column restarts at 1 and every date on it is January 1893. The German copy (x199) has the same six acts under the same numbers, with "1893" in the Jahr column.
+- The earlier "akty 95+" label for this card was wrong and is withdrawn; the year ends at 1892 act 94.
+- 73 readings are marked uncertain, and the file lists 11 open checks at the end, including a partly legible registrar's title in acts 2-5 and long, faint later annotations in the Uwaga column that need a better scan or an archival query.
