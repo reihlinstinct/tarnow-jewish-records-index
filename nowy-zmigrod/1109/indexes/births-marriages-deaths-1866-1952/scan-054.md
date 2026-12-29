@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/374d5ca005d14d2d0ff54c007985c2a
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1882-1887
-verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 0 rows changed)
+verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 25 rows changed 29.12.2026: Lp. renumbered 101-125, book letter C->B, entry date 19.06->18.06.1996)
 ---
 
 # Skorowidz alfabetyczny, skan 54, strony 103–104 (folio 94–95)
@@ -55,35 +55,35 @@ Lp. 76–100, wpisy z 18.06.1996, wszystkie w kolumnie U (urodzenia), wszystkie 
 
 ## Strona 104 — litera S
 
-Lp. 1–25, wpisy z 19.06.1996, wszystkie w kolumnie U (urodzenia), wszystkie z literą księgi C. Na prawym marginesie pionowa kolumna liter A–Z.
+Lp. 101–125, wpisy z 18.06.1996, wszystkie w kolumnie U (urodzenia), wszystkie z literą księgi B. Na prawym marginesie pionowa kolumna liter A–Z.
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 1 | 19.06.1996 | Salomon Rachel | 1/1885/C | | | |
-| 2 | -"- | Stecher Chajem | 10/1885/C | | | |
-| 3 | -"- | Stenger Salamon | 15/1885/C | | | |
-| 4 | -"- | Spiro Greindel | 22/1885/C | | | |
-| 5 | -"- | Sische Aleje [?] | 25/1885/C | | | |
-| 6 | -"- | Sperrling Dawid | 34/1885/C | | | |
-| 7 | -"- | Szyje Hersel | 38/1885/C | | | |
-| 8 | -"- | Szyps Samuel | 43/1885/C | | | |
-| 9 | -"- | Südlwerts Abraham | 45/1885/C | | | |
-| 10 | -"- | Schiff Samuel | 47/1885/C | | | |
-| 11 | -"- | Springet Chaue | 49/1885/C | | | |
-| 12 | -"- | Stein Chaue | 66/1885/C | | | |
-| 13 | -"- | Sierz Elieser [?] | 67/1885/C | | | |
-| 14 | -"- | Springet Sische | 1/1886/C | | | |
-| 15 | -"- | Siff Salamon [?] | 3/1886/C | | | |
-| 16 | -"- | Segener Wolf | 6/1886/C | | | |
-| 17 | -"- | Schloss Moses | 12/1886/C | | | |
-| 18 | -"- | Stillman (bezimienne) | 40/1886/C | | | |
-| 19 | -"- | Spicer Mendel [?] | 42/1886/C | | | |
-| 20 | -"- | Stecher Moses | 44/1886/C | | | |
-| 21 | -"- | Schiff Sane | 48/1886/C | | | |
-| 22 | -"- | Springer Samuel | 49/1886/C | | | |
-| 23 | -"- | Sperling Frendel | 51/1886/C | | | |
-| 24 | -"- | Stein Moses | 53/1886/C | | | |
-| 25 | -"- | Stein Scheindel | 1/1887/C | | | |
+| 101 | 18.06.1996 | Salomon Rachel | 1/1885/B | | | |
+| 102 | -"- | Stecher Chajem | 10/1885/B | | | |
+| 103 | -"- | Stenger Salamon | 15/1885/B | | | |
+| 104 | -"- | Spiro Greindel | 22/1885/B | | | |
+| 105 | -"- | Sische Aleje [?] | 25/1885/B | | | |
+| 106 | -"- | Sperrling Dawid | 34/1885/B | | | |
+| 107 | -"- | Szyje Hersel | 38/1885/B | | | |
+| 108 | -"- | Szyps Samuel | 43/1885/B | | | |
+| 109 | -"- | Südlwerts Abraham | 45/1885/B | | | |
+| 110 | -"- | Schiff Samuel | 47/1885/B | | | |
+| 111 | -"- | Springet Chaue | 49/1885/B | | | |
+| 112 | -"- | Stein Chaue | 66/1885/B | | | |
+| 113 | -"- | Sierz Elieser [?] | 67/1885/B | | | |
+| 114 | -"- | Springet Sische | 1/1886/B | | | |
+| 115 | -"- | Siff Salamon [?] | 3/1886/B | | | |
+| 116 | -"- | Segener Wolf | 6/1886/B | | | |
+| 117 | -"- | Schloss Moses | 12/1886/B | | | |
+| 118 | -"- | Stillman (bezimienne) | 40/1886/B | | | |
+| 119 | -"- | Spicer Mendel [?] | 42/1886/B | | | |
+| 120 | -"- | Stecher Moses | 44/1886/B | | | |
+| 121 | -"- | Schiff Sane | 48/1886/B | | | |
+| 122 | -"- | Springer Samuel | 49/1886/B | | | |
+| 123 | -"- | Sperling Frendel | 51/1886/B | | | |
+| 124 | -"- | Stein Moses | 53/1886/B | | | |
+| 125 | -"- | Stein Scheindel | 1/1887/B | | | |
 
 ## Uwagi
 
@@ -93,3 +93,4 @@ Lp. 1–25, wpisy z 19.06.1996, wszystkie w kolumnie U (urodzenia), wszystkie z 
 - Lp. 100 (21/1884) stoi po numerach 59/1884 i 60/1884 — kolejność numerów w kolumnie nie jest rosnąca.
 - Drugi przebieg (kadry v/054*) wykonany przy powiększeniu 2,4x. Numery Lp. prawej strony i daty wpisów odczytane z podglądu całej strony, treść wierszy z kadrów.
 - Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn (U | M | Z). Strona 103: 25 wierszy w kolumnie U, zgodnie z zapisem; strona 104: 25 wierszy w kolumnie U, zgodnie z zapisem. Numery narożne potwierdzone: „94 (138)” i „95 (139)”. Bez zmian.
+- 29.12.2026 (kontrola liter ksiąg i numeracji): strona 104 przenumerowana z Lp. 1–25 na Lp. 101–125 (ogonki numerów przy szczelinie: 101.–104., a strona 103 kończy się na 100). Litera księgi na stronie 104 to B (wysoka pętla z brzuchem, jak na 053), nie C; C ma kształt małego otwartego haczyka bez laski (por. strona 103 i 055 Lp. 156 „2/1895/C”). Data wpisu na stronie 104 to 18.06.1996 (nie 19.06). Razem 25 wierszy zmienionych.

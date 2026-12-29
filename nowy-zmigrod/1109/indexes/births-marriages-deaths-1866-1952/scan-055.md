@@ -75,7 +75,7 @@ Lp. 151–175, wpisy z 19.06.1996, wszystkie w kolumnie U (urodzenia). Litery ks
 | 164 | -"- | Scheindlinger Osias | 32/1914/E nad 32/1914/D | | | |
 | 165 | -"- | Spira Chaskel | 36/1914/E nad 36/1914/B | | | |
 | 166 | -"- | Schips Chana (dopisek: vel Szyps) | 2/1915/E nad 2/1915/D | | | |
-| 167 | -"- | Schloss Ryfka | 3/1916/E nad 3/1916/D | | | |
+| 167 | -"- | Schloss Ryfka | 3/1915/E nad 3/1915/B | | | |
 | 168 | -"- | Stein Zusie (dopisek: vel Rosla) [?] | 7/1915/E nad 7/1915/D | | | |
 | 169 | -"- | Spiro Blüma | 7/1916/E nad 7/1916/D | | | |
 | 170 | -"- | Schloss Chiel | 19/1916/E nad 19/1916/D | | | |
