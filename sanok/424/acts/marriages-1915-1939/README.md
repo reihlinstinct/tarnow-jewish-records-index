@@ -325,3 +325,5 @@ Zakres dotychczasowy: skany 5–144. Na skanach 5–26 cztery akty w każdym; sk
 Korekta 37 (29 XII 2026, karta 89, akt 2): potwierdzono imię narzeczonej „Matylda (Malka) Chaja[?]” oraz formuły „urodzona i zamieszkała przy rodzicach w Sanoku” i „urodzony i zamieszkały w Sanoku”. Formuła wdowieńska przy narzeczonym z paczki nie potwierdziła się na skanie (po imieniu stoi „urodzony”); aktów 3 i 4 nie sprawdzono. Szczegóły: KOREKTA-37-odczyt-aktu-2-karta-89.md.
 
 Korekta 38 (29 XII 2026, karta 5, akt 8): zawód narzeczonego poprawiony z „krawca" na „ogrodnika" („ogrodnikiem w Sanoku", „ogrodników w Sanoku"), imię ojca narzeczonej z „Fajwla Hurela" na „Mojżesza" z formą „Hurelów" wspólną dla obojga rodziców. Oba punkty potwierdzone niezależnie na skanie 7. Wiek aktu 8 nieodczytany (czerwony dopisek). Szczegóły: KOREKTA-38-zawod-narzeczonego-i-imie-ojca-aktu-8-karta-5.md.
+
+Korekta 39b (29 XII 2026, karta 56, akty 7–8): dni zaślubin poprawione z „dwudziestego … 27/2?” na 3 lipca 1919 (akt 7) i 11 lipca 1919 (akt 8) — wyraz dnia i cyfra w skrzynce zgodne w obu wierszach. Akt 6 sprawdzony bez zmian (22 lipca). Szczegóły: KOREKTA-39b-daty-aktow-7-8-karta-56.md.
