@@ -1,0 +1,77 @@
+---
+archive: Archiwum Państwowe w Rzeszowie, Oddział w Sanoku
+zespol: 60/1109/0
+sygnatura: 60/1109/0/-/3
+unit: 22557766
+book: Skorowidz alfabetyczny do ksiąg urodzeń, małżeństw i zgonów 1866–1952
+pages: 85-86
+book_folio: 78-79
+page_number_as_written: "78 → 104 / 79 (99 przekreślone)"
+scan: 45
+scan_url: https://photos.szukajwarchiwach.gov.pl/cf1e8392fb3ca1ed88b1aaeddb17b01d1bb1c7e863465957539d1a03ee66ba77_max
+unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
+letters: N, O
+years: 1868-1957
+verification: second pass done (v crops)
+---
+
+# Skorowidz alfabetyczny, skan 45, strony 85–86 (folio 78–79)
+
+[Skan 45](https://photos.szukajwarchiwach.gov.pl/cf1e8392fb3ca1ed88b1aaeddb17b01d1bb1c7e863465957539d1a03ee66ba77_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
+
+Numeracja robocza (kolejność skanów). Na stronach odręczne numery: folio „78” z liczbą „104”, folio „79” z przekreśloną liczbą „99”.
+
+## Strona 85 — litera N (koniec)
+
+Wpisy z 24.06.1996 (Lp. 26–30) i 26.06.1996 (Lp. 31–36). Lp. 26–30 w kolumnie U (urodzenia), przy czym Lp. 28–30 mają także numer w kolumnie M. Lp. 31–36 przeniesione do kolumny Z (zgony).
+
+| Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
+|---|---|---|---|---|---|---|
+| 26 | 24.06.1996 | Nebenzahl Jaak [?] | 9/1931/E nad 9/1931/B | | | |
+| 27 | -"- | Nussbaum Ryfka | 12/1932/E nad 12/1932/B | | | |
+| 28 | -"- | Nebenzahl Leib | 4/1905 | 1/1929 | | |
+| 29 | -"- | Nechemies Chaje | 6/1930 | 6/1930 | | |
+| 30 | -"- | Nussbaum Simon | 9/1930 | 9/1930 | | |
+| 31 | 26.06.1996 | Nebel Itta | | | 4/1927 | |
+| 32 | -"- | Nebenzahl Hersel | | | 14/1935 | |
+| 33 | -"- | Nussbaum Rachma | | | 104/1946 | |
+| 34 | -"- | Nussbaum Szalom | | | 114/1946 | |
+| 35 | -"- | Nussbaum Mariam | | | 115/1946 | |
+| 36 | -"- | Nussbaum Ryfke | | | 116/1946 | |
+
+## Strona 86 — litera O
+
+Lp. od 1, wpisy z 14.06.1996 (Lp. 1) i 17.06.1996 (Lp. 4). Lp. 1–7 w kolumnie U z literą A, Lp. 8–12 z literą B, Lp. 13–15 z podwójnym numerem E nad B. Lp. 16–18 w kolumnie M, Lp. 19 w kolumnie Z, Lp. 20 w kolumnie U.
+
+| Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
+|---|---|---|---|---|---|---|
+| 1 | 14.06.1996 | Ochwet Meier | 5/1868/A | | | |
+| 2 | -"- | Ochwet Mendel | 18/1870/A | | | akt nr. zniszczony |
+| 3 | -"- | Oman Jabra [?] | 3/1871/A | | | |
+| 4 | 17.06.1996 | Ornstein Abraham [?] | 29/1872/A | | | |
+| 5 | -"- | Ochwet Feige | 1/1873/A | | | |
+| 6 | -"- | Ochwet Zeujamir Wolf [?] | 10/1876/A | | | |
+| 7 | -"- | Orenstein Marcus | 11/1877/A | | | |
+| 8 | -"- | Orgler Chaim | 25/1882/B | | | |
+| 9 | -"- | Ochwet Spriace | 29/1882/B | | | może być jako FINAUS |
+| 10 | -"- | Orgler Hersch | 32/1884/B | | | |
+| 11 | -"- | Ochwat Markus | 38/1885/B | | | |
+| 12 | -"- | Ochwet Chaje | 14/1887/B | | | |
+| 13 | -"- | Orgler Bersch | 31/1896/E nad 31/1896/B | | | |
+| 14 | -"- | Orgler Hene | 3/1916/E nad 3/1916/B | | | |
+| 15 | -"- | Cereret Stanislaw [?] | 5/1916/E nad 5/1916/B | | | |
+| 16 | -"- | Ochwet Jente | | 1/1931 | | |
+| 17 | -"- | Oliver Breindla | | 3/1926 | | |
+| 18 | -"- | Ochwet Arnold | | 5/1908 | | |
+| 19 | -"- | Ochwet Lifke [?] | | | 10/1932 | |
+| 20 | -"- | Orgler Mats | 99/1957 [?] | | | rok poza zakresem ksiąg 1866–1952 |
+
+## Uwagi
+
+- Strona 85 zamyka literę N; strona 86 otwiera literę O (Lp. 1–20), dalej strona pusta.
+- Lp. 2 ma w Uwagach „akt nr. zniszczony”.
+- Lp. 9 ma w Uwagach dopisek „może być jako FINAUS” (nazwisko niepewne, zapisano jak w księdze).
+- Lp. 13–15: numer podwójny, górny z literą E, dolny przekreślony z literą B.
+- Nazwiska Ochwet / Ochwat / Okhwet zapisane niejednolicie; zachowano zapis z każdego wiersza.
+- Lp. 20 (Orgler Mats) ma numer 99/1957, czyli rok późniejszy niż zakres ksiąg urodzeń 1866–1952; numer przepisany bez poprawiania, oznaczony [?].
+- Drugi przebieg (kadry v/045*) wykonany; poprawiono kadrowanie prawej strony i potwierdzono numery aktów Lp. 1–20.
