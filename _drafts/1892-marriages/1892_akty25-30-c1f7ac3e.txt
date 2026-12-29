@@ -1,0 +1,121 @@
+1892 — AKTY 25-30
+Zrodlo: Archiwum Narodowe w Krakowie, Oddzial w Tarnowie, jedn. 5832175 (unit 30), skan 186, strony 350 (lewa) / 351 (prawa).
+Formularz niemiecki, 6 aktow na stronie. Wersja 2 (po drugim przejsciu kadrow: polowy komorek imion, kolumna Stand, kolumna Ort, kolumna swiadkow).
+
+STATUS: PROWIZORYCZNY po drugim przejsciu. Reka czytelna, ale komorki imion sa szerokie, a wyrazy dlugie i zlozone po niemiecku; przy pelnej szerokosci komorki czytnik gubi ~30% szczegolu, wiec imiona i zawody czytane byly po polowach. Kilkanascie slow pozostaje czesciowych (oznaczone [?] albo "nie odczytano") — lista na koncu. Nie publikowac bez weryfikacji.
+
+Uklad kolumn: Post No | Tag | Monat | Haus Nro | Ort | "Vor- und Zuname des Braeutigams und dessen Aeltern sammt Wohnort" | Stand (ledig | Witwer) | "Vor- und Zuname der Braut nebst deren Aeltern sammt Wohnort" | Stand (ledig | Witwe) | Geburt und Alter des Braeutigams | Geburt und Alter der Braut | Zeugen und Wohnort | Anmerkung | Fertigung.
+UWAGA: w tym formularzu rodzice sa wpisani w tej samej komorce co pan mlody / panna mloda, formula "Sohn des ... / Tochter des ...". Kolumna wieku podaje miejsce urodzenia + wiek (lata, miesiace). Kolumny Haus Nro i Fertigung sa puste w calym zakresie. Kolejnosc podkolumn Stand odczytana z naglowka formularza: "ledig" | "Witwe" (dla pana mlodego analogicznie "ledig" | "Witwer"). Kolumna Ort: "Tarnow" w kazdym z szesciu pasow (potwierdzone kadrem samej kolumny).
+
+------------------------------------------------------------
+AKT 25 — 31 Marzec 1892, Tarnow
+Mlody: Salomon Tobias Eisner[?] (nazwisko Eisner/Elsner — do sprawdzenia)
+  ur. Tarnow (kol. wieku: "Tarnow 28 J. 4 m.")
+  zawod: nie odczytano ("Erwerbsverhaeltnisse[?]")
+  zam. Tarnow ("wohnhaft in Tarnow")
+  rodzice: "Sohn des Chaim[?] Dawid[?] ..." — dalsza czesc linii nieodczytana (fragmenty "Schneider[?] b...", "geb. Hersch[?]"); nie wiadomo, czy matka to "geb. Hersch[?]"
+Panna mloda: Eidel Dwora Neugasser
+  ur. Tarnow (kol. wieku: "Tarnow 22 J. 5 m.")
+  zam. Tarnow
+  rodzice: ojciec Moses Neugasser[?], "Gemeinde Diener[?] in Ra...[?]"; matka — "geb. Nachhauser[?]"; in Tarnow
+Stand: on ledig (1 | 0), ona ledig (1 | 0)
+Swiadkowie: Mayer Aryk[?] — "Kanzler[?]/Kantor[?] in Tarnow" (JEDEN swiadek; potwierdzone kadrem calej kolumny)
+Anmerkung: "Zaswiadczyl man Salomon Josef Herz, Relig. Okregu[?] in Tarnow"
+Fertigung: —
+
+AKT 26 — 17 Kwiecien 1892, Tarnow
+Mlody: Moses Wolf Neugasser
+  ur. Tarnow (kol. wieku: "Tarnow 59 J. 3 m.")
+  zawod: "...kauf[?]" (Kaufmann?); zam. Tarnow
+  rodzice: ojciec Marcus[?] Neugasser[?], "...er Schneider[?]" (Tischler? Schneider?); matka — "geb. Troo...[?]"; in Tarnow
+Panna mloda: Neiche[?] Groschener[?]
+  ur. Tarnow (kol. wieku: "Tarnow 41 J. 11 m.")
+  zam. Tarnow
+  rodzice: ojciec Ichaye[?] Groschener[?] (nazwisko ojca jak u corki — do potwierdzenia); matka — "geb. Braune[?]"; in Tarnow
+Stand: on ledig (1 | 0), ona ledig (1 | 0)
+Swiadkowie: Moses Tyschuetz[?] — "Lector[?] in Tarnow" (JEDEN swiadek; potwierdzone kadrem calej kolumny)
+Anmerkung: "Zaswiadczyl man Salomon Josef Herz, Relig. Okregu[?] in Tarnow"
+Fertigung: —
+
+AKT 27 — 24 Kwiecien 1892, Tarnow
+Mlody: Wolf Eisner[?]
+  ur. Tarnow (kol. wieku: "Tarnow 36 J. 11 m.")
+  zawod: "Handelsmann[?]" (linia: "Handelsmann, wohn...")
+  zam. Tarnow
+  rodzice: ojciec Mende[?] Eisner[?] (imie ojca czyta sie "Mende..." — wczesniej blednie "Raphael"); matka — "...eibs[?] besch[?]stein[?]" (nie odczytano); in Tarnow
+Panna mloda: Gitel[?] Lea Selinger[?]
+  ur. Tarnow (kol. wieku: "Tarnow[?] 37 J.")
+  zam. Tarnow
+  rodzice: ojciec Mendel Selinger[?], "Handelsmann[?]"; matka — "Blüchel[?] geb. Lehmann[?]"; in Tarnow
+Stand: on ledig (1 | 0), ona ledig (1 | 0)
+Swiadkowie: Naftali Neumann[?] — "Holzfaeller[?] in Tarnow"; Lewi Bild — "Gerichtsschreiber[?] in Tarnow"
+Anmerkung: "Zaswiadczyl man Chaskiel Ellend, Relig. Okregu[?] in Tarnow"
+Fertigung: —
+
+AKT 28 — 28 Kwiecien 1892, Tarnow
+Mlody: David[?] ... (nazwisko nieodczytane; wczesniejszy odczyt "Holzeisler" niepotwierdzony)
+  ur. Lemberg (kol. wieku i komorka imion: "geb. in Lember[g]") — wczesniejsza rozbieznosc "Neuenberg" byla bledem odczytu
+  kol. wieku: "25 J. 4 m."
+  zawod/zam.: "in Nowa[?] Wies[?] Tarnowska[?]" (fragmenty "...manna Adoptiv[?]", "...er Pflegemutter[?] in Ruessel[?]")
+  rodzice: ojciec Gedalie[?] Itzig[?] ...; matka — "geb. Thorastocher[?]"; in Nowa[?] Wies[?] Tarnowska[?]
+Panna mloda: Charlotta Geiger[?]
+  ur. Tarnow (kol. wieku: "Tarnow 26 J. 7 m.")
+  zam. Tarnow
+  rodzice: ojciec Jakob Geiger[?], "Kaufmann[?] in Jabiry[?]"; matka — "geb. Polester[?]"; in Tarnow
+Stand: on ledig (1 | 0), ona ledig (1 | 0)
+Swiadkowie: David[?] Ringelheim[?] — "Kaufmann in Tarnow"; Josef[?] Sussermann[?] — "Gericht[?]... in Tarnow"
+Anmerkung: PUSTA (potwierdzone osobnym kadrem — komorka naprawde nie ma wpisu)
+Fertigung: —
+
+AKT 29 — 29 Kwiecien 1892, Tarnow
+Mlody: Mendel Hollaender
+  ur. Turc[?] (komorka imion) / kol. wieku: "Primienna[?] 54" — rozbieznosc, oba odczyty niepewne
+  kol. wieku: 54 (bez miesiecy)
+  zawod: "Schuhmacher[?]"
+  zam. Tarnow
+  rodzice: ojciec Peisel[?] Hollaender[?]; matka — "geb. Presse[?]"; in Tarnow
+Panna mloda: Cypra[?] Peretz[?]
+  ur. Tarnow (kol. wieku: "Tarnow 49 J. 7 m.")
+  zam. Tarnow ("...wohne[?] Zalib[?] des[?] ...eisch[?] Kappelischer[?]" — nie odczytano)
+  rodzice: ojciec Rafael[?] Peretz[?], "Handelsmann[?]"; matka — "Chawa[?] geb. Halle[?]"; in Tarnow
+Stand: on WITWER (0 | 1), ona WDOWA (0 | 1)
+Swiadkowie: Lewi Bild — "Gerichtsschreiber in Tarnow"; Hermann[?] Hasenfeld[?] — "Kaffee...[?] in Tarnow"
+Anmerkung: "Zaswiadczyl man Fischel Weiden, Relig. Okregu[?] in Tarnow"
+Fertigung: —
+
+AKT 30 — 15 Maj 1892, Tarnow
+Mlody: Richard Schweisser[?] (nazwisko zaczyna sie na "Sch"; wczesniejszy odczyt "Selbstheiser" bledny)
+  ur. Krakow (kol. wieku: "Krakau 42 J. 5 m.")
+  zawod: "Schweisser[?] Kaufmann[?]"? (linia niepewna); zam. Krakow
+  rodzice: ojciec Abraham[?] ...; matka — "in Liebe[?] geb. ...[?]"; in Krakau
+Panna mloda: Helena Ringelheim
+  ur. Tarnow (kol. wieku: "Tarnow 22 J.")
+  zam. Tarnow
+  rodzice: ojciec Salomon Hermann[?] Ringelheim[?], "Kaufmann[?] in Chrzanow[?]"; matka — "geb. Merz[?]"; in Tarnow
+Stand: on ledig (1 | 0), ona ledig (1 | 0)
+Swiadkowie: Moses Neugasser — "... in Tarnow"; Josef[?] Ziesmer[?] — "Rentier aus Krakau"
+Anmerkung: wpis inny niz formula "Zaswiadczyl man": "Zaswiadczyl man / Majer[?] ... / Del[?]...handl... / und Kreditor[?]" — nie odczytano
+Fertigung: —
+
+------------------------------------------------------------
+DO SPRAWDZENIA (skan 186, akty 25-30)
+1. AKT 25: linia rodzicow pana mlodego urywa sie na "Sohn des Chaim[?] Dawid[?] ..." — nie wiadomo, czy "Schneider" to nazwisko ojca, zawod, czy inny wyraz; matka prawdopodobnie "geb. Hersch[?]".
+2. AKT 25: ojciec panny mlodej "Moses Neugasser[?]" + zawod "Gemeinde Diener[?] in Ra...[?]" (miejscowosc nieodczytana); matka "geb. Nachhauser[?]".
+3. AKT 25: swiadek "Mayer Aryk[?]" — drugi wyraz zawodu czyta sie "Kanzler" albo "Kantor" (w ksiezce powtarza sie "Mayer Arzt/Arnd, kantor" — pomocniczo, nie do uzupelniania).
+4. AKT 26: ojciec "Marcus[?] Neugasser[?]"; zawod ojca "...er Schneider[?]"; matka "geb. Troo...[?]" — wszystkie trzy niepewne.
+5. AKT 26: ojciec panny mlodej "Ichaye[?] Groschener[?]" — imie i czy nazwisko takie samo jak corki; matka "geb. Braune[?]".
+6. AKT 26: swiadek "Moses Tyschuetz[?]" — imie/nazwisko do 7x.
+7. AKT 27: ojciec pana mlodego czyta sie "Mende[?]" (Mendel), NIE "Raphael" jak w wersji 1; matka "...eibs[?] besch[?]stein[?]".
+8. AKT 27: imie panny mlodej "Gitel[?] Lea" (wersja 1: "...elka"); matka "Blüchel[?] geb. Lehmann[?]".
+9. AKT 28: nazwisko pana mlodego nieodczytane (wersja 1: "Holzeisler" — niepotwierdzone); miejsce urodzenia LEMBERG (rozbieznosc zamknieta); miejsce zamieszkania "Nowa[?] Wies[?] Tarnowska[?]".
+10. AKT 28: ojciec "Gedalie[?] Itzig[?] ..."; wpis "...manna Adoptiv[?]" / "...er Pflegemutter[?] in Ruessel[?]" niezrozumialy; matka "geb. Thorastocher[?]".
+11. AKT 28: panna mloda "Charlotta Geiger[?]"; ojciec Jakob Geiger[?], "Kaufmann[?] in Jabiry[?]"; matka "geb. Polester[?]".
+12. AKT 29: miejsce urodzenia pana mlodego — komorka imion "Turc[?]", kolumna wieku "Primienna[?]"; do 7x, nie wybieram jednego.
+13. AKT 29: ojciec "Peisel[?] Hollaender[?]"; matka "geb. Presse[?]"; zawod pana mlodego "Schuhmacher[?]".
+14. AKT 29: panna mloda "Cypra[?] Peretz[?]"; ojciec Rafael[?] Peretz[?], Handelsmann[?]; matka "Chawa[?] geb. Halle[?]"; linia "...wohne[?] Zalib[?] des[?] ...eisch[?] Kappelischer[?]" nieodczytana.
+15. AKT 30: pan mlody "Richard Schweisser[?]" (nazwisko na "Sch"); zawód "Schweisser[?] Kaufmann[?]"; ojciec "Abraham[?] ..." — nazwisko ojca nieodczytane; matka "in Liebe[?] geb. ...[?]".
+16. AKT 30: panna mloda "Helena Ringelheim"; ojciec "Salomon Hermann[?] Ringelheim[?]", "Kaufmann[?] in Chrzanow[?]"; matka "geb. Merz[?]".
+17. AKT 30: Anmerkung nie jest formula "Zaswiadczyl man" — "Majer[?] ... Del[?]...handl... und Kreditor[?]"; odczytac przy 7x.
+18. Akty 25 i 26 maja tylko JEDNEGO swiadka — potwierdzone kadrem calej kolumny (puste miejsce pod nazwiskiem). Nie dopisywac drugiego.
+19. Kolumna Stand: "ledig | Witwe" wg naglowka formularza. Akty 25, 26, 27, 28, 30 — on ledig, ona ledig; akt 29 — on Witwer, ona Witwe. (Przy akcie 26 pan mlody ma 59 lat i jest ledig — zapisac jak w ksiezce, bez korygowania.)
+20. Nazwiska powtarzajace sie w ksiezce (pomocniczo, nie do uzupelniania tekstu): Neugasser, Hollaender, Ringelheim, Geiger, Selinger, Eisner, Peretz; swiadkowie powracajacy: Moses Neugasser, Lewi Bild (Gerichtsschreiber / pisarz okregowy).

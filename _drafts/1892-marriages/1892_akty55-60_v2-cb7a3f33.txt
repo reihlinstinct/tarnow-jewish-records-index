@@ -1,0 +1,268 @@
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+Skan 6 (p006) — akty 55–60
+WERSJA 2 (29 XII) — poprawki: akt 57 Uwaga potwierdzona jako pusta, zapisek ołówkiem przy
+akcie 59, uzupełniony odczyt Uwagi aktu 60.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA O SKANIE I RĘCE
+Skan 6 jednostki 5832176 (3500×3189, kopia _max) to pełny rozkład: kolumny 1–3 na lewym
+arkuszu, 4–7 na prawym, sześć aktów na stronie. Jest to zupełnie inna ręka i inny język niż
+akty 1–36: od tego miejsca księga jest pisana po POLSKU, nie po niemiecku. Formuła komórek:
+  młody: imię i nazwisko / „rodem w <miejsce>, <zawód>” / „zamieszkały w <miejsce>” /
+         „syn <ojciec>” / „i <matka> z domu <nazwisko panieńskie>” / „w <miejsce>”
+  panna młoda: imię i nazwisko / „rodem w <miejsce>” / „córka <ojciec>, <zawód>” /
+         „i <matka> z domu <nazwisko panieńskie>” / „w <miejsce>”
+Kolumna 4 = data zaślubin, kolumna 5 = podpis rejenta (z formułą „d.j.”), kolumna 6 =
+świadkowie z podpisami, kolumna 7 = Uwaga (wpisy o dokumentach: metryki, zapowiedzi,
+zezwolenia, wyciągi sądowe).
+Daty na tej stronie stoją w DOLNEJ części komórki, nie u góry; dzień, miesiąc i rok są
+pisane jednym ciągiem.
+Kopia unit 30 (5832175) dla aktów 55–60 NIE została jeszcze odczytana — poniższe pochodzi
+wyłącznie z jednostki 5832176. Porównanie obu kopii dla tego zakresu: do zrobienia.
+
+====================================================================
+AKT 55 — data: 7 sierpnia 1892 — miejsce: Tarnów
+Młody: Aron Saffier
+  rodem w Tarnowskiem[?]; kupiec
+  „obywatel[?] fabrykant[?] … żyd[?]” — wiersz nieodczytany w całości
+  zamieszkały w Tarnowie, wyzn. mojż.[?]
+  „56/57 niezamożno[?]” — zapis liczbowy, znaczenie nieustalone
+  syn Ozyasza[?] Saffiera, kupca, mieszkającego w Rynku[?], w domu[?]
+  i Dine[?] z domu Liebe[?]; w Tarnowie[?]
+  wiek: 46 lat
+Panna młoda: Taube Philipp
+  była żona Izraela[?] Philipa[?]
+  rodem w Lwowie
+  córka Arona Philipa, obywatela[?] realności[?] w …[?]
+  i Ballery[?] z domu Saffier (imię matki bardzo niepewne)
+  we Lwowie
+  wiek: 39 lat
+Rejent (kol. 5): Naftali Goldberg (podpis „Naftali Gold-Lug[?]”), „d.j.[?]”
+Świadkowie (kol. 6):
+  Lewi Bild, pisarz gminy izraelickiej[?] w Tarnowie
+  Elias (Eliasz) Braunhofer[?], kantor[?] w Tarnowie
+Uwaga (kol. 7) — spis dokumentów, linia po linii:
+  „… w Tarnowie[?] i Tarnobrzegu 29/6 1892 l. 94”
+  „Metryka urodzenia … 1853”
+  „Tarn. XI[?] Nr. 257 poz. 53, wyciąg[?] …”
+  „… zaświadczenie[?] … 1892 l. 805”
+  „… 1891 Tarn. X. Nr. 200 poz. 852”
+  „… 1886 Tarn. Tom[?] V[?] str. 319 poz. 445, wyciąg[?] …”
+  „… od 19/10 1886 l. 410”
+
+====================================================================
+AKT 56 — data: 7 sierpnia 1892 — miejsce: Tarnów
+Młody: Chaskel Rosenblüth (imię potwierdzone w powiększeniu 7×)
+  rodem w Tarnowie, przysięgły[?]
+  „…[?] Nauczyciel[?] kameralny[?]”
+  zamieszkały w Tarnowie
+  syn Dawida Rosenblütha
+  i Sary[?] z domu Seifer[?]; w Tarnowie
+  wiek: 30 lat 6 miesięcy (wg kopii jedn. 30)
+Panna młoda: Roza Fleischer
+  rodem w Tarnowie
+  córka Barucha Dawida Fleischera, handlarza[?] wyrobami[?]
+  i Key[?]/Rey[?] z domu Lauer[?]; w Tarnowie
+  wiek: 21 lat (wg kopii jedn. 30)
+Rejent (kol. 5): Salomon Josef Herz (podpis „Salomon Józef Herz”), „d.j.[?]”
+Świadkowie (kol. 6):
+  Lewi Bild[?], pisarz gminy izrael. w Tarnowie
+  Moses Neugasser[?], … bóżniczy[?] w Tarnowie
+Uwaga (kol. 7) — ok. 8 linii, odczyt częściowy:
+  „N. d. 1862 Tom II akt. 92 poz. 3…[?]”
+  „… z dnia 4/7 1897 L. 10”
+  „… c.k. Sądu powiat. miej…[?]”
+  „… w Tarnowie … nadawczy[?] …”
+  „1892 l. 173/10”
+
+====================================================================
+AKT 57 — data: 7 sierpnia 1892 — miejsce: Tarnów (trzeci akt z tym samym dniem)
+Młody: Michael Rauschert[?] (nazwisko czytane też jako „Rauscher”; końcówka z zawijasem)
+  rodem w Tarnowie, kupiec
+  „koncesjonowany[?] Aronowych[?]” — wiersz niepewny
+  zamieszkały w Tarnowie, „pod L. 160 przybrany[?]”
+  syn Lejby Rauscherta[?]
+  i …[?] z domu Lauer[?]; w Tarnowie
+  wiek: 34 lata 9 miesięcy (wg kopii jedn. 30)
+Panna młoda: Rygusta[?] Wiestel[?] (imię niepewne; nazwisko czytane też jako „Wiesel”)
+  rodem w Tarnowie
+  córka Chycla[?] Wiestla[?]
+  i Mindli[?] z domu Messner[?]; w Tarnowie
+  wiek: 34 lata (wg kopii jedn. 30)
+Rejent (kol. 5): Salomon Josef Herz (podpis j.w.), „d.j.[?]”, „… w Tarnowie”
+Świadkowie (kol. 6):
+  Lewi Bild, pisarz gminy izrael. w Tarnowie
+  Mejer Leibel[?], … w Tarnowie
+Uwaga (kol. 7): PUSTA — komórka bez wpisu; potwierdzone 29 XII na pasku całej kolumny 7 (między aktem 56 a 58 kratka czysta).
+  Uwaga: wcześniejszy szkic tego aktu (z odczytu małej kopii) podawał inne nazwiska
+  (młody „Rauschert”, panna młoda „Ryfka Wierzbicka”, ojciec „Chaim Wierzb”, matka
+  „Michla z domu Kleiner”) — po odczycie w powiększeniu 7× te trzy ostatnie są błędne
+  i zostały zastąpione powyżej.
+
+====================================================================
+AKT 58 — data: 9 sierpnia 1892 — miejsce: Tarnów
+Młody: Hersz Jsachar[?] Hollander[?] (pierwsza litera nazwiska: H albo Fl — nie rozstrzygnięto)
+  rodem w Górlicach, kupiec[?]
+  „…[?], zamieszkały w Tarnowie”
+  „przybrał[?] 89/90 …”
+  syn Majera[?] Hollandra[?]
+  i Rachel[?]/Rachli z domu Schwarz[?]; w Górlicach
+  wiek: 60 lat (poprawione: wcześniej błędnie 39 — przesunięcie wiersza w odczycie)
+Panna młoda: Róża[?] Leister[?]/Leiber[?] (nazwisko niepewne)
+  rodem w Tarnowie
+  córka Mojżesza[?] Leistera[?], handlarza[?]
+  i Perli[?]/Pepy[?] z domu Sauer[?]/Laner[?]; w Tarnowie
+  wiek: 48 lat (poprawione: wcześniej błędnie 21 — przesunięcie wiersza w odczycie)
+Rejent (kol. 5): Salomon Josef Herz (podpis „Salomon Józef Herz”), „d.j.[?]”, „… w Tarnowie”
+Świadkowie (kol. 6):
+  Lewi Bild[?], pisarz gminy izrael. w Tarnowie
+  Jozef Miller[?], obywatel[?] w Tarnowie
+Uwaga (kol. 7) — dwie linie:
+  „Zezwolenie[?] … małżeństwa[?]”
+  „…ego[?] urzędu[?] w Gorlicach[?] d. 5/1 1869[?]”
+
+====================================================================
+AKT 59 — data: 17 sierpnia 1892 — miejsce: Tarnów
+Młody: Matthaus[?] Sicherberg[?] (imię czytane też jako „Marthaus”; nazwisko: S albo G na początku)
+  rodem w Tarnowie, pomocnik[?] „pewnego[?] wielko[?] okoliczności[?]”
+  „Ty. na Warsztat Terzina[?]” — wiersz nieodczytany
+  zamieszkały w Tarnowie
+  syn Zacharyasza[?] Sicherberga[?]
+  i Jety[?]/Fety z domu Glasser[?]; w Tarnowie
+  wiek: 33 lata (wg kopii jedn. 30)
+Panna młoda: Feige[?] Nise[?]
+  rodem w Tarnowie
+  córka Srulowa[?] Nise, pisarza Tory[?]
+  i Malki[?] z domu Notkowicza[?]/Motkowicza[?]; w Tarnowie
+  wiek: 23 lata (wg kopii jedn. 30)
+Rejent (kol. 5): Naftali Goldberg (podpis „Naftali Gold-Lug[?]”), „d.j. Naftali Goldberg”
+Świadkowie (kol. 6):
+  Israel Hinderfreund[?], nauczyciel bóżniczy[?] w Tarnowie
+  Elias Braunhofer[?] (podpis „Elias Braunhofer”), nauczyciel bóżniczy[?] w Tarnowie
+  (w komórce świadków zapisek ołówkiem: „№ 412 974”[?] — odczyt z 29 XII; wersja v3 podawała „N. 1/2 971”)
+Uwaga (kol. 7): wpis gęsty, ok. 11 linii, odczyt częściowy — m.in. „… w Tarnowie d. 8/6 1890”,
+  „l. 1320”, „Metryka urodzenia … Tom[?] III[?] str. 177 poz. 1695[?]”, „… w Wiedniu[?]”,
+  „d. 24/7 1892”, „… c.k. Sąd[?] powiat[?] … d. 8/6 1892”, „l. 250”. Wszystkie cyfry i nazwy
+  urzędów do sprawdzenia.
+
+====================================================================
+AKT 60 — data: 9 sierpnia 1892 — miejsce: Tarnów
+Młody: Samuel[?] Bernstein[?]
+  rodem z Tarnowa, wyznanie[?]
+  zamieszkały w Tarnowie przy ul. 2/8[?] Grabowskiego[?]
+  syn Mojżesza[?] Bernsteina
+  i Melki[?] z domu Ta?ill[?] (pierwsza litera: T, J albo F — nie rozstrzygnięto); w Tarnowie
+  wiek: 27 lat 2 miesiące (wg kopii jedn. 30)
+Panna młoda: Gitel[?] Neugröschel[?]
+  rodem w Tarnowie
+  córka Pinkusa[?] Neugröschela[?]
+  i Dwory[?] z domu Wachsberg[?]; w Tarnowie
+  „podd. 28 la[?]” — zapisek nieustalony
+  wiek: 21 lat 8 miesięcy (wg kopii jedn. 30)
+Rejent (kol. 5): Naftali Goldberg (podpis „Naftali Gold-Lug[?]”), „d.j. Naftali Goldberg”
+Świadkowie (kol. 6):
+  Meyer Arzt[?], nauczyciel bóżniczy[?] w Tarnowie
+  Pinkus[?] Unterberger[?] (podpis „Pinkus Unterberger”), sługa ołtarza izr. w Tarnowie
+Uwaga (kol. 7):
+  „Metryka urodz. narzeczonego z r. 1865 Tom I str. 29[?] wyciąg[?] zaświadczony[?]”
+  „… przez[?] … urzędu[?] w Rzeszowie[?]”
+  „wypis[?] d. 10/7 1892 l. 139”
+  „Za zezwoleniem[?] … małżeństwa[?]”
+  podpisy: „…[?] Neugasser[?]”, „przysięgający[?] Lewi Bild”
+  [UZUPEŁNIENIE 29 XII, odczyt 3,6×: „Metryka urodzenia narzeczonego z 24/1 1865, Tom 1, poz. 39,
+  wydana przez prowadzącego metryki w Rzeszowie[?] dn. 10/1 1892 l. 39”; „Jako ojciec narzeczonego
+  zezwalam na zawarcie małżeństwa tego” — podpis „Baruch[?] Manzger[?]”, „potwierdzający Lewi Bild”.]
+
+====================================================================
+DO SPRAWDZENIA (akty 55–60)
+1. Akt 55: nazwisko młodego „Saffier” i panny młodej „Philipp” — potwierdzone w 7×, ale
+   matka panny młodej („Ballera[?] z domu Saffier”) jest bardzo niepewna; to samo nazwisko
+   panieńskie matki co nazwisko młodego — zapisane bez wyciągania wniosków o pokrewieństwie.
+2. Akt 55: wiersz „obywatel[?] fabrykant[?] … żyd[?]” oraz zapis „56/57 niezamożno[?]”.
+3. Akt 55: wszystkie pozycje w Uwadze (nazwy urzędów, tomy, strony, pozycje).
+4. Akt 56: imię młodego „Chaskel” potwierdzone w 7×; nazwisko „Rosenblüth” pewne.
+   Imię matki „Sara[?]” i nazwisko panieńskie „Seifer[?]”; imię matki panny młodej
+   „Key[?]/Rey[?]” i „Lauer[?]”; zawód ojca „handlarz wyrobami[?]”.
+5. Akt 56: wiek obojga nieodczytany (komórki niewyraźne) — nie wpisano liczb.
+6. Akt 56: cała Uwaga (ok. 8 linii) — odczyt częściowy, do powtórzenia.
+7. Akt 57: nazwisko młodego „Rauschert[?]” (możliwe „Rauscher”); „koncesjonowany[?]
+   Aronowych[?]”; „pod L. 160 przybrany[?]”; imię matki nieodczytane.
+8. Akt 57: imię panny młodej „Rygusta[?]” — nietypowe, wymaga niezależnego odczytu;
+   nazwisko „Wiestel[?]” (możliwe „Wiesel”); ojciec „Chycel[?]”; matka „Mindla[?]
+   z domu Messner[?]”.
+9. Akt 57: Uwaga pusta — sprawdzone, brak wpisu.
+10. Akt 58: pierwsza litera nazwiska młodego (H/Fl) i nazwisko panny młodej
+    („Leister[?]/Leiber[?]”); imię ojca „Majer[?]”; matka „Rachela[?] z domu Schwarz[?]”;
+    matka panny młodej „Perla[?]/Pepa[?] z domu Sauer[?]/Laner[?]”.
+11. Akt 58: wiersz „przybrał[?] 89/90 …” i cała Uwaga (dwie linie, data 5/1 1869[?]).
+12. Akt 59: imię młodego („Matthaus[?]”/„Marthaus[?]”) i nazwisko (S/G na początku);
+    „pomocnik[?] pewnego[?] wielko[?] okoliczności[?]”; „Ty. na Warsztat Terzina[?]”;
+    ojciec „Zacharyasz[?]”; matka „Jeta[?]/Feta z domu Glasser[?]”; panna młoda
+    „Feige[?] Nise[?]”, ojciec „Srul[?] Nise, pisarz Tory[?]”, matka „Malka[?] z domu
+    Notkowicz[?]/Motkowicz[?]”; cała Uwaga.
+13. Akt 60: imię młodego „Samuel[?]”, nazwisko „Bernstein[?]”; adres „ul. 2/8[?]
+    Grabowskiego[?]”; matka „Melka[?] z domu Ta?ill[?]”; panna młoda „Gitel[?]
+    Neugröschel[?]”, ojciec „Pinkus[?]”, matka „Dwora[?] z domu Wachsberg[?]”; zapisek
+    „podd. 28 la[?]”; cała Uwaga, w tym podpisy „Neugasser[?]” i „przysięgający[?] Lewi Bild”.
+14. Kolumna 5: formuła „d.j.” (tytuł rejenta) — znaczenie nieustalone, powtarza się w całej
+    jednostce.
+15. Brak porównania z kopią jednostki 30 (5832175) dla aktów 55–60 — do zrobienia przed
+    publikacją, tak jak dla aktów 49–54.
+
+====================================================================
+POPRAWKA v2 (29 XII 2026) — PO PORÓWNANIU Z KOPIĄ JEDNOSTKI 30 (5832175)
+Kopia jednostki 30: skan 192 (s. 362–363), plik _max:
+https://photos.szukajwarchiwach.gov.pl/cfcb82b2d15ff0f3c7d0be9fe633edc9a2cae2284f8412608cfe4232d5fd8582_max
+Kopia jednostki 5832176: skan 6 (p006):
+https://photos.szukajwarchiwach.gov.pl/7c262465715849ba13bdee506decc334d4d896bc5ae18822ec2f60a298ce9d1f_max
+To ta sama szóstka aktów (te same osoby, ta sama kolejność), ale dwie różne kopie tej samej
+księgi: jednostka 30 to kopia NIEMIECKA (nagłówki „Post No | Tag | Monat | Jahr | Ort |
+Vor- und Zuname … | Stand | Geburt und Alter | Namen der Trauungs-Zeugen und Wohnort |
+Anmerkung | Fertigung des Matriken-Führers”, wiek podany w latach i miesiącach), a jednostka
+5832176 to kopia POLSKA. Kopia niemiecka jest wyraźniejsza i to ona rozstrzygnęła poniższe.
+
+1) MIESIĄC — poprawione. Wszystkie sześć aktów ma SIERPIEŃ, nie listopad. W kopii polskiej
+   (p006) wyraz to „sierpnia” (sprawdzone w powiększeniu osobno dla każdego aktu), w kopii
+   niemieckiej „August”. W pierwszej wersji tego pliku stał błędnie „listopada” — to był mój
+   błąd odczytu, nie różnica między kopiami.
+   Daty po poprawce: 55, 56, 57 = 7 sierpnia 1892; 58 = 9 sierpnia 1892; 59 = 17 sierpnia 1892;
+   60 = 9 sierpnia 1892.
+2) WIEK — poprawione i uzupełnione z kopii niemieckiej (kolumna „Geburt und Alter”, podana
+   w latach i miesiącach):
+     55: 46 l. / 39 l.      56: 30 l. 6 m. / 21 l.     57: 34 l. 9 m. / 34 l.
+     58: 60 l. / 48 l.      59: 33 l. / 23 l.           60: 27 l. 2 m. / 21 l. 8 m.
+   Trzy z tych wartości sprawdzono niezależnie w obu kopiach (55, 58, 60) — zgodne.
+   W pierwszej wersji aktu 58 stało błędnie 39/21: to było przesunięcie wiersza przy odczycie
+   zestawionych pasków, nie różnica między kopiami. Akty 56, 57 i 59 miały wiek nieodczytany —
+   teraz uzupełniony.
+3) NAZWISKA — kopie zgodne co do wszystkich dwunastu osób: Saffier/Philipp, Rosenblüth/Fleischer,
+   Rauschert/Wiestel, Hollander/Leister, Uiberberg/Nisse, Bernstein/Neugröschel. Kopia niemiecka
+   potwierdza więc odczyt z p006, w tym „Michael Rauschert” i „Rygusta Wiestel” w akcie 57.
+4) DZIEŃ aktu 59: w kopii polskiej wyraźnie „17 sierpnia 1892”. W kopii niemieckiej dzień jest
+   zapisany przy krawędzi kolumny i nie został jeszcze odczytany — do sprawdzenia, czy też 17.
+5) Kopia niemiecka ma własną kolumnę „Anmerkung” (odpowiednik Uwagi) i osobną kolumnę
+   „Fertigung des Matriken-Führers”; NIE zostały one jeszcze porównane z Uwagą z p006.
+   To pierwsze zadanie na następne posiedzenie, bo kopia niemiecka jest czytelniejsza.
+
+DO SPRAWDZENIA — UZUPEŁNIENIE DO LISTY Z KOŃCA PLIKU
+- (rozwiązane, zostaje w mocy) miesiąc = sierpnia; wiek aktów 56, 57, 58, 59, 60 jak wyżej.
+- (nowe) dzień aktu 59 w kopii niemieckiej (jedn. 30, skan 192) — czy też 17.
+- (nowe) cała kolumna „Anmerkung” kopii niemieckiej dla aktów 55–60, do porównania z Uwagą
+  z p006; przy różnicach podać oba linki do skanów, bez wybierania jednej wersji.
+
+====================================================================
+DOPISEK v3 (29 XII 2026) — KOLUMNA „ANMERKUNG” KOPII NIEMIECKIEJ I DZIEŃ AKTU 59
+6) KOLUMNY NIE ODPOWIADAJĄ SOBIE JEDEN DO JEDNEGO. W kopii niemieckiej (jedn. 30) kolumna
+   „Anmerkung” zawiera nie spis dokumentów, lecz formułę poświadczenia z nazwiskiem urzędnika:
+   „Zaświadczył man <imię i nazwisko> / Relig. Okręgu[?] / in Tarnow”. To odpowiednik kolumny 5
+   kopii polskiej („podpis rejenta”), a nie kolumny 7 (Uwaga). Kopia niemiecka NIE MA w ogóle
+   kolumny na spis dokumentów — dlatego Uwag z p006 nie da się nią sprawdzić; te wpisy pozostają
+   do odczytu wyłącznie z kopii polskiej.
+   Nazwiska urzędników w obu kopiach zgodne:
+     55: Naftali Goldberg      56: Salomon Josef Herz     57: Salomon Josef Herz
+     58: Naftali Goldberg      59: Naftali Goldberg        60: (do odczytu w kopii niemieckiej)
+7) DZIEŃ AKTU 59 — RÓŻNICA MIĘDZY KOPIAMI, zapisana bez rozstrzygania:
+     kopia polska (5832176, skan 6): „17 sierpnia 1892 Tarnow” — dwucyfrowy dzień, wyraźny;
+     kopia niemiecka (5832175, skan 192, s. 362): „7 August” — przed siódemką słaby, pojedynczy
+       ślad, który można czytać jako „1”, ale nie jest to wyraźna cyfra.
+     Do decyzji czytelnika; oba linki do skanów podano na początku sekcji POPRAWKA.

@@ -1,0 +1,171 @@
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832175, „Tom IV metryka izraelska zaślubin. Tarnów.”)
+Skan 187 — akty 31–36
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA O SKANIE
+Skan 187 (3500×2968, kopia _max z szukajwarchiwach) to inna ręka niż skan 186: pisze cieńszym,
+bardziej pochyłym duktem, a komórki imion są tu węższe (młody ok. 420 px, panna młoda ok. 445 px,
+na skanie 186 odpowiednio ok. 620 i 545 px). Dlatego właśnie na tym skanie imiona i nazwiska
+są najsłabiej czytelne w całym dotychczasowym zakresie. Sprawdzono, że w archiwum nie ma ostrzejszej
+kopii tego skanu: warianty _full i _original zwracają miniaturę 379×273, _mid 800×678, a ponownie
+pobrany _max jest bajt w bajt identyczny z posiadanym plikiem (2 274 422 B). Ograniczenie jest więc
+w źródle, nie w obróbce. Każde imię/nazwisko poniżej, przy którym stoi [?], wymaga niezależnego
+odczytu; wszystkie są zaznaczone.
+
+UKŁAD KOMÓREK (nagłówki formularza, odczytane z pasa nagłówkowego y 150–380)
+lewy arkusz: „Vor- und Zuname des Bräutigams und dessen Aeltern sammt Wohnort” | „Stand” („ledig | Witwer”)
+prawy arkusz: „Vor- und Zuname der Braut nebst deren Aeltern sammt Wohnort” | „Stand” („ledig | Witwe”) |
+„Geburt und Alter” („des Bräutigams | der Braut”) | „Namen der Trauungs-Zeugen und Wohnort” |
+„Anmerkung” | „Fertigung der Nahmen”
+Kolumna „Haus Nro” i „Fertigung” są na tej stronie puste (jak w całej jednostce 5832175).
+W kolumnie „Anmerkung” stoi formuła urzędnika: „Zaswiadczyl man <imię i nazwisko>, Relig. Okregu[?] in Tarnow”.
+
+Formuła komórek imion na tym skanie (odczytana z aktów 32–36):
+młody: imię i nazwisko / „geb. in <miejsce>” / zawód, „wohnhaft” / „in <miejsce>” /
+        „Sohn des <ojciec>” / <matka>, „geb. <nazwisko panieńskie>” / „in <miejsce>”
+panna młoda: imię i nazwisko / „geb. in <miejsce>” / „Tochter des <ojciec>” / <matka> „geb. <nazwisko panieńskie>” / „in <miejsce>”
+
+====================================================================
+AKT 31 — data: 25 maja 1892 — miejsce: Tarnów
+Młody: Wolf Josef Hersch…[?] (nazwisko urwane po „Hersch”; dalsze litery nieczytelne)
+  ur.: Tarnów; wiek: 45 lat; stan: ledig („1 | 0”)
+  zawód: nieodczytany[?] (wiersz z zawodem nie daje się rozłożyć na litery)
+  ojciec: Jehuda[?] Hersch…[?]
+  matka: Rachel[?], z domu …[?]
+  zamieszkanie rodziców: Tarnów[?]
+Panna młoda: Reila Neube…[?] …[?] (trzeci wyraz zaczyna się na „H”)
+  ur.: Tarnów; wiek: 42 lata 8 miesięcy; stan: ledig („1 | 0”)
+  ojciec: …[?] (imię nieodczytane)
+  matka: Rachel[?], z domu Samet[?]
+  zamieszkanie rodziców: Tarnów
+Zaświadczył: Josef Beer, Relig. Okregu[?], w Tarnowie
+Świadkowie: 1) Naftali[?] Fleischhacker[?], zawód …[?], Tarnów;
+            2) Lewi Bild, pisarz sądowy[?], Tarnów
+Uwaga (Anmerkung): tylko formuła urzędnika jak wyżej; kolumna Fertigung pusta
+
+AKT 32 — data: 5 czerwca 1892 — miejsce: Tarnów
+Młody: Salomon Zwiegenbaum[?] (końcówka nazwiska niepewna)
+  ur.: Rzeszów[?]; wiek: 31 lat 2 miesiące; stan: ledig („1 | 0”)
+  zawód: …[?], w Tarnowie (wiersz zawodu nieodczytany; „wohnhaft in Tarnow”)
+  ojciec: zapis brzmi „Sohn des Josse Wieder[?]” — imię i nazwisko ojca niepewne
+  matka: …[?], z domu Roth[?]
+  zamieszkanie rodziców: Rzeszów
+Panna młoda: Gitel Melniker[?]
+  ur.: Tarnów[?] (kolumna „Geburt” podaje Rzeszów[?] — sprzeczność do sprawdzenia, patrz lista)
+  wiek: 30 lat 5 miesięcy; stan: ledig („1 | 0”)
+  ojciec: Moses Melniker[?] („Tochter des Moses Mel…”)
+  matka: …[?], z domu Friedmann[?]
+  zamieszkanie rodziców: Tarnów
+Zaświadczył: Salomon Josef Beer[?], Relig. Okregu[?], w Tarnowie
+Świadkowie: 1) Lewi Bild, pisarz sądowy[?], Tarnów;
+            2) Josef Grünfeld[?], zawód …[?], Tarnów
+Uwaga (Anmerkung): tylko formuła urzędnika; Fertigung pusta
+
+AKT 33 — data: 3 czerwca 1892 — miejsce: Tarnów
+Młody: Majer[?] Melder[?] (pierwsza litera imienia niepewna — możliwe też „Marcus”)
+  ur.: Tarnów; wiek: 24 lata 3 miesiące; stan: ledig („1 | 0”)
+  zawód: …[?], w Tarnowie
+  ojciec: Josef[?] Wieder[?] (zapis „Sohn des Josse Wieder[?]” — identyczny jak w akcie 32, do sprawdzenia)
+  matka: …[?], z domu …[?]
+  zamieszkanie rodziców: Tarnów
+Panna młoda: Chaje S…man[?] (nazwisko nieodczytane; możliwe „Süverman/Silberman”)
+  ur.: Tarnów; wiek: 21 lat; stan: ledig („1 | 0”)
+  ojciec: Josef Silber…[?] („Tochter des Josef Silber…”)
+  matka: …[?], z domu Friedmann[?]
+  zamieszkanie rodziców: Tarnów
+Zaświadczył: Chaskiel Ellend, Relig. Okregu[?], w Tarnowie
+Świadkowie: 1) Moses Neugasser, urząd „Zgniczy Däuer[?]” (nieodczytane), Tarnów;
+            2) Moses Kiperschütz[?], zawód …[?], Tarnów
+Uwaga (Anmerkung): tylko formuła urzędnika; Fertigung pusta
+
+AKT 34 — data: 5 czerwca 1892 — miejsce: Tarnów
+Młody: Marcus Bachmann[?]
+  ur.: Rzeszów[?]; wiek: 26 lat; stan: ledig („1 | 0”)
+  zawód: …[?], w Rzeszowie
+  ojciec: Josef[?] Bachmann[?] („Sohn des Josef”)
+  matka: …[?], z domu Teller[?]
+  zamieszkanie rodziców: Rzeszów
+Panna młoda: …[?] Serla Feiwelbier[?] (pierwsze imię nieodczytane)
+  ur.: Tarnów; wiek: 31 lat 3 miesiące; stan: ledig („1 | 0”)
+  ojciec: Abraham[?] …[?] („Tochter des Abraham”)
+  matka: …[?], z domu Seidenwürfel[?]; zawód ojca: Kürschner[?] (kuśnierz)
+  zamieszkanie rodziców: Tarnów
+Zaświadczył: Salomon Josef Beer[?], Relig. Okregu[?], w Tarnowie
+Świadkowie: 1) Moses Neugasser, urząd „Zgniczy Däuer[?]”, Tarnów;
+            2) Moses Kiperschütz[?], zawód …[?], Tarnów
+Uwaga (Anmerkung): tylko formuła urzędnika; Fertigung pusta
+
+AKT 35 — data: 7 czerwca 1892 — miejsce: Tarnów
+Młody: Benjamin Bernstein[?] (nazwisko niepewne)
+  ur.: Tarnów, Galicja[?]; wiek: 29 lat 3 miesiące; stan: ledig („1 | 0”)
+  zawód: …[?], w Tarnowie
+  ojciec: Noyel[?] Berek[?] Bernstein[?]
+  matka: …[?], z domu Wolf[?]
+  zamieszkanie rodziców: Tarnów
+Panna młoda: …[?] Israel[?] (pierwsze imię nieodczytane)
+  ur.: Tarnów; wiek: 24 lata 6 miesięcy; stan: ledig („1 | 0”)
+  ojciec: Salomon Israel[?] („Tochter des Salomon”)
+  matka: …[?], z domu Schöndel[?]
+  zamieszkanie rodziców: Tarnów
+Zaświadczył: Majer Li…[?] Goldberg[?], Relig. Okregu[?], w Tarnowie
+Świadkowie: 1) Moses Neugasser, urząd „Zgniczy Däuer[?]”, Tarnów;
+            2) Moses Kiperschütz[?], zawód …[?], Tarnów
+Uwaga (Anmerkung): tylko formuła urzędnika; Fertigung pusta
+
+AKT 36 — data: 7 czerwca 1892 — miejsce: Tarnów
+Młody: Chaim Teitelbaum[?]
+  ur.: Gorlice[?]; wiek: 23 lata 9 miesięcy; stan: ledig („1 | 0”)
+  zawód: …[?], w Gorlicach
+  ojciec: Löw[?] Hirsch[?] Teitelbaum[?] („Sohn des …”)
+  matka: …[?], z domu …[?]
+  zamieszkanie rodziców: Gorlice
+Panna młoda: Gitel Mer…[?] (nazwisko urwane; nieczytelne dalsze litery)
+  ur.: Tarnów; wiek: 21 lat 6 miesięcy; stan: ledig („1 | 0”)
+  ojciec: Leiser[?] Mer…[?] („Tochter des Leiser”)
+  matka: Rela[?], z domu David[?]
+  zamieszkanie rodziców: Tarnów
+Zaświadczył: BRAK ZAPISU — kolumna Anmerkung w akcie 36 jest pusta (sprawdzić, czy formuła nie
+  przeszła do kolumny Fertigung lub na następną stronę; Fertigung też pusta)
+Świadkowie: 1) Moses Neugasser, urząd „Zgniczy Däuer[?]”, Tarnów;
+            2) Elias Braunhofer[?], kantor[?], Tarnów
+Uwaga (Anmerkung): pusta; Fertigung pusta
+
+====================================================================
+DO SPRAWDZENIA (skan 187, akty 31–36)
+
+1. Wszystkie imiona i nazwiska stron oraz ich rodziców na tym skanie: odczyt niepewny
+   (inna, cieńsza ręka; wąskie komórki; brak ostrzejszej kopii w archiwum — sprawdzone).
+2. Akt 31, młody: nazwisko po „Hersch” nieczytelne; ojciec „Jehuda[?] Hersch…[?]”.
+3. Akt 31, panna młoda: nazwisko „Neube…[?]” + trzeci wyraz na „H…[?]”; imię ojca nieodczytane;
+   matka „Rachel[?] z domu Samet[?]”.
+4. Akt 32, młody: „Salomon Zwiegenbaum[?]”; zapis ojca brzmi „Sohn des Josse Wieder[?]” —
+   nie zgadza się z nazwiskiem młodego, więc albo ojciec ma inne nazwisko, albo odczyt jest błędny.
+5. Akt 32, panna młoda: kolumna imion podaje „geb. in Tarnow”, a kolumna „Geburt” podaje
+   Rzeszów[?] — sprzeczność w obrębie tego samego aktu, wymaga rozstrzygnięcia na skanie.
+6. Akty 32 i 33 mają identyczny zapis ojca („Sohn des Josse Wieder[?]”) — sprawdzić, czy to
+   rzeczywiście dwaj bracia, czy mój błąd odczytu (podejrzane).
+7. Akt 33, młody: pierwsza litera imienia („Majer[?]” / „Marcus[?]”); nazwisko „Melder[?]”.
+8. Akt 33, panna młoda: nazwisko „S…man[?]”; imię ojca „Josef[?]”, nazwisko „Silber…[?]”.
+9. Akt 34, młody: „Marcus Bachmann[?]”; matka „… z domu Teller[?]”.
+10. Akt 34, panna młoda: pierwsze imię nieodczytane; ojciec „Abraham[?]”; matka „… z domu
+    Seidenwürfel[?]”; zawód ojca „Kürschner[?]”.
+11. Akt 35, młody: „Benjamin Bernstein[?]”; ojciec „Noyel[?] Berek[?] Bernstein[?]”;
+    matka „… z domu Wolf[?]”; w komórce ojca pojawia się „in Chrzanow” — czyj to adres?
+12. Akt 35, panna młoda: pierwsze imię nieodczytane; ojciec „Salomon Israel[?]”;
+    matka „… z domu Schöndel[?]”; w komórce jest też „Krakau[?]” — czyje to miejsce urodzenia?
+13. Akt 36, młody: „Chaim Teitelbaum[?]”; ojciec „Löw[?] Hirsch[?]”; matka nieodczytana.
+14. Akt 36, panna młoda: nazwisko „Mer…[?]”; ojciec „Leiser[?]”; matka „Rela[?] z domu David[?]”.
+15. Zawód młodego w aktach 31–36: we wszystkich sześciu wiersz zawodu jest nieodczytany
+    (ta sama trudna ligatura); podany jest tylko człon „wohnhaft in …”.
+16. Urząd świadka Mosesa Neugassera: zapis „Zgniczy Däuer[?]” powtarza się identycznie w aktach
+    33, 34, 35 i 36; znaczenie nieustalone (możliwe „starszy gminy” / „zwierzchnik gminy” — zgadywanie,
+    dlatego nie wpisane).
+17. Świadkowie aktów 33–35 są zapisani identycznie (Moses Neugasser + Moses Kiperschütz[?]) —
+    sprawdzić, czy to nie przeoczenie przy przepisywaniu kolumny.
+18. Akt 36: brak formuły urzędnika w kolumnie Anmerkung (pusta) — ustalić, kto zaświadczył.
+19. Urzędnicy: akt 31 „Josef Beer”, akt 32 i 34 „Salomon Josef Beer[?]”, akt 33 „Chaskiel Ellend”,
+    akt 35 „Majer Li…[?] Goldberg[?]” — wszystkie do potwierdzenia.
+20. Numery stron (k. 352–353) przyjęte z numeracji skanów, nie odczytane z narożnika skanu.
+21. Nie zaobserwowano uwag ołówkowych ani wierszy przekreślonych; numery aktów 31–36 kolejne,
+    bez skreśleń — do potwierdzenia na całym skanie (przeglądano komórki imion, dat, wieku,
+    świadków i uwag).

@@ -1,0 +1,221 @@
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+Skan 7 (p007) — akty 61–66
+WERSJA 1 (29 XII) — pierwsze pełne zestawienie, z porównaniem obu kopii księgi.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska: jedn. 5832176, skan 7 (p007), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/f5d6118ea9751c7df6106c7fa022c6837153733155d3925ab9985d8b30d41cac_max
+  kopia niemiecka: jedn. 5832175 (dawna „jedn. 30”), skan 193, s. 362:
+    https://photos.szukajwarchiwach.gov.pl/b11ec571280e4111c5df5809fbb07d68d98de223cd3103182e320de9cad6a6ac_max
+
+UWAGI O SKANIE I RĘCE
+Skan 7 jednostki 5832176 (3500×3190) to strona polska, ta sama ręka co akty 55–60.
+Kopia niemiecka (skan 193) jest wyraźniejsza; ma jednak inny układ kolumn: kolumna
+„Anmerkung” zawiera tam formułę poświadczenia z nazwiskiem urzędnika, a nie spis dokumentów,
+więc kolumny Uwaga nie da się nią sprawdzić — Uwagę czytano wyłącznie z kopii polskiej.
+Formuła komórek (kopia polska):
+  młody: imię i nazwisko / „rodem w <miejsce>, <zawód>” / „zamieszkały w <miejsce> pod L. <nr>” /
+         „syn <ojciec>, <zawód>, i <matka> z domu <nazwisko panieńskie>, w <miejsce>”
+  panna młoda: jak wyżej, z „córka …”.
+Kolumny: 4 = data zaślubin (dzień, miesiąc, rok, miejsce), 5 = podpis rejenta z formułą „d.j.”,
+6 = świadkowie z podpisami i zajęciem, 7 = Uwaga (spis dokumentów).
+W kolumnie 6 kolejność jest zawsze: duży podpis, pod nim imię i nazwisko drukiem, zajęcie,
+„w Tarnowie”. Wiersze tej kolumny są przesunięte o ok. 90 px w stosunku do linii stołu,
+dlatego każdą parę świadków przypisano do aktu po sprawdzeniu całej komórki, nie po linii.
+
+====================================================================
+AKT 61 — data: 23 sierpnia 1892 — miejsce: Tarnów
+Młody: Tejbisz[?] Fenichel
+  rodem w Tarnowie, majster krawiecki
+  zamieszkały w Tarnowie pod L. 227
+  syn Mojżesza Fenichela, kupca, i Gitli z domu Fenichel[?], w Tarnowie
+  wiek: 24 lata 3 miesiące; stan: wolny
+Panna młoda: Ester Meiss[?] (w kopii polskiej pisane „Meiss”/„Mejs”, w niemieckiej „Meiss”)
+  rodem w Tarnowie
+  córka Izraela[?] Meissa[?], kupca[?], i Sary[?] z domu Landesmana[?]
+  w Tarnowie pod L. 46[?]
+  wiek: 24 lata 9 miesięcy; stan: wolna
+Rejent (kol. 5): Salomon Josek Herz, mieszkaniec w Tarnowie
+  RÓŻNICA KOPII: kopia niemiecka podaje „Chaskiel Ellend” (kol. „Anmerkung”).
+Świadkowie (kol. 6):
+  Moses Neugasser, nauczyciel bóżniczy w Tarnowie
+  Moses Liposchitz[?], kancelista[?] w Tarnowie
+  (obie kopie zgodne)
+Uwaga (kol. 7):
+  „Zaświadczenie … zezwalające[?] na zawarcie małżeństwa …”
+  podpis: „Izaak Weiss”
+  „Potwierdzający Lewi Bild”
+  (dwie linie tekstu, częściowo ucięte u góry komórki; brzmienie urzędowe do sprawdzenia)
+
+====================================================================
+AKT 62 — data: 23 sierpnia 1892 — miejsce: Krzyżce Małe
+Młody: Icyk[?] Leizer[?] Feigenbaum[?]
+  UWAGA: w obu kopiach pod imieniem i nazwiskiem stoi jeszcze jedno słowo zakończone na
+  -berg/-zug (kopia niemiecka czytana jako „Tarnowerzug[?]”, polska jako „…Tauzenberg[?]”),
+  którego nie utożsamiam z nazwiskiem ojca (Salomon Feigenbaum w obu kopiach). Nie rozstrzygam.
+  rodem w Wiel Niskiej[?] (kopia niemiecka: „Wiel Niska”, z dopiskiem „Kreis Neumarkt[?],
+    Schlesien[?]”)
+  kupiec (kopia niemiecka: „Krämer”), zamieszkały w Wiel Niskiej[?]
+  syn Salomona Feigenbauma, kupca, i Estery Gitli z domu Lemberger[?]
+    (kopia niemiecka: „Lan[f]berg[?]”), w Wiel Niskiej[?]
+  wiek: 25 lat; stan: wolny
+Panna młoda: Ala[?] Schlesinger
+  rodem w Kaliszu[?]
+  córka Heszla[?] (kopia niemiecka: Herrmann[?]) Schlesingera, kuśnierza[?],
+    i Liby z domu Goldberger
+  w Krzyżcach małych
+  wiek: 25 lat; stan: wolna
+Rejent (kol. 5): Chaskiel Ellend (obie kopie zgodne)
+Świadkowie (kol. 6):
+  Moses Barda[?], prywatny w Tarnowie
+  Heinrich Scheidinger[?], gorzelnik w Krzyżcach małych
+  RÓŻNICA KOPII: kopia niemiecka podaje drugiego świadka jako „Naftali[?] Altenberger[?],
+  wohnhaft in Krzyzce małe”. Obie kopie umieszczają go w Krzyżcach Małych.
+Uwaga (kol. 7): PUSTA — komórka bez wpisu, sprawdzona na pasku całej kolumny 7.
+
+====================================================================
+AKT 63 — data: 1 września 1892 — miejsce: Tarnów
+  (przy dacie zapisek ołówkiem: „m 8/9”)
+Młody: Abraham Hirsz[?]
+  rodem w Tarnowie, majster krawiecki
+  zamieszkały w Krakowie pod L. 168[?]
+  syn Józefa Hirszla[?], kupca, i Rywki z domu Hirschel[?], w Tarnowie
+  wiek: 22 lata; stan: wolny
+Panna młoda: Gitel Nusa
+  rodem w Tarnowie
+  córka Leizera Nusy, mydlarza[?], i Chai Racheli z domu Mojżesza[?]
+  w Tarnowie
+  wiek: 24 lata 5 miesięcy; stan: wolna
+Rejent (kol. 5): Naftali Goldberg (obie kopie zgodne)
+Świadkowie (kol. 6):
+  Lewi Bild, pisarz gminy izraelickiej w Tarnowie
+  Markus Samuel Just, obywatel posesjonat w Tarnowie
+  (obie kopie zgodne)
+Uwaga (kol. 7) — wpis gęsty, odczyt częściowy, linia po linii:
+  „…miał zezwolenie[?] na zawarcie”
+  „Tom 2 pag. 94 poz. 25, wydane[?] przez prowadzącego metryki w Tarnowie”
+  „d. 7/7 1892 L. 40”
+  „Zaświadczenie złożenia[?] urodzenia[?] …”
+  „… z 2 c.k. …”
+  „Obowiązuje[?] w Tarnowie”
+  „Jako ojciec małoletniej[?] narzeczonej … zezwalam”
+  podpis: „Izaak Flaschner[?]” (możliwe „Fleischer[?]”)
+  „Potwierdzający Lewi Bild”
+  (górna linia wpisu ucięta na granicy wiersza; wszystkie liczby i nazwy urzędów do sprawdzenia)
+
+====================================================================
+AKT 64 — data: 4 września 1892 — miejsce: Tarnów
+Młody: Hersz Mozisser[?]
+  rodem w Tarnowie, kupiec
+  zamieszkały w Tarnowie pod L. 110[?]
+  syn Seliga Mozissera[?], kupca, i Róży z domu Redler[?], w Tarnowie
+  wiek: 50 lat; stan: wolny
+Panna młoda: Rosa Schäfflerin[?]
+  rodem w Tarnowie
+  córka Józefa Schäfflera, obywatela prywatnego[?], i Scheindli z domu Lieger[?]
+  w Tarnowie
+  wiek: 45 lat; stan: wdowa
+Rejent (kol. 5): Chaskiel Ellend (obie kopie zgodne)
+Świadkowie (kol. 6):
+  Markus Zryberg[?], w Tarnowie — podpis nad nazwiskiem nieczytelny (zawijas);
+    imię i nazwisko odczytane z linii drukowanej pod podpisem i zgodne z kopią niemiecką
+  Lewi Bild, pisarz gminy izraelickiej w Tarnowie
+Uwaga (kol. 7): PUSTA — komórka bez wpisu, sprawdzona na pasku całej kolumny 7.
+
+====================================================================
+AKT 65 — data: 1 września 1892 — miejsce: Tarnów
+Młody: Wigdor Seltenreich[?]
+  rodem w Tarnowie, kupiec
+  zamieszkały w Tarnowie pod L. 91 Ratusz[?]
+  syn Mordki Seltenreicha, kupca, i Frajdy z domu Tenobel[?], w Tarnowie
+  wiek: 55 lat 6 miesięcy; stan: wolny
+Panna młoda: Gitel Reich
+  rodem w Tarnowie
+  córka Szmula Hersza Reicha, faktora, i Mindli z domu Flechter
+  w Tarnowie
+  wiek: 53 lata; stan: wdowa
+Rejent (kol. 5): Salomon Josek Herz, mieszkaniec w Tarnowie
+  RÓŻNICA KOPII: kopia niemiecka podaje „Nathan[?] Stern[?]”.
+Świadkowie (kol. 6):
+  Mayer Arzt, nauczyciel bóżniczy w Tarnowie
+  Wigdor Bibelman[?], nauczyciel bóżniczy[?] w Tarnowie
+  RÓŻNICA KOPII: kopia niemiecka podaje drugiego świadka jako „Wigdor[?] Silbermann[?]”.
+Uwaga (kol. 7): PUSTA — komórka bez wpisu, sprawdzona na pasku całej kolumny 7.
+
+====================================================================
+AKT 66 — data: 6 września 1892 — miejsce: Tarnów
+Młody: Hersz Silber
+  rodem w Krzyżanowicach[?] (kopia niemiecka: „Krzeszowice[?]” — różnica kopii)
+  przemysłowiec[?], zamieszkały w Krzyżanowicach[?]
+  syn Chaima[?] Silbera, handlarza[?], i Tauby[?] z domu Partz[?], w Krzyżanowicach[?]
+  wiek: 25 lat 5 miesięcy (kopia niemiecka: 26 lat 5 miesięcy — różnica kopii); stan: wolny
+Panna młoda: Rachela Rotner[?]
+  rodem w Tarnowie
+  córka Mojżesza Ber[?] Rotnera, handlarza szkła[?], i Racheli z domu Kohen[?]/Rohen[?]
+  w Tarnowie
+  wiek: 21 lat 9 miesięcy; stan: wolna
+Rejent (kol. 5): Josef Beer (obie kopie zgodne)
+  (pod podpisem zapisek ołówkiem: „dnia 24/11 9[?]9[?]”)
+Świadkowie (kol. 6):
+  Lewi Bild, pisarz gminy izraelickiej w Tarnowie
+  Osiro[?] Last[?], fabrykant tutejszy w Tarnowie
+  RÓŻNICA KOPII: kopia niemiecka podaje drugiego świadka jako „Oskar[?] Majer Hammer[?],
+  Fabrikant”.
+Uwaga (kol. 7) — wpis gęsty, odczyt częściowy:
+  „Metryka urodzenia narzeczonego, Tom 2 strona 54, wyciąg poświadczony”
+  „prowadzący metryki w Krzyżanowicach[?] d. 27/9 1892 L. 85”
+  „Zaświadczenie … 2 c.k. … w Tarnowie d. 18/8 1892 L. 4[?]”
+  „… narzeczonego … 2 c.k. … w Tarnowie d. 31/10 1892 L. 600[?]”
+  „…obecny w Tarnowie”
+  „Potwierdzający Lewi Bild”
+  (wszystkie liczby, tomy i nazwy urzędów do sprawdzenia)
+
+====================================================================
+DO SPRAWDZENIA (akty 61–66)
+1. Akt 61, młody: „Tejbisz[?]” — pierwsza samogłoska i końcówka imienia; kopia niemiecka
+   „Teibisch[?]”. Nazwisko Fenichel pewne w obu kopiach.
+2. Akt 61, panna młoda: nazwisko „Meiss[?]” (w polskiej kopii pisane też „Mejs”); imię ojca
+   NIEZGODNE między kopiami — polska „Izrael[?]”, niemiecka „Moses”. Nie rozstrzygam;
+   imię matki „Sara[?]” i nazwisko panieńskie „Landesman[?]” do sprawdzenia.
+3. Akt 61, Uwaga: całe brzmienie urzędowe pierwszej linii (ucięta u góry komórki) oraz
+   nazwisko podpisanego „Izaak Weiss” — litera W jest pewna, resztę sprawdzić.
+4. Akt 61 i 65, rejent: kopia polska podaje „Salomon Josek Herz” w obu aktach, kopia niemiecka
+   „Chaskiel Ellend” (61) i „Nathan[?] Stern[?]” (65). RÓŻNICA KOPII — nie publikować jednego
+   nazwiska bez przypisu o obu kopiach.
+5. Akt 62, młody: dodatkowe słowo pod nazwiskiem (niem. „Tarnowerzug[?]”, pol. „…Tauzenberg[?]”)
+   niezgodne z nazwiskiem ojca; do rozstrzygnięcia przez redaktora. Imię „Icyk[?] Leizer[?]”
+   pewne co do kształtu, nie co do pierwszej litery.
+6. Akt 62, młody: miejsce urodzenia i zamieszkania „Wiel Niska[?]” (w obu kopiach); kopia
+   niemiecka dodaje „Kreis Neumarkt[?], Schlesien[?]”. Nazwa miejscowości do identyfikacji.
+7. Akt 62, matka młodego: „Lemberger[?]” (polska) vs „Lan[f]berg[?]” (niemiecka) — różnica kopii.
+8. Akt 62, panna młoda: imię „Ala[?]”, miejsce urodzenia „Kalisz[?]”, imię ojca „Heszel[?]”
+   (niem. „Herrmann[?]”), zawód ojca „kuśnierz[?]”.
+9. Akt 62, drugi świadek: „Heinrich Scheidinger[?]” (polska) vs „Naftali[?] Altenberger[?]”
+   (niemiecka) — różnica kopii; oba w Krzyżcach Małych.
+10. Akt 63, młody: nazwisko „Hirsz[?]” (możliwe, że to drugie imię, a nazwisko inne);
+    adres w Krakowie „L. 168[?]”; matka „Ryfka z domu Hirschel[?]”.
+11. Akt 63, panna młoda: zawód ojca „mydlarz[?]”, matka „Chaja Rachela z domu Mojżesza[?]”
+    (nazwisko panieńskie brzmi jak imię — sprawdzić).
+12. Akt 63, Uwaga: cały wpis (10 linii), w tym „Tom 2 pag. 94 poz. 25”, „d. 7/7 1892 L. 40”
+    i podpis „Izaak Flaschner[?]/Fleischer[?]”.
+13. Akt 64, młody: nazwisko „Mozisser[?]” (M/N i ss/sz), ojciec „Selig[?]”, matka
+    „Róża z domu Redler[?]”; panna młoda „Rosa Schäfflerin[?]”, ojciec „obywatel prywatny[?]”,
+    matka „Scheindla z domu Lieger[?]”.
+14. Akt 64, pierwszy świadek: „Markus Zryberg[?]” — nazwisko czytane z linii drukowanej pod
+    podpisem; podpis nieczytelny. Wcześniejszy odczyt „Wolf Löw[?]” był odczytem zawijasa
+    podpisu, NIE nazwiska — wycofany. Obie kopie dają „Markus Zryberg[?]”.
+15. Akt 65, młody: „Wigdor Seltenreich[?]”, ojciec „Mordka[?]”, matka „Frajda z domu
+    Tenobel[?]”; panna młoda „Gitel Reich”, ojciec „Szmul Hersz Reich, faktor”.
+16. Akt 65, drugi świadek: „Wigdor Bibelman[?]” (polska) vs „Wigdor[?] Silbermann[?]”
+    (niemiecka) — różnica kopii.
+17. Akt 66, młody: miejsce urodzenia „Krzyżanowice[?]” (polska) vs „Krzeszowice[?]”
+    (niemiecka); zawód „przemysłowiec[?]”; ojciec „Chaim[?] Silber, handlarz[?]”;
+    matka „Tauba[?] z domu Partz[?]”.
+18. Akt 66, wiek młodego: 25 lat 5 mies. (polska) vs 26 lat 5 mies. (niemiecka) — różnica kopii.
+19. Akt 66, drugi świadek: „Osiro[?] Last[?]” (polska) vs „Oskar[?] Majer Hammer[?]”
+    (niemiecka) — różnica kopii.
+20. Akt 66, Uwaga: cały wpis (9 linii), w tym „Tom 2 strona 54”, „d. 27/9 1892 L. 85”,
+    „d. 18/8 1892 L. 4[?]”, „d. 31/10 1892 L. 600[?]”.
+21. Kolumna 6: wiersze tej kolumny są przesunięte o ok. 90 px względem linii stołu —
+    przy każdym dalszym odczycie przypisywać świadków po całej komórce, nie po linii.

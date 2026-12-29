@@ -1,0 +1,491 @@
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+AKTY 37–48 — WERSJA 4 (29 XII, wieczór)
+Zastępuje pliki 1892_akty37-42.txt i 1892_akty43-48.txt z 29 XII oraz wersję 2 z godz. 16:35.
+Wersja 3 dodała odczyt kolumny Uwaga dla aktów 37, 43 i 44 (7×, obie kopie).
+Wersja 4 poprawia dwie komórki świadków: akt 38 (zawód i podpis pierwszego świadka) i akt 39
+(zapisane imię vs podpis drugiego świadka, różnica zawodu między kopiami). Reszta bez zmian.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu)
+
+CO SIĘ ZMIENIŁO WOBEC WERSJI 1
+Kontrola kolumn 5–7 (rejent, świadkowie, Uwaga) na skanach niemieckich 189 i 190 wykazała,
+że — inaczej niż w aktach 49–54 — strony 37–48 NIE mają przesunięcia o wiersz: kolejność par
+świadków zgadza się akt po akcie (kotwica: akt 48 = Josef Keller + Lewi Bild, ostatni wiersz
+skanu 190). Poprawiono jednak trzy komórki, w których odczyt polski był błędny:
+  • akt 37 — drugi świadek: Moses Liposchitz, kancelista (nie „Moses Zygmunt, handlarz”);
+  • akt 44 — obaj świadkowie: Hersch Meisiger[?], spedytor + Markus Dawid Ostmertering[?],
+    sukiennik (nie „Moses Neugasser” i „M. D. Schönha[?]ling, introligator”);
+  • akt 43 — sprawdzony, bez zmian (Neugasser + Moses Liposchitz, kancelista) — potwierdzony
+    w obu kopiach.
+Nadal niepewne (do 7x): akt 38 pierwszy świadek — kopia niemiecka „Pinkus Unterberger,
+Gemeindediener”, polska „Naftali Altenberger, kupiec” (ta sama znana niepewność
+Unterberger/Altenberger); akt 39 zawód drugiego świadka — niem. „Glasschleifer” (szklarz),
+w pliku „blacharz”.
+Linki: p003 —
+https://photos.szukajwarchiwach.gov.pl/152fd197f1d313eee2bd4b79d7e3f6a3789e31e9bf1fcc9f4822ace05740981c_max
+p004 —
+https://photos.szukajwarchiwach.gov.pl/f29d6817186cd145faa7e7e19dc6bd0ddbeac515705438662ba9aceddcd339f5_max
+skan 189 (niem.) —
+https://photos.szukajwarchiwach.gov.pl/3bdcd562fa648fe8ddd018606971612a92c7157a129361bfaacaa88f0202de91_max
+skan 190 (niem.) —
+https://photos.szukajwarchiwach.gov.pl/429c3977727fcc0c02d814145f0cd2aa2fc02370cb80ce40c1222f1467f0321d_max
+
+====================================================================
+CZĘŚĆ I — AKTY 37–42 (kopia polska: p003; kopia niemiecka: skan 189)
+====================================================================
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+Skan 3 (p003) — akty 37–42
+Karty: nieczytelne na skanie; odpowiednia strona kopii jednostki 5832175 (skan 189) nosi numer 356
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA O SKANIE I O DWÓCH KOPIACH
+Akty 37–42 z 1892 r. istnieją w DWÓCH kopiach tej samej księgi:
+  • kopia polska — jednostka 5832176, skan 3 (p003), 3500×3200, pełny rozkład: kolumny 1–3
+    na lewym arkuszu, 4–7 na prawym, sześć aktów na stronie; od aktu 37 księga jest pisana
+    po POLSKU (akty 1–36 w jednostce 5832176 nie występują wcale);
+  • kopia niemiecka — jednostka 5832175, skan 189 (s. 356), 3500×2958, ten sam formularz
+    z niemieckimi nagłówkami (Stand, Geburt und Alter, Zeugen, Anmerkung), ta sama ręka,
+    wyraźniejsza.
+Obie kopie zostały odczytane dla całego zakresu 37–42; różnice podano osobno na końcu.
+Formuła komórek w kopii polskiej:
+  młody: imię i nazwisko / „rodem w <miejsce>, <zawód>” / „zamieszkały w <miejsce>” /
+         „syn <ojciec>” / „i <matka> z domu <nazwisko panieńskie>” / „w <miejsce>” / wiek, stan
+  panna młoda: jak wyżej („córka …”)
+Kolumna 4 = data zaślubin, 5 = rejent z formułą i podpisem, 6 = świadkowie z podpisami,
+7 = Uwaga (dokumenty: metryki, zapowiedzi, zezwolenia, wyciągi). Na p003 kolumny 5–6 są
+podpisane — nie są puste.
+
+====================================================================
+AKT 37 — data: 8 czerwca 1892 — miejsce: Tarnów
+Młody: Bert[?] Traurig
+  rodem z Tarnowa, krawiec[?] (wyraz po „Tarnowa” niepewny; kopia niemiecka: „…, wohnhaft in Tarnow”)
+  zamieszkały w Tarnowie
+  syn Matiasa Trauriga
+  i Malki[?] z domu Graf[?]; w Tarnowie
+  wiek: 22 lata 8 miesięcy; stan: wolny
+Panna młoda: Rywka Marlles[?]
+  rodem z Tarnowa
+  córka Abrahama Wolfa Marllesa[?], kupca[?] (niem.: „Krämer[?]”)
+  i …[?] z domu …[?] (imię matki i nazwisko panieńskie nieodczytane)
+  w Tarnowie pod L. 276[?]
+  wiek: 22 lata 9[?] miesięcy (kopia niemiecka: 22 J. 8 m. — patrz ROZBIEŻNOŚCI); stan: wolna
+Rejent (kol. 5): Salomon Josef Herz, z ozdobną sygnaturą „S.J.”[?] i tytułem „… w Tarnowie”
+Świadkowie (kol. 6):
+  Moses Neugasser, sługa bożniczy[?] w Tarnowie (niem.: „Synag. Diener[?]”)
+  Moses Liposchitz[?], kancelista[?] w Tarnowie (niem.: „Kanzlist[?] in Tarnow”)
+  [POPRAWKA 29 XII: w wersji v1 stało tu błędnie „Moses Zygmunt, handlarz”. Obie kopie
+  (polska p003 i niemiecka skan 189) dają „Moses Liposchitz”, niemiecka z zawodem „Kanzlist”.]
+Uwaga (kol. 7) — wpis gęsty i blady, odczytany częściowo (całość [?]):
+  [ODCZYT 29 XII, 7×: „Metryka urodzenia narzeczonego z 1869, Tom 2, akt 71, poz. 47, wydana przez
+  prowadzącego metryki w Krakowie dn. 15/6 1892”; „… zezwolenie z c.k. Starostwa w Tarnowie
+  d. 28/4/1892”; zezwolenie na zawarcie małżeństwa — podpisy „… Traurig, imieniem Wolf Markus[?]”
+  i „potwierdzający Lewi Bild”.]
+  „… miejsca urodzenia … 1867. Dnia 2 kwietnia?/9 Lipca … wypłynął[?]”
+  „… zapowiedzi … 18[6]9 … akt. 7/1 p. 4[?] … wystawione przez … w Krakowie za № 15[?]”
+  „Poświadczenie … przez właściwy[?] urząd … Kancelarja w Tarnowie z d. 25/XI 1897”
+  „Zaświadczenie matki[?] … na zawarcie małżeństwa córki … Wolfa Marllesa[?]”
+  „podpisujący Lewi Bild”
+  Uwaga: na wpisie data „25/XI 1897” — późniejsza niż sam akt; przepisana bez poprawiania.
+
+AKT 38 — data: 8 czerwca 1892 — miejsce: Tarnów
+Młody: Mojżesz[?] Schleissel (kopia niemiecka: „Moses Schleissel”)
+  rodem w Tarnobrzegu, zawód: rzeźnik[?] (polska nieczytelna; niem.: „Fleischhauer[?]”)
+  zamieszkały w Tarnobrzegu
+  syn Samuela Mojżesza[?] Schleissela
+  i Estery[?] z domu Schleissel[?]; w Tarnobrzegu
+  wiek: 32 lata; stan: wolny
+Panna młoda: Chaya Grinfeld[?] (może „Grünfeld”; obie kopie tak samo)
+  rodem w Tarnowie
+  córka Mojżesza Grinfelda[?]
+  i Ływy[?] Beili[?] z domu Grinfeld[?] (niem.: „… z domu … Baron[?]”; niepewne)
+  w Tarnowie pod L. 109[?]
+  wiek: 21 lat; stan: wolna
+Rejent (kol. 5): Chaskiel Ellend[?] (niemiecka formuła „…Ellend[?]”)
+Świadkowie (kol. 6):
+  Naftali[?] Altenberger[?], sługa bożniczy[?] w Tarnowie — podpis pod nazwiskiem: „Pinkus
+  Unterberger[?]”; kopia niemiecka podaje wprost „Pinkus Unterberger, Gemeindediener in Tarnow”
+  [POPRAWKA 29 XII: wcześniej „kupiec” — błędnie; zawód to sługa gminny/bożniczy]
+  Mayer Arzt, kantor w Tarnowie (obie kopie zgodne)
+Uwaga (kol. 7) — odczytana częściowo:
+  „Zaświadczenie urodzenia, małżeństwa[?] wydane z Kancelarii gminy w Tarnobrzegu z d. 31/3 1884”
+  „Zaświadczenie [ojca?] … na zawarcie małżeństwa … Moses Grinfeld”
+  „podpisujący Lewi Bild”
+
+AKT 39 — data: 12 czerwca 1892 — miejsce: Tarnów
+Młody: Hirsz Mack
+  rodem w Dąbrowie
+  „… pozostający[?]” — wiersz o zatrudnieniu nieodczytany
+  zamieszkały w Tarnowie pod L. 102[?]
+  syn Matiasa Macka
+  i Chany[?] z domu Resler; w Dąbrowie
+  wiek: 26 lat 9 miesięcy; stan: wolny
+Panna młoda: Genendel Scheindel
+  rodem w Tarnowie
+  córka Szoi[?] Mojżesza Scheindla
+  i Łai[?] z domu Fleischer[?] (kopia niemiecka czyta się „Gleicher[?]” — F/G do sprawdzenia)
+  w Tarnowie pod L. 102[?]
+  wiek: 19 lat 8 miesięcy; stan: wolna[?] (wolna/wdowa — do sprawdzenia)
+Rejent (kol. 5): Fischel Weiden (podpis „Fischel Weiden”, pod nim „… w Tarnowie”)
+Świadkowie (kol. 6):
+  Meyer Arzt, nauczyciel[?] bożniczy w Tarnowie
+  Icek[?] Neuberg[?] (zapisane „Icek Neuberg”, podpis „Sile[?] Neuberg”), blacharz w Tarnowie
+  (kopia polska: „blacharz w Tarnowie”; kopia niemiecka: „Glasschleifer in Tarnow” — różnica
+  między kopiami, zapisana bez rozstrzygania)
+Uwaga (kol. 7) — odczytana częściowo:
+  „Meżyzna[?] zezwol. małżeństwa[?] Tarn. z akt. 178, wystawione przez [urząd] … w Dąbrowie[?]
+   … 24/II 1891 L. 99”
+  „Zaświadczenie [ojca?] zezwalające na zawarcie małżeństwa … Icchak Naser[?] Scheindel[?]”
+  „podpisujący Lewi Bild”
+  Pod wpisem ołówkiem: „dn 19[?]/2 9…” oraz „Ożyd[?] 21/II 919” (notatki późniejszą ręką,
+  nie treść aktu).
+
+AKT 40 — data: 12 czerwca 1892 — miejsce: Tarnów
+Młody: Sandel Besser (kopia niemiecka: „Sandel Besser”; w polskiej pierwsza litera nazwiska
+  nieczytelna — pierwotnie czytałem „Sehler[?]”, kopia niemiecka i nazwisko ojca dają „Besser”)
+  rodem w Miechowicach[?] (obie kopie „Miech-…”, końcówka niepewna)
+  kamieniarz[?], stanu wolnego
+  zamieszkały w Miechowicach[?]
+  syn Chaima Bessera
+  i Małki[?] z domu Fleisenberg[?] (niem. końcówka „…berg[?]”; może „Fleischer”); w Miechowicach[?]
+  wiek: 23 lata 7 miesięcy; stan: wolny
+Panna młoda: Beila Haller[?] (w obu kopiach wygląda na H, nie F)
+  rodem w Tarnowie
+  córka Jakóba[?] Mojżesza[?] Hallera (niem.: „Tochter des Jakob Haller”)
+  i Mindli[?] z domu Silberberg[?] (niem.: „… Silberberg[?] / in Tarnow”)
+  w Tarnowie pod L. 179[?]
+  wiek: 20 lat 9 miesięcy; stan: wolna[?] (wolna/wdowa — do sprawdzenia)
+Rejent (kol. 5): Naftali Goldberg (podpis „Naftali Goldberg”, „nauczyciel[?] w Tarnowie”;
+  kopia niemiecka, kol. Anmerkung: „Bestätigt man / Naftali Goldberg / … / in Tarnow” — zgodne)
+Świadkowie (kol. 6):
+  Moses Neugasser, sługa bożniczy w Tarnowie (obie kopie zgodne)
+  Moses Liposchitz[?], kancelista[?] w Tarnowie (niem.: „Kanzlist[?] in Tarnow”)
+Uwaga (kol. 7) — odczytana częściowo, wiele wyrazów niepewnych:
+  „Meżyzna[?] zezwol. małżeństwa[?] z d. 1868 nr 119 p. 3[?] 7/17 wystawione przez [urząd] …
+   w Krakowie z d. 27/5”
+  „Poświadczenie … przez [urząd] Kancelarii … w Krakowie z d. 19/6 1891”
+  „Poświadczenie … małżeńskiego przez [urząd] … w Rzeszowie[?] z d. 1/4 1890 L. 29264”
+  „Zaświadczenie małżeńskie[?] przez [urząd] … w Tarnowie c.k. Kancelarii z d. 9/6 1892 L. 1596[?]”
+  W kol. 1 pod wpisem ołówkowa notatka „26/III 916[?]” (przypisana do aktu 40 z zastrzeżeniem,
+  że może należeć do aktu 41 — granica wiersza).
+
+AKT 41 — data: 14 czerwca 1892 — miejsce: Tarnów
+Młody: Izrael[?] Bürger (kopia polska) / Saul[?] Bürger (kopia niemiecka) — patrz ROZBIEŻNOŚCI
+  rodem w Dąbrowie[?] (niem.: „geb. in Dąbrów[?] Kreis[?] …”, pisownia niepewna)
+  wyznania mojżeszowego, zamieszkały w Tarnowie
+  syn Abrahama Bürgera (obie kopie)
+  i Rebelli[?] Chai[?] …er[?]; w Tarnowie (niem.: „… geb. Rebelle Charyper[?]”)
+  wiek: 26 lat 1 miesiąc; stan: wolny
+Panna młoda: Chaya Chana[?] Freiden[?]
+  rodem w Tarnowie
+  córka Lejba[?] Freidena (niem.: „Tochter des Leib Freiden”)
+  i Małki[?] z domu Goldberg[?]; w Tarnowie
+  wiek: 25 lat 4 miesiące; stan: wolna
+Rejent (kol. 5): Salomon Josef Herz (podpis + „N.J.”, „… w Tarnowie”)
+Świadkowie (kol. 6):
+  Moses Neugasser, sługa bożniczy[?] w Tarnowie
+  Moses Liposchitz[?] (inicjały „M.L.”), kancelista[?] w Tarnowie
+Uwaga (kol. 7) — odczytana częściowo:
+  „Meżyzna[?] zezwol. małżeństwa[?] Tarn. z akt. 211 p. 282, wystawione przez [urząd]
+   parafialny[?] w Dąbrowie[?] z d. 8/5 1892 L. 212”
+  „Poświadczenie … zaświadczone przez [urząd] … 2 c.k. Kancelaria[?] w Tarnowie z d. 17/5 1892
+   L. 1473”
+
+AKT 42 — data: 7[?] czerwca 1892 — miejsce: Tarnów
+Młody: Naftalen[?] Stiller[?]
+  rodem w Tarnowie (niem.: „geb. in Tarnow, Schänker[?]” — zawód w kolumnie niemieckiej)
+  zawód: kamieniarz[?] (polska, wyraz niepewny)
+  w Tarnowie, pod L. 111[?]
+  syn Berka[?] Brauna[?] (niem.: „Sohn des Berel[?] Braun”) — nazwisko ojca inne niż młodego,
+  zapisane tak w obu kopiach
+  i Chai[?] Jenty[?] z domu Neidenberga[?] (niem.: „… Chaje Jente / geb. Neidenberg[?]”); w Tarnowie
+  wiek: 24[?] lata; stan: wolny
+Panna młoda: Reisel Leibler
+  rodem w Tarnobrzegu (obie kopie)
+  córka Josefa[?] Feiwela[?] Leiblera, gorzelnika[?] (niem.: „Tochter des Josef Feiwel / Leibler, …”)
+  i Reizli[?] z domu Rauche[?] (niem.: „… geb. Rauchwerg[?]”); w Tarnobrzegu
+  wiek: 25 lat (miesięcy nie wpisano); stan: wolna
+Rejent (kol. 5): Chaskiel Ellend (podpis + „Ch.E.”, „… w Tarnowie”)
+Świadkowie (kol. 6):
+  Lewi Bild, pisarz prowizoryczny[?] w Tarnowie
+  Meyer Arzt, nauczyciel[?] bożniczy w Tarnowie
+Uwaga (kol. 7) — odczytana częściowo:
+  „Zaświadczenie [urzędu] małżeństwa[?] w Tarnobrzegu[?] z d. 09/10[?] 1890 L. 190[?]”
+
+====================================================================
+ROZBIEŻNOŚCI MIĘDZY KOPIAMI (akty 37–42)
+Podaję oba odczyty i oba linki do skanów; żadnej z wersji nie rozstrzygam poza miejscami,
+gdzie obie kopie są zgodne.
+1. AKT 41 — imię młodego:
+   kopia polska (p003, 6x): „Izrael Bürger”
+   kopia niemiecka (skan 189, 3,4x): „Saul Bürger”
+   Reszta aktu zgodna (Abraham Bürger, Chaya Chana Freiden, Lejb Freiden, Małka Goldberg).
+2. AKT 37 — wiek panny młodej:
+   kopia polska: 22 lata 9[?] miesięcy; kopia niemiecka: 22 J. 8 m.
+3. AKT 42 — dzień:
+   kopia polska: jeden glif, czytany jako „7” (miesiąc „Czerwca” potwierdzony)
+   kopia niemiecka: ten sam jednokreskowy glif, czytany jako „7”
+   Wcześniejszy odczyt „13” NIE potwierdził się przy 13x na obu kopiach — w obu stoi jeden
+   znak. Zapisane jako 7[?].
+4. AKT 40 — nazwisko młodego: kopia niemiecka „Sandel Besser” + ojciec „Chaim Besser”;
+   w kopii polskiej pierwsza litera nieczytelna (pierwotny odczyt „Sehler[?]”).
+   W tekście podano „Besser” na podstawie kopii niemieckiej.
+5. AKT 38/39/42 — nazwiska panien młodych: obie kopie czytają się tak samo („Grinfeld”,
+   „Scheindel”, „Leibler”); inicjały zaznaczono [?] tam, gdzie polska kopia jest zatarta.
+6. AKT 40 — matka panny młodej: polska „Mindla[?]”, niemiecka „… Handel[?] Silberberg[?]”
+   (imię niepewne w obu).
+Linki: kopia polska p003 —
+https://photos.szukajwarchiwach.gov.pl/152fd197f1d313eee2bd4b79d7e3f6a3789e31e9bf1fcc9f4822ace05740981c_max
+kopia niemiecka skan 189 —
+https://photos.szukajwarchiwach.gov.pl/3bdcd562fa648fe8ddd018606971612a92c7157a129361bfaacaa88f0202de91_max
+
+====================================================================
+DO SPRAWDZENIA
+1. Akt 37: imię młodego „Bert[?]” (w obu kopiach „Bert”, możliwe „Ber/Berl”); zawód młodego;
+   imię ojca „Matias”; imię matki „Malka[?]” i nazwisko panieńskie „Graf[?]”; nazwisko panny
+   młodej „Marlles[?]”; imię matki panny młodej i jej nazwisko panieńskie (nieodczytane);
+   zawód ojca panny młodej („kupiec[?]” / „Krämer[?]”); numer domu „276[?]”; wiek panny młodej
+   (9 vs 8 miesięcy); pełny odczyt kolumny 7 (wpis gęsty, blady, z datą 1897).
+2. Akt 38: imię młodego „Mojżesz[?]” (pierwsza litera); zawód młodego („rzeźnik[?]”);
+   imię ojca „Samuel Mojżesz[?]”; matka „Estera[?]”, jej nazwisko panieńskie; nazwisko panny
+   młodej „Grinfeld/Grünfeld[?]”; imię matki „Ływa Beila[?]” i jej nazwisko panieńskie;
+   rejent „Chaskiel Ellend[?]”; świadek „Naftali Altenberger[?]”; numer domu „109[?]”.
+3. Akt 39: wiersz o zatrudnieniu/zamieszkaniu młodego (nieodczytany); imię matki młodego
+   „Chana[?]”; imię ojca panny młodej „Szoja[?] Mojżesz[?]”; nazwisko panieńskie matki
+   „Fleischer/Gleicher” (F/G!); stan panny młodej (wolna/wdowa); świadek „Icek Neuberg[?]”
+   (B/G); pełny odczyt kolumny 7.
+4. Akt 40: miejscowość młodego „Miechowice[?]” (końcówka); zawód „kamieniarz[?]”; nazwisko
+   panieńskie matki „Fleisenberg/Fleischer[?]”; imię ojca panny młodej „Jakób Mojżesz[?]”
+   vs „Jakob”; imię matki „Mindla/Handel[?]”; numer domu „179[?]”; stan panny młodej;
+   pełny odczyt kolumny 7 (cztery różne daty i numery); przynależność ołówkowej notatki
+   „26/III 916[?]” (akt 40 czy 41).
+5. Akt 41: imię młodego — Izrael (polska) vs Saul (niemiecka), do rozstrzygnięcia przez
+   czytelnika; człon po „Dąbrowa” w kopii niemieckiej; imię matki „Rebella Chaja[?]”
+   i końcówka nazwiska; imię ojca panny młodej „Lejb[?]”; imię matki „Małka[?]”; pełny odczyt
+   kolumny 7.
+6. Akt 42: dzień „7[?]” (jeden glif w obu kopiach); nazwisko młodego „Stiller[?]” (S/Sch)
+   przy ojcu „Berek/Berel Braun” — czy to na pewno dwa różne nazwiska; imię „Naftalen[?]”;
+   imię matki „Chaja Jenta[?]” i nazwisko panieńskie „Neidenberg[?]”; zawód ojca panny młodej
+   „gorzelnik[?]”; imię ojca „Josef Feiwel[?]”; imię matki „Reizla[?]” i nazwisko panieńskie
+   „Rauche/Rauchwerg[?]”; wiek młodego „24[?]”; pełny odczyt kolumny 7.
+7. Akty 43–48 (skan 4 / kopia niemiecka skan 190, s. 358) — jeszcze nie odczytane.
+
+====================================================================
+CZĘŚĆ II — AKTY 43–48 (kopia polska: p004; kopia niemiecka: skan 190)
+====================================================================
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+Skan 4 (p004) — akty 43–48
+Karty: nieczytelne na skanie; odpowiednia strona kopii jednostki 5832175 (skan 190) nosi numer 358
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA O SKANIE I O DWÓCH KOPIACH
+Akty 43–48 z 1892 r. istnieją w DWÓCH kopiach tej samej księgi:
+  • kopia polska — jednostka 5832176, skan 4 (p004), 3500×3185, pełny rozkład: kolumny 1–3
+    na lewym arkuszu, 4–7 na prawym, sześć aktów na stronie;
+  • kopia niemiecka — jednostka 5832175, skan 190 (s. 358), 3500×2967, ten sam formularz
+    z niemieckimi nagłówkami (Stand, Geburt und Alter, Zeugen, Anmerkung), ta sama ręka,
+    wyraźniejsza i bez zaplamień w kolumnie imion.
+Obie kopie zostały odczytane dla całego zakresu 43–48; różnice podano osobno na końcu.
+Formuła komórek w kopii polskiej (jak na p003):
+  młody: imię i nazwisko / „rodem w <miejsce>, <zawód>” / „zamieszkały w <miejsce>” /
+         „syn <ojciec>” / „i <matka> z domu <nazwisko panieńskie>” / „w <miejsce>” / wiek, stan
+  panna młoda: jak wyżej („córka …”)
+Kolumna 4 = data zaślubin, 5 = rejent z formułą i podpisem, 6 = świadkowie z podpisami,
+7 = Uwaga (dokumenty: metryki, zapowiedzi, zezwolenia, wyciągi).
+W kolumnie wieku pierwsza rubryka to lata, druga — miesiące.
+UWAGA: w kopii polskiej przed niektórymi nazwiskami stoi krótki skrót czytany jako „Zim.[?]”
+(akty 43, 45, 47); w kopii niemieckiej w tym miejscu nie ma nic. Skrót nie jest częścią
+żadnego nazwiska — nazwiska podano według kopii niemieckiej.
+
+====================================================================
+AKT 43 — data: 13 czerwca 1892 — miejsce: Tarnów
+Młody: Mayer Markus Bisenherz
+  rodem z Tarnowa, zawód: …[?] (wyraz niepewny, nieodczytany)
+  zamieszkały w Tarnowie pod L. 74, Zawale
+  syn Jakoba Bisenherza, handelsmana[?] (niem.: „Handelsmann[?]”)
+  i Rojzy z domu Kryształ[?] (niem.: „Kryststein[?]” — patrz ROZBIEŻNOŚCI)
+  wiek: 27 lat 1 miesiąc; stan: wolny
+Panna młoda: Sara Lea Krongold[?] (niem.: „Krongrif[?]”)
+  rodem z Tarnowa
+  córka Chaskiela[?] Dawida Krongolda[?], handlarza[?]
+  i Rojzy[?] Perli[?] z domu Löwenberg[?] (niem.: „Elsnerberg[?]” — duża różnica)
+  w Tarnowie pod L. 215, ul. Grabowska
+  wiek: 18 lat 4[?] miesiące; stan: wolna
+Rejent (kol. 5): Josef Beer, nauczyciel w Tarnowie
+Świadkowie (kol. 6):
+  Moses Neugasser, sługa bożniczy w Tarnowie
+  Moses Liposchitz[?], kancelista[?] w Tarnowie
+Uwaga (kol. 7) — zezwolenie ojca, ręką pana młodego?/ojca:
+  [ODCZYT 29 XII, 7×: „Jako ojciec [narzeczonej?] zezwalam na zawarcie małżeństwa tego” — podpis
+  „Chyjel[?] Dawid[?] Manzger[?]”, „potwierdzający Lewi Bild”.]
+  „Jako ojciec małżeństwo zezwalam na zawarcie małżeństwa mojej córki …”
+  podpis: „Chyel[?] Dawid[?] Krongold[?]” oraz „potwierdzający Lewi Bild”
+
+AKT 44 — data: 15 czerwca 1892 — miejsce: Tarnów
+Młody: Icek[?] Wolf[?] (niem.: „Icek Wolf”)
+  rodem z Tuchowa, zawód: …[?] (nieodczytany)
+  zamieszkały w Rzeszowie (niem.: „wohnhaft im Kreise Rzeszów”)
+  syn Hersza[?] Wolfa[?], kupca[?] (niem.: „Handelsmann[?]”)
+  i Rojzy[?] Racheli[?] Spitz[?]
+  wiek: 27 lat 5 miesięcy; stan: wolny
+Panna młoda: Rachel Lea Marx[?]
+  rodem z Tarnowa
+  córka Herza[?]/Herescha[?] Marxa (pol.: krawiec[?]; niem.: „Fabrikant[?]” — patrz ROZBIEŻNOŚCI)
+  i Gytli[?]/Rytli[?] z domu Eisen[?]
+  w Tarnowie pod L. 26[?]
+  wiek: 25 lat 3 miesiące; stan: wolna
+Rejent (kol. 5): Naftali Goldberg
+Świadkowie (kol. 6):
+  Hersch Meisiger[?], spedytor[?] w Tarnowie (niem.: „Speditor in Tarnow”)
+  Markus Dawid Ostmertering[?]/Osterweil[?], sukiennik w Tarnowie (niem.: „Tuchhändler in Tarnow”)
+  [POPRAWKA 29 XII: w wersji v1 stali tu błędnie „Moses Neugasser” i „M. D. Schönha[?]ling,
+  introligator”. Kopia niemiecka (skan 190, wiersz 2) czyta się wyraźnie: „Hersch Meisiger,
+  Speditor in Tarnow” i „Markus David Ostmertering[?], Tuchhändler in Tarnow”. Inicjały M.D.
+  i nazwisko do potwierdzenia.]
+Uwaga (kol. 7):
+  [ODCZYT 29 XII, 7×: „Metryka urodzenia narzeczonego, Tom 1, 1845, akt 81, wydana przez
+  prowadzącego metryki w Tuchowie[?] d. 19/5 1892, L. 35”.]
+  „Metryka urodzenia, zapowiedzi … 1845. Uprzyw.[?] 31 wystawione przez … metryki
+  w Tuchowie[?] d. 10/5 1892, L. 35”
+  (miejscowość „Tuchów” zgodna z miejscem urodzenia młodego)
+
+AKT 45 — data: 26 czerwca 1892 — miejsce: Tarnów
+Młody: Salomon Jakob Garnek[?]
+  rodem z Tarnowa, Handelsgehilfe[?] (pol.: pomocnik handlowy[?])
+  zamieszkały w Tarnowie pod № 197, Zawale
+  syn Abrahama[?] Garneka[?], Schneidemüllera[?]
+  i …[?] z domu Wolf[?] (imię matki nieodczytane)
+  wiek: 32 lata 3[?] miesiące; stan: wolny
+Panna młoda: Gitel[?] Trauberg[?] (niem.: „Gitel Frauberg[?]/Trauberg[?]” — T/F, patrz ROZBIEŻNOŚCI)
+  rodem z Tarnowa
+  córka Saula[?] Trauberga[?], kupca[?] (niem.: „Handelsmann”)
+  i …[?] Noe[?] (imię matki nieodczytane)
+  w Tarnowie pod L. 300, Zawale
+  wiek: 23 lata; stan: wolna
+Rejent (kol. 5): Salomon Josef Herz (sygnatura „S.J.”), nauczyciel w Tarnowie
+Świadkowie (kol. 6):
+  Moses Neugasser, sługa bożniczy w Tarnowie
+  Israel Hinderfreund, kantor bożniczy w Tarnowie
+Uwaga (kol. 7) — zezwolenie ojca:
+  „Jako ojciec małżeństwo zezwalam na zawarcie małżeństwa jego …”
+  podpis: „Jozue[?] Grünkel[?]” — podpis nie zgadza się z nazwiskiem młodego
+  („Garnek[?]”); do rozstrzygnięcia, patrz ROZBIEŻNOŚCI i DO SPRAWDZENIA
+
+AKT 46 — data: 26 czerwca 1892 — miejsce: Tarnów
+Młody: Israel Josef Fleischer
+  rodem z Tarnowa, zawód: …[?] (nieodczytany)
+  zamieszkały w Tarnowie pod L. 199[?], Zawale
+  syn Seliga Fleischera, Schneidemüllera[?]
+  i …[?] Läuger[?] (imię matki nieodczytane)
+  wiek: 25 lat 1 miesiąc; stan: wolny
+Panna młoda: Chana Brodheim[?] (pol.: „Brodheun[?]”)
+  rodem z Tarnowa
+  córka Izaaka[?] Brodheima[?], …[?] (zawód nieodczytany)
+  i Frayndli[?]/Frymety[?] Fleischer
+  w Tarnowie pod L. 142, Zawale
+  wiek: 22 lata; stan: wolna
+Rejent (kol. 5): Fischel Weiden, nauczyciel w Tarnowie
+  nad podpisem notatka ołówkiem: „№ 178[?] 5/9 92[?]”
+Świadkowie (kol. 6):
+  Moses Neugasser, sługa bożniczy w Tarnowie
+  Elijasz[?] Rensch[?], sługa bożniczy w Tarnowie
+Uwaga (kol. 7) — zezwolenie ojca:
+  „Jako ojciec małżeństwo zezwalam na zawarcie małżeństwa mej córki …”
+  podpis: „Izaak[?] Brodheim[?]” oraz „potwierdzający Lewi Bild”
+
+AKT 47 — data: 3 lipca 1892 — miejsce: Tarnów
+Młody: Tobias Gufman[?]/Gutman[?] (niem.: „Tobias Gufman[?]”)
+  rodem z Tarnowa i tam przynależny[?] (niem.: „geb. in Tarnów und zuständig[?] daselbst”)
+  zawód: Schindler[?] (niem.; pol. wyraz niepewny)
+  zamieszkały w Tarnowie
+  syn Mojżesza[?] …[?] (dalsza część wiersza nieodczytana)
+  i …[?] z domu …Ickowa[?]
+  wiek: 30 lat 5 miesięcy; stan: wolny
+Panna młoda: Jeta[?] Reizel[?] Nikolay[?] (pol.: „Nistag[?]” — duża różnica, patrz ROZBIEŻNOŚCI)
+  rodem z Tarnowa
+  córka Mendla[?] Nikolaya[?], „przyzwoitego[?]”
+  i Chai[?] Portgeier[?]
+  w Tarnowie
+  wiek: 33 lata 6 miesięcy; stan: wolna
+Rejent (kol. 5): Salomon Josef Herz, nauczyciel w Tarnowie
+Świadkowie (kol. 6):
+  Israel Hinderfreund, kantor bożniczy w Tarnowie
+  Pinkus[?] Altenberg[er][?], sługa boży izr. w Tarnowie
+Uwaga (kol. 7): pusta — brak wpisu
+
+AKT 48 — data: 5 lipca 1892 — miejsce: Tarnów
+Młody: Jakób Hirsch
+  rodem z Tarnowa, kupiec[?] (niem.: „Kaufmann[?]”)
+  zamieszkały w Tarnowie pod L. 95, Zawale
+  syn Mojżesza[?] Hirscha, handlarza[?]
+  (niem.: „…händler[?] in Chrzanowie[?]” — miejscowość niepewna)
+  i Chai[?] z domu Schön[?]/Schein[?]
+  wiek: 56 lat; stan: nieodczytany
+Panna młoda: Taube Schlanger[?] (pol.: „Schläger[?]”)
+  rodem z Tarnowa
+  córka Lejba[?] Schlanger[?], …[?] (niem.: „Schuhmacher[?]”)
+  i Frajdy[?] Gelli[?] z domu Million[?] (pol.: „Adilizon[?]” — duża różnica)
+  w Tarnowie
+  wiek: 37[?] lat (możliwe 57 — jeden glif); stan: wolna
+Rejent (kol. 5): Chaskiel Ellend, nauczyciel w Tarnowie
+Świadkowie (kol. 6):
+  Josef Melcer[?]/Keller[?], buchalter w Tarnowie
+  Lewi Bild, pisarz prow. izr. w Tarnowie
+Uwaga (kol. 7):
+  „Metryka urodz. małżeństwa, Tom I pag. 34, wystawiona przez … metryki
+  w Zawichoście[?] d. 31/5 1892”
+
+====================================================================
+ROZBIEŻNOŚCI MIĘDZY KOPIAMI (polska p004 / niemiecka skan 190)
+
+1. AKT 43 — matka panny młodej: polska „Rojza[?] Perla[?] z domu Löwenberg[?]”,
+   niemiecka „… Elsnerberg[?]”. Nazwisko panieńskie różni się w obu kopiach; NIE rozstrzygnięto.
+2. AKT 43 — nazwisko panny młodej: polska „Krongold[?]”, niemiecka „Krongrif[?]”.
+   Podpis ojca w kol. 7 („Chyel[?] Dawid[?] Krongold[?]”) wspiera „Krongold”.
+3. AKT 44 — zawód ojca panny młodej: polska „krawiec[?]”, niemiecka „Fabrikant[?]”.
+4. AKT 45 — nazwisko panny młodej: polska „Trauberg[?]”, niemiecka czyta się jak
+   „Frauberg[?]” (T/F w tej ręce są zbliżone). Ojciec w obu kopiach „Saul/Saal”.
+5. AKT 45 — nazwisko młodego „Garnek[?]” a podpis ojca w kol. 7 „Jozue[?] Grünkel[?]”.
+   Podpis ojca nie powtarza nazwiska młodego; nie dopasowywano.
+6. AKT 46 — nazwisko panny młodej: polska „Brodheun[?]”, niemiecka „Brodheim[?]”.
+   Podpis ojca w kol. 7 wspiera „Brodheim[?]”.
+7. AKT 47 — nazwisko panny młodej: polska „Nistag[?]”, niemiecka „Nikolay[?]”.
+   Duża różnica, żadna wersja nie została wybrana.
+8. AKT 48 — nazwisko panny młodej: polska „Schläger[?]”, niemiecka „Schlanger[?]”.
+9. AKT 48 — matka panny młodej: polska „Frajda[?] Gella[?] z domu Adilizon[?]”,
+   niemiecka „… geb. Million[?]”.
+10. Skrót „Zim.[?]” przed nazwiskami w kopii polskiej (akty 43, 45, 47) nie występuje
+    w kopii niemieckiej; nie jest częścią nazwiska.
+11. Danych i miejsca zaślubin nie różnicowano — obie kopie zgodne we wszystkich sześciu aktach.
+
+Linki: kopia polska p004 —
+https://photos.szukajwarchiwach.gov.pl/f29d6817186cd145faa7e7e19dc6bd0ddbeac515705438662ba9aceddcd339f5_max
+kopia niemiecka skan 190 (s. 358) —
+https://photos.szukajwarchiwach.gov.pl/429c3977727fcc0c02d814145f0cd2aa2fc02370cb80ce40c1222f1467f0321d_max
+
+====================================================================
+DO SPRAWDZENIA
+1. Akt 43: zawód młodego (wyraz nieodczytany); imię ojca „Jakob”; matka młodego —
+   „Rojza” + panieńskie „Kryształ[?]” vs „Kryststein[?]”; nazwisko panny młodej
+   „Krongold/Krongrif[?]”; imię ojca panny młodej „Chaskiel[?] Dawid[?]”; matka panny młodej
+   „Rojza[?] Perla[?]” + panieńskie „Löwenberg/Elsnerberg[?]” (duża różnica); miesiące wieku
+   panny młodej „4[?]”; świadek „Moses Liposchitz[?]” i jego zawód; pełny odczyt kol. 7.
+2. Akt 44: pierwsze litery imienia i nazwiska młodego („Icek[?] Wolf[?]”); jego zawód;
+   zawód ojca panny młodej (krawiec vs Fabrikant); imię ojca panny młodej „Herz[?]/Heresch[?]”;
+   matka „Gytla[?]/Rytla[?] Eisen[?]”; numer domu „26[?]”; pełny odczyt kol. 7 (daty i numery).
+3. Akt 45: nazwisko młodego („Garnek[?]”) wobec podpisu ojca „Jozue[?] Grünkel[?]”;
+   zawód młodego („Handelsgehilfe[?]”); imię matki młodego; nazwisko panny młodej (T/F);
+   imię matki panny młodej (przed „Noe”); miesiące wieku młodego „3[?]”; pełny odczyt kol. 7.
+4. Akt 46: zawód młodego (nieodczytany); numer domu „199[?]”; imię matki młodego;
+   nazwisko panny młodej „Brodheim/Brodheun[?]”; zawód jej ojca; imię matki panny młodej
+   „Frayndla[?]/Frymeta[?]”; świadek „Elijasz[?] Rensch[?]” (nazwisko niepewne);
+   odczyt notatki ołówkiem „№ 178[?] 5/9 92[?]”.
+5. Akt 47: nazwisko młodego „Gufman/Gutman[?]”; zawód „Schindler[?]”; imię ojca „Mojżesz[?]”
+   i dalsza część jego wiersza (zawód, miejscowość); imię matki i jej panieńskie
+   „…Ickowa[?]”; nazwisko panny młodej „Nikolay/Nistag[?]”; określenie ojca
+   „przyzwoitego[?]”; imię matki „Chaja[?]”; świadek „Pinkus[?] Altenberg[er][?]”.
+6. Akt 48: zawód młodego („kupiec[?]”); stan młodego (nieodczytany); miejscowość przy ojcu
+   („Chrzanów[?]”); matka młodego „Chaja[?] Schön[?]/Schein[?]”; nazwisko panny młodej
+   „Schlanger/Schläger[?]”; zawód jej ojca („Schuhmacher[?]”); matka panny młodej
+   „Frajda[?] Gella[?]” + panieńskie „Million/Adilizon[?]”; wiek panny młodej 37 czy 57;
+   świadek „Josef Melcer[?]/Keller[?]”; miejscowość w kol. 7 („Zawichost[?]”).
+7. Wszystkie akty: kolumna 7 odczytana w całości dla 43, 44, 45, 46, 48; akt 47 — pusta.
+   Kolumny 5 i 6 są podpisane we wszystkich sześciu aktach.

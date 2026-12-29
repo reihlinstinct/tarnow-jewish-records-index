@@ -1,0 +1,24 @@
+# 1892 marriages — unverified drafts, not published
+
+Working drafts of the Tarnów 1892 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832175), acts 1–66.
+
+**Status: unverified. Nothing in this folder is a published transcription.** The files are the transcriber's current versions, stored as delivered so they are not lost and so the work is in git. They have not been checked against the scans in a second independent pass, and several readings inside them are marked uncertain by the transcriber's own notation (`[?]`, `X[?]/Y[?]`, `…[?]`).
+
+They sit under `_drafts/`, which Jekyll does not build and which the sitemap and surname-index tools skip, so nothing here renders on the site, appears in a sitemap, or enters `search-index.json`. Publishing them means converting them into `tarnow/*/acts/**/*.md` pages through the normal verification and review path, not moving this folder.
+
+## Files
+
+| File | Acts |
+| --- | --- |
+| `1892_akty1-6_popr-1f4c835d.txt` | 1–6 (corrected second reading) |
+| `1892_akty7-12-f3c0022a.txt` | 7–12 |
+| `1892_akty13-18-4aa04dd5.txt` | 13–18 |
+| `1892_akty19-24-cb0284f9.txt` | 19–24 |
+| `1892_akty25-30-c1f7ac3e.txt` | 25–30 |
+| `1892_akty31-36-74ad6188.txt` | 31–36 |
+| `1892_akty37-48_v4-02611664.txt` | 37–48 |
+| `1892_akty49-54_v3-4f57332c.txt` | 49–54 |
+| `1892_akty55-60_v2-cb7a3f33.txt` | 55–60 |
+| `1892_akty61-66-eb6fb9f8.txt` | 61–66 |
+
+The name suffixes are content hashes from the transcriber's delivery; the files are kept byte for byte, with no edits here.

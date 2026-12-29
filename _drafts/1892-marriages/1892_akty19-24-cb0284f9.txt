@@ -1,0 +1,148 @@
+1892 — AKTY 19-24
+Zrodlo: Archiwum Narodowe w Krakowie, Oddzial w Tarnowie, jedn. 5832175 (unit 30), skan 185, strony 348 (lewa) / 363 (prawa).
+Formularz niemiecki, 6 aktow na stronie.
+
+STATUS: PROWIZORYCZNY. Skan 185 ma najtrudniejsza reke w dotychczasowym materiale (183 i 184 czytaly sie znacznie wyrazniej). Kilkanascie nazwisk, imion i zawodow nie daje sie odczytac pewnie nawet przy 5x — oznaczone [?] albo "nie odczytano". Nie publikowac bez weryfikacji; lista watpliwosci na koncu.
+
+Uklad kolumn: Nro | Tag/Monat | Haus Nro | Ort | mlody (imie, nazwisko, ur., zawod, zamieszkanie, rodzice) | Stand | panna mloda (to samo) | Stand | wiek mlodego | wiek panny mlodej | swiadkowie | Anmerkung | Fertigung.
+Kolumna wieku podaje miejsce urodzenia + wiek (lata, miesiace). Kolumny Haus Nro i Fertigung sa puste w calym zakresie.
+
+------------------------------------------------------------
+AKT 19 — 14 Marzec[?] 1892, Tarnow
+Mlody: Isach Isakob[?] Goldberg
+  ur. Ozbieza[?]; lat 25
+  zawod: nie odczytano ("Erwerbsverhaeltnisse[?]")
+  zam. Tarnow
+  rodzice: ojciec — Kaufmann[?] ... Welsch[?] (nie odczytano); matka — "Schreiber[?] in Mesche[?] zub. Tibias[?] in Tarnow" (nie odczytano)
+Panna mloda: Hentscha Welsch
+  ur. Tarnow; lat 31, mies. 1
+  zam. Tarnow
+  rodzice: nie odczytano
+Stand (druk, obie kolumny): 1 0
+Swiadkowie: Moses Neugasser — "Gminy[?] Dienen[?] in Tarnow"; Wolf Muenz[?], "Garislarrin[?] Tarnow"[?]
+Anmerkung: "Zaswiadczyl[?] man Salomon Josef Herz, Relig. Okregu[?] in Tarnow"
+Fertigung: —
+
+AKT 20 — 15 Marzec 1892, Tarnow
+Mlody: Usche[?] Ischage[?] Herz
+  ur. Ozpica[?]; lat 46[?], mies. 9
+  zawod: nie odczytano ("Guebenigmenten[?]")
+  zam. Wola Lisiecka[?]
+  rodzice: ojciec Joseph[?] "Jarmuler[?] Heres[?]"; matka — "...betrefenden[?] in Rzeso[?] Herz in Gorlice" (nie odczytano)
+Panna mloda: Eidel Kleinmann
+  ur. Tarnow; lat 24, mies. 3
+  zam. Tarnow
+  rodzice: ojciec Selig Klein[?]; matka — "...worden Gerson[?] in Blenne[?] zub. Herz in Tarnow" (nie odczytano)
+Stand (druk): 1 0
+Swiadkowie: Moses Neugasser — "Gminy[?] Dienen[?] in Tarnow"
+Anmerkung: "Moses Apfel[?], Relig. Okregu[?] in Tarnow" (w tej komorce brak linii "Zaswiadczyl man")
+Fertigung: —
+
+AKT 21 — 15 Marzec 1892, Tarnow
+Mlody: Hersch Jarusede[?] (nazwisko niepewne)
+  ur. Tarzy[?]; lat 33
+  zawod: nie odczytano ("milefana[?]")
+  zam. Tarnow
+  rodzice: ojciec Josef[?] Eisig Moses[?], "Rirghfanner[?] in Tarnow"; matka — "zub. Einsiedler[?] in Tarnogora[?]"
+Panna mloda: Debora Fries
+  ur. Krzyz[?]; lat 18
+  zam. Tarzy[?]
+  rodzice: ojciec Leib Fries, "Kurschner[?] in Rieulle[?]"; matka — nie odczytano ("...Mischel[?] Herz[?] in Tarzy[?]")
+Stand (druk): 1 0
+Swiadkowie: Mendel Mueller[?] — "Gminny[?] Dienen[?] in Tarnow"
+Anmerkung: "Zaswiadczyl man Moses Apfel[?], Relig. Okregu[?] in Tarnow"
+Fertigung: —
+
+AKT 22 — 22 Marzec 1892, Tarnow
+Mlody: Samuel Jom[?] (nazwisko niepewne)
+  ur. Podgorze[?]; lat 57[?]
+  zawod: "Vergolder[?]"
+  zam. Tarnow
+  rodzice: ojciec Wolf Jom[?] Resl[?], "Tischler[?] in Petersburg[?] in Tarnow"; matka — nie odczytano
+Panna mloda: Reisel[?] Liebe Resler
+  ur. Tarnow; lat 50[?]
+  zam. Tarnow
+  rodzice: ojciec Moses Ries[?]; matka — "...Ehefrau[?] Hilel[?] zub. ... Herz[?] in Tarnow" (nie odczytano)
+Stand (druk): 1 0
+Swiadkowie: Wigdor[?] Ellenreich[?] — "Gminy[?] Dienen[?] in Tarnow"
+Anmerkung: "Zaswiadczyl man Matthias Loebenstein[?], Relig. Okregu[?] w Podgorzu[?]"
+Fertigung: —
+
+AKT 23 — 29[?] Marzec 1892, Tarnow
+Mlody: Abraham[?] Nothaus[?] / Nathansohn[?] (nazwisko niesprawdzone)
+  ur. Wadowice[?] (zapis niejasny, wyglada na "Wrsallwice"); lat 29, mies. 5
+  zawod: "Kaufmann[?]" / "Eigentuemer[?]"
+  zam. Tarnow
+  rodzice: ojciec Josef[?] Nothaus[?]; matka — "Rosette[?] geb. Rothaus[?] in Mosciska[?]"
+Panna mloda: Rendel[?] Moschler[?]
+  ur. Tarnow; lat 20, mies. 5
+  zam. Tarnow
+  rodzice: ojciec — ...Moschler[?] (imie nie odczytane); matka — "Rosel[?] geb. Gruenmel[?] in Tarnow"
+Stand (druk): 1 0
+Swiadkowie: Moses Neugasser
+Anmerkung: nie odczytano (komorka nieczytelna przy 3.5x)
+Fertigung: —
+
+AKT 24 — 29 Marzec 1892, Tarnow
+Mlody: Eigheis[?] Halber
+  ur. Nalesza[?]; lat 27, mies. 9
+  zawod: nie odczytano
+  zam. Halicz[?]
+  rodzice: ojciec Nuchte[?] Halber, "Kaufmann[?] in Nalesza[?]"; matka — "Rosche[?] geb. Billig[?]"
+Panna mloda: Grandel Bernstein
+  ur. Tarnow; lat 18
+  zam. Tarnow
+  rodzice: ojciec Matthias[?] Born[?] (byc moze Bernstein[?]); matka — "Esther[?] geb. ..." (nazwisko panienskie nie odczytane)
+Stand (druk): 1 0
+Swiadkowie: Moses Neugasser
+Anmerkung: "Zaswiadczyl man Matthias Goldenberg[?], Relig. Okregu[?] in Tarnow"
+Fertigung: —
+
+------------------------------------------------------------
+ZASLUBIAJACY (kolumna Anmerkung, formula "Zaswiadczyl man <imie nazwisko>, Relig. Okregu[?] in Tarnow")
+19 — Salomon Josef Herz
+20 — Moses Apfel[?]
+21 — Moses Apfel[?]
+22 — Matthias Loebenstein[?], "w Podgorzu[?]" zamiast "in Tarnow"
+23 — nie odczytano
+24 — Matthias Goldenberg[?]
+Uwaga: "Relig. Okregu[?]" to najprawdopodobniej formula okregowa (religijny okregu tarnowskiego), nie nazwa urzedu przy nazwisku.
+
+------------------------------------------------------------
+DO SPRAWDZENIA
+
+1. AKT 19: imie mlodego "Isach Isakob[?]" — drugi czlon niepewny; nazwisko Goldberg pewne.
+2. AKT 19: zawod mlodego i cale imiona/status rodzicow obojga — nieodczytane; pole rodzicow panny mlodej calkowicie nieodczytane.
+3. AKT 19: swiadek "Wolf Muenz[?]" — nazwisko niepewne; "Garislarrin[?]" nieodczytane.
+4. AKT 19/20: miejsce urodzenia "Ozbieza[?]" (akt 19) i "Ozpica[?]" (akt 20) — prawdopodobnie ta sama miejscowosc, zapis niejasny w obu aktach.
+5. AKT 20: imiona mlodego "Usche[?] Ischage[?]" — oba niepewne; nazwisko Herz pewne.
+6. AKT 20: wiek mlodego "46[?] lat 9 mies." — pierwsza cyfra niepewna (46 czy 26).
+7. AKT 20: zawod "Guebenigmenten[?]" i zamieszkanie "Wola Lisiecka[?]" — nieodczytane/niepewne.
+8. AKT 20: imie ojca "Joseph[?]" i caly ciag "Jarmuler[?] Heres[?] ... in Rzeso[?] Herz in Gorlice" — nieodczytane.
+9. AKT 20: nazwisko ojca panny mlodej "Selig Klein[?]" (Klein czy Kleinmann?); reszta pola nieodczytana.
+10. AKT 21: nazwisko mlodego "Jarusede[?]" — niepewne; zawod "milefana[?]" nieodczytany.
+11. AKT 21: miejsce urodzenia mlodego "Tarzy[?]" (Tarczy? Tarnow?) i panny mlodej "Krzyz[?]" — oba niepewne.
+12. AKT 21: imie ojca "Josef[?] Eisig Moses[?]" i zawod "Rirghfanner[?]" — nieodczytane.
+13. AKT 21: swiadek "Mendel Mueller[?]" — imie pewne, nazwisko niepewne.
+14. AKT 22: nazwiska mlodego "Jom[?]" i panny mlodej "Resler" — do sprawdzenia; "Reisel[?] Liebe" — imiona niepewne.
+15. AKT 22: wiek mlodego "57[?] lat" i panny mlodej "50[?] lat" — oba niepewne (mlody wyglada na starszego niz pozostali).
+16. AKT 22: zawod mlodego "Vergolder[?]" i rodzic "Wolf Jom[?] Resl[?], Tischler[?] in Petersburg[?] in Tarnow" — nieodczytane.
+17. AKT 22: swiadek "Wigdor[?] Ellenreich[?]" — nazwisko niepewne.
+18. AKT 23: imie mlodego "Abraham[?]" i nazwisko "Nothaus[?]/Nathansohn[?]" — niesprawdzone.
+19. AKT 23: miejsce urodzenia mlodego "Wadowice[?]" (zapis wyglada na "Wrsallwice") — niepewne.
+20. AKT 23: nazwisko panny mlodej "Moschler[?]" i imie "Rendel[?]" — niepewne; imie ojca nieodczytane.
+21. AKT 23: matka panny mlodej "Rosel[?] geb. Gruenmel[?]" — nazwisko panienskie niepewne.
+22. AKT 24: imie mlodego "Eigheis[?]" — niepewne; miejsce urodzenia "Nalesza[?]" niepewne.
+23. AKT 24: zamieszkanie mlodego "Halicz[?]" — niepewne.
+24. AKT 24: imie ojca mlodego "Nuchte[?]" i matka "Rosche[?] geb. Billig[?]" — niepewne.
+25. AKT 24: ojciec panny mlodej "Matthias[?] Born[?]" — byc moze Bernstein; nazwisko panienskie matki nieodczytane.
+26. AKT 23 i 24: data "29[?] Marzec" — cyfra dnia niepewna (29 czy 39-niemozliwe, wiec 29; sprawdzic czy nie 30).
+27. Wszystkie akty: pole Anmerkung — pierwsze slowo "Zaswiadczyl[?] man" i formula koncowa "Relig. Aktuar[?] in Tarnow" czytane tylko w akcie 19; w aktach 20-24 dalszy ciag nieodczytany.
+28. Wszystkie akty: "Gminy[?] Dienen[?] in Tarnow" przy swiadkach — zapis powtarzany, prawdopodobnie funkcja gminna (Gemeinde-Diener), do potwierdzenia.
+29. Stand "1 0" — jak w druku, we wszystkich szesciu aktach.
+30. Zaslubiajacy: "Moses Apfel[?]" (akty 20, 21) — nazwisko niepewne, moze byc "Apter"; czytane jako "Apfel".
+31. Zaslubiajacy akt 22: "Matthias Loebenstein[?]" i miejsce "w Podgorzu[?]" — oba niepewne; w pozostalych aktach "in Tarnow".
+32. Zaslubiajacy akt 23: komorka nieodczytana.
+33. Zaslubiajacy akt 24: "Matthias Goldenberg[?]" — nazwisko niepewne (Goldenberg czy Goldberg).
+34. AKT 21: miejsce "Rieulle[?]" przy zawodzie ojca panny mlodej (Kurschner) — nieodczytane.
+35. Formula "Relig. Okregu[?] in Tarnow" — odczytana przy 3.5x z autokontrastem; drugie slowo niepewne.

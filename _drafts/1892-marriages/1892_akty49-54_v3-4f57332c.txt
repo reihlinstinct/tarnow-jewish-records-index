@@ -1,0 +1,147 @@
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+Skan 5 (p005) — akty 49–54
+Karty: nieczytelne na skanie (folio przy grzbiecie)
+WERSJA 3 — zastępuje odczyt z godz. 9:58 (wersja 1 miała przesunięte o jeden wiersz kolumny 5–7)
+oraz wersję 2 z godz. 16:24 (błędna uwaga o Uwadze aktu 52)
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA O DWÓCH KOPIACH I O POPRAWCE W TEJ WERSJI
+Akty 49–54 istnieją w DWÓCH kopiach tej samej księgi:
+  • kopia polska — jednostka 5832176, skan 5 (p005), 3500×3185;
+  • kopia niemiecka — jednostka 5832175, skan 191 (s. 360), 3500×2962, ta sama ręka,
+    wyraźniejsza.
+W wersji 1 kolumny 5 (rejent), 6 (świadkowie) i 7 (Uwaga) były w akty 51–54 wpisane
+o JEDEN WIERSZ ZA NISKO (świadkowie aktu 51 przepisani z wiersza aktu 50 itd.). W tej wersji
+każda z tych komórek została odczytana od nowa, z obu kopii, na wyciętych paskach
+w pełnej rozdzielczości. Poprawione: rejent aktu 52, świadkowie aktów 51, 52 i 53,
+Uwaga aktu 51 i 53.
+
+USTALENIA Z PRZEGLĄDU OBU KOPII (pełna rozdzielczość)
+- Data aktu 49: kopia polska „27 Czerwca 1892”, kopia niemiecka „27 | Juni”.
+  Obie kopie zgodne: 27 czerwca 1892. Wcześniejszy odczyt „29[?]” z kopii niemieckiej
+  NIE potwierdził się — był to odczyt z pomniejszonego skanu.
+- Data aktu 53: kopia polska „5[?] Lipca 1892”, kopia niemiecka „5[?] | Juli”.
+  Obie kopie pokazują TEN SAM jednokreskowy glif dnia (5, nie 7 — „7” było wcześniej
+  wzięte z kolumny miesiąca). Zapisane jako 5[?] lipca 1892.
+- Świadkowie aktów 51–53: obie kopie zgodne we wszystkich trzech aktach (szczegóły niżej).
+  Wcześniejsza uwaga o rozbieżności w tej kolumnie wynikała z przesunięcia wierszy, nie
+  z różnicy między kopiami.
+
+====================================================================
+AKT 49 — data: 27 czerwca 1892 — miejsce: Tarnów
+Pan młody: Izaak Ganz, rodem z Dębicy, handlarz gołębiami[?], włościanin[?], zamieszkały w Dębicy,
+  wolny, lat 34, miesięcy 7; syn Jakóba Ganza, krawca, i Chawy z domu Dawer[?], w Dębicy.
+Panna młoda: Raca[?] Grobisch[?], rodem z Tarnowa, wolna, lat 23, miesięcy 6; córka Mojżesza
+  Grobischa[?], prywatnego, i Chawy z domu Mühlrad[?], w Tarnowie pod L. 199[?] Chrzanowska[?].
+Urzędnik (kol. 5): Naftali Goldberg, szkolnik w Tarnowie (podpis).
+Świadkowie (kol. 6): Moses Neugasser, sługa bożniczy w Tarnowie; Meyer Arnd, kantor w Tarnowie
+  (podpisy). Obie kopie zgodne.
+Uwaga (kol. 7): metryka urodzenia narzeczonego: Tom 3, str. 81, poz. 48, wydana przez
+  prowadzącego metryki w Dębicy d. 15/6 1892 l. 56; „Jako ojciec narzeczonej zezwalam na
+  zawarcie małżeństwa tego” — podpis Chaim[?] Prokesch[?]; „potwierdzający Lewi Bild[?]”.
+Adnotacja późniejszą ręką w kratce daty: nazwisko narzeczonego jest błędne — „…a nie Ganz!”;
+  powołane pismo Województwa … z dn. 6/IV 1922, L. 1239/7/1983/25[?] i polecenie Starostwa
+  z 16/IV 1922 L. 16163/22. Lewa krawędź kratki uszkodzona — nazwisko poprawione NIEODCZYTANE.
+
+AKT 50 — data: … lipca 1892 (dzień zasłonięty uszkodzoną krawędzią; kopia niemiecka: 8 lipca) — Tarnów
+Pan młody: Szyache[?] Schitzel[?] (nad imieniem późniejszą ręką dopisane „Schitzel”), rodem
+  z Tarnowa, rzeźnik[?], zamieszkały w Tarnowie, wolny, lat 32, miesięcy 3; syn Lejby[?] Schitzla[?]
+  i Hesy[?] z domu Ostwassel[?], w Tarnowie.
+Panna młoda: Dwora Leisten[?], rodem z Tarnowa, wolna, lat 23, miesięcy 4; córka Hersza[?] Leistena[?]
+  i Lei[?] z domu Lindenbaum[?], w Tarnowie.
+Urzędnik (kol. 5): Naftali Goldberg, szkolnik w Tarnowie (podpis).
+Świadkowie (kol. 6): Moses Neugasser, sługa bożniczy w Tarnowie; Meyer Arnd, kantor w Tarnowie
+  (podpisy). Obie kopie zgodne.
+Uwaga (kol. 7): metryka urodzenia narzeczonego: Tom II, str. 20, poz. 149, z 1869 r., wydana
+  w Tarnowie 4/3 1892; zezwolenie ojca narzeczonej — podpis Hersch[?] Leisten[?];
+  „potwierdzający Lewi Bild[?]”.
+
+AKT 51 — data: … lipca 1892 (dzień zasłonięty uszkodzoną krawędzią; kopia niemiecka: 10 lipca) — Tarnów
+Pan młody: Szymon Weid[?], rodem z Tarnowa, rzeźnik, zamieszkały w Tarnowie pod L. 5 Pogonizdów[?],
+  wolny, lat 30; syn Hersza Weida, szynkarza, i Jory[?] z domu Polanecker[?], w Tarnowie.
+Panna młoda: Fajba[?] Anker[?], rodem z Tarnowa, wolna, lat 31, miesięcy 3; córka Abrahama
+  Ankera[?] i Rywki[?] z domu Tauberbaum[?], w Tarnowie.
+Urzędnik (kol. 5): Salomon Josef Herz (sygnatura „S.J.”), szkolnik w Tarnowie.
+Świadkowie (kol. 6): Lewi Bild, pisarz zbiorowy izr. w Tarnowie (niem.: „Gemeindeschreiber”);
+  Salomon Ehrenthal, nauczyciel w Tarnowie (niem.: „Lehrer in Tarnow”). Podpisy.
+  Obie kopie zgodne. (Wersja 1 miała tu omylnie parę z aktu 50.)
+Uwaga (kol. 7): uwolnienie od zapowiedzi małżeństwa, wydane z Kancelarii gminnej w Dąbrowie[?]
+  d. 4/9[?] 1892 (data niepewna — wcześniej czytana jako 8/2 i 8/9); … z powodu zaszłej … przeszkody … Dąbrowy[?] d. 7/6 1884 L. 580.
+
+AKT 52 — data: 10 lipca 1892 — miejsce: Tarnów
+Pan młody: Markus Herz, z i[mienia] Tuchwender[?], krawiec, zamieszkały w Tarnowie nr 16 Kawale,
+  wolny, lat 26; syn Mojżesza Tuchwendera[?], sługi bożniczego, i Chai[?] z domu Doer[?], w Tarnowie.
+Panna młoda: Chawa Weiss, rodem z Tarnowa, wolna, lat 25, miesięcy 1; córka Chaima Weissa,
+  szynkarza[?], i Margali[?] z domu Ellend[?], w Tarnowie nr 16 Kawale.
+Urzędnik (kol. 5): Chaskiel Ellend, szkolnik w Tarnowie (podpis). (Wersja 1 miała tu omylnie
+  Salomona Josefa Herz — to podpis z aktu 53.)
+Świadkowie (kol. 6): Moses Neugasser, sługa bożniczy w Tarnowie (niem.: „Synag. Diener”);
+  Jakób Apfelbaum, nauczyciel prywatny w Tarnowie (niem.: „Privatlehrer”). Podpisy.
+  Obie kopie zgodne.
+Uwaga (kol. 7): PUSTA — kratka bez wpisu, sprawdzona w powiększeniu na obu skanach.
+  [POPRAWKA 29 XII: wersja 2 podawała tu błędnie, że wpis istnieje. Wpis o metryce należy
+  do aktu 53, nie 52.]
+
+AKT 53 — data: 5[?] lipca 1892 — miejsce: Tarnów
+Pan młody: Józef Nehause[?], rodem z Rzepiennika Strzyżewskiego[?], posesor[?], wolny, lat 26;
+  syn Izaka[?] Nehause[?] i Jory[?] z domu …[?].
+Panna młoda: Szywa[?] Pelikan[?], rodem z Tarnowa, wolna.
+Urzędnik (kol. 5): Salomon Josef Herz (sygnatura „S.J.”), szkolnik w Tarnowie.
+  Nad podpisem notatka ołówkiem „№ 412/ 931[?]”.
+Świadkowie (kol. 6): Moses Lewkowicz[?] (niem.: „Lejowich[?]”), kantor bożniczy w Tarnowie;
+  Moses Neugasser, sługa bożniczy w Tarnowie. Podpisy. Obie kopie zgodne co do nazwisk,
+  różnica tylko w pisowni (cz / ch). Pod podpisem Neugassera notatka ołówkiem „21/12 913”.
+  (Wersja 1 miała tu omylnie parę z aktu 52.)
+Uwaga (kol. 7): „Metryka urodz. narzeczonej Tom III[?], 1866, akt 19, poz. 145, wydana przez
+  prowadzącego metryki w Rzeszowie[?] dn. 4/5 1892 l. 12”; „Jako ojciec narzeczonej zezwalam
+  na zawarcie małżeństwa tego” — podpis „Baruch Pelikan”; „potwierdzający Lewi Bild”.
+  (Wersja 1 podawała „pusta” — to dotyczy aktu 54.)
+
+AKT 54 — data: 27 lipca 1892 — miejsce: Tarnów
+Pan młody: Szymon Dawid Osterweil[?], rodem z Tarnowa, krawiec, zamieszkały w Tarnowie pod L. 7
+  miasto, wolny, lat 46; syn Chaima[?] Hersza Oster[weila?] i Fejgi[?] z domu Rotzner[?],
+  w Tarnowie.
+Panna młoda: kratka narzeczonej nieczytelna na skanie p005 (uszkodzona krawędź); z drugiej kopii
+  (jedn. 5832175, skan 191): Beila[?] Krebs[?], rodem w Tuchowie, córka Mojżesza Krebsa[?],
+  kupca w Tuchowie.
+Urzędnik (kol. 5): Chaskiel Ellend, szkolnik w Tarnowie (podpis).
+Świadkowie (kol. 6): Lewi Bild, pisarz zbiorowy izr. w Tarnowie; Salomon Ehrenthal, nauczyciel
+  w Tarnowie (podpisy). Obie kopie zgodne.
+Uwaga (kol. 7): kratka pusta.
+
+====================================================================
+ROZBIEŻNOŚCI MIĘDZY KOPIAMI (polska p005 / niemiecka skan 191)
+1. Żadna z par narzeczonych nie różni się między kopiami co do nazwisk; różnice dotyczą
+   tylko pisowni i uzupełnień: akt 53 świadek „Lewkowicz” (polska) / „Lejowich[?]” (niemiecka).
+2. Daty: 49 — 27 czerwca w obu kopiach (zgodne). 53 — 5[?] lipca w obu kopiach (ten sam glif).
+   50 i 51 — dzień zasłonięty w kopii polskiej, kopia niemiecka: 8 i 10 lipca.
+3. Akt 49 — kopia niemiecka nie podaje numeru domu narzeczonej (polska: L. 199[?] Chrzanowska[?]).
+4. Akt 53 — imiona rodziców narzeczonej tylko w kopii niemieckiej (Baruch[?] Pelikan, Chawa[?]).
+5. Kolumna „Anmerkung” kopii niemieckiej jest krótsza niż polska „Uwaga”; przy aktach 49–50
+   podaje tylko „Urkund vom Geburts…[?] 1892 … in Tarnów”, więc nie zastępuje polskiej kolumny 7.
+
+Linki: kopia polska p005 —
+https://photos.szukajwarchiwach.gov.pl/52554279c67b984fb8ea6ddf27ce9991445b44cade73a9740a26eb637df9bba2_max
+kopia niemiecka skan 191 (s. 360) —
+https://photos.szukajwarchiwach.gov.pl/bc7f535117a6ffa8d24bdf4e396a825fc6d7a919ecce9edbe8aa853bbb4d25f8_max
+
+====================================================================
+DO SPRAWDZENIA
+1. Akt 49: nazwisko narzeczonego — w księdze dopisek, że jest błędne („…a nie Ganz!”), poprawka
+   nieczytelna pod uszkodzoną krawędzią; nazwisko narzeczonej Grobisch[?]; „handlarz gołębiami”[?];
+   numer domu „199 Chrzanowska”[?]; podpis ojca narzeczonej (Chaim[?] Prokesch[?]) nie zgadza się
+   z imieniem ojca w kratce (Mojżesz Grobisch[?]) — tak w księdze.
+2. Akt 50: dzień miesiąca w kopii polskiej nieczytelny (kopia niemiecka: 8 lipca); Szyache[?]
+   Schitzel[?]; zawód rzeźnik[?]; Ostwassel[?].
+3. Akt 51: dzień miesiąca w kopii polskiej nieczytelny (kopia niemiecka: 10 lipca); Weid[?];
+   „pod L. 5 Pogonizdów”[?]; Jora[?] Polanecker[?]; Fajba[?] Anker[?]; Rywka[?] Tauberbaum[?];
+   pełny odczyt Uwagi (nazwa parafii i numer).
+4. Akt 52: Uwaga PUSTA — potwierdzone 29 XII (nie ma tam wpisu); „z i[mienia] Tuchwender”[?] — narzeczony pisany „Markus Herz”, ojciec „Mojżesz
+   Tuchwender”; Chaja[?] Doer[?]; zawód ojca panny młodej (szynkarz[?]); Margala[?] Ellend[?];
+   pełny odczyt kolumny 7.
+5. Akt 53: glif dnia (5[?]); nazwisko Nehause[?]; miejsce „Rzepiennik Strzyżewski”[?]; zawód
+   „posesor”[?]; imię ojca Izak[?]; imię matki Jora[?] i jej nazwisko rodowe — nieczytelne;
+   pełny odczyt kolumny 7.
+6. Akt 54: nazwisko Osterweil[?]; imię ojca „Chaim[?] Hersz”; Fejga[?] Rotzner[?]; kratka
+   narzeczonej nieczytelna w p005 (kopia niemiecka: Beila[?] Krebs[?] z Tuchowa).
+7. Wszystkie akty: kolumny 5 i 6 są podpisane.
