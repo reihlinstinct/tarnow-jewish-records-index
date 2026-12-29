@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/cf1e8392fb3ca1ed88b1aaeddb17b01
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: N, O
 years: 1868-1957
-verification: second pass redone 29.12.2026 (v crops both pages, row by row; 2 rows changed)
+verification: second pass redone 29.12.2026 (v crops both pages row by row + act-column re-check in aligned bands; 7 rows with corrected act numbers on page 86, plus 2 name corrections on page 86 — Lp. 3, Lp. 5 — 9 rows changed in total)
 ---
 
 # Skorowidz alfabetyczny, skan 45, strony 85–86 (folio 78–79)
@@ -81,3 +81,4 @@ Lp. od 1, wpisy z 14.06.1996 (Lp. 1) i 17.06.1996 (Lp. 4). Lp. 1–7 w kolumnie 
 - Nazwiska Ochwet / Ochwat / Okhwet zapisane niejednolicie; zachowano zapis z każdego wiersza.
 - Lp. 20 (Orgler Mats) ma numer 99/1957, czyli rok późniejszy niż zakres ksiąg urodzeń 1866–1952; numer przepisany bez poprawiania, oznaczony [?].
 - Drugi przebieg (kadry v/045*) wykonany; poprawiono kadrowanie prawej strony i potwierdzono numery aktów Lp. 1–20. Przy powtórnym przebiegu (29.12.2026) poprawiono imię Lp. 3 z „Jabra” na „Dobra” i Lp. 5 z „Feige” na „Feiga”; sprawdzono też dolną połowę lewej strony — pusta, żadnych wierszy nie pominięto.
+- Przy ponownym odczycie kolumny aktów (29.12.2026, pasma z Lp. + nazwiskiem + aktem, 330%) poprawiono 7 numerów na stronie 86: Lp. 9 „29/1882/B” → „69/1882/B”; Lp. 10 „32/1884/B” → „52/1884/B”; Lp. 11 „38/1885/B” → „58/1885/B”; Lp. 12 „14/1887/B” → „44/1887/B”; Lp. 13 „31/1896/E nad 31/1896/B” → „34/1916/E nad 34/1916/B”; Lp. 14 „3/1916/E nad 3/1916/B” → „3/1918/E nad 3/1918/B”; Lp. 15 „5/1916/E nad 5/1916/B” → „5/1918/E nad 5/1918/B”. Każdy wiersz odczytany ponownie w paśmie obejmującym Lp., nazwisko i numer aktu, więc przyporządkowanie wierszy jest pewne.
