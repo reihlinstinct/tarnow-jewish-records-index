@@ -12,14 +12,10 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/2a442d7d019bc11632d461d920492e5
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1866-1871
-verification: first reading only, recheck pending
+verification: second pass redone 29.12.2026 (v crops both pages + 250% zoom on the U column; 1 row changed)
 ---
 
 # Skorowidz alfabetyczny, skan 48, strona 92 (folio 83)
-
-> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
-> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
-> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Skan 48](https://photos.szukajwarchiwach.gov.pl/2a442d7d019bc11632d461d920492e507e3b601a860205fc049b659e9ab3b6db_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -40,7 +36,7 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 14.06.1996. Wszystkie nu
 | 3 | -"- | Reinhold Malcke | 8/1866/A | | | |
 | 4 | -"- | Rabby Josef | 15/1866/A | | | |
 | 5 | -"- | Rosner Josef | 18/1866/A | | | |
-| 6 | -"- | Rosner Salamon | 40/1866/A | | | |
+| 6 | -"- | Rosner Salamon | 10/1866/A | | | |
 | 7 | -"- | Reichman Itte | 24/1867/A | | | |
 | 8 | -"- | Rykal Leie [?] | 32/1867/A | | | |
 | 9 | -"- | Rabby Jertel [?] | 29/1868/A | | | |
@@ -66,4 +62,4 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 14.06.1996. Wszystkie nu
 - Strona 92 otwiera literę R; wszystkie 25 wpisów to urodzenia z księgi A, lata 1866–1871.
 - Brak adnotacji w kolumnie Uwagi na tej stronie.
 - Formy nazwiska Rabby / Rabi / Raby oraz Resler / Rosler występują obocznie; zachowano zapis z każdego wiersza.
-- Drugi przebieg (kadry v/048*) wykonany przy powiększeniu 2,4x.
+- Drugi przebieg (kadry v/048*) wykonany przy powiększeniu 2,4x. Przy powtórnym przebiegu (29.12.2026) sprawdzono całą stronę 92 wiersz po wierszu (lewa strona skanu: bez wpisów, tylko przebicia) i poprawiono jeden numer: Lp. 6 „40/1866/A” → „10/1866/A”. Pozostałe 24 wiersze bez zmian.

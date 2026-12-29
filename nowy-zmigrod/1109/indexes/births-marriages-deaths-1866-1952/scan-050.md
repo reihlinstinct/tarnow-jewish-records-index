@@ -12,14 +12,10 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/9b1a3c939aa0d7927c10c1d0cac3de4
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1884-1929
-verification: first reading only, recheck pending
+verification: second pass redone 29.12.2026 (v crops both pages + 600% zoom on Lp. 92; 1 row changed)
 ---
 
 # Skorowidz alfabetyczny, skan 50, strony 95–96 (folio 86–87)
-
-> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
-> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
-> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Zdjęcie jednostki](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -49,7 +45,7 @@ Uwaga o numeracji: strona zaczyna się od Lp. 76, nie od 51 — numery 51–75 n
 | 89 | -"- | Roth Laie | 29/1889/B | | | |
 | 90 | -"- | Rettig Marcus | 48/1889/B | | | |
 | 91 | -"- | Rosner Lazar | 71/1889/B | | | |
-| 92 | -"- | Reichmann Bernhard | 7/1894/E nad 7/1894/C | | | zobacz |
+| 92 | -"- | Reichmann Bernhard | 1/1874/E nad 1/1874/C | | | napis nieczytelny: „nówień Bagaciel” [?] |
 | 93 | -"- | Rosner Samuel | 4/1895/C | | | |
 | 94 | -"- | Rosenham Szymon | 6/1898/C | | | |
 | 95 | -"- | Rosenham Sara | 2/1896/E | | | |
@@ -96,8 +92,9 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 20.06.1996. Przeważnie 
 - Obie strony to litera R i wyłącznie urodzenia; strona 95 kończy księgę B i przechodzi w E/C, strona 96 to niemal same numery podwójne E nad B.
 - Lp. 2 (Rosenhan Regina) ma w Uwagach „c.d. na luźnej karcie” — ciąg dalszy wpisu znajduje się na luźnej karcie dołączonej do księgi.
 - Lp. 20 ma w Uwagach dopisek o depozycie („3/1929 depozyt DEPINY”).
-- Lp. 92 ma w Uwagach odesłanie „zobacz”.
+- Lp. 92 ma w Uwagach dopisek, którego nie udało się odczytać: „nówień Bagaciel” [?] (może nazwa osobowa lub miejscowa).
 - Adnotacje w polu nazwiska: Lp. 84 „(bezimienne)”, Lp. 80 i 85 „Rabi (nazy) ...”, Lp. 20 „(stary)”.
 - Lp. 6 zapisano z „vel”: „Rubin vel Wiener Jakob”.
 - Formy Rosenhan / Rosenham / Rosenhin oraz Reich / Reichman / Reichmann występują obocznie; zachowano zapis z każdego wiersza.
 - Drugi przebieg (kadry v/050*) wykonany przy powiększeniu 2,4x.
+- Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i poprawiono jeden wiersz: Lp. 92 „7/1894/E nad 7/1894/C” → „1/1874/E nad 1/1874/C” (przy 600% powiększeniu cyfra to 1, a rok 1874, nie 1894; pasuje do uwagi z frontmatteru o 1–8 aktach rocznie w latach 1874–1875). Uwagę Lp. 92 odczytano jako nieczytelną (poprzednio wpisano błędnie „zobacz”). Pozostałe 49 wierszy bez zmian.
