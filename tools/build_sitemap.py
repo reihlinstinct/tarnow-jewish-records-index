@@ -5,6 +5,11 @@ jekyll-sitemap publishes one file. At about 19.5k URLs that file is roughly
 2.5 MB and Search Console reports it as unreadable, so the site ships a sitemap
 index with children that stay well under a megabyte each.
 
+The index and every child live in the sitemap/ directory, so the repository
+root carries no XML at all (tools/check_root_layout.py enforces that). Search
+Console submits https://<baseurl>/sitemap/sitemap.xml; a sitemap index may list
+files in a subdirectory of the same site.
+
 The URL list is enumerated from the repository tree with the rules Jekyll
 applies when it builds this site:
 
@@ -23,6 +28,7 @@ import sys
 import xml.sax.saxutils as sax
 
 MAX_URLS_PER_CHILD = 4000
+SITEMAP_DIR = 'sitemap'
 INDEX_NAME = 'sitemap.xml'
 CHILD_PREFIX = 'sitemap-'
 
@@ -100,7 +106,9 @@ def write_children(root, urls, base):
                 body.append('    <loc>' + sax.escape(url) + '</loc>')
                 body.append('  </url>')
             body.append('</urlset>')
-            (root / filename).write_text('\n'.join(body) + '\n', encoding='utf-8')
+            target = root / SITEMAP_DIR / filename
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text('\n'.join(body) + '\n', encoding='utf-8')
             written.append((filename, len(piece)))
     return written
 
@@ -110,16 +118,26 @@ def write_index(root, children, base):
             '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for filename, _ in children:
         body.append('  <sitemap>')
-        body.append('    <loc>' + sax.escape(base + '/' + filename) + '</loc>')
+        body.append('    <loc>' + sax.escape(base + '/' + SITEMAP_DIR + '/' + filename) + '</loc>')
         body.append('  </sitemap>')
     body.append('</sitemapindex>')
-    (root / INDEX_NAME).write_text('\n'.join(body) + '\n', encoding='utf-8')
+    target = root / SITEMAP_DIR / INDEX_NAME
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text('\n'.join(body) + '\n', encoding='utf-8')
 
 
 def prune(root, children):
+    """Delete stale child files and any XML left at the repository root.
+
+    The root used to hold the index and the children; a branch that predates the
+    move would put them back, so the root copies are removed here as well.
+    """
     keep = {INDEX_NAME} | {name for name, _ in children}
-    for path in root.glob(CHILD_PREFIX + '*.xml'):
+    for path in (root / SITEMAP_DIR).glob(CHILD_PREFIX + '*.xml'):
         if path.name not in keep:
+            path.unlink()
+    for path in list(root.glob(CHILD_PREFIX + '*.xml')) + [root / INDEX_NAME]:
+        if path.exists():
             path.unlink()
 
 
