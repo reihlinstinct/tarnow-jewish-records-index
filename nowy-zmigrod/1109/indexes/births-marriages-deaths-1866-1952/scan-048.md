@@ -1,0 +1,65 @@
+---
+archive: Archiwum Państwowe w Rzeszowie, Oddział w Sanoku
+zespol: 60/1109/0
+sygnatura: 60/1109/0/-/3
+unit: 22557766
+book: Skorowidz alfabetyczny do ksiąg urodzeń, małżeństw i zgonów 1866–1952
+pages: 91-92
+book_folio: 82v, 83
+page_number_as_written: "brak / 83 (111 przekreślone)"
+scan: 48
+scan_url: https://photos.szukajwarchiwach.gov.pl/2a442d7d019bc11632d461d920492e507e3b601a860205fc049b659e9ab3b6db_max
+unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
+letters: R
+years: 1866-1871
+verification: second pass done (v crops)
+---
+
+# Skorowidz alfabetyczny, skan 48, strona 92 (folio 83)
+
+[Skan 48](https://photos.szukajwarchiwach.gov.pl/2a442d7d019bc11632d461d920492e507e3b601a860205fc049b659e9ab3b6db_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
+
+Numeracja robocza (kolejność skanów). Lewa strona skanu to odwrocie folio 82 — bez wpisów, widoczne tylko przebicia pisma. Prawa strona to folio „83” z przekreśloną liczbą „111”. U dołu skanu znak wodny „Archiwum Państwowe w Rzeszowie”.
+
+## Strona 91 — odwrocie folio 82
+
+Strona bez wpisów.
+
+## Strona 92 — litera R
+
+Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 14.06.1996. Wszystkie numery z literą księgi A. Poniżej Lp. 25 strona pusta.
+
+| Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
+|---|---|---|---|---|---|---|
+| 1 | 14.06.1996 | Rosner Feige | 5/1866/A | | | |
+| 2 | -"- | Rabby Hersch | 6/1866/A | | | |
+| 3 | -"- | Reinhold Malcke | 8/1866/A | | | |
+| 4 | -"- | Rabby Josef | 15/1866/A | | | |
+| 5 | -"- | Rosner Josef | 18/1866/A | | | |
+| 6 | -"- | Rosner Salamon | 40/1866/A | | | |
+| 7 | -"- | Reichman Itte | 24/1867/A | | | |
+| 8 | -"- | Rykal Leie [?] | 32/1867/A | | | |
+| 9 | -"- | Rabby Jertel [?] | 29/1868/A | | | |
+| 10 | -"- | Rattenberg Aron | 46/1868/A | | | |
+| 11 | -"- | Rosem Dwore [?] | 42/1868/A | | | |
+| 12 | -"- | Rendel Bendel | 4/1869/A | | | |
+| 13 | -"- | Rizy Perl [?] | 25/1869/A | | | |
+| 14 | -"- | Reichman Niftaly | 38/1869/A | | | |
+| 15 | -"- | Rosner Moses Kelman | 11/1870/A | | | |
+| 16 | -"- | Raut Rachel [?] | 12/1870/A | | | |
+| 17 | -"- | Rychel Riwka | 16/1870/A | | | |
+| 18 | -"- | Reichman Jacob | 25/1870/A | | | |
+| 19 | -"- | Rabi Jacob Samuel | 32/1870/A | | | |
+| 20 | -"- | Resler Beile | 33/1870/A | | | |
+| 21 | -"- | Rosenthal Czarne | 35/1870/A | | | |
+| 22 | -"- | Roth Abraham | 36/1870/A | | | |
+| 23 | -"- | Rosner Kendel | 39/1870/A | | | |
+| 24 | -"- | Resler Zeme Leie [?] | 5/1871/A | | | |
+| 25 | -"- | Rosenblath Jachad [?] | 9/1871/A | | | |
+
+## Uwagi
+
+- Strona 92 otwiera literę R; wszystkie 25 wpisów to urodzenia z księgi A, lata 1866–1871.
+- Brak adnotacji w kolumnie Uwagi na tej stronie.
+- Formy nazwiska Rabby / Rabi / Raby oraz Resler / Rosler występują obocznie; zachowano zapis z każdego wiersza.
+- Drugi przebieg (kadry v/048*) wykonany przy powiększeniu 2,4x.
