@@ -1,0 +1,75 @@
+---
+archive: Archiwum Państwowe w Rzeszowie, Oddział w Sanoku
+zespol: 60/1109/0
+sygnatura: 60/1109/0/-/3
+unit: 22557766
+book: Skorowidz alfabetyczny do ksiąg urodzeń, małżeństw i zgonów 1866–1952
+pages: 89-90
+book_folio: 81-82
+page_number_as_written: "81 (110) / 82 (113 przekreślone)"
+scan: 47
+scan_url: https://photos.szukajwarchiwach.gov.pl/ab312b60c80144f9758293756a506c26ea901652fc7f0239810c85805ffd54a1_max
+unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
+letters: P
+years: 1901-1947
+verification: second pass done (v crops)
+---
+
+# Skorowidz alfabetyczny, skan 47, strony 89–90 (folio 81–82)
+
+[Skan 47](https://photos.szukajwarchiwach.gov.pl/ab312b60c80144f9758293756a506c26ea901652fc7f0239810c85805ffd54a1_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
+
+Numeracja robocza (kolejność skanów). Na stronach odręczne numery: folio „81” z liczbą „110”, folio „82” z przekreśloną liczbą „113”. U dołu skanu widoczny znak wodny „Archiwum Państwowe w Rzeszowie”.
+
+## Strona 89 — litera P (ciąg dalszy)
+
+Lp. 26–50, wpisy z 24.06.1996. Lp. 26–43 w kolumnie U (urodzenia), Lp. 44–50 w kolumnie M (małżeństwa). Od Lp. 30 numeracja podwójna: górny numer z literą E, dolny przekreślony z literą B.
+
+| Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
+|---|---|---|---|---|---|---|
+| 26 | 24.06.1996 | Pufeles Leje [?] | 1/1901/E | | | |
+| 27 | -"- | Pufeles Icek | 1/1909/E | | | |
+| 28 | -"- | Pufeles Sima | 1/1911/E | | | |
+| 29 | -"- | Pufeles Sara | 1/1913/E | | | |
+| 30 | -"- | Pfeffer Leizer | 15/1919/E nad 15/1919/B | | | |
+| 31 | -"- | Pfeffer Oziasz [?] | 23/1922/E nad 23/1922/B | | | |
+| 32 | -"- | Parnes Golde | 27/1922/E nad 27/1922/B | | | |
+| 33 | -"- | Pfeffer Malka | 9/1923/E nad 9/1923/B | | | |
+| 34 | -"- | Pfeffer Estera | 11/1923/E nad 11/1923/B | | | |
+| 35 | -"- | Pfeffer Chaja | 4/1925/E nad 4/1925/B | | | |
+| 36 | -"- | Zuderbautel Moses [?] | 24/1928/E nad 24/1928/B | | | |
+| 37 | -"- | Pfeffer Rachela | 25/1929/E nad 25/1929/B | | | |
+| 38 | -"- | Peller Wolf | 15/1931/E nad 15/1931/B | | | |
+| 39 | -"- | Parnes Serka | 16/1931/E nad 16/1931/B | | | |
+| 40 | -"- | Parnes Estera | 5/1936/E nad 5/1936/B | | | |
+| 41 | -"- | Potocki Rachela | 6/1947/B [?] | | | |
+| 42 | -"- | Plattner Hela | 9/1941/B | | | |
+| 43 | -"- | Pinkas Simcha | 4/1942/B | | | |
+| 44 | -"- | Pinsker Rosa | | 1/1930 | | |
+| 45 | -"- | Pinczowski Majer | | 2/1931 | | |
+| 46 | -"- | Petranker Eliasz | | 9/1939 | | |
+| 47 | -"- | Peneik Hania [?] | | 1/1920 | | |
+| 48 | -"- | Parnes Nuta | | 6/1932 | | |
+| 49 | -"- | Popper Beniamin | | 6/1934 | | |
+| 50 | -"- | Zudersztel Izrael [?] | | 7/1937 | | |
+
+## Strona 90 — litera P (koniec)
+
+Pięć wpisów z 25.06.1996; numeracja Lp. niewidoczna w kadrze (kolumna Lp. ucięta przy grzbiecie), w księdze kolejne numery 1–5. Lp. 1–3 w kolumnie M, Lp. 4–5 w kolumnie Z. Przy Lp. 2 i 3 zamiast imienia adnotacja o stanie wpisu.
+
+| Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
+|---|---|---|---|---|---|---|
+| 1 | 25.06.1996 | Pakula Sara | | 4/1932 | | |
+| 2 | -"- | Pfefer (imię zmienione) | | 1/1936 | | |
+| 3 | -"- | Priwiz (imię zniszczone) [?] | | 3/1936 | | |
+| 4 | -"- | Peller Rywka | | | 5/1909 | |
+| 5 | -"- | Pestrong Józef [?] | | | 1/1923 | |
+
+## Uwagi
+
+- Strona 89 kontynuuje literę P (Lp. 26–50): urodzenia do Lp. 43, małżeństwa od Lp. 44.
+- Strona 90 zamyka literę P pięcioma wpisami; dalej strona pusta (widoczne tylko przebicia pisma).
+- Lp. 2 i 3 na stronie 90 mają w miejscu imienia adnotacje: „(imię zmienione)” i „(imię zniszczone)” — zachowano je w polu nazwiska i imienia tak, jak stoją w księdze.
+- Lp. 41: numer roku niepewny (1947 lub 1941), oznaczony [?].
+- Nazwiska Pfeffer / Pfefer / Peffer oraz Parnes / Pasternak-Pastrog zapisane obocznie; zachowano zapis z każdego wiersza.
+- Drugi przebieg (kadry v/047*) wykonany przy powiększeniu 2,4x.
