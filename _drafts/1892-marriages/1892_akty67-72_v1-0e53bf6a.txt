@@ -1,0 +1,245 @@
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+Skan 8 (p008) — akty 67–72
+WERSJA 1 (29 XII) — pierwsze pełne zestawienie, z porównaniem obu kopii księgi.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska: jedn. 5832176, skan 8 (p008), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/3e128029f1ba9ef461b45d37536043cbc51532b6abceb418304d86e9c3106970_max
+  kopia niemiecka: jedn. 5832175 (dawna „jedn. 30”), skan 194, s. 366:
+    https://photos.szukajwarchiwach.gov.pl/610935bee817870fdc358f08dcb52c2cf7ed39ab70034ba64fad2b5397a87259_max
+
+UWAGI O SKANACH I RĘCE
+Skan 8 jednostki 5832176 (3500×3184) to strona polska, ta sama ręka co akty 61–66.
+Skan 194 jednostki 5832175 (3500×2963) to ta sama strona w kopii niemieckiej; jest wyraźniejsza
+w kolumnach osobowych, ale ma inny układ: kolumna „Anmerkung” zawiera tam formułę poświadczenia
+z nazwiskiem urzędnika, a nie spis dokumentów, więc kolumny Uwaga nie da się nią sprawdzić.
+W tej jednostce numery aktów są w kolumnie „Nro” kopii niemieckiej — na skanie polskim kolumna
+numerów (x40–300) jest pusta, więc numeracja pochodzi z kopii niemieckiej.
+Kolumny: 4 = data zaślubin (dzień, miesiąc, rok, miejsce), 5 = podpis rejenta, 6 = świadkowie
+z podpisami i zajęciem, 7 = Uwaga (spis dokumentów / formuła zapowiedzi).
+W kolumnie 6 podpisy leżą ok. 90 px wyżej niż linie stołu — świadków przypisano do aktu po
+odczytaniu całej komórki, nie po linii wiersza.
+Formuła komórek (kopia polska):
+  młody: imię i nazwisko / „urodzony w <miejsce>, <zawód>” / „zamieszkały w <miejsce> pod L. <nr>” /
+         „syn <ojciec>, <zawód>, i <matka> z domu <nazwisko panieńskie>, w <miejsce>”
+  panna młoda: jak wyżej, z „córka …”.
+
+====================================================================
+AKT 67 — data: 9[?] września 1892 — miejsce: Tarnów
+Młody: Mosze Samuel Manne[?] (kopia niemiecka „Mosze Samuel Manne[?]”, dalsze warianty
+  odczytu: Mandel[?], Mannheim[?])
+  rodem w Tarnowie; zawód: pracownik od szczotek[?] (kopia niemiecka „Bürstenarbeiter[?]”,
+    kopia polska „…czelny” — może „czeladnik”)
+  zamieszkały w Tarnowie
+  syn Menachema[?] Manne[?] i Beili[?] Rachel[?], w Tarnowie
+  wiek: 31[?] lat; stan: nieodczytany
+Panna młoda: Chaja (Chaje) Grünberger
+  rodem w Tarnowie
+  córka Wolfa[?] Grünbergera, kramarza[?]/handlarza[?] w Tarnowie, i Beili[?] Schlanger[?],
+    mieszkającej w Tarnowie
+  wiek: nieodczytany; stan: nieodczytany
+Rejent (kol. 5): Chaskiel Ellend, szkolnik w Tarnowie (podpis + zapis)
+Świadkowie (kol. 6):
+  Josef Zimel[?] (możliwe „Zinnel”), pisarz w Tarnowie[?] (zajęcie nieczytelne, może
+    „Gerichtsbote[?]” = woźny sądowy)
+  Lewi Bild, pisarz powiatowy tarnowski
+Uwaga (kol. 7): wpis ręczny, trzy linie:
+  „…[po]świadczenia małże[ństwa],”
+  „…osoby z … [parafial]nego[?] …”
+  „…zabezpieczonem[?] D. 23/10 18?4[?]”   <— rok niepewny: 1892 czy 1894
+  dolna część komórki pusta
+  RÓŻNICA KOPII: kopia niemiecka (kol. „Anmerkung”) PUSTA — wpis jest tylko w kopii polskiej.
+
+====================================================================
+AKT 68 — data: 8 września 1892 — miejsce: Tarnów
+Młody: Mosiek[?] Bell[?] (kopia niemiecka „Moses Bell[?]”; możliwe Beli/Bett)
+  rodem w Dębicy (nie w Tarnowie — zgodne w obu kopiach)
+  czeladnik krawiecki[?] (kopia niemiecka „Fleischhauer[?]” = rzeźnik — kopia polska wyraźniejsza)
+  zamieszkały w Dębicy
+  syn Mojżesza[?] Bella[?] i Braine[?] z Neumark[ów], w Dębicy
+  wiek: 22[?] lata 10[?] miesięcy; stan: wolny[?]
+Panna młoda: Chawa Rechel[?] Schiley[?]
+  rodem w Tarnowie
+  córka Wigdora[?] … (zawód nieczytelny, może „masarz[?]”) i Sary Fejgi[?] Cukalowej[?],
+    w Tarnowie pod L. 41[?]
+  wiek: 24 lata; stan: wolna
+Rejent (kol. 5): duży podpis „Naftali[?] Goldberg[?]”; pod nim „X.J.[?] Matthias[?] Goldberg[?],
+  mieszkaniec w Tarnowie” (kopia niemiecka potwierdza „Matthias Goldberg”); u dołu ołówkiem „4/1 916[?]”
+Świadkowie (kol. 6):
+  Mendel Miller, sługa sklepu w Tarnowie
+  Moses Neugasser, sługa bóżniczy w Tarnowie
+  (kopia niemiecka daje przy pierwszym świadku „Mendel Hildesheimer[?]” — konflikt odczytu;
+   kopia polska czytelna, w akcie 69 ten sam świadek jako „Mendel Miller”)
+Uwaga (kol. 7): formuła poświadczenia zapowiedzi, odczyt częściowy (drugie przejście):
+  „…[małżeństw]a aktu[?] …”
+  „z d. 1869 poz. 44 i …”
+  „…aktu małżeństwa …”
+  „1892 L. 16.”
+  „…[ś]wiadectwo[?] …”
+  „…urodzenia[?] i przyjęcia[?] …”
+  „…[wyciąg] metryki chrztu[?] …”
+  „…wystawiony[?] … przez[?] …”
+  „…w Dębicy d. 24/7[?]”
+  „…szych[?] zapowiedzi[?] …”
+  „…ogłoszonych[?] …”
+  „…znych[?] z e. M[iasta] Tarnowa[?]”
+  „…d. 28/7 892”
+  „…razem[?] poświadcza[?] …”
+  „Działo się[?] …”
+  podpisy: „Moses Be…[?]” (może „Moses Beer[?]” / „Moses Beck[?]”), niżej „Poświadczający[?] Lewi[?] Bil[d?]”
+  RÓŻNICA KOPII: kopia niemiecka (kol. „Anmerkung”) PUSTA.
+
+====================================================================
+AKT 69 — data: 9 września 1892 — miejsce: Tarnów
+Młody: Leser[?] Salzberger[?] (kopia niemiecka „Leser Salzberger[?]”)
+  rodem w Tarnowie; zawód: „handlowy” / kopia niemiecka „Handelsgehilfe[?]” (pomocnik handlowy)
+  zamieszkały w Tarnowie pod L. 77[?]
+  ojciec: kopia polska „Mojżesz[?] Salzberger[?]” — kopia niemiecka „Heresch[?] Salke[?]”
+  matka: kopia polska „Rachela[?] z domu Reger[?]” — kopia niemiecka „Mera[?] geb. Treiger[?]”
+  wiek: 38[?] lat; stan: wolny[?]
+Panna młoda: Chana[?] Frajndel[?] z domu Holcman[?] (kopia niemiecka „…Scheindel[?] Nisha[?]”)
+  rodem w Tarnowie; zamieszkała w Tarnowie pod L. 89[?], Klasztorna[?]
+  córka Mojżesza Meichesa[?] i Chai[?] z domu Herz[?] (kopia niemiecka „Chaye geb. Hery[?]”)
+  wiek: 26[?] lat 7[?] miesięcy; stan: wolna
+Rejent (kol. 5): w komórce wpisane imię „Chaskiel A[?]”; podpis „Naftali Goldberg”,
+  pod nim „A.J. Matthias Goldberg, mieszkaniec w Tarnowie”
+Świadkowie (kol. 6):
+  Mendel Miller, sługa sklepu w Tarnowie
+  Eliasz Braunhofer[?], nauczyciel religijny[?] w Tarnowie
+Uwaga (kol. 7): PUSTA (obie połówki komórki sprawdzone)
+  RÓŻNICA KOPII: brak — kopia niemiecka („Anmerkung”) także pusta.
+
+====================================================================
+AKT 70 — data: 13 września 1892 — miejsce: Tarnów
+Młody: Israel Bert[?] (możliwe „Berl[?]”; kopia niemiecka „Israel Bert[?]”)
+  rodem w Rzeszowie (obie kopie: „geb. Rzeszow”)
+  krawiec czeladnik[?] (kopia niemiecka „Kürschnermeister[?]” = mistrz kuśnierski)
+  zamieszkały w Rzeszowie
+  syn Dawida[?] Berta[?], krawca[?] (kopia niemiecka „Kurschnermeister[?]”), i Ewy[?] z domu
+    Sobel[?], w Rzeszowie (imię matki zgodne w obu kopiach)
+  wiek: 36[?] lat; stan: wolny[?]
+Panna młoda: Hena[?] Blaslicht[?] (obie kopie zgodne)
+  rodem w Tarnowie; zamieszkała w Tarnowie
+  córka Herza[?] (kopia niemiecka „Hersch”) Blaslichta, sługi bóżniczego[?], i Melki[?]/Malki[?]
+    z domu Glauber[?] (kopia niemiecka „…alka[?] geb. Lauber[?]”)
+  wiek: 25 lat 10 miesięcy; stan: wolna
+Rejent (kol. 5): Salomon Josef Herz, mieszkaniec w Tarnowie (podpis + zapis)
+Świadkowie (kol. 6):
+  Henoch Glasscher[?], pracujący[?] w Tarnowie
+  Jakob Rosenbluth[?], nauczyciel prywatny[?] w Tarnowie
+Uwaga (kol. 7): formuła poświadczenia zapowiedzi, odczyt częściowy (drugie przejście):
+  „…[Z]aświadcza się[?] …”
+  „…[zapowiedzi] najprzód[?] …”
+  „…przez[?] … w Tarnowie[?] …”
+  „…[Rozesłane?] … krakowskiego[?] …”
+  „…ogłoszonem[?] 224[?] …”
+  „…w tutejszej[?] …”
+  „…d. 16/9 1892.”
+  „…o zaś[?] …”
+  widoczne też daty: „28/9 1892 L. 487. 209[?]” i „29/8 1892 L. 87[?]”
+  Kopia niemiecka („Anmerkung”): nieodczytana dla tego aktu.
+
+====================================================================
+AKT 71 — data: 25 września 1892 — miejsce: Tarnów
+Młody: Naftali[?] Helner[?] (warianty: Heller[?], Helmer[?]; kopia niemiecka „Naftali Helner[?]”)
+  rodem w Tarnowie; krawiec czeladnik[?] (kopia niemiecka: „Handels…[?]”)
+  zamieszkały w Tarnowie pod L. 194[?]
+  ojciec: kopia polska „Abraham[?]” — kopia niemiecka „Israel[?] Helner[?], Kürschnermeister[?]
+    (mistrz kuśnierski) w Tarnowie”
+  matka: kopia polska „Rachela[?] z domu … i Genendel[?]” — kopia niemiecka „Genendel[?] Helner[?]”
+    (matka może mieć dwa imiona: Rachela Genendel)
+  wiek: 54 lata 4 miesiące; stan: wolny
+Panna młoda: Keila[?] Goldschein[?] / Goldstein[?] (kopia niemiecka „Kea[?] Goldstein[?]”)
+  rodem w Tarnowie
+  córka Lejby[?] Goldsteina[?], „…meister[?] in Rese…[?]” (zawód i miejsce nieczytelne)
+  matka: kopia polska „Fejga[?] z domu Merber[?]/Werber[?]” — kopia niemiecka nieczytelna
+  wiek: 54 lata (miesiące nieczytelne); stan: wdowa[?]
+  UWAGA: pan młody „wolny”, panna młoda „wdowa” — zapisane bez wyrównywania.
+Rejent (kol. 5): Salomon Josef Herz, mieszkaniec w Tarnowie (podpis + zapis)
+Świadkowie (kol. 6):
+  Lewi Bild, pisarz poboru[?] wiejskiego[?] w Tarnowie
+  Teodor Tisch, mieszkaniec w Tarnowie
+Uwaga (kol. 7): PUSTA (obie połówki komórki sprawdzone)
+  RÓŻNICA KOPII: brak — kopia niemiecka („Anmerkung”) także pusta.
+
+====================================================================
+AKT 72 — data: 28 września 1892 — miejsce: Tarnów
+Młody: Mortches[?] Mosze[?] Stoff (w obu kopiach pod imieniem stoją DWA wyrazy: pierwszy czyta
+  się „Mortches[?]”/„Mordches[?]”, drugi „Mosze[?]” lub „Mosler[?]”; niżej, w nowej linii,
+  nazwisko „Stoff”. Nie rozstrzygam, czy drugi wyraz to drugie imię, czy człon nazwiska —
+  patrz lista DO SPRAWDZENIA.)
+  rodem w Dąbrowie[?]; kupiec (kopia niemiecka „Kaufmann[?]”)
+  zamieszkały w Tarnowie pod L. 75[?], Zawale[?]
+  syn Abrahama Stoffa, kupca w Dąbrowie
+  matka: kopia polska „…i Hali[?] z domu Wicherem[?] Deichle[?], w Dąbrowie[?]” —
+    kopia niemiecka „Male[?] geb. Wicherem[?]”
+  wiek: 44 lata 6 miesięcy; stan: wolny
+Panna młoda: Dwora Tisch
+  rodem w Tarnowie
+  córka Eliasza[?] Tischa, kupca[?] (kopia niemiecka: „Kaufmann”; w polskiej po „kupca” stoi
+    nieczytelne słowo, być może „obrońcy[?]”) i Chany[?] Sary[?] Tisch z Dąbrowy[?]
+  wiek: 43 lata 1 miesiąc; stan: wolna
+Rejent (kol. 5): Salomon Josef Herz, mieszkaniec w Tarnowie (podpis + zapis);
+  pod spodem dopisek OŁÓWKIEM: „m. 23/8 9/10[?]”
+Świadkowie (kol. 6):
+  Lewi Bild, pisarz poboru[?] wiejskiego[?] w Tarnowie
+  Efraim[?] Tiefenbrun[?], obsługujący[?] w Tarnowie
+Uwaga (kol. 7): NIE PUSTA — formuła zapowiedzi/poświadczenia, odczyt częściowy:
+  „…małżeństwem[?] aktu[?] …”
+  „…[?]czonego[?] Tarnów[?] i akt. 9 …”
+  „…Tarnowie[?], nasze[?] … 9 poz. 16 …yła[?] …”
+  „…[?] … poświadcza[?] …”
+  „Dąbrowa[?] d. 5/9 1892 L. 44[?]”   <— dolna linia, „44” czytelne
+  dolna połowa komórki pusta
+  RÓŻNICA KOPII: kopia niemiecka (kol. „Anmerkung”, wiersz aktu 72) PUSTA — wpis jest tylko
+  w kopii polskiej. Zapisane jako rzeczywista różnica między egzemplarzami (linki obu skanów wyżej).
+
+====================================================================
+DO SPRAWDZENIA (akty 67–72)
+1. Akt 67, młody: nazwisko „Manne[?]” (warianty Mandel/Mannheim) i imię ojca „Menachem[?]”;
+   zawód młodego („Bürstenarbeiter[?]” vs polskie „…czelny”); wiek „31[?]” i stan — nieodczytane.
+2. Akt 67, panna młoda: wiek i stan nieodczytane; nazwisko panieńskie matki „Schlanger[?]”;
+   zawód ojca (kramarz/handlarz).
+3. Akt 67, Uwaga: rok w dacie „18?4[?]” (1892 czy 1894) i całe brzmienie trzech linii.
+4. Akt 68, młody: nazwisko „Bell[?]”; imię „Mosiek[?]”; zawód (krawiec vs Fleischhauer);
+   wiek „22[?] l. 10[?] m.”; imię ojca „Mojżesz[?]”; „Braine[?] z Neumark[ów]”.
+5. Akt 68, panna młoda: nazwisko „Schiley[?]”; imię ojca „Wigdor[?]” i jego zawód;
+   „Sara Fejga[?] Cukalowa[?]”; numer domu „41[?]”.
+6. Akt 68, świadek 1: konflikt „Mendel Miller” (kopia polska) vs „Mendel Hildesheimer[?]”
+   (kopia niemiecka) — rozstrzygnąć odczytem, nie wyborem.
+7. Akt 68, Uwaga: całe brzmienie formuły (odczyt częściowy, 16 linii) i nazwisko podpisującego
+   „Moses Be…[?]”; ołówek przy rejencie „4/1 916[?]”.
+8. Akt 69, młody: nazwisko „Salzberger[?]”, imię „Leser[?]”, wiek „38[?]”;
+   KONFLIKT kopii — ojciec „Mojżesz[?]” (PL) vs „Heresch[?] Salke[?]” (DE);
+   matka „Rachela[?] z domu Reger[?]” (PL) vs „Mera[?] geb. Treiger[?]” (DE).
+9. Akt 69, panna młoda: imię „Chana[?] Frajndel[?]” (PL) vs „Scheindel[?] Nisha[?]” (DE);
+   nazwisko „Holcman[?]”; ojciec „Mojżesz Meiches[?]”; matka „Chaja[?] z domu Herz[?]”;
+   numer domu „89[?]”, ulica „Klasztorna[?]”; wiek „26[?] l. 7[?] m.”.
+10. Akt 69, rejent: w komórce imię „Chaskiel A[?]” przy podpisie „Naftali Goldberg” — do
+    wyjaśnienia, czy to dwie osoby, czy zapis urzędnika i podpisującego.
+11. Akt 70, młody: nazwisko „Bert[?]”/„Berl[?]”; zawód (krawiec vs Kürschnermeister);
+    imię ojca „Dawid[?]”; wiek „36[?]”; stan „wolny[?]”.
+12. Akt 70, panna młoda: imię ojca „Herz[?]”/„Hersch”; matka „Melka[?]/Malka[?] z domu
+    Glauber[?]/Lauber[?]”; imię „Hena[?]”.
+13. Akt 70, świadek 1: nazwisko „Glasscher[?]”; zawód „pracujący[?]”.
+14. Akt 70, Uwaga: całe brzmienie formuły; liczby „224[?]”, „L. 487. 209[?]”, „L. 87[?]”;
+    kopia niemiecka („Anmerkung”) nieodczytana dla tego aktu.
+15. Akt 71, młody: nazwisko „Helner[?]” (Heller/Helmer); zawód wg kopii niemieckiej;
+    KONFLIKT kopii — ojciec „Abraham[?]” (PL) vs „Israel[?]” (DE);
+    matka „Rachela[?] … Genendel[?]” (PL) vs „Genendel[?]” (DE) — możliwe dwa imiona matki.
+16. Akt 71, panna młoda: nazwisko „Goldschein[?]”/„Goldstein[?]”; imię „Keila[?]”/„Kea[?]”;
+    zawód i miejsce ojca („…meister[?] in Rese…[?]”); matka „Fejga[?] z domu Merber[?]/Werber[?]”;
+    miesiące w wieku panny; potwierdzenie stanu „wdowa[?]”.
+17. Akt 71, świadek 1: „pisarz poboru[?] wiejskiego[?]” — brzmienie zajęcia.
+18. Akt 72, młody: DRUGI WYRAZ imienia — „Mosze[?]” czy „Mosler[?]”; w obu kopiach ten sam
+    układ dwóch wyrazów + „Stoff” w nowej linii. Nie zgadywać; do decyzji redaktora.
+19. Akt 72: miejsce urodzenia „Dąbrowa[?]” (w polskiej kopii dodatkowe słowo, może
+    „miasteczko[?]”); numer domu „75[?]”; matka „Hala[?]/Male[?] z domu Wicherem[?] Deichle[?]”;
+    zawód ojca panny („kupca[?]” + nieczytelne słowo, może „obrońcy[?]”); imiona matki panny
+    „Chana Sara[?]”; „z Dąbrowy[?]”; świadek 2 „Efraim[?] Tiefenbrun[?]”, zajęcie „obsługujący[?]”;
+    dopisek ołówkiem „m. 23/8 9/10[?]”.
+20. Akt 72, Uwaga: całe brzmienie formuły (5 linii) — czytelna tylko dolna linia
+    „Dąbrowa[?] d. 5/9 1892 L. 44[?]”; pozostałe linie wymagają dalszego odczytu.
+21. Akty 67, 68, 70, 72 — Uwaga: brzmienie urzędowe formuł podane fragmentarycznie.
+    Publikacja bez pełnego odczytu tych komórek jest niewskazana.

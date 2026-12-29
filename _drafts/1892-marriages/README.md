@@ -1,6 +1,8 @@
 # 1892 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1892 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832175), acts 1–66.
+Working drafts of the Tarnów 1892 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832175), acts 1–72.
+
+The folder holds acts 1-66 in the first delivered versions plus acts 67-72 (scan 8, `1892_akty67-72_v1-0e53bf6a.txt`), added 29 XII in the transcriber's first full version with the working-read disclaimer at the end of the file.
 
 **Status: unverified. Nothing in this folder is a published transcription.** The files are the transcriber's current versions, stored as delivered so they are not lost and so the work is in git. They have not been checked against the scans in a second independent pass, and several readings inside them are marked uncertain by the transcriber's own notation (`[?]`, `X[?]/Y[?]`, `…[?]`).
 
