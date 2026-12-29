@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/a26dace6ab1e5e21810339b80a5fd8b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: P
 years: 1867-1906
-verification: second pass redone 29.12.2026 (v crops row by row + full-page check; 7 rows changed: 4 name corrections and 3 act numbers, each act re-read at 1600% in a single-row crop)
+verification: second pass redone 29.12.2026 (v crops row by row + full-page check; 8 rows changed: 4 name corrections and 4 act numbers, each act re-read at 1600% in a single-row crop)
 ---
 
 # Skorowidz alfabetyczny, skan 46, strona 88 (folio 80)
@@ -57,7 +57,7 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 1–7) i
 | 18 | -"- | Pastrog Ester | 63/1884/B | | | |
 | 19 | -"- | Pastrog Sara | 8/1886/B | | | |
 | 20 | -"- | Pastrog Szyje | 13/1886/B | | | |
-| 21 | -"- | Pastrog Race [?] | 45/1889/B | | | |
+| 21 | -"- | Pastrog Race [?] | 55/1889/B | | | |
 | 22 | -"- | Peller Nachom [?] | 1/1892/E nad 1/1892/C | | | |
 | 23 | -"- | Peller Chaim | 1/1899/E | | | |
 | 24 | -"- | Peller Leor [?] | 3/1904/E | | | |
@@ -70,5 +70,5 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 1–7) i
 - Formy nazwiska Pastrog / Pastrong / Pitrag / Peutrak / Pasternak występują obocznie w kolejnych wierszach; każdy wiersz zachowuje własny zapis.
 - Lp. 22: numer podwójny, górny z literą E, dolny przekreślony z literą C.
 - Drugi przebieg (kadry v/046*) wykonany na powiększeniu 2,6x z szerszym kadrem obejmującym kolumnę nazwiska i numer aktu. Przy powtórnym przebiegu (29.12.2026) poprawiono cztery imiona: Lp. 1 „Leib” → „Lejb”, Lp. 2 „Jekob Jaak” → „Jekob Izaak”, Lp. 4 „Szene” → „Seme”, Lp. 5 „Marjera” → „Marjem”; lewa strona sprawdzona w całości — bez wpisów.
-- Przy ponownym odczycie kolumny aktów (29.12.2026) każdy numer aktu czytany osobno w kadrze 1600% obejmującym sam numer z rokiem: Lp. 6 „23/1871/A” → „23/1876/A” (ostatnia cyfra roku to 6, nie 1); Lp. 12 „85/1879/B” → „85/1877/B” (dwie siódemki); Lp. 17 „3/1884/B” → „35/1884/B” (numer dwucyfrowy). Wiersze 7, 8 i 10 potwierdzone: 23/1874/A, 30/1874/A, 15/1876/A.
+- Przy ponownym odczycie kolumny aktów (29.12.2026) każdy numer aktu czytany osobno w kadrze 1600% obejmującym sam numer z rokiem: Lp. 6 „23/1871/A” → „23/1876/A” (ostatnia cyfra roku to 6, nie 1); Lp. 12 „85/1879/B” → „85/1877/B” (dwie siódemki); Lp. 17 „3/1884/B” → „35/1884/B” (numer dwucyfrowy); Lp. 21 „45/1889/B” → „55/1889/B” (obie cyfry to „5”, potwierdzone w trzech niezależnych kadrach 1300–2000%). Wiersze 1–5, 7, 8, 10, 11, 18–20 i 22–25 potwierdzone bez zmian: 57/1867/A, 5/1868/A, 13/1868/A, 18/1869/A, 5/1870/A, 23/1874/A, 30/1874/A, 15/1876/A, 57/1877/B, 63/1884/B, 8/1886/B, 13/1886/B, 1/1892/E nad 1/1892/C, 1/1899/E, 3/1904/E, 1/1906/E.
 - Lp. 10: pierwsza cyfra numeru aktu niepewna — przy 1600% wygląda na „1” (zapis w pliku), ale możliwe też „9”; zostawiono zapis bez zmiany.
