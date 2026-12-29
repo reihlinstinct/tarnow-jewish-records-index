@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/06d4b77bf18301d804e83f5dd59ec1b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: M, N
 years: 1867-1935
-verification: second pass redone 29.12.2026 (v crops + targeted zooms; 2 rows changed)
+verification: second pass redone 29.12.2026 (v crops + targeted zooms; 3 rows changed; Lp. 10 act year re-read 1877 at 900% 29.12.2026)
 ---
 
 # Skorowidz alfabetyczny, skan 44, strony 83–84 (folio 76–77)
@@ -52,7 +52,7 @@ Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (Lp. 1–6) i z 22.06.199
 | 7 | 22.06.1996 | Nebel Chiel | 14/1872/A | | | |
 | 8 | -"- | Nebel Tewle | 30/1873/A | | | |
 | 9 | -"- | Nebel Rachel | 22/1877/B | | | |
-| 10 | -"- | Nebenzahl Josef Chaim | 30/1879/B | | | |
+| 10 | -"- | Nebenzahl Josef Chaim | 30/1877/B | | | |
 | 11 | -"- | Nebenzahl Dwine | 4/1880/B | | | |
 | 12 | -"- | Nebel Chaje | 5/1880/B | | | |
 | 13 | -"- | Nebenzahl Chaskel | 21/1882/B | | | |

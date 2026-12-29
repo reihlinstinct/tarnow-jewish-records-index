@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/ab312b60c80144f9758293756a506c2
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: P
 years: 1901-1947
-verification: second pass redone 29.12.2026 (v crops both pages + 240% zooms on the M column; 6 rows changed)
+verification: second pass redone 29.12.2026 (v crops both pages + 240% zooms on the M column; 7 rows changed; Lp. 3 surname re-read Prinz at 800% 29.12.2026)
 ---
 
 # Skorowidz alfabetyczny, skan 47, strony 89–90 (folio 81–82)
@@ -67,7 +67,7 @@ Pięć wpisów z 25.06.1996; numeracja Lp. niewidoczna w kadrze (kolumna Lp. uci
 |---|---|---|---|---|---|---|
 | 1 | 25.06.1996 | Pakula Sara | | 4/1932 | | |
 | 2 | -"- | Pfefer (imię zmienione) | | 1/1936 | | |
-| 3 | -"- | Priwiz (imię zniszczone) [?] | | 3/1936 | | |
+| 3 | -"- | Prinz (imię zniszczone) [?] | | 3/1936 | | |
 | 4 | -"- | Peller Rywka | | | 5/1909 | |
 | 5 | -"- | Pestrong Józef [?] | | | 1/1923 | |
 

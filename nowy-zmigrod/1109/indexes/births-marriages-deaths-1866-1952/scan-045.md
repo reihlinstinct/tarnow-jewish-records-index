@@ -59,13 +59,13 @@ Lp. od 1, wpisy z 14.06.1996 (Lp. 1) i 17.06.1996 (Lp. 4). Lp. 1–7 w kolumnie 
 | 6 | -"- | Ochwet Zeujamir Wolf [?] | 10/1876/A | | | |
 | 7 | -"- | Orenstein Marcus | 11/1877/A | | | |
 | 8 | -"- | Orgler Chaim | 25/1882/B | | | |
-| 9 | -"- | Ochwet Spriace | 29/1882/B | | | może być jako FINAUS |
-| 10 | -"- | Orgler Hersch | 32/1884/B | | | |
-| 11 | -"- | Ochwat Markus | 38/1885/B | | | |
-| 12 | -"- | Ochwet Chaje | 14/1887/B | | | |
-| 13 | -"- | Orgler Bersch | 31/1896/E nad 31/1896/B | | | |
-| 14 | -"- | Orgler Hene | 3/1916/E nad 3/1916/B | | | |
-| 15 | -"- | Cereret Stanislaw [?] | 5/1916/E nad 5/1916/B | | | |
+| 9 | -"- | Ochwet Spriace | 69/1882/B | | | może być jako FINAUS |
+| 10 | -"- | Orgler Hersch | 52/1884/B | | | |
+| 11 | -"- | Ochwat Markus | 58/1885/B | | | |
+| 12 | -"- | Ochwet Chaje | 44/1887/B | | | |
+| 13 | -"- | Orgler Bersch | 34/1916/E nad 34/1916/B | | | |
+| 14 | -"- | Orgler Hene | 3/1918/E nad 3/1918/B | | | |
+| 15 | -"- | Cereret Stanislaw [?] | 5/1918/E nad 5/1918/B | | | |
 | 16 | -"- | Ochwet Jente | | 1/1931 | | |
 | 17 | -"- | Oliver Breindla | | 3/1926 | | |
 | 18 | -"- | Ochwet Arnold | | 5/1908 | | |

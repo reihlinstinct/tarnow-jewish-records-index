@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/9b1a3c939aa0d7927c10c1d0cac3de4
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1884-1929
-verification: second pass redone 29.12.2026 (v crops both pages + 600% zoom on Lp. 92; 1 row changed)
+verification: second pass redone 29.12.2026 (v crops both pages + 600% zoom on Lp. 92; 1 row changed); 29.12.2026: Lp. 3-5 numer górny poprawiony (26/1917, 17/1919, 21/1919) po odczycie 800% – plik powtarzał numer dolny
 ---
 
 # Skorowidz alfabetyczny, skan 50, strony 95–96 (folio 86–87)
@@ -63,35 +63,35 @@ Uwaga o numeracji: strona zaczyna się od Lp. 76, nie od 51 — numery 51–75 n
 
 ## Strona 96 — litera R (ciąg dalszy)
 
-Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 20.06.1996. Przeważnie numery podwójne: górny z literą E, dolny przekreślony z literą B.
+Lp. 101–125, wszystkie w kolumnie U (urodzenia), wpisy z 20.06.1996. Przeważnie numery podwójne: górny z literą E, dolny przekreślony z literą B.
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 1 | 20.06.1996 | Rosenhan Reisel | 33/1914/E nad 33/1914/B | | | |
-| 2 | -"- | Rosenhan Regina | 37/1916/B | | | c.d. na luźnej karcie |
-| 3 | -"- | Rosenhan Moses | 26/1914/E nad 26/1914/B | | | |
-| 4 | -"- | Rotenberg Chana | 14/1919/E nad 14/1919/B | | | |
-| 5 | -"- | Rosenhan Chaja | 20/1919/E nad 20/1919/B | | | |
-| 6 | -"- | Rubin vel Wiener Jakob | 25/1919/E nad 25/1919/B | | | |
-| 7 | -"- | Rosenhan Chaja | 28/1919/B | | | |
-| 8 | -"- | Rosenhan Ryfka | 23/1920/E nad 23/1920/B | | | |
-| 9 | -"- | Rosenhan Itta | 29/1921/B | | | |
-| 10 | -"- | Roff Israel | 8/1922/E nad 8/1922/B | | | |
-| 11 | -"- | Rubin Ascher | 20/1923/E nad 20/1923/B | | | |
-| 12 | -"- | Rosenhan Hersch | 28/1923/B | | | |
-| 13 | -"- | Rubinstein Golda | 4/1924/E nad 4/1924/B | | | |
-| 14 | -"- | Rosenzweig Malka | 3/1925/E nad 3/1925/B | | | |
-| 15 | -"- | Rubin Alta [?] | 41/1925/E nad 41/1925/B | | | |
-| 16 | -"- | Rosenhan Chana | 25/1925/E nad 25/1925/B | | | |
-| 17 | -"- | Rosenzweig Beila | 2/1926/E nad 2/1926/B | | | |
-| 18 | -"- | Rubin Luba | 13/1926/E nad 13/1926/B | | | |
-| 19 | -"- | Rock Yochweta [?] | 22/1926/E nad 22/1926/B | | | |
-| 20 | -"- | Rosenhan (stary) Salomon | 29/1926/E nad 29/1926/B | | | 3/1929 depozyt DEPINY [?] |
-| 21 | -"- | Rosenhan Moses | 1/1928/E nad 1/1928/B | | | |
-| 22 | -"- | Rosenzweig Simche | 20/1928/E nad 20/1928/B | | | |
-| 23 | -"- | Rubinstein Markus | 21/1928/E nad 21/1928/B | | | |
-| 24 | -"- | Rosenhan Samuel | 4/1929/E nad 4/1929/B | | | |
-| 25 | -"- | Reiss Henoch | 15/1929/E nad 15/1929/B | | | |
+| 101 | 20.06.1996 | Rosenhan Reisel | 33/1914/E nad 33/1914/B | | | |
+| 102 | -"- | Rosenhan Regina | 37/1916/B | | | c.d. na luźnej karcie |
+| 103 | -"- | Rosenhan Moses | 26/1917/E nad 26/1914/B | | | |
+| 104 | -"- | Rotenberg Chana | 17/1919/E nad 14/1919/B | | | |
+| 105 | -"- | Rosenhan Chaja | 21/1919/E nad 20/1919/B | | | |
+| 106 | -"- | Rubin vel Wiener Jakob | 25/1919/E nad 25/1919/B | | | |
+| 107 | -"- | Rosenhan Chaja | 28/1919/B | | | |
+| 108 | -"- | Rosenhan Ryfka | 23/1920/E nad 23/1920/B | | | |
+| 109 | -"- | Rosenhan Itta | 29/1921/B | | | |
+| 110 | -"- | Roff Israel | 8/1922/E nad 8/1922/B | | | |
+| 111 | -"- | Rubin Ascher | 20/1923/E nad 20/1923/B | | | |
+| 112 | -"- | Rosenhan Hersch | 28/1923/B | | | |
+| 113 | -"- | Rubinstein Golda | 4/1924/E nad 4/1924/B | | | |
+| 114 | -"- | Rosenzweig Malka | 3/1925/E nad 3/1925/B | | | |
+| 115 | -"- | Rubin Alta [?] | 14/1925/E nad 14/1925/B | | | |
+| 116 | -"- | Rosenhan Chana | 25/1925/E nad 25/1925/B | | | |
+| 117 | -"- | Rosenzweig Beila | 2/1926/E nad 2/1926/B | | | |
+| 118 | -"- | Rubin Luba | 13/1926/E nad 13/1926/B | | | |
+| 119 | -"- | Rock Yochweta [?] | 22/1926/E nad 22/1926/B | | | |
+| 120 | -"- | Rosenhan (stary) Salomon | 29/1926/E nad 29/1926/B | | | 3/1929 depozyt DEPINY [?] |
+| 121 | -"- | Rosenhan Moses | 1/1928/E nad 1/1928/B | | | |
+| 122 | -"- | Rosenzweig Simche | 20/1928/E nad 20/1928/B | | | |
+| 123 | -"- | Rubinfeld Markus | 24/1928/E nad 24/1928/B | | | |
+| 124 | -"- | Rosenhan Samuel | 4/1929/E nad 4/1929/B | | | |
+| 125 | -"- | Reiss Henoch | 15/1929/E nad 15/1929/B | | | |
 
 ## Uwagi
 
@@ -104,3 +104,4 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 20.06.1996. Przeważnie 
 - Formy Rosenhan / Rosenham / Rosenhin oraz Reich / Reichman / Reichmann występują obocznie; zachowano zapis z każdego wiersza.
 - Drugi przebieg (kadry v/050*) wykonany przy powiększeniu 2,4x.
 - Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i poprawiono jeden wiersz: Lp. 92 „7/1894/E nad 7/1894/C” → „1/1874/E nad 1/1874/C” (przy 600% powiększeniu cyfra to 1, a rok 1874, nie 1894; pasuje do uwagi z frontmatteru o 1–8 aktach rocznie w latach 1874–1875). Uwagę Lp. 92 odczytano jako nieczytelną (poprzednio wpisano błędnie „zobacz”). Pozostałe 49 wierszy bez zmian.
+- 29.12.2026: strona 96 przenumerowana z Lp. 1–25 na Lp. 101–125 (numeracja biegnie przez całą księgę; grzbiety numerów widoczne przy szczelinie to 113–118 i 123–125). Lp. 115 „41/1925” → „14/1925” (obie kratki, 1100%). Lp. 3–5: numer górny poprawiony na 26/1917, 17/1919, 21/1919 (plik powtarzał numer dolny).
