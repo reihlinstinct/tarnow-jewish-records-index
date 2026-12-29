@@ -1,6 +1,6 @@
 # Korekta 37 — odczyt aktu 2 (karta 89, strona lewa)
 
-Data sprawdzenia: 29 XII 2026. Podstawa: skan `49c38db7189f3b6f8130e7cda1926496bb505979b7131743f2bddd19e21b4f84` (3500 × 2846), strona lewa, kolumny 2–3, akty 2–4. Paczka korekty 37: SHA-256 `6433959…` zgodny z podanym, podstawa 54d17e9b.
+Data sprawdzenia: 29 XII 2026. Podstawa: skan `49c38db7…` (3500 × 2846), strona lewa, kolumny 2–3, akty 2–4. Paczka korekty 37: SHA-256 `6433959…` zgodny z podanym, podstawa 54d17e9b.
 
 ## Co się potwierdziło
 
