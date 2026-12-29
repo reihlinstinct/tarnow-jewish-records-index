@@ -12,10 +12,14 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/cf1e8392fb3ca1ed88b1aaeddb17b01
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: N, O
 years: 1868-1957
-verification: second pass done (v crops)
+verification: first reading only, recheck pending
 ---
 
 # Skorowidz alfabetyczny, skan 45, strony 85–86 (folio 78–79)
+
+> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
+> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
+> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Skan 45](https://photos.szukajwarchiwach.gov.pl/cf1e8392fb3ca1ed88b1aaeddb17b01d1bb1c7e863465957539d1a03ee66ba77_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 

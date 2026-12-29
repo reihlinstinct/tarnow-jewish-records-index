@@ -12,10 +12,14 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/9b1a3c939aa0d7927c10c1d0cac3de4
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1884-1929
-verification: second pass done (v crops)
+verification: first reading only, recheck pending
 ---
 
 # Skorowidz alfabetyczny, skan 50, strony 95–96 (folio 86–87)
+
+> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
+> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
+> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Zdjęcie jednostki](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
