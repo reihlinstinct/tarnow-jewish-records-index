@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/a26dace6ab1e5e21810339b80a5fd8b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: P
 years: 1867-1906
-verification: second pass redone 29.12.2026 (v crops row by row + full-page check; 4 rows changed)
+verification: second pass redone 29.12.2026 (v crops row by row + full-page check; 7 rows changed: 4 name corrections and 3 act numbers, each act re-read at 1600% in a single-row crop)
 ---
 
 # Skorowidz alfabetyczny, skan 46, strona 88 (folio 80)
@@ -42,18 +42,18 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 1–7) i
 | 3 | -"- | Pacher Abraham [?] | 13/1868/A | | | |
 | 4 | -"- | Pacher Seme [?] | 18/1869/A | | | |
 | 5 | -"- | Peusak Marjem [?] | 5/1870/A | | | |
-| 6 | -"- | Pastrong Taube Ester | 23/1871/A | | | |
+| 6 | -"- | Pastrong Taube Ester | 23/1876/A | | | |
 | 7 | -"- | Peutrak Freude Greindel [?] | 23/1874/A | | | |
 | 8 | 17.06.1996 | Pfeifer Judka Dawid [?] | 30/1874/A | | | |
 | 9 | -"- | Pitrag Dwine [?] | 52/1872/A | | | |
 | 10 | -"- | Pasternak Dwine | 15/1876/A | | | |
 | 11 | -"- | Propter Rachel [?] | 57/1877/B | | | |
-| 12 | -"- | Pastrog Josef | 85/1879/B | | | |
+| 12 | -"- | Pastrog Josef | 85/1877/B | | | |
 | 13 | -"- | Pastrog Mojses Mendel | 28/1879/B | | | |
 | 14 | -"- | Pastrog Chaje | 58/1880/B | | | |
 | 15 | -"- | Pastrog Marjem | 5/1882/B | | | |
 | 16 | -"- | Pastrog Abraham | 9/1884/B | | | |
-| 17 | -"- | Pastrog Misaket [?] | 3/1884/B | | | |
+| 17 | -"- | Pastrog Misaket [?] | 35/1884/B | | | |
 | 18 | -"- | Pastrog Ester | 63/1884/B | | | |
 | 19 | -"- | Pastrog Sara | 8/1886/B | | | |
 | 20 | -"- | Pastrog Szyje | 13/1886/B | | | |
@@ -70,3 +70,5 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 1–7) i
 - Formy nazwiska Pastrog / Pastrong / Pitrag / Peutrak / Pasternak występują obocznie w kolejnych wierszach; każdy wiersz zachowuje własny zapis.
 - Lp. 22: numer podwójny, górny z literą E, dolny przekreślony z literą C.
 - Drugi przebieg (kadry v/046*) wykonany na powiększeniu 2,6x z szerszym kadrem obejmującym kolumnę nazwiska i numer aktu. Przy powtórnym przebiegu (29.12.2026) poprawiono cztery imiona: Lp. 1 „Leib” → „Lejb”, Lp. 2 „Jekob Jaak” → „Jekob Izaak”, Lp. 4 „Szene” → „Seme”, Lp. 5 „Marjera” → „Marjem”; lewa strona sprawdzona w całości — bez wpisów.
+- Przy ponownym odczycie kolumny aktów (29.12.2026) każdy numer aktu czytany osobno w kadrze 1600% obejmującym sam numer z rokiem: Lp. 6 „23/1871/A” → „23/1876/A” (ostatnia cyfra roku to 6, nie 1); Lp. 12 „85/1879/B” → „85/1877/B” (dwie siódemki); Lp. 17 „3/1884/B” → „35/1884/B” (numer dwucyfrowy). Wiersze 7, 8 i 10 potwierdzone: 23/1874/A, 30/1874/A, 15/1876/A.
+- Lp. 10: pierwsza cyfra numeru aktu niepewna — przy 1600% wygląda na „1” (zapis w pliku), ale możliwe też „9”; zostawiono zapis bez zmiany.
