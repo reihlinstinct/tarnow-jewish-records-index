@@ -1,0 +1,81 @@
+---
+archive: Archiwum Państwowe w Rzeszowie, Oddział w Sanoku
+zespol: 60/1109/0
+sygnatura: 60/1109/0/-/3
+unit: 22557766
+book: Skorowidz alfabetyczny do ksiąg urodzeń, małżeństw i zgonów 1866–1952
+pages: 31-32
+scan: 18
+scan_url: https://photos.szukajwarchiwach.gov.pl/94a1f60e820115094529277b741445fc127aed1f9887f7d5ead2c7736bee987a_max
+unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
+letters: F
+years: 1915-1943
+---
+
+# Skorowidz alfabetyczny, skan 18, strony 31–32
+
+[Skan 18](https://photos.szukajwarchiwach.gov.pl/94a1f60e820115094529277b741445fc127aed1f9887f7d5ead2c7736bee987a_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
+
+## Strona 31 — tabela, litera F (ciąg dalszy)
+
+Od tego skanu większość wpisów ma dwa numery jeden pod drugim: górny (bieżący) i dolny przekreślony.
+
+| Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
+|---|---|---|---|---|---|---|
+| 126 | 20.06.1896 | Findling Jakob | 18/1915/E / 18/1915/D | | | dwa numery jeden pod drugim |
+| 127 | -"- | Feder Elke | 20/1916/E / 20/1916/D | | | dwa numery jeden pod drugim |
+| 128 | -"- | Findling Samson | 27/1916/E / 27/1916/D | | | dwa numery jeden pod drugim |
+| 129 | -"- | Fabian Regina Ryfka | 30/1916/E / 30/1916/D | | | dwa numery jeden pod drugim |
+| 130 | -"- | Feder Laje | 6/1917/E / 6/1917/D | | | dwa numery jeden pod drugim |
+| 131 | -"- | Findling Markus | 18/1917/E / 18/1917/D | | | dwa numery jeden pod drugim |
+| 132 | -"- | Fries Ester | 22/1917/E / 22/1917/D | | | dwa numery jeden pod drugim |
+| 133 | -"- | Feder Izek | 29/1917/E / 29/1917/D | | | dwa numery jeden pod drugim |
+| 134 | -"- | Feder Moses | 23/1918/E / 23/1918/D | | | dwa numery jeden pod drugim |
+| 135 | -"- | Frennd Joel | 6/1919/E / 6/1919/D | | | dwa numery jeden pod drugim |
+| 136 | -"- | Fenig Mendel | 16/1919/E / 16/1919/D | | | dwa numery jeden pod drugim |
+| 137 | -"- | Findling Jakob | 29/1919/E / 29/1919/D | | | dwa numery jeden pod drugim |
+| 138 | -"- | Feder Sina | 10/1920/E / 10/1920/D | | | dwa numery jeden pod drugim |
+| 139 | -"- | Feder Marjem | 16/1920/E / 16/1920/D | | | dwa numery jeden pod drugim |
+| 140 | -"- | Findling Simon | 5/1921/E / 5/1921/D | | | dwa numery jeden pod drugim |
+| 141 | -"- | Findling Gitel | 11/1921/E / 11/1921/D | | | dwa numery jeden pod drugim |
+| 142 | -"- | Fenig Neche | 16/1921/E / 16/1921/D | | | dwa numery jeden pod drugim |
+| 143 | -"- | Freund Sara | 27/1921/E / 27/1921/D | | | dwa numery jeden pod drugim |
+| 144 | -"- | Fromm Szynowski Jakob [?] | 10/1922/E / 10/1922/D | | | dwa numery jeden pod drugim, nazwisko niepewne |
+| 145 | -"- | Feder Estera | 11/1922/E / 11/1922/D | | | dwa numery jeden pod drugim |
+| 146 | -"- | Fenig Ziret [?] | 30/1922/E / 30/1922/D | | | dwa numery jeden pod drugim |
+| 147 | -"- | Feld Salomon | 2/1923/E / 2/1923/D | | | dwa numery jeden pod drugim |
+| 148 | -"- | Findling Markus | 13/1923/E / 13/1923/D | | | dwa numery jeden pod drugim |
+| 149 | -"- | Fenig Chaja | 7/1924/E / 7/1924/D | | | dwa numery jeden pod drugim |
+| 150 | -"- | Trünczer vel Najzonowicz Chaja | 13/1924/E / 13/1924/D | | | nazwisko podwójne, "vel Najzonowicz" dopisane nad linią |
+
+## Strona 32 — tabela, litera F (ciąg dalszy)
+
+Kolumna Lp. wchodzi w oprawę; numery odtworzone z sekwencji (151–175).
+
+| Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
+|---|---|---|---|---|---|---|
+| 151 | 20.06.1896 | Feld Regina | 26/1924/E / 26/1924/B [?] | | | dwa numery jeden pod drugim, dolna litera niepewna |
+| 152 | -"- | Fenig Lazar | 11/1925/E / 11/1925/B [?] | | | dwa numery jeden pod drugim, dolna litera niepewna |
+| 153 | -"- | Frennd Mendel | 26/1925/E / 26/1925/D | | | dwa numery jeden pod drugim |
+| 154 | -"- | Feiler Jakob | 5/1926/E / 5/1926/D | | | dwa numery jeden pod drugim |
+| 155 | -"- | Findling Bina | 5/1927/E / 5/1927/B [?] | | | dwa numery jeden pod drugim, dolna litera niepewna |
+| 156 | -"- | Frennd Jakob | 17/1927/E / 17/1927/B [?] | | | dwa numery jeden pod drugim, dolna litera niepewna |
+| 157 | -"- | Feld Rosa | 15/1928/E / 15/1928/D | | | dwa numery jeden pod drugim |
+| 158 | -"- | Fenig Salomon | 2/1929/E / 2/1929/D | | | dwa numery jeden pod drugim |
+| 159 | -"- | Fass Samuel | 2/1930/E / 2/1930/D | | | dwa numery jeden pod drugim |
+| 160 | -"- | Feder Naftali | 11/1930/E / 11/1930/D | | | dwa numery jeden pod drugim |
+| 161 | -"- | Feld Golda | 23/1931/E / 23/1931/D | | | dwa numery jeden pod drugim |
+| 162 | -"- | Trünczer vel Najzonowicz Sala | 1/1932/E / 1/1932/D | | | nazwisko podwójne |
+| 163 | -"- | Feder Regina | 5/1933/E / 5/1933/D | | | dwa numery jeden pod drugim |
+| 164 | -"- | Felbstein Salomon | 8/1934/E / 8/1934/D | | | dwa numery jeden pod drugim |
+| 165 | -"- | Feldbaum Manfrad [?] | 14/1934/E / 14/1934/D | | | dwa numery jeden pod drugim, imię niepewne (możliwe Manfred) |
+| 166 | -"- | Feder Rachela | 18/1934/E / 18/1934/D | | | dwa numery jeden pod drugim |
+| 167 | -"- | Feder Josek | 1/1935/E / 1/1935/D | | | dwa numery jeden pod drugim |
+| 168 | -"- | Füss vel Goldsberg Gedalie | 2/1935/E / 2/1935/D | | | nazwisko podwójne, "vel Goldsberg" dopisane nad linią |
+| 169 | -"- | Feder Naftali | 3/1936/E / 3/1936/D | | | dwa numery jeden pod drugim |
+| 170 | -"- | Felbstein Laje | 3/1937/E / 3/1937/D | | | dwa numery jeden pod drugim |
+| 171 | -"- | Feder Nicha | 9/1939/E / 9/1939/B [?] | | | dwa numery jeden pod drugim, dolna litera niepewna |
+| 172 | -"- | Feit Gitla | 4/1941/B | | | |
+| 173 | -"- | Feder Hinda | 3/1942/B | | | |
+| 174 | -"- | Feld Wita [?] | 6/1942/D | | | |
+| 175 | -"- | Finder Leizer | 2/1943/B | | | |
