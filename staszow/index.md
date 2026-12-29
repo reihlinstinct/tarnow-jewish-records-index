@@ -14,3 +14,4 @@ Akta przepisane w języku źródła, z numerem aktu, nazwą księgi i linkiem do
 - [Księga urodzeń Staszowa 1837, akt 45](300/acts/births-1837/act-45-1837.md)
 - [Księga urodzeń Staszowa 1839, akt 52](300/acts/births-1839/act-52-1839.md)
 - [Księga zgonów Staszowa 1852, akt 22](300/acts/deaths-1852/act-22-1852.md)
+- [Księga małżeństw Staszowa 1832, akt 3](300/acts/marriages-1832/act-3-1832.md)
