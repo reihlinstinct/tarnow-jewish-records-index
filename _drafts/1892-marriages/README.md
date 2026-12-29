@@ -1,8 +1,8 @@
 # 1892 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1892 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832175), acts 1–78.
+Working drafts of the Tarnów 1892 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832175), acts 1–84.
 
-The folder holds acts 1-66 in the first delivered versions plus acts 67-72 (scan 8, `1892_akty67-72_v1-0e53bf6a.txt`), added 29 XII in the transcriber's first full version with the working-read disclaimer at the end of the file. Acts 73-78 (scan 9, `1892_akty73-78_v1-b6d1c460.txt`) are the Polish copy only: there is no German cross-check for that card, and the transcriber lists 22 open checks at the end of the file.
+The folder holds acts 1-66 in the first delivered versions plus acts 67-72 (scan 8, `1892_akty67-72_v1-0e53bf6a.txt`), added 29 XII in the transcriber's first full version with the working-read disclaimer at the end of the file. Acts 73-78 (scan 9, `1892_akty73-78_v1-b6d1c460.txt`) are the Polish copy only: there is no German cross-check for that card, and the transcriber lists 22 open checks at the end of the file. Acts 79-84 (scan 10, `1892_akty79-84_v1-0bad9b10.txt`) are the transcriber's first full version with a German copy used as a control, and 23 open checks at the end of the file.
 
 **Status: unverified. Nothing in this folder is a published transcription.** The files are the transcriber's current versions, stored as delivered so they are not lost and so the work is in git. They have not been checked against the scans in a second independent pass, and several readings inside them are marked uncertain by the transcriber's own notation (`[?]`, `X[?]/Y[?]`, `…[?]`).
 
@@ -23,5 +23,6 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1892_akty55-60_v2-cb7a3f33.txt` | 55–60 |
 | `1892_akty61-66-eb6fb9f8.txt` | 61–66 |
 | `1892_akty73-78_v1-b6d1c460.txt` | 73–78 (Polish copy only, no DE cross-check) |
+| `1892_akty79-84_v1-0bad9b10.txt` | 79–84 (first full version, DE copy as control) |
 
 The name suffixes are content hashes from the transcriber's delivery; the files are kept byte for byte, with no edits here.

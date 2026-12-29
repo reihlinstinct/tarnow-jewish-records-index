@@ -1,0 +1,200 @@
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+Skan 10 (p010) — akty 79–84
+WERSJA 1 (29 XII) — pierwsze pełne zestawienie.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 10 (p010), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/fd65618eec7a26b673535ee479f68a21fae452b86a892adefe53f556ba2c630c_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 196 (x196), plik _max:
+    (wiersz 196 pliku /downloads/u30/urls.txt)
+    https://photos.szukajwarchiwach.gov.pl/  + hash z wiersza 196 (patrz NOTES.md)
+  Obie kopie to ten sam rejestr, 6 aktów na stronie. Kopia polska jest w tym miejscu wyraźnie
+  ostrzejsza (kopia DE jest rozmyta), dlatego czytana była pierwsza, a DE służyła do kontroli
+  imion i nazwisk. Numery aktów potwierdzone wprost w kolumnie 1 (81, 82, 83, 84 na
+  powiększeniach komórek) i kontrola ciągła 79–84.
+
+UWAGI O SKANIE I RĘCE
+Skan 10 jednostki 5832176 (3500×3193) to strona polska, ta sama ręka co akty 61–78.
+Kolumny: 1 = nr aktu, 2 = młody (imię, nazwisko, urodzenie, zawód, zamieszkanie, rodzice),
+3 = wiek i stan młodego, 4 = panna młoda, 5 = wiek i stan panny młodej, 6 = data zaślubin,
+7 = rejent, 8 = świadkowie z podpisami i zajęciem, 9 = Uwaga.
+Formuła komórek: „<imię> <nazwisko> / urodzony w <miejsce>, powołaniem <zawód> / zamieszkały
+w <miejsce> pod L. <nr> / syn <ojciec>, <zawód>, i <matka> z domu <nazwisko>, w <miejsce>”.
+UWAGA O STANIE CYWILNYM: w tej księdze pisze się „wolny”/„wolna”, nie „kawaler”/„panna”
+  (odczytane wprost w kolumnach 3 i 5 dla wszystkich dwunastu osób).
+UWAGA O WIEKU: w kolumnach 3 i 5 lata i miesiące rozdziela ukośnik („25 / 5” = 25 lat
+  5 miesięcy); gdy miesięcy nie podano, stoi kropka.
+UWAGA O ŚWIADKACH: w kolumnie 8 podpisy leżą ok. 90 px wyżej niż linie stołu — świadków
+  przypisano do aktu po odczytaniu całej komórki, nie po linii wiersza (drugie przejście).
+UWAGA O ROKU: wszystkie daty w tych sześciu aktach czyta się jako 1892; wrażenie „1890”
+  w kopii DE jest błędem odczytu.
+UWAGA O KOLEJNOŚCI: numery aktów nie idą zgodnie z datami (79 = 7 XI, 83 = 21 XI, 84 = 25 XI);
+  tak jest w księdze i nie zostało „poprawione”.
+
+====================================================================
+AKT 79 — data: 7 listopada 1892 — miejsce: Tarnów
+Młody: Samuel Dawid, „z imienia Abeles[?]” (w kopii DE nazwisko czytane „Blausbalg[?]”;
+  brzmienie i zakres dopisku „z im.” nieustalone — nie jest to drugie nazwisko)
+  urodzony w Tarnowie; zawód: handlowy[?] („powołaniem handlowy”)
+  zamieszkały w Tarnowie pod L. 28
+  ojciec: Eliasz Abeleszt[?] (w kopii DE czytane „Juda[?] Abeles”), zawód: młynarz[?]/handlarz[?]
+    zboża (wyraz niepewny)
+  matka: Gitla z domu Braun, w Tarnowie
+  wiek: 25 lat 5 miesięcy; stan: wolny
+Panna młoda: Rikel Mikołajowicz (kopia DE zgodna)
+  rodem w Tarnowie
+  córka Dawida Mikołajowicza, kupca zbożowego[?]
+  matka: Chawa z domu Taub[?], w Tarnowie
+  wiek: 24 lata 8 miesięcy; stan: wolna
+Rejent (kol. 7): Fischel Weiden
+Świadkowie (kol. 8) — drugie przejście:
+  Jüdel[?] Massenrecht[?], kupiec w Tarnowie (nad nazwiskiem dopisek „Jüd Massenreich[?]”)
+  Jüdel[?] Fischel[?], prywatny w Tarnowie
+Uwaga (kol. 9): PUSTA (komórka sprawdzona w całości)
+
+====================================================================
+AKT 80 — data: 9 listopada 1892 — miejsce: Tarnów
+Młody: Salomon[?] Oswalsteck[?] (kopia DE: Samuel[?] Oswaldsteck[?] — sporne imię i pisownia)
+  urodzony w Rzeszowie; zawód: prywatny[?] (zapis „…nik handlowy[?]” — nieodczytany w całości)
+  zamieszkały w Rzeszowie
+  ojciec: Mojżesz Oswalsteck[?], zawód nieodczytany (kandydaci: „kustosz[?]”, „rekwizytor[?]”)
+  matka: Brayndla[?] z domu P?ro?ly[?] (kopia DE czyta „Brady[?]”), w Rzeszowie
+  wiek: 25 lat; stan: wolny
+Panna młoda: Rachel Ungar (kopia DE zgodna)
+  rodem w Tarnowie
+  córka Mojżesza Ungara, „przedsiębiorczego[?]”
+  matka: Chawa z domu Offinger[?] (kopia DE: Offringer[?]), w Tarnowie
+  wiek: 24 lata; stan: wolna
+Rejent (kol. 7): Fischel Weiden
+Świadkowie (kol. 8) — drugie przejście:
+  Eliasz Braunhofer, kantor bożniczy[?] w Tarnowie
+  Moses Neugasser, sługa bożniczy w Tarnowie
+Uwaga (kol. 9): PUSTA (komórka sprawdzona w całości)
+
+====================================================================
+AKT 81 — data: 20 listopada 1892 — miejsce: Tarnów
+Młody: Izaak Bierhorer (kopia DE zgodna)
+  urodzony w Międzyrzeczu; zawód: prywatny
+  zamieszkały w Tarnowie (pod L. 200[?])
+  ojciec: Benzion[?] Bierhorer, kupiec zboża
+  matka: Handla[?] z domu Bierhorer[?], w Międzyrzeczu
+  wiek: 41 lat; stan: wolny
+Panna młoda: Sara Grobfuch
+  rodem w Tarnowie
+  córka Abrahama Grobfucha, właściciela[?]
+  matka: Rachela z domu Milterbed?get[?] (nazwisko bardzo niepewne — nie odgadywane dalej)
+  wiek: 44[?] lata 6 miesięcy[?]; stan: wolna
+Rejent (kol. 7): Salomon Josef Herz
+Świadkowie (kol. 8) — drugie przejście:
+  Lewi Bild, pisarz gromady izraelickiej, w Tarnowie
+  Moses Liposchitz, kantor bożniczy w Tarnowie
+Uwaga (kol. 9): PUSTA (komórka sprawdzona w całości)
+
+====================================================================
+AKT 82 — data: 20 listopada 1892 — miejsce: Tarnów
+Młody: Martchus[?] Dawid, „z imienia Blocke[?]” (DE zgodne co do nazwiska)
+  urodzony w Izbiskach[?] (możliwe „w Izbicy”)
+  zawód: szynkarz[?]
+  zamieszkały w Tarnowie pod L. 86 (ul. Klasztorna[?])
+  ojciec: Israel Bloch, szynkarz[?]
+  matka: Golda z domu Olszte?in[?], w Izbiskach
+  wiek: 41 lat; stan: wolny
+Panna młoda: Beila Spielmann (kopia DE zgodna)
+  rodem w Tarnowie
+  córka Chaskiela Spielmanna, faktora
+  matka: Łai[?] z domu Weiss (kopia DE czyta imię „Frajda[?]” — sporne)
+  wiek: 38 lat 11 miesięcy[?]; stan: wolna
+Rejent (kol. 7): Salomon Josef Herz
+Świadkowie (kol. 8) — drugie przejście:
+  Lewi Bild, pisarz gromady izraelickiej, w Tarnowie
+  Moses Ferischel[?], kupiec zbożowy[?] w Tarnowie (imię i nazwisko wpisane na zamazanym,
+    wcześniejszym zapisie — odczyt niepewny)
+Uwaga (kol. 9): 4 linie, odczyt częściowy — „Uwolniono[?] od ogłoszenia zapowiedzi …
+  na podstawie zezwolenia c.k. … z 30/9 1892[?]”; pełne brzmienie nieustalone.
+
+====================================================================
+AKT 83 — data: 21 listopada 1892 — miejsce: Tarnów
+Młody: Süsel Laufer
+  urodzony w Tarnowie; zawód: prywatny
+  zamieszkały w Tarnowie pod L. 89[?]
+  ojciec: Chaim Laufer, handlarz (dopełnienie zawodu nieodczytane — kandydaci: „towarów[?]”)
+  matka: Feiga z domu Hery[?], w Tarnowie
+  wiek: 29 lat 8 miesięcy; stan: wolny
+Panna młoda: Brucha Wachs
+  rodem w Tarnowie
+  córka Marthusa Hilela Wachsa, nauczyciela[?] „przywacającego[?]” (wyraz niepewny; ten sam
+    wyraz w akcie 84)
+  matka: Kreindla z domu Berthold?et?[?], w Tarnowie pod L. 41
+  wiek: 23 lata 2 miesiące; stan: wolna
+Rejent (kol. 7): Chaskiel Ellend
+Świadkowie (kol. 8) — drugie przejście:
+  Moses Miller, starszy zboru izraelickiego w Tarnowie
+  Pinkus Unterberger, sługa zboru izraelickiego w Tarnowie
+Uwaga (kol. 9): 4 linie, odczyt częściowy — komórka zawiera imię i nazwisko ojca panny
+  młodej „Marthus Hilel Wachs” oraz zwrot „…przysięgający dnia 4/9[?]”; reszta nieodczytana.
+
+====================================================================
+AKT 84 — data: 25 listopada 1892 — miejsce: Tarnów
+Młody: Eliasz Reich
+  urodzony w Dąbrowie; zawód: prywatny
+  zamieszkały w Tarnowie pod L. 175 (nazwa ulicy: Grunwaldzka[?])
+  ojciec: Chaim Reich, woźny[?] (kopia DE czyta zawód „Fischmann[?]” — sporne)
+  matka: Doba z domu Reich, w Tarnowie
+  wiek: 26 lat 1 miesiąc; stan: wolny
+Panna młoda: Hindel Goldklang
+  rodem w Tarnobrzeskiem[?] (zapis „w Tarnobrzeskiey[?]”)
+  zamieszkała w Tarnowie
+  córka Dawida Goldklanga, gorzelnika
+  matka: Reizla z domu Silbermann[?], w Tarnowie pod L. 41
+  wiek: 24 lata; stan: wolna
+Rejent (kol. 7): Josef Beer (nad podpisem nota ołówkiem „m. 13/15-9/13[?]”)
+Świadkowie (kol. 8) — drugie przejście:
+  Moses Miller, starszy zboru izraelickiego w Tarnowie
+  Moses Liposchitz, kantor bożniczy w Tarnowie
+Uwaga (kol. 9): 6 linii, odczyt częściowy — m.in. „Tym z dł. 162 …”, „… dł. 25/10 1892 l. 133”,
+  „świadectwo wiary … wysłane dn. 7/11 1892”; pełne brzmienie nieustalone.
+
+====================================================================
+DO SPRAWDZENIA (akty 79–84)
+
+1. Akt 79, młody: zapis „Samuel Dawid z imienia Abeles[?]” — czy „Abeles” to nazwisko, drugie
+   imię, czy dopisek urzędowy? Kopia DE czyta nazwisko „Blausbalg[?]”. Nie rozstrzygam.
+2. Akt 79, młody: imię ojca — kopia polska „Eliasz”, kopia DE „Juda[?]”. Konflikt do rozstrzygnięcia
+   ponownym odczytem obu kopii.
+3. Akt 79, młody: zawód ojca („młynarz[?]”/„handlarz[?] zboża”) — wyraz niepewny.
+4. Akt 79, świadek 1: „Jüdel[?] Massenrecht[?]” + dopisek „Jüd Massenreich[?]” — ustalić brzmienie
+   nazwiska i charakter dopisku.
+5. Akt 79, świadek 2: imię „Jüdel[?]”/„Theel[?]”, nazwisko „Fischel[?]”.
+6. Akt 80, młody: imię „Salomon[?]” (PL) vs „Samuel[?]” (DE); pisownia nazwiska
+   „Oswalsteck[?]”/„Oswaldsteck[?]”.
+7. Akt 80, młody: zawód zapisany jako „…nik handlowy[?]” — nieodczytany; zawód ojca
+   („kustosz[?]”/„rekwizytor[?]”) i nazwisko panieńskie matki („P?ro?ly[?]”/„Brady[?]”).
+8. Akt 80, panna młoda: „przedsiębiorczego[?]” jako określenie zawodu ojca — brzmienie niepewne.
+9. Akt 81, młody: numer domu „L. 200[?]” i drugi człon adresu (ulica) nieodczytany.
+10. Akt 81, panna młoda: nazwisko panieńskie matki „Milterbed?get[?]” — nieodczytane w całości;
+    wiek „44[?] lat 6 miesięcy[?]” do potwierdzenia (w pierwszym przejściu czytany jako 26).
+11. Akt 82, młody: imię „Martchus[?]”, miejsce urodzenia „Izbiska[?]”/„Izbica”, nazwisko panieńskie
+    matki „Olszte?in[?]”, nazwa ulicy „Klasztorna[?]”.
+12. Akt 82, panna młoda: imię matki „Łai[?]” (PL) vs „Frajda[?]” (DE); wiek „38[?] lat 11 miesięcy”.
+13. Akt 82, świadek 2: „Moses Ferischel[?]” wpisany na zamazanym wcześniejszym zapisie — odczyt
+    niepewny, podobny do „Moses Liposchitz”.
+14. Akty 82, 83, 84 — Uwaga: brzmienie urzędowe podane tylko fragmentarycznie. Publikacja bez
+    pełnego odczytu tych komórek jest niewskazana.
+15. Akt 83, młody: dopełnienie zawodu ojca („handlarz …”) i numer domu „L. 89[?]”.
+16. Akt 83, panna młoda: wyraz „przywacającego[?]” przy zawodzie ojca (nauczyciel …); nazwisko
+    panieńskie matki „Berthold?et?[?]”; adres „pod L. 41”.
+17. Akt 84, młody: zawód ojca „woźny[?]” (PL) vs „Fischmann[?]” (DE); nazwa ulicy „Grunwaldzka[?]”.
+18. Akt 84, panna młoda: miejsce urodzenia „w Tarnobrzeskiem[?]” (zapis niejasny); nazwisko panieńskie
+    matki „Silbermann[?]”.
+19. Akt 84, rejent: nota ołówkiem „m. 13/15-9/13[?]” — znaczenie nieustalone, nie należy do aktu.
+20. ŚWIADEK LEWI BILD — zajęcie: w aktach 81 i 82 czytane „pisarz gromady izraelickiej”; w aktach
+    73–78 to samo pole czytano jako „pisarz poboru izraelickiego[?]”/„pisarz okręgowy sądowy[?]”.
+    Ustalić jednolite brzmienie dla całej księgi.
+21. ŚWIADKOWIE 83 i 84: pierwszy świadek „Moses Miller, starszy zboru izraelickiego” — sprawdzić,
+    czy to ta sama osoba co „Moses Miller” notowany w innych aktach 1892 (zajęcie „starszy zboru”).
+22. ŚWIADKOWIE 83/84, drugi świadek: w akcie 83 „Pinkus Unterberger, sługa zboru”, w akcie 84
+    „Moses Liposchitz, kantor bożniczy” — w pierwszym przejściu przypisanie tych dwóch osób było
+    odwrotne; po drugim przejściu zostaje jak wyżej.
+23. Numeracja strony: na skanie p010 pierwszy wiersz stołu należy do aktu 78 (powtórzenie aktu
+    z końca skanu 9) — do potwierdzenia w audycie; partii 73–78 nie zmieniano.
