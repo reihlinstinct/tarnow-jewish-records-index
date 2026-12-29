@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/b172f39559eb35ccfc3c3da2901fa51
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1887-1917
-verification: korekta 29.12.2026 po kontroli niezależnej (kolumna Nr aktu czytana przy 400-800% na oryginale; poprawiono 7 numerów aktów, literę księgi na całej stronie 105, numerację Lp. strony 106, jedno nazwisko i 12 dolnych liter księgi na stronie 106)
+verification: korekta 29.12.2026 po kontroli niezależnej (kolumna Nr aktu czytana przy 400-800% na oryginale; poprawiono 7 numerów aktów, literę księgi na całej stronie 105, numerację Lp. strony 106, dwa nazwiska i 12 dolnych liter księgi na stronie 106; imię w Lp. 172 potwierdzone przy 600-700% - Rachella, nie Racheba)
 ---
 
 # Skorowidz alfabetyczny, skan 55, strony 105–106 (folio 96–97)
@@ -80,7 +80,7 @@ Lp. 151–175, wpisy z 19.06.1996, wszystkie w kolumnie U (urodzenia). Litery ks
 | 169 | -"- | Spiro Blüma | 7/1916/E nad 7/1916/B | | | |
 | 170 | -"- | Schloss Chiel | 19/1916/E nad 19/1916/B | | | |
 | 171 | -"- | Stein Chawaia [?] | 36/1916/E nad 36/1916/B | | | |
-| 172 | -"- | Spira Racheba [?] | 1/1917/E nad 1/1917/B | | | |
+| 172 | -"- | Spira Rachella | 1/1917/E nad 1/1917/B | | | |
 | 173 | -"- | Schuman Bert | 13/1917/E nad 13/1917/B | | | |
 | 174 | -"- | Schmier Itta | 14/1917/E nad 14/1917/B | | | |
 | 175 | -"- | Stachler Feiga (dopisek: vel Stecher) | 24/1917/E nad 24/1917/B | | | |

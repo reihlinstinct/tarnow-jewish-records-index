@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/374d5ca005d14d2d0ff54c007985c2a
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1882-1887
-verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 25 rows changed 29.12.2026: Lp. renumbered 101-125, book letter C->B, entry date 19.06->18.06.1996)
+verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 25 rows changed 29.12.2026: Lp. renumbered 101-125, book letter C->B, entry date 19.06->18.06.1996; 29.12.2026 letter column of page 103 re-read row by row at 800-1600% - C confirmed, 0 rows changed)
 ---
 
 # Skorowidz alfabetyczny, skan 54, strony 103–104 (folio 94–95)
@@ -87,10 +87,11 @@ Lp. 101–125, wpisy z 18.06.1996, wszystkie w kolumnie U (urodzenia), wszystkie
 
 ## Uwagi
 
-- Obie strony to urodzenia z literą księgi C: strona 103 obejmuje akty 33/1882–21/1884, strona 104 akty 1/1885–1/1887.
+- Strona 103 to urodzenia z literą księgi C (akty 33/1882–21/1884), strona 104 to urodzenia z literą księgi B (akty 1/1885–1/1887).
 - Lp. 18 (strona 104) ma w polu nazwiska uwagę „(bezimienne)”.
 - Formy Szyps / Szypps, Sperling / Sperrling, Springet / Springer, Schiff / Siff / Siff, Spiro / Spicer, Strieber / Stecher występują obocznie; zachowano zapis z każdego wiersza.
 - Lp. 100 (21/1884) stoi po numerach 59/1884 i 60/1884 — kolejność numerów w kolumnie nie jest rosnąca.
 - Drugi przebieg (kadry v/054*) wykonany przy powiększeniu 2,4x. Numery Lp. prawej strony i daty wpisów odczytane z podglądu całej strony, treść wierszy z kadrów.
 - Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn (U | M | Z). Strona 103: 25 wierszy w kolumnie U, zgodnie z zapisem; strona 104: 25 wierszy w kolumnie U, zgodnie z zapisem. Numery narożne potwierdzone: „94 (138)” i „95 (139)”. Bez zmian.
+- 29.12.2026 (kontrola niezależna, litera księgi strony 103): litera w kolumnie Nr aktu U odczytana wiersz po wierszu, każda w kadrze 800–1600% obejmującym samą literę (Lp. 76–100). Wszystkie 25 wierszy mają tę samą małą, zamkniętą pętelkę bez laski, o wysokości cyfr roku — to C tego pisarza, nie B. Dowód różnicy: na stronie 104 tej samej ręki i daty litera B ma wysoką pętlę wychodzącą nad wysokość cyfr, z brzuchem i ogonkiem (por. 1/1885/B, 10/1885/B), a na 055 Lp. 156 litera C jest szerokim, płasko zaczętym haczykiem. Zapisy C pozostają bez zmian (0 wierszy).
 - 29.12.2026 (kontrola liter ksiąg i numeracji): strona 104 przenumerowana z Lp. 1–25 na Lp. 101–125 (ogonki numerów przy szczelinie: 101.–104., a strona 103 kończy się na 100). Litera księgi na stronie 104 to B (wysoka pętla z brzuchem, jak na 053), nie C; C ma kształt małego otwartego haczyka bez laski (por. strona 103 i 055 Lp. 156 „2/1895/C”). Data wpisu na stronie 104 to 18.06.1996 (nie 19.06). Razem 25 wierszy zmienionych.
