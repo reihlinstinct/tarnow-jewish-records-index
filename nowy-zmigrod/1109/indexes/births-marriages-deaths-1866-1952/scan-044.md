@@ -12,14 +12,10 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/06d4b77bf18301d804e83f5dd59ec1b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: M, N
 years: 1867-1935
-verification: first reading only, recheck pending
+verification: second pass redone 29.12.2026 (v crops + targeted zooms; 2 rows changed)
 ---
 
 # Skorowidz alfabetyczny, skan 44, strony 83–84 (folio 76–77)
-
-> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
-> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
-> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Skan 44](https://photos.szukajwarchiwach.gov.pl/06d4b77bf18301d804e83f5dd59ec1bb35db442980d97028ada983595ac4c6da_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -41,7 +37,7 @@ Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (Lp. 1–6) i z 22.06.199
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 1 | 14.06.1996 | Nebel Moses | 7/1867/A | | | |
+| 1 | 14.06.1996 | Nebel Moses | 1/1867/A | | | |
 | 2 | -"- | Nebel Gittel | 32/1868/A | | | akt nr. zniszczony |
 | 3 | -"- | Nebel Laser | 34/1869/A | | | |
 | 4 | -"- | Neber(l) Berl [?] | 46/1869/A | | | nazwisko poprawiane w księdze |
@@ -58,7 +54,7 @@ Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (Lp. 1–6) i z 22.06.199
 | 15 | -"- | Narcisenfeld Ryfka | 2/1883/B | | | |
 | 16 | -"- | Nebenzahl Leib | 20/1884/B | | | |
 | 17 | -"- | Nereisenfeld Jakob [?] | 38/1885/B | | | pierwsze litery niepewne |
-| 18 | -"- | Nebenzahl Aron | 22/1885/B | | | |
+| 18 | -"- | Nebenzahl Aron | 62/1885/B | | | |
 | 19 | -"- | Nebel Cipre | 28/1885/B | | | |
 | 20 | -"- | Nebenzahl Sesche | 8/1887/B | | | |
 | 21 | -"- | Narcisenfeld Nachte | 10/1887/B | | | |
@@ -76,4 +72,4 @@ Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (Lp. 1–6) i z 22.06.199
 - Lp. 23–25: numer podwójny, górny z literą E (księga E), dolny przekreślony z literą B.
 - Nazwiska Narcisenfeld / Nereisenfeld zapisane w księdze niejednolicie (także „Narcisenfeld”); zachowano zapis z każdego wiersza.
 - Liczby w narożnikach (folio 76 → 98, folio 77 → 103) nie biegną w kolejności stron; wiersze cytujemy numerem skanu i folio.
-- Drugi przebieg (kadry v/044*) wykonany; potwierdzono adnotację „akt nr. zniszczony” przy Lp. 2 oraz numery aktów Lp. 12–25.
+- Drugi przebieg (kadry v/044*) wykonany; potwierdzono adnotację „akt nr. zniszczony” przy Lp. 2 oraz numery aktów Lp. 12–25. Przy powtórnym przebiegu (29.12.2026) poprawiono dwa numery: Lp. 1 z „7/1867/A” na „1/1867/A” i Lp. 18 z „22/1885/B” na „62/1885/B”.

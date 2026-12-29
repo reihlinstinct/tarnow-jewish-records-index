@@ -12,14 +12,10 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/a26dace6ab1e5e21810339b80a5fd8b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: P
 years: 1867-1906
-verification: first reading only, recheck pending
+verification: second pass redone 29.12.2026 (v crops row by row + full-page check; 4 rows changed)
 ---
 
 # Skorowidz alfabetyczny, skan 46, strona 88 (folio 80)
-
-> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
-> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
-> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Skan 46](https://photos.szukajwarchiwach.gov.pl/a26dace6ab1e5e21810339b80a5fd8b14dcf48c17cff6c13154bb91936cc4a6e_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -35,11 +31,11 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 1–7) i
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 1 | 14.06.1996 | Peller Hersch Leib [?] | 57/1867/A | | | |
-| 2 | -"- | Pastrog Jekob Jaak [?] | 5/1868/A | | | |
+| 1 | 14.06.1996 | Peller Hersch Lejb | 57/1867/A | | | |
+| 2 | -"- | Pastrog Jekob Izaak | 5/1868/A | | | |
 | 3 | -"- | Pacher Abraham [?] | 13/1868/A | | | |
-| 4 | -"- | Pacher Szene [?] | 18/1869/A | | | |
-| 5 | -"- | Peusak Marjera [?] | 5/1870/A | | | |
+| 4 | -"- | Pacher Seme [?] | 18/1869/A | | | |
+| 5 | -"- | Peusak Marjem [?] | 5/1870/A | | | |
 | 6 | -"- | Pastrong Taube Ester | 23/1871/A | | | |
 | 7 | -"- | Peutrak Freude Greindel [?] | 23/1874/A | | | |
 | 8 | 17.06.1996 | Pfeifer Judka Dawid [?] | 30/1874/A | | | |
@@ -67,4 +63,4 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 1–7) i
 - Pismo w tej części księgi jest bardzo niestaranne; przy nazwiskach i imionach niepewnych postawiono [?] i zachowano zapis bez poprawiania. W szczególności: Lp. 1 „Peller” (możliwe „Seller”), Lp. 3–4 „Pacher” (możliwe „Zacher”), Lp. 8 „Pfeifer”, Lp. 11 „Propter”, Lp. 17 „Misaket”, Lp. 21 „Race”, Lp. 22 „Nachom”, Lp. 24 „Leor”, Lp. 25 „Pufeles Niftali”.
 - Formy nazwiska Pastrog / Pastrong / Pitrag / Peutrak / Pasternak występują obocznie w kolejnych wierszach; każdy wiersz zachowuje własny zapis.
 - Lp. 22: numer podwójny, górny z literą E, dolny przekreślony z literą C.
-- Drugi przebieg (kadry v/046*) wykonany na powiększeniu 2,6x z szerszym kadrem obejmującym kolumnę nazwiska i numer aktu.
+- Drugi przebieg (kadry v/046*) wykonany na powiększeniu 2,6x z szerszym kadrem obejmującym kolumnę nazwiska i numer aktu. Przy powtórnym przebiegu (29.12.2026) poprawiono cztery imiona: Lp. 1 „Leib” → „Lejb”, Lp. 2 „Jekob Jaak” → „Jekob Izaak”, Lp. 4 „Szene” → „Seme”, Lp. 5 „Marjera” → „Marjem”; lewa strona sprawdzona w całości — bez wpisów.
