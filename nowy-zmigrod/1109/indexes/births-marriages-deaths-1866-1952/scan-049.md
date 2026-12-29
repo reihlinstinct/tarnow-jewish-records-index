@@ -12,14 +12,10 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/3740f1bb751540f57caf6c558399725
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1871-1884
-verification: first reading only, recheck pending
+verification: second pass redone 29.12.2026 (v crops both pages + 250-300% zooms on Lp. 33, 34, 41; 2 rows changed)
 ---
 
 # Skorowidz alfabetyczny, skan 49, strony 93–94 (folio 84–85)
-
-> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
-> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
-> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Skan 49](https://photos.szukajwarchiwach.gov.pl/3740f1bb751540f57caf6c5583997256a7c7a2a258740e99c82c2b7617889816_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -38,8 +34,8 @@ Lp. 26–50, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 26–27
 | 30 | -"- | Raby Jakob | 41/1871/A | | | |
 | 31 | -"- | Libel Leibisch [?] | 15/1872/A | | | |
 | 32 | -"- | Rosenberg Israel | 7/1873/A | | | |
-| 33 | -"- | Reinhalt Leie [?] | 8/1875/A | | | |
-| 34 | -"- | Rosenthal Lonbel [?] | 5/1876/A | | | |
+| 33 | -"- | Reinhald Lele [?] | 8/1875/A | | | |
+| 34 | -"- | Rosenthal Ronhel [?] | 5/1876/A | | | |
 | 35 | -"- | Rabi Sara | 12/1876/A | | | |
 | 36 | -"- | Rabin Elias | 14/1876/A | | | |
 | 37 | -"- | Roth Mirl | 16/1877/B | | | |
@@ -95,3 +91,4 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 17.06.1996. Wszystkie nu
 - Adnotacje w polu nazwiska: Lp. 43 i 19 „(bezimienne)”, Lp. 24 „(bezimienne)”, Lp. 18 „Rabi (nazy) Malke”.
 - Nazwiska Reich / Reichman / Reichmann oraz Rössler / Rossler zapisane obocznie w kolejnych wierszach; zachowano zapis z każdego wiersza.
 - Drugi przebieg (kadry v/049*) wykonany przy powiększeniu 2,4x.
+- Przy powtórnym przebiegu (29.12.2026) poprawiono dwa wiersze: Lp. 33 „Reinhalt Leie” → „Reinhald Lele” oraz Lp. 34 „Lonbel” → „Ronhel”. Lp. 41 potwierdzone jako „Czere”. Pozostałe 48 wierszy bez zmian.

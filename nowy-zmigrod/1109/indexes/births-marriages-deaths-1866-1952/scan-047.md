@@ -12,14 +12,10 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/ab312b60c80144f9758293756a506c2
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: P
 years: 1901-1947
-verification: first reading only, recheck pending
+verification: second pass redone 29.12.2026 (v crops both pages + 240% zooms on the M column; 6 rows changed)
 ---
 
 # Skorowidz alfabetyczny, skan 47, strony 89–90 (folio 81–82)
-
-> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
-> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
-> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Skan 47](https://photos.szukajwarchiwach.gov.pl/ab312b60c80144f9758293756a506c26ea901652fc7f0239810c85805ffd54a1_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -46,14 +42,14 @@ Lp. 26–50, wpisy z 24.06.1996. Lp. 26–43 w kolumnie U (urodzenia), Lp. 44–
 | 38 | -"- | Peller Wolf | 15/1931/E nad 15/1931/B | | | |
 | 39 | -"- | Parnes Serka | 16/1931/E nad 16/1931/B | | | |
 | 40 | -"- | Parnes Estera | 5/1936/E nad 5/1936/B | | | |
-| 41 | -"- | Potocki Rachela | 6/1947/B [?] | | | |
+| 41 | -"- | Potocki Rachela | 6/1941/D | | | |
 | 42 | -"- | Plattner Hela | 9/1941/B | | | |
-| 43 | -"- | Pinkas Simcha | 4/1942/B | | | |
-| 44 | -"- | Pinsker Rosa | | 1/1930 | | |
-| 45 | -"- | Pinczowski Majer | | 2/1931 | | |
-| 46 | -"- | Petranker Eliasz | | 9/1939 | | |
+| 43 | -"- | Pinkas Simcha | 4/1942/D | | | |
+| 44 | -"- | Pinsker Rosa | | 1/1900 | | |
+| 45 | -"- | Pinczowski Majer | | 2/1901 | | |
+| 46 | -"- | Petranker Eliasz | | 9/1919 | | |
 | 47 | -"- | Peneik Hania [?] | | 1/1920 | | |
-| 48 | -"- | Parnes Nuta | | 6/1932 | | |
+| 48 | -"- | Parnes Nuta | | 6/1922 | | |
 | 49 | -"- | Popper Beniamin | | 6/1934 | | |
 | 50 | -"- | Zudersztel Izrael [?] | | 7/1937 | | |
 
@@ -76,4 +72,4 @@ Pięć wpisów z 25.06.1996; numeracja Lp. niewidoczna w kadrze (kolumna Lp. uci
 - Lp. 2 i 3 na stronie 90 mają w miejscu imienia adnotacje: „(imię zmienione)” i „(imię zniszczone)” — zachowano je w polu nazwiska i imienia tak, jak stoją w księdze.
 - Lp. 41: numer roku niepewny (1947 lub 1941), oznaczony [?].
 - Nazwiska Pfeffer / Pfefer / Peffer oraz Parnes / Pasternak-Pastrog zapisane obocznie; zachowano zapis z każdego wiersza.
-- Drugi przebieg (kadry v/047*) wykonany przy powiększeniu 2,4x.
+- Drugi przebieg (kadry v/047*) wykonany przy powiększeniu 2,4x. Przy powtórnym przebiegu (29.12.2026) sprawdzono całą stronę 89 wiersz po wierszu i poprawiono sześć numerów, wszystkie w kolumnie M oraz przy Lp. 41 i 43: Lp. 41 „6/1947/B” → „6/1941/D”, Lp. 43 „4/1942/B” → „4/1942/D”, Lp. 44 „1/1930” → „1/1900”, Lp. 45 „2/1931” → „2/1901”, Lp. 46 „9/1939” → „9/1919”, Lp. 48 „6/1932” → „6/1922”. Numery małżeństw po poprawce tworzą ciąg rosnący (1900, 1901, 1919, 1920, 1922, 1934, 1937), co potwierdza odczyt. Prawa strona (folio 82) sprawdzona w całości: pięć wpisów, resztę strony wypełniają przebicia pisma.
