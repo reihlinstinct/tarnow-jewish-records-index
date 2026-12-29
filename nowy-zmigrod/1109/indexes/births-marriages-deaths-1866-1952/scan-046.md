@@ -1,0 +1,66 @@
+---
+archive: Archiwum Państwowe w Rzeszowie, Oddział w Sanoku
+zespol: 60/1109/0
+sygnatura: 60/1109/0/-/3
+unit: 22557766
+book: Skorowidz alfabetyczny do ksiąg urodzeń, małżeństw i zgonów 1866–1952
+pages: 87-88
+book_folio: 79v, 80
+page_number_as_written: "brak / 80 (112 przekreślone)"
+scan: 46
+scan_url: https://photos.szukajwarchiwach.gov.pl/a26dace6ab1e5e21810339b80a5fd8b14dcf48c17cff6c13154bb91936cc4a6e_max
+unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
+letters: P
+years: 1867-1906
+verification: second pass done (v crops)
+---
+
+# Skorowidz alfabetyczny, skan 46, strona 88 (folio 80)
+
+[Skan 46](https://photos.szukajwarchiwach.gov.pl/a26dace6ab1e5e21810339b80a5fd8b14dcf48c17cff6c13154bb91936cc4a6e_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
+
+Numeracja robocza (kolejność skanów). Lewa strona skanu to odwrocie folio 79 — bez wpisów, widoczne tylko przebicia pisma z poprzedniej karty. Prawa strona to folio „80” z przekreśloną liczbą „112”.
+
+## Strona 87 — odwrocie folio 79
+
+Strona bez wpisów.
+
+## Strona 88 — litera P
+
+Lp. 1–25, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 1–7) i 17.06.1996 (Lp. 8–25). Litera księgi A do Lp. 10, B od Lp. 11, E od Lp. 22 (Lp. 22 z podwójnym numerem E nad przekreślonym C).
+
+| Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
+|---|---|---|---|---|---|---|
+| 1 | 14.06.1996 | Peller Hersch Leib [?] | 57/1867/A | | | |
+| 2 | -"- | Pastrog Jekob Jaak [?] | 5/1868/A | | | |
+| 3 | -"- | Pacher Abraham [?] | 13/1868/A | | | |
+| 4 | -"- | Pacher Szene [?] | 18/1869/A | | | |
+| 5 | -"- | Peusak Marjera [?] | 5/1870/A | | | |
+| 6 | -"- | Pastrong Taube Ester | 23/1871/A | | | |
+| 7 | -"- | Peutrak Freude Greindel [?] | 23/1874/A | | | |
+| 8 | 17.06.1996 | Pfeifer Judka Dawid [?] | 30/1874/A | | | |
+| 9 | -"- | Pitrag Dwine [?] | 52/1872/A | | | |
+| 10 | -"- | Pasternak Dwine | 15/1876/A | | | |
+| 11 | -"- | Propter Rachel [?] | 57/1877/B | | | |
+| 12 | -"- | Pastrog Josef | 85/1879/B | | | |
+| 13 | -"- | Pastrog Mojses Mendel | 28/1879/B | | | |
+| 14 | -"- | Pastrog Chaje | 58/1880/B | | | |
+| 15 | -"- | Pastrog Marjem | 5/1882/B | | | |
+| 16 | -"- | Pastrog Abraham | 9/1884/B | | | |
+| 17 | -"- | Pastrog Misaket [?] | 3/1884/B | | | |
+| 18 | -"- | Pastrog Ester | 63/1884/B | | | |
+| 19 | -"- | Pastrog Sara | 8/1886/B | | | |
+| 20 | -"- | Pastrog Szyje | 13/1886/B | | | |
+| 21 | -"- | Pastrog Race [?] | 45/1889/B | | | |
+| 22 | -"- | Peller Nachom [?] | 1/1892/E nad 1/1892/C | | | |
+| 23 | -"- | Peller Chaim | 1/1899/E | | | |
+| 24 | -"- | Peller Leor [?] | 3/1904/E | | | |
+| 25 | -"- | Pufeles Niftali [?] | 1/1906/E | | | |
+
+## Uwagi
+
+- Lewa strona skanu 46 jest pusta (odwrocie folio 79); pierwsze wpisy litery P są na folio 80.
+- Pismo w tej części księgi jest bardzo niestaranne; przy nazwiskach i imionach niepewnych postawiono [?] i zachowano zapis bez poprawiania. W szczególności: Lp. 1 „Peller” (możliwe „Seller”), Lp. 3–4 „Pacher” (możliwe „Zacher”), Lp. 8 „Pfeifer”, Lp. 11 „Propter”, Lp. 17 „Misaket”, Lp. 21 „Race”, Lp. 22 „Nachom”, Lp. 24 „Leor”, Lp. 25 „Pufeles Niftali”.
+- Formy nazwiska Pastrog / Pastrong / Pitrag / Peutrak / Pasternak występują obocznie w kolejnych wierszach; każdy wiersz zachowuje własny zapis.
+- Lp. 22: numer podwójny, górny z literą E, dolny przekreślony z literą C.
+- Drugi przebieg (kadry v/046*) wykonany na powiększeniu 2,6x z szerszym kadrem obejmującym kolumnę nazwiska i numer aktu.
