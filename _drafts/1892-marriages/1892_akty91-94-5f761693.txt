@@ -1,0 +1,208 @@
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+Skan 12 (p012) — akty 91–94 + wpis nienumerowany w wierszu 3
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 12 (p012), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/38fa61970711c5329e5f3e4e56f8bf1489d925a5f690c7350433a5e5ec3e81bf_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 198 (x198), plik _max (nagłówek „1892”,
+    stempel strony „374”):
+    https://photos.szukajwarchiwach.gov.pl/268f6b00294ccf7cfda792d25476f9386c5a72c6a8a7edae61b403bff27efab1_max
+
+NUMERACJA I UKŁAD STRONY — odczytane wprost z kolumny 1 obu kopii
+  p012 (PL) to ROZKŁADÓWKA: lewa strona = kolumny osobowe, prawa strona = data, rejent,
+  świadkowie, Uwaga. Kolumna nr aktów na p012 czyta się kolejno: wiersz 1 = 91, wiersz 2 = 92,
+  wiersz 3 = KRESKA (wpis nienumerowany), wiersz 4 = 93, wiersz 5 = 94, wiersz 6 = pole puste.
+  Kopia DE x198 ma CZTERY akty: 91 (22 XII), 92 (25 XII), 93 (27 XII), 94 (29 XII).
+  SKUTEK — dwie różnice między kopiami, do audytu (patrz DO SPRAWDZENIA A):
+   (a) kopia PL nie zawiera aktu z 27 XII (Tobias[?] Holtzer[?] × Dobrus[?] Goldstein[?]), który
+       w kopii DE stoi pod nr 93;
+   (b) od aktu Arona Heinreicha numeracja PL jest o jeden niższa niż DE: PL 93 = Aron Heinreich
+       = DE 94. Wpisu nienumerowanego z wiersza 3 p012 (Jakub Weiss × Cyrel[?] Kimels[?]) nie ma
+       w kopii DE na x198.
+   Akt 94 kopii PL (Chona[?] Heinreich, 29 XII) nie ma odpowiednika na x198 — kopia DE kończy
+   stronę na akcie 94 = Aron Heinreich; dalszy ciąg przypada na skan 199.
+  Wiersz 6 p012 jest pusty (puste pola osobowe i puste pole daty) — na tej stronie nie ma aktu 95.
+
+UWAGI O SKANIE I RĘCE
+  Kolumny p012: 1 = nr aktu, 2 = młody (nazwisko imię, urodzenie, zawód, zamieszkanie, rodzice),
+  3 = wiek i stan młodego, 4 = panna młoda, 5 = wiek i stan panny młodej, 6 = data zaślubin,
+  7 = rejent, 8 = świadkowie z podpisami i zajęciem, 9 = Uwaga.
+  UWAGA O STANIE CYWILNYM: w tej księdze pisze się „wolny”/„wolna”, nie „kawaler”/„panna”.
+  UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („25 / 5” = 25 lat 5 miesięcy); kropka = brak miesięcy.
+  UWAGA O ŚWIADKACH: w kopii polskiej podpisy leżą ok. 90 px wyżej niż linie stołu — świadków
+    przypisano do aktu po odczytaniu całej komórki, nie po linii wiersza.
+  UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki, nie drugie nazwisko osoby.
+  UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu, nazwisku lub zawodzie,
+    w pliku podano OBA brzmienia i wskazano kopię — nie wybierano jednego (zasada z 9:58).
+
+====================================================================
+AKT 91 — data: 22 grudnia 1892 — miejsce: Tarnów
+Młody: Josef Gutman vel Spielvogel
+  urodzony w Tarnowie
+  zawód: szewc[?] (kopia DE czyta zawód jako „Schneidermeister[?]” = mistrz krawiecki —
+    różnica PL/DE, prawdopodobnie PL „krawiec”; do sprawdzenia)
+  zamieszkały w Tarnowie pod L. 37 (Krakowska[?])
+  ojciec: Izaak[?] Spielvogel, w Tarnowie (kopia DE: „Isack[?] Spielvogel”)
+  matka: Chaja Matla z domu Schild[?], w Tarnowie
+  wiek: 25; stan: wolny
+Panna młoda: Fraidel[?] Weisler
+  rodem w Tarnowie
+  ojciec: Joachim[?] Weisler, szewc[?], w Tarnowie
+  matka: Łaja[?] z domu Neufeld[?], w Tarnowie
+  zamieszkała w Tarnowie pod L. 32 (Wałowa[?])
+  wiek: 22; stan: wolna
+Rejent: Chaskiel Ellend; nota ołówkiem „m. 11/9 1915”
+Świadkowie: Moses Neugasser (starszy sługa bożniczy w Tarnowie), Mayer Arzt (kantor bożniczy w Tarnowie)
+Uwaga (odczyt częściowy): wzmianka o „Jozef[ie] Weisler[ze]” i „poświadczający Lewi Bild”.
+  Kopia DE, kolumna Anmerkung: „Urkundet von Chaskiel Ellend, Relig. Beamter, Tarnów”.
+
+====================================================================
+AKT 92 — data: 25 grudnia 1892 — miejsce: Tarnów
+Młody: Fischel Goldberg
+  urodzony w Trzebini[?] (PL „w Trzebinie[?]”; DE „Trzebinia[?]”)
+  zawód: kupiec (kopia DE: zawód zapisany niejasno — do sprawdzenia)
+  zamieszkały w Tarnowie
+  ojciec: Józef[?] Goldberg, szynkarz[?], w Tarnowie (kopia DE czyta imię ojca jako
+    „Ruwen[?]”, zawód „Schankwirth[?]” = szynkarz, i podaje miejsce „in Trzebinia[?]” —
+    różnica PL/DE w imieniu i w miejscu)
+  matka: Brandla z domu Goldberg, w Tarnowie
+  wiek: 25; stan: wolny
+Panna młoda: Scheindel[?] Majer (kopia DE czyta imię wyraźniej: „Scheindel[?]”;
+  w pierwszym przebiegu kopia PL czytana „Ester Reizel[?]” — imię do rozstrzygnięcia)
+  rodem w Tarnowie
+  ojciec: Salomon Majer[?], kupiec[?], w Tarnowie
+  matka: Frajdla[?] z domu Justman[?], w Tarnowie (kopia DE czyta nazwisko panieńskie matki
+    inaczej — brzmienie nieustalone; różnica PL/DE)
+  wiek: 29 lat 7 miesięcy; stan: wolna
+Rejent: Salomon Josef Herz; nota ołówkiem „m. 8/12 90[?]”
+Świadkowie: Moses Neugasser (starszy sługa bożniczy w Tarnowie), Mayer Arzt (kantor bożniczy w Tarnowie)
+Uwaga (odczyt częściowy): „…wyjaśnienie przez poświadczenie … 15/12 1892 … 14/12 1892 L. 22[?]”.
+  Kopia DE, kolumna Anmerkung: „Urkundet von Salomon Josef Herz, Relig. Beamter, Tarnów”.
+
+====================================================================
+WPIS NIENUMEROWANY (wiersz 3 p012) — w kolumnie nr aktu KRESKA; data: KRESKA;
+rejent: KRESKA; świadkowie: KRESKI; wiek i stan obojga: KRESKI
+  Wpis jest w księdze, ale nie został ponumerowany ani dokończony (brak daty, rejenta i świadków).
+  W kopii DE x198 nie ma go — kopia DE przechodzi z aktu 92 na akt 93 (27 XII).
+Młody: Jakub Weiss
+  urodzony w Tarnowie
+  zawód: prywatny[?]
+  zamieszkały w Tarnowie
+  ojciec: Samuel Weiss, magazynier[?], w Tarnowie
+  matka: Chaja Łaja z domu Meschker[?], w Tarnowie
+  wiek: kreska; stan: kreska
+Panna młoda: Cyrel[?] Kimels[?]
+  rodem w Łęczycy[?]
+  zamieszkała w Brodach[?]
+  ojciec: Berek[?] Kimels[?] (brzmienie nazwiska niepewne; w komórce dodatkowy wyraz
+    czytany „Najma[?]”), dzierżawca[?], w Brodach[?]
+  matka: Chaja Ryfka[?] Deity[?] z domu Naj[?], w Brodach[?]
+  wiek: kreska; stan: kreska
+Uwaga (odczyt częściowy): „…właściwy … w Dzienniku … 27/12 1892 … delegacyjnem …”.
+  Zapis o dacie 27/12 1892 w Uwadze tego wpisu — zestawić z aktem 93 kopii DE (27 XII),
+  patrz DO SPRAWDZENIA A1.
+
+====================================================================
+AKT 93 — data: 29 grudnia 1892 — miejsce: Tarnów
+  (w kopii DE ten akt ma nr 94 — numeracja kopii różni się od aktu 93; patrz A2)
+Młody: Aron Heinreich[?]
+  urodzony w Dąbrowie
+  zawód: szewc[?] (kopia DE: „Schuhm[acher]” = szewc — zgodne)
+  zamieszkały w Tarnowie pod L. 186 (Krakowska[?])
+  ojciec: Mojżesz[?] Heinreich, szewc[?] (kopia DE: „Kaufmann[?]” = kupiec — różnica PL/DE), w Dąbrowie
+  matka: Chaja[?] z domu Perl[?], w Dąbrowie (kopia DE: „Hene[?] geb. Perl[?]”)
+  wiek: 33; stan: wolny
+Panna młoda: Dobra Gotdiner[?]
+  rodem w Tarnowie
+  ojciec: Fiszek[?] Gotdiner[?], starszy sługa zboru[?], w Tarnowie
+  matka: Fejga[?] z domu Krantz[?], w Tarnowie
+  zamieszkała w Tarnowie pod L. 4 (nazwa ulicy nieodczytana)
+  wiek: 25 lat 5 miesięcy; stan: wolna
+Rejent: Salomon Josef Herz; nota ołówkiem „m. 8/12 90[?]”
+Świadkowie: Moses Apfel[?] (kopia PL czyta „Moses Ajsik[?]”, kopia DE „Moses Apfel[?]” —
+  różnica kopii; kantor bożniczy w Tarnowie), Moses Neugasser (starszy sługa bożniczy w Tarnowie)
+Uwaga (odczyt częściowy): „…przez poświadczenie …”. Kopia DE, kolumna Anmerkung:
+  „Urkundet von Chaskiel Ellend, Relig. Beamter, Tarnów”.
+
+====================================================================
+AKT 94 — data: 29 grudnia 1892 — miejsce: Tarnów
+  (aktu nie ma w kopii DE na x198 — brak cross-checku DE; dalszy ciąg na skanie 199)
+Młody: Chona[?] Heinreich[?] (imię niepewne; ta sama rodzina i ten sam adres co w akcie 93 —
+  prawdopodobnie brat; do audytu, patrz A4)
+  urodzony w Dąbrowie
+  zawód: szewc[?] (wyraz niepewny)
+  zamieszkały w Tarnowie pod L. 186 (Krakowska[?])
+  ojciec: Mojżesz[?] Heinreich, szewc[?], w Dąbrowie
+  matka: Hena[?] z domu Perl[?], w Dąbrowie
+  wiek: 33 lata 8 miesięcy; stan: wolny
+Panna młoda: Cywia[?] Jalkbowicz[?] (nazwisko niepewne — czytane też „…Jankbowicz[?]”)
+  rodem w Tarnowie
+  ojciec: Józef Jalkbowicz[?], nauczyciel[?]/mieszkaniec[?] (wyraz nieodczytany pewnie), w Tarnowie
+  matka: Hincha[?] z domu Goldberg[?], w Tarnowie
+  zamieszkała w Tarnowie pod L. 215 (Grabowa[?])
+  wiek: 32; stan: wolna
+Rejent: Chaskiel Ellend
+Świadkowie: Nuchim[?] Hönig[?] (mieszkający[?] w Tarnowie), Lewi Bild (pisarz zboru w Tarnowie)
+Uwaga (odczyt częściowy): „…miejscowego[?] … 189[?] Tarn. … 94 poz. 3[?] … przez poświadczenie[?]
+  … d. 8/III 1894[?] L. 65”.
+
+====================================================================
+AKT 93 KOPII NIEMIECKIEJ (tylko DE, 27 grudnia 1892) — odczyt częściowy, do pełnego przejrzenia
+  kopia DE x198, kolumna 1 = 93, kolumna data = 27 December
+Młody: Tobias[?] Holtzer[?]
+  urodzony w Liski[?] (brzmienie niepewne)
+  zawód: nieodczytany
+  zamieszkały w Tarnowie
+  ojciec: Abraham[?] Holtzer[?], handlarz drzewa[?] („Holzhändler[?]”), w Tarnowie
+  matka: …[?] z domu Ringeisen[?], w Tarnowie
+Panna młoda: Dobrus[?] Goldstein[?]
+  rodem w Tarnowie
+  ojciec: Pinkus Goldstein[?], …[?], w Tarnowie
+  matka: Fejga[?] z domu Kucz[?], w Tarnowie
+Rejent (Anmerkung): „Getrauet von Salomon Josef Herz, Tarnów”
+Świadkowie: …[?] Kesselring[?] (kantor[?] w Tarnowie; pierwsze litery imienia nieodczytane),
+  Moses Neugasser (starszy bożniczy w Tarnowie)
+  wieku, stanu i pełnej kolumny Anmerkung nie odczytano w tym przebiegu.
+
+====================================================================
+DO SPRAWDZENIA — skan 12 (p012) / x198 (30 XII)
+A. Numeracja i zgodność kopii (najważniejsze)
+ A1. Wpis nienumerowany z wiersza 3 p012 (Jakub Weiss × Cyrel[?] Kimels[?]) nie występuje
+     w kopii DE x198; jego Uwaga zawiera datę 27/12 1892, a kopia DE ma pod nr 93 akt z 27 XII
+     (Tobias[?] Holtzer[?] × Dobrus[?] Goldstein[?]). Ustalić, czy wpis PL jest odrębnym,
+     niedokończonym wpisem, czy wariantem tego samego aktu — bez rozstrzygania „na oko”.
+ A2. Numeracja: PL 93 = Aron Heinreich = DE 94; PL 94 = Chona[?] Heinreich (brak na x198).
+     Do decyzji redakcyjnej: czy w indeksie podawać numer PL, numer DE, czy oba.
+ A3. Akt 93 kopii DE (27 XII) — odczyt tylko częściowy (brak wieku, stanu, zawodu młodego,
+     pełnych świadków i całej kolumny Anmerkung). Wskazany pełny odczyt z x198.
+ A4. Akty 93 i 94 kopii PL mają tę samą rodzinę, ten sam adres i tę samą datę (29 XII);
+     różnią się imieniem młodego, wiekiem i panną młodą. Sprawdzić w księdze, czy to dwaj bracia
+     (podwójny ślub), czy powtórzony wpis.
+B. Komórki nieodczytane / niepewne
+ 1. Akt 91: zawód młodego PL „szewc[?]” vs DE „Schneidermeister[?]” (krawiec?) — różnica kopii.
+ 2. Akt 91: imię ojca „Izaak[?]”; imię ojca panny młodej „Joachim[?]”; „szewc[?]” przy nim;
+    imię matki „Łaja[?]”; nazwisko panieńskie „Neufeld[?]”; adres „L. 37 (Krakowska[?])”,
+    „L. 32 (Wałowa[?])”; imię „Fraidel[?]”.
+ 3. Akt 91: Uwaga tylko częściowo (wzmianka o Jozefie Weislerze i Lewim Bildzie).
+ 4. Akt 92: imię ojca PL „Józef[?]” vs DE „Ruwen[?]”; miejsce ojca PL „w Tarnowie” vs DE
+    „in Trzebinia[?]”; zawód młodego w DE niejasny (PL „kupiec”).
+ 5. Akt 92: imię panny młodej „Scheindel[?]” (DE) vs „Ester Reizel[?]” (pierwszy przebieg PL);
+    nazwisko panieńskie matki PL „Justman[?]” vs brzmienie DE nieustalone; zawód ojca „kupiec[?]”;
+    nota ołówkiem „m. 8/12 90[?]”.
+ 6. Akt 93: nazwisko „Heinreich[?]”; zawód ojca PL „szewc[?]” vs DE „Kaufmann[?]”; imię matki
+    „Chaja[?]”/„Hene[?]”; nazwisko „Gotdiner[?]”; imię ojca „Fiszek[?]”; „starszy sługa zboru[?]”;
+    „Krantz[?]”; nazwa ulicy przy „L. 4”; świadek 1 PL „Moses Ajsik[?]” vs DE „Moses Apfel[?]”.
+ 7. Akt 94: imię młodego „Chona[?]”; zawód „szewc[?]”; nazwisko panny młodej „Jalkbowicz[?]”;
+    zawód ojca (nauczyciel[?]/mieszkaniec[?]); imię matki „Hincha[?]”; „Goldberg[?]”;
+    adres „L. 215 (Grabowa[?])”; świadek 1 „Nuchim[?] Hönig[?]”; data w Uwadze „8/III 1894[?]”.
+ 8. Wpis nienumerowany: nazwisko „Kimels[?]” i dodatkowy wyraz „Najma[?]”; miejsce „Łęczyca[?]”
+    i „Brody[?]”; imię ojca „Berek[?]”; „dzierżawca[?]”; imię matki „Chaja Ryfka[?] Deity[?]”;
+    nazwisko panieńskie „Naj[?]”; zawód ojca młodego „magazynier[?]”; „Meschker[?]”.
+C. Sprawy porządkowe
+ 9. Wiersz 6 p012 pusty, wiersz 6 x198 pusty — na tej stronie nie ma aktu 95; numeracja bieżąca
+    przechodzi na skan 13 (PL) i skan 199 (DE).
+10. Noty ołówkiem przy rejencie („m. 11/9 1915”, „m. 8/12 90[?]”) — znaczenie nieustalone;
+    nie należą do treści aktu.
+11. Zajęcie Lewiego Bilda: „pisarz zboru” — ujednolicić brzmienie z aktami 73–90.
