@@ -40,9 +40,9 @@ Po wierszu 33 strona pusta.
 | 3 | -"- | Drucker Selda | 20/1868/A | | | |
 | 4 | -"- | Deutschmann Samuel | 3/1870/A | | | |
 | 5 | -"- | Drucker Hinde | 20/1870/A | | | |
-| 6 | 17.06.1896 | Deutschmann Debora | 21/1876/A | | | |
+| 6 | 17.06.1896 | Deutschman Debore | 33/1876/A | | | |
 | 7 | -"- | Dam (bezimienne) | 23/1877/B | | | |
-| 8 | -"- | Drucker Freide | 29/1877/B | | | |
+| 8 | -"- | Drücker Freide | 39/1877/B | | | |
 | 9 | -"- | Dam Michael Samuel | 29/1878/B | | | |
 | 10 | -"- | Drucker Hinda | 25/1879/B | | | |
 | 11 | -"- | Dam Leib | 34/1880/B | | | |
@@ -56,7 +56,7 @@ Po wierszu 33 strona pusta.
 | 19 | -"- | Diller Lemel | 20/1888/B | | | |
 | 20 | -"- | Dam Dawid | 52/1888/B | | | |
 | 21 | -"- | Deutschmann Majer | 65/1888/B | | | |
-| 22 | -"- | Diller Jachwet | 4/1908/E | | | |
+| 22 | -"- | Diller Jachwet | 9/1908/E | | | |
 | 23 | -"- | Diamand Alter | 25/1923/E / 25/1923/B | | | |
 | 24 | -"- | Diamand Jachwet | 19/1925/E / 19/1925/B | | | |
 | 25 | -"- | Drzewiecz [?] Chuma | 3/1930/E / 3/1930/B | | | |

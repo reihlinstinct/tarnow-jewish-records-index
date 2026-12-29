@@ -21,7 +21,7 @@ years: 1866-1940
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
 | 26 | 21.06.1896 | Dick Sische | 41/1930/E / 41/1930/B | | | |
-| 27 | 21.06.1896 | Teresznier [?] Mendel | 31/1931/E / 31/1931/B | | | |
+| 27 | 21.06.1896 | Teresznier [?] Mendel | 21/1931/E / 21/1931/B [?] | | | |
 | 28 | -"- | Diamant Sara | 51/1931/E / 51/1931/B | | | |
 | 29 | -"- | Dick Mendel | 41/1932/E / 41/1932/B | | | |
 | 30 | -"- | Dornberg Hirsch | 51/1938/E / 51/1938/B | | | |
@@ -66,7 +66,7 @@ Po wierszu 45 strona pusta.
 | 17 | -"- | Eisenberg Schajndel | 27/1869/A | | | |
 | 18 | -"- | Eichner Josef | 54/1869/A | | | |
 | 19 | -"- | Engel Josef | 65/1869/A | | | |
-| 20 | -"- | Eisenberg Chawe | 21/1870/A | | | |
+| 20 | -"- | Eisenberg Chawe | 22/1870/A | | | |
 | 21 | -"- | Erreich Taube | 2/1871/A | | | |
 | 22 | -"- | Eichner Nachmen | 13/1871/A | | | |
 | 23 | 12.06.1896 | Ehrreich Esra Moses | 33/1871/A | | | |
