@@ -5,6 +5,8 @@ sygnatura: 60/1109/0/-/3
 unit: 22557766
 book: Skorowidz alfabetyczny do ksiąg urodzeń, małżeństw i zgonów 1866–1952
 pages: 65-66
+book_folio: 58-59
+page_number_as_written: "64[?] / 179[?]"
 scan: 35
 scan_url: https://photos.szukajwarchiwach.gov.pl/09ac6287337bd72e2ad31d7c02328368feef193747352de5467ab3b911264963_max
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
