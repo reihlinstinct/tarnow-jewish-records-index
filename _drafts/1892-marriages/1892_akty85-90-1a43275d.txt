@@ -1,0 +1,198 @@
+Tarnów — księga małżeństw 1892 (jedn. arch. 5832176, „Księga małżeństw 1892-1898”)
+Skan 11 (p011) — akty 85–90
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 11 (p011), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/433f82d7f9f3553cd2d8e1114274fc17d157d540c35f9adde23945dd2e10ce6a_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 197 (x197), plik _max (nagłówek „1892”,
+    stempel strony „373”):
+    https://photos.szukajwarchiwach.gov.pl/604c0a4d8269c11aade8bd3876dcf085d3784dafcfe438a88114b757f58a1e11_max
+  Obie kopie to ten sam rejestr, 6 aktów na stronie. Kopia polska = podstawa odczytu osobowych
+  kolumn (1–5), kopia niemiecka x197 = kontrola imion, nazwisk, świadków i kolumny Anmerkung.
+  Numery aktów potwierdzone wprost w kolumnie 1 obu kopii (85–90).
+
+UWAGI O SKANIE I RĘCE
+p011 to ROZKŁADÓWKA (dwie strony na jednym skanie, 3500×3181). Lewa strona = kolumny osobowe,
+prawa strona = data, rejent, świadkowie, Uwaga. Akt 85 jest przecięty dolną krawędzią skanu p010
+i zaczyna się u góry p011.
+Kolumny p011: 1 = nr aktu, 2 = młody (nazwisko imię, urodzenie, zawód, zamieszkanie, rodzice),
+3 = wiek i stan młodego, 4 = panna młoda, 5 = wiek i stan panny młodej, 6 = data zaślubin,
+7 = rejent, 8 = świadkowie z podpisami i zajęciem, 9 = Uwaga.
+UWAGA O STANIE CYWILNYM: w tej księdze pisze się „wolny”/„wolna”, nie „kawaler”/„panna”.
+UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („19 / 4” = 19 lat 4 miesiące); kropka = brak miesięcy.
+UWAGA O ŚWIADKACH: w kopii polskiej podpisy leżą ok. 90 px wyżej niż linie stołu — świadków
+  przypisano do aktu po odczytaniu całej komórki, nie po linii wiersza.
+UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki, nie drugie nazwisko osoby.
+UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu lub nazwisku, w pliku
+  podano OBA brzmienia i wskazano kopię — nie wybierano jednego (zasada z 9:58).
+
+====================================================================
+AKT 85 — data: 28 listopada 1892 — miejsce: Tarnów
+Młody: Mojżesz Morgenstern[?]
+  urodzony w Brzesku[?]
+  zawód: prywatny[?] (kopia DE czyta zawód jako „Kaufmann[?]” — różnica do sprawdzenia)
+  zamieszkały w Tarnowie pod L. 59 (Kaplica[?])
+  ojciec: Izaak Morgenstern, przedsiębiorca[?], w Tarnowie
+  matka: Brandla z domu Neugröschel[?], w Tarnowie
+  wiek: 38; stan: wolny
+Panna młoda: Pessel Dintenfass[?]
+  rodem w Tarnowie
+  ojciec: Izaak Dintenfass, obywatel[?], w Tarnowie
+  matka: Rencja[?] z domu Wolf[?], w Tarnowie
+  wiek: 35; stan: wolna
+Rejent: Salomon Josef Herz; nota ołówkiem „m. 28/11 98[?]”
+Świadkowie: Moses Neugasser (starszy sługa bożniczy w Tarnowie), Lewi Bild (pisarz gminy izraelickiej w Tarnowie)
+Uwaga: nie odczytana w tym przebiegu — patrz DO SPRAWDZENIA poz. 1.
+
+====================================================================
+AKT 86 — data: 29 listopada 1892 — miejsce: Tarnów
+Młody: Salomon Hornstein (kopia PL czyta „Horstein”; kopia DE wyraźnie „Hornstein”)
+  urodzony w Jaśle (kopia DE: „Jassoy[?]” — zapis zniekształcony)
+  zawód: buchalter
+  zamieszkały w Jaśle
+  ojciec: Dawid Hornstein, kupiec, w Jaśle
+  matka: Lea z domu Libes[?], w Jaśle
+  wiek: 29 lat 2 miesiące; stan: wolny
+Panna młoda: Ryfka Maschler
+  rodem w Tarnowie
+  ojciec: Izaak Maschler, handlarz[?], w Tarnowie
+  matka: Ides[?] z domu Hornstein, w Tarnowie
+  zamieszkała w Tarnowie pod L. 205[?]
+  wiek: 17 lat 6 miesięcy; stan: wolna
+Rejent: Salomon Josef Herz; nota ołówkiem „w. 29/5 93[?]”
+Świadkowie: Moses Lieboschütz[?] (kantor w Tarnowie; kopia PL czyta to nazwisko jako
+  „Moses Liposchitz[?]” — różnica PL/DE), Moses Neugasser (starszy[?] sługa bożniczy w Tarnowie)
+Uwaga (odczyt częściowy): „Metryka urodzenia ojca nowozaślubionego … w Jaśle L. 1007/1863.
+  Zaświadczenie zapowiedzi wyłożone … w Jaśle z d. 5/11 1892 i z Rzeszowa[?] z d. 6/11
+  listopada 1892 L. 183. … zapisane na mocy zeznania Symeona[?] Maschlera … potwierdzający Lewi Bild.”
+
+====================================================================
+AKT 87 — data: 29 listopada 1892 — miejsce: Tarnów
+Młody: Chaim Lype „z im. Friedmann” (kopia DE: „Chaim Lype Friedmann”;
+  dopisek „z im.” — zakres nieustalony, nie jest to drugie nazwisko)
+  urodzony w Tarnowie
+  zawód: prywatny[?]
+  zamieszkały w Tarnowie
+  ojciec: Mortchus[?] Daniel[?] Friedmann, (kopia DE: „Synagogen-Diener[?]”), w Tarnowie
+  matka: Lena[?] z domu Sehgal[?], w Tarnowie
+  wiek: 26; stan: wolny
+Panna młoda: Elka Haber (kopia PL czyta imię jako „Ella[?]” — różnica PL/DE)
+  rodem w Tarnowie
+  ojciec: Majer Haber, właściciel placu[?] (kopia DE: „Hausbesitzer[?]”), w Tarnowie
+  matka: Reizla z domu Gleicher, w Tarnowie
+  zamieszkała w Tarnowie pod L. 172[?], Nauczycielska[?]
+  wiek: 19 lat 4 miesiące; stan: wolna
+Rejent: Chaskiel Ellend; nota ołówkiem „zap. 29/8 97”
+Świadkowie: Jakub Bierfass[?] (glosa ołówkiem nad podpisem czytana „Jakub”[?]; starszy bożniczy[?]
+  w Tarnowie), Moses Miller (sługa zboru izraelickiego w Tarnowie)
+Uwaga (odczyt częściowy): „… zaświadczenie urodzenia nowozaślubionego, akt Tarnów 18/10 1892.
+  Poświadczenie … przedstawił … c.k. Namiestnictwa[?] w Tarnowie z d. 18/10 1892 Nr 597[?] …
+  na podstawie metryki … ojca nowozaślubionego … Majera Habera … poświadczający Lewi Bild.”
+
+====================================================================
+AKT 88 — data: 7 grudnia 1892 — miejsce: Tarnów
+Młody: Leib Forster[?] (kopia DE zgodna)
+  urodzony w Otwinowicach[?] (kopia DE: „Otwinow[?]”)
+  zawód: prywatny[?]
+  zamieszkały w Tarnowie
+  ojciec: Abraham[?] Forster, organista[?] (kopia DE: „Präparator[?]” — różnica PL/DE), w Otwinowicach[?]
+  matka: Chaja z domu Kleinbaum, w Otwinowicach[?]
+  wiek: 27 lat 10 miesięcy; stan: wolny
+Panna młoda: Chana Schmerz[?] (kopia DE zgodna)
+  rodem w Tłobicku[?] (kopia DE: „Tłobice[?]”)
+  ojciec: Chaim Schmerz, (kopia DE: „Präparator[?]”), w Tłobicku[?]
+  matka: Brandla z domu Widersheim[?] (kopia DE: „Wildstein[?]” — różnica PL/DE), w Tłobicku[?]
+  wiek: 19 lat 9 miesięcy; stan: wolna
+Rejent: Chaskiel Ellend
+Świadkowie: Moses Miller (sługa zboru izraelickiego w Tarnowie), Pinchas Unterberger
+  (sługa zboru izraelickiego w Tarnowie)
+Uwaga (odczyt częściowy): „Metryka urodzenia … z 1865, Tarnów … 219/83[?] … z d. 3/11 1892”;
+  „… zezwolenie c.k. Namiestnictwa … z d. 6/11 1892 L. 275[?]”; „… zaświadczenie gminne
+  w Tłobicku d. 19/…” ; „… zaprzysiężony Lewi Bild.”
+
+====================================================================
+AKT 89 — data: 18 grudnia 1892 — miejsce: Tarnów
+Młody: Mojżesz Berstein[?] (kopia DE czyta „Mojżesz Berstein[?]”)
+  urodzony w Tarnowie
+  zawód: kupiec (kopia DE: „Kaufmann”)
+  zamieszkały w Tarnowie pod L. 69 („Hart[?]”)
+  ojciec: Mojżesz Berstein, kupiec[?] (kopia DE: „Bersohn[?], Privatlehrer[?]”), w Tarnowie
+  matka: Frajdla z domu Kleinman[?] (kopia DE: „Krejna[?] … Bersohn”) , w Tarnowie
+  wiek: 26; stan: wolny
+Panna młoda: Güsel Grünbaum[?] (kopia PL czytana w pierwszym przejściu jako „Szyfra[?]” —
+  kopia DE wyraźnie „Güsel Grünbaum”; imię przyjęto z DE)
+  rodem w Tarnowie
+  ojciec: Michał Grünbaum[?] (w jednym przebiegu czytane „Grünfeld[?]”), obywatel[?] kupiec[?]
+    (kopia DE: „Michael[?] Grünbaum[?], Handelsmann[?]”), w Tarnowie
+  matka: Ruchla[?] z domu Grünbaum[?] (kopia DE: „Ruda[?] Grünbaum”), w Tarnowie
+  wiek: 17[?]; stan: wolna
+Rejent: Salomon Josef Herz
+Świadkowie: Lewi Bild (pisarz gminy izraelickiej w Tarnowie), Naftali Schlein[?] (nauczyciel prywatny w Tarnowie)
+Uwaga: PUSTA (sprawdzone w obu kopiach).
+
+====================================================================
+AKT 90 — data: 21 grudnia 1892 — miejsce: Tarnów
+Młody: Joel Teptel[?] (kopia DE zgodna)
+  urodzony w Dąbrowie
+  zawód: krawiec
+  zamieszkały w Tarnowie pod L. 80 (miasto[?])
+  ojciec: Motel[?] Teptel, kramarz[?] (kopia PL czytane też „Maciej[?]”; kopia DE:
+    „Motel Teptel, Kramwaarenhändler[?]”), w Dąbrowie
+  matka: Reizla z domu Teptel, w Dąbrowie
+  wiek: 63; stan: wolny
+Panna młoda: Chana Grünfeld[?] (kopia DE zgodna)
+  rodem w Tarnowie
+  ojciec: Michał Grünfeld (kopia DE: „Michael Grünfeld”), w Tarnowie
+  matka: Ruchla[?] z domu Grünfeld (kopia DE: „Ruda Grünfeld”), w Tarnowie
+  wiek: 60; stan: wolna
+Rejent: Chaskiel Ellend
+Świadkowie: Hirsch Braun (obywatel w Tarnowie), Majer Choment[?] (obywatel w Tarnowie)
+  (w kopii PL pod komórką świadków dodatkowy podpis czytany „Chaim[?] Engler[?]”)
+Uwaga (odczyt częściowy): „Metryka urodzenia … z Dąbrowy z d. 13/6 1858[?] … urodzona[?] przez …
+  sługa zboru izraelickiego …”
+
+====================================================================
+DO SPRAWDZENIA — akty 85–90 (30 XII)
+A. Komórki nieodczytane / niepewne
+ 1. Akt 85, Uwaga (kol. 9): nie odczytana w tym przebiegu — komórka do przejrzenia w całości
+    na powiększeniu (PL p011 prawa strona, dół pierwszego wiersza).
+ 2. Akt 85, młody: miejsce urodzenia „Brzesku[?]”; zawód „prywatny[?]” vs „Kaufmann[?]” (DE);
+    numer/adres „L. 59 (Kaplica[?])”; nazwisko matki „Neugröschel[?]”.
+ 3. Akt 85, panna młoda: nazwisko „Dintenfass[?]”; imię matki „Rencja[?]”; „obywatel[?]” przy ojcu;
+    nazwisko panieńskie matki „Wolf[?]”.
+ 4. Akt 86, młody: miejsce urodzenia w kopii DE zniekształcone („Jassoy[?]”); nazwisko panieńskie
+    matki „Libes[?]”.
+ 5. Akt 86, panna młoda: zawód ojca „handlarz[?]”; imię matki „Ides[?]”; numer domu „L. 205[?]”.
+ 6. Akt 86, świadek 1: PL „Moses Liposchitz[?]” / DE „Moses Lieboschütz[?]” — różnica kopii,
+    do rozstrzygnięcia przy pełnym powiększeniu obu.
+ 7. Akt 87, młody: imiona ojca „Mortchus[?] Daniel[?]”; imię matki „Lena[?]”; nazwisko panieńskie
+    matki „Sehgal[?]”; zakres dopisku „z im.” przy nazwisku młodego.
+ 8. Akt 87, panna młoda: imię „Elka” (PL „Ella[?]”) — różnica PL/DE; adres „L. 172[?] Nauczycielska[?]”.
+ 9. Akt 87, świadek 1: nazwisko czytane „Bierfass[?]” oraz glosa ołówkiem — sprawdzić w kopii DE
+    x197 (kol. Zeugen) i na pełnym powiększeniu podpisu.
+10. Akt 88, młody: nazwisko „Forster[?]”; miejsce urodzenia „Otwinowice[?]”/„Otwinow[?]”;
+    imię ojca „Abraham[?]”; zawód ojca „organista[?]” (PL) vs „Präparator[?]” (DE).
+11. Akt 88, panna młoda: miejsce „Tłobice[?]”/„Tłobicko[?]”; nazwisko panieńskie matki
+    „Widersheim[?]” (PL) vs „Wildstein[?]” (DE).
+12. Akt 89, młody: nazwisko „Berstein[?]”/„Bersohn[?]”; nazwisko panieńskie matki
+    „Kleinman[?]” (PL) vs „Krejna[?]” (DE); adres „L. 69 (Hart[?])”.
+13. Akt 89, panna młoda — PRIORYTET: nazwisko rodu „Grünbaum[?]” vs „Grünfeld[?]” (dwa przebiegi
+    czytania różnią się). Prawdopodobnie TA SAMA rodzina co panna młoda aktu 90 (Michał i Ruchla
+    Grünfeld, dwie córki wydane 18 i 21 XII 1892) — ustalić jedną formę dla obu aktów.
+14. Akt 89, panna młoda: wiek „17[?]”; imię matki „Ruchla[?]”/„Ruda[?]”.
+15. Akt 90, młody: imię ojca „Motel[?]” (PL czytane też „Maciej[?]”); zawód ojca „kramarz[?]”
+    (DE „Kramwaarenhändler[?]”); „pod L. 80 (miasto[?])”.
+16. Akt 90, świadek 2: nazwisko „Choment[?]”; dodatkowy podpis „Chaim[?] Engler[?]” pod komórką
+    świadków — czy należy do aktu 90.
+B. Komórki Uwaga — odczyt tylko częściowy
+17. Akty 86, 87, 88, 90: brzmienie urzędowe podane we fragmentach; pełny odczyt wskazany przed
+    publikacją. Akt 89 Uwaga = pusta w obu kopiach.
+C. Sprawy porządkowe
+18. Akt 85 jest przecięty między p010 i p011 — górna krawędź p011 zawiera tylko dalszy ciąg aktu;
+    sprawdzić w audycie, czy nic z aktu 85 nie zostało na p010.
+19. Noty ołówkiem przy rejencie („m. 28/11 98[?]”, „w. 29/5 93[?]”, „zap. 29/8 97”) — znaczenie
+    nieustalone; nie należą do treści aktu.
+20. Zajęcie Lewiego Bilda: „pisarz gminy izraelickiej” — ujednolicić brzmienie z aktami 73–84
+    (tam czytane „pisarz okręgowy sądowy[?]”).
