@@ -6,7 +6,7 @@ unit: 22557766
 book: Skorowidz alfabetyczny do ksiąg urodzeń, małżeństw i zgonów 1866–1952
 pages: 71-72
 book_folio: 64-65
-book_page: 184-185
+page_number_as_written: "184 / 83 struck, replaced by 65"
 scan: 38
 scan_url: https://photos.szukajwarchiwach.gov.pl/37ae2693aa89a54b09035d0fdbdb37b9c161a214ec071703dcbaf163788abb0a_max
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
