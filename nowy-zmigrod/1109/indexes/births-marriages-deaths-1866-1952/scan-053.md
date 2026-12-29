@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/f122048ead7847df4c90b14d9caf1d9
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1875-1882
-verification: second pass done (v crops)
+verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 0 rows changed)
 ---
 
 # Skorowidz alfabetyczny, skan 53, strony 101–102 (folio 92–93)
@@ -93,3 +93,4 @@ Lp. 1–25, wpisy z 18.06.1996 [?], wszystkie w kolumnie U (urodzenia), wszystki
 - Kolejność numerów nie jest rosnąca: Lp. 5 (45/1880) stoi po 59/1880, Lp. 8 (38/1880) po 57/1880.
 - Formy Szyps / Szypps / Schips, Sperling / Sperrling / Spranger, Schmier / Schmuer, Sziro / Südlwerts występują obocznie; zachowano zapis z każdego wiersza.
 - Drugi przebieg (kadry v/053*) wykonany przy powiększeniu 2,4x. Numery Lp. prawej strony odczytane z podglądu całej strony, treść wierszy z kadrów.
+- Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn (U | M | Z). Strona 101: 25 wierszy w kolumnie U, zgodnie z zapisem; strona 102: 25 wierszy w kolumnie U, zgodnie z zapisem. Numery narożne potwierdzone: „92 (136)” i „93 (137)”. Bez zmian.

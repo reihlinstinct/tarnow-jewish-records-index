@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/374d5ca005d14d2d0ff54c007985c2a
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1882-1887
-verification: second pass done (v crops)
+verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 0 rows changed)
 ---
 
 # Skorowidz alfabetyczny, skan 54, strony 103–104 (folio 94–95)
@@ -92,3 +92,4 @@ Lp. 1–25, wpisy z 19.06.1996, wszystkie w kolumnie U (urodzenia), wszystkie z 
 - Formy Szyps / Szypps, Sperling / Sperrling, Springet / Springer, Schiff / Siff / Siff, Spiro / Spicer, Strieber / Stecher występują obocznie; zachowano zapis z każdego wiersza.
 - Lp. 100 (21/1884) stoi po numerach 59/1884 i 60/1884 — kolejność numerów w kolumnie nie jest rosnąca.
 - Drugi przebieg (kadry v/054*) wykonany przy powiększeniu 2,4x. Numery Lp. prawej strony i daty wpisów odczytane z podglądu całej strony, treść wierszy z kadrów.
+- Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn (U | M | Z). Strona 103: 25 wierszy w kolumnie U, zgodnie z zapisem; strona 104: 25 wierszy w kolumnie U, zgodnie z zapisem. Numery narożne potwierdzone: „94 (138)” i „95 (139)”. Bez zmian.
