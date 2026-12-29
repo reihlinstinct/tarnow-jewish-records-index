@@ -17,6 +17,12 @@ verification: second pass redone 29.12.2026 (v crops both pages + 600% zoom on L
 
 # Skorowidz alfabetyczny, skan 50, strony 95–96 (folio 86–87)
 
+> **Uwaga: strona jest w trakcie ponownej weryfikacji.** Kontrola niezależna skanów 52–55
+> wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp. i numerów aktów na prawych
+> stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
+> numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
+> każdego skanu.
+
 [Zdjęcie jednostki](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
 Numeracja robocza (kolejność skanów). Na stronach odręczne numery: folio „86” z liczbą „120”, folio „87” z liczbą „129”. U dołu skanu znak wodny „Archiwum Państwowe w Rzeszowie”.

@@ -17,6 +17,12 @@ verification: second pass redone 29.12.2026 (v crops + targeted zooms; 2 rows ch
 
 # Skorowidz alfabetyczny, skan 44, strony 83–84 (folio 76–77)
 
+> **Uwaga: strona jest w trakcie ponownej weryfikacji.** Kontrola niezależna skanów 52–55
+> wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp. i numerów aktów na prawych
+> stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
+> numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
+> każdego skanu.
+
 [Skan 44](https://photos.szukajwarchiwach.gov.pl/06d4b77bf18301d804e83f5dd59ec1bb35db442980d97028ada983595ac4c6da_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
 Numeracja robocza (kolejność skanów). Na stronach odręczne numery: folio „76” z liczbą „98”, folio „77” z liczbą „103”.

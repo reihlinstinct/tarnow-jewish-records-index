@@ -17,6 +17,12 @@ verification: second pass redone 29.12.2026 (v crops both pages + 250-300% zooms
 
 # Skorowidz alfabetyczny, skan 49, strony 93–94 (folio 84–85)
 
+> **Uwaga: strona jest w trakcie ponownej weryfikacji.** Kontrola niezależna skanów 52–55
+> wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp. i numerów aktów na prawych
+> stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
+> numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
+> każdego skanu.
+
 [Skan 49](https://photos.szukajwarchiwach.gov.pl/3740f1bb751540f57caf6c5583997256a7c7a2a258740e99c82c2b7617889816_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
 Numeracja robocza (kolejność skanów). Na stronach odręczne numery: folio „84” z liczbą „113”, folio „85” z liczbą „119”. U dołu skanu znak wodny „Archiwum Państwowe w Rzeszowie”.

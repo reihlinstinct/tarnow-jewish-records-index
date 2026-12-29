@@ -17,6 +17,12 @@ verification: second pass redone 29.12.2026 (v crops row by row + full-page chec
 
 # Skorowidz alfabetyczny, skan 46, strona 88 (folio 80)
 
+> **Uwaga: strona jest w trakcie ponownej weryfikacji.** Kontrola niezależna skanów 52–55
+> wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp. i numerów aktów na prawych
+> stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
+> numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
+> każdego skanu.
+
 [Skan 46](https://photos.szukajwarchiwach.gov.pl/a26dace6ab1e5e21810339b80a5fd8b14dcf48c17cff6c13154bb91936cc4a6e_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
 Numeracja robocza (kolejność skanów). Lewa strona skanu to odwrocie folio 79 — bez wpisów, widoczne tylko przebicia pisma z poprzedniej karty. Prawa strona to folio „80” z przekreśloną liczbą „112”.
