@@ -12,10 +12,14 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/06d4b77bf18301d804e83f5dd59ec1b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: M, N
 years: 1867-1935
-verification: second pass done (v crops)
+verification: first reading only, recheck pending
 ---
 
 # Skorowidz alfabetyczny, skan 44, strony 83–84 (folio 76–77)
+
+> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
+> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
+> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Skan 44](https://photos.szukajwarchiwach.gov.pl/06d4b77bf18301d804e83f5dd59ec1bb35db442980d97028ada983595ac4c6da_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 

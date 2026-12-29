@@ -12,10 +12,14 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/ab312b60c80144f9758293756a506c2
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: P
 years: 1901-1947
-verification: second pass done (v crops)
+verification: first reading only, recheck pending
 ---
 
 # Skorowidz alfabetyczny, skan 47, strony 89–90 (folio 81–82)
+
+> **Uwaga: to pierwszy odczyt, niezweryfikowany.** Strona jest w trakcie ponownego
+> sprawdzania względem skanów. Wpisy — nazwiska, numery aktów i daty — mogą się jeszcze
+> zmienić; poprawki będą wprowadzane osobno dla każdego skanu.
 
 [Skan 47](https://photos.szukajwarchiwach.gov.pl/ab312b60c80144f9758293756a506c26ea901652fc7f0239810c85805ffd54a1_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
