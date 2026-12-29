@@ -54,7 +54,7 @@ Po wierszu 100 strona pusta.
 |---|---|---|---|---|---|---|
 | 101 | 20.06.1896 | Eisenberg Rosa [?] | 15/1922/E / 15/1922/B | | | dwa numery jeden pod drugim |
 | 102 | -"- | Eisenberg Abraham | 29/1922/E / 29/1922/B | | | dwa numery jeden pod drugim |
-| 103 | -"- | Eichner Perla | 32/1922/E / 32/1922/B | | | dwa numery jeden pod drugim |
+| 103 | -"- | Eichner Perla | 32/1922/E / 32/1922/D [?] | | | dwa numery jeden pod drugim |
 | 104 | -"- | Eisenberg Moses | 36/1922/B | | | |
 | 105 | -"- | Erreich Salamon | 17/1924/E / 17/1924/B | | | dwa numery jeden pod drugim |
 | 106 | -"- | Eisenberg Szymon | 24/1924/E / 24/1924/B | | | dwa numery jeden pod drugim |
@@ -72,10 +72,10 @@ Po wierszu 100 strona pusta.
 | 118 | -"- | Erreich Rosa | 3/1929/E / 3/1929/B | | | dwa numery jeden pod drugim |
 | 119 | -"- | Eisenberg Ryfka | 9/1929/E / 9/1929/B | | | dwa numery jeden pod drugim |
 | 120 | -"- | Erreich Matka [?] | 11/1929/E / 11/1929/B | | | dwa numery jeden pod drugim |
-| 121 | -"- | Eichner Hron [?] | 5/1930/E / 5/1930/B | | | dwa numery jeden pod drugim |
+| 121 | -"- | Eichner Hran [?] | 5/1930/E / 5/1930/B | | | dwa numery jeden pod drugim |
 | 122 | -"- | Eichkorn Markus | 13/1930/E / 13/1930/B | | | dwa numery jeden pod drugim |
 | 123 | -"- | Erreich Mechel | 28/1931/E / 28/1931/B | | | dwa numery jeden pod drugim |
-| 124 | -"- | Einkorn Cyba | 5/1932/E / 5/1932/B | | | dwa numery jeden pod drugim |
-| 125 | -"- | Eisfant vel Weinstock Henech | 7/1933/E / 7/1933/B | | | nazwisko podwójne: Eisfant vel Weinstock |
+| 124 | -"- | Eichhorn Cyba | 5/1932/E / 5/1932/B | | | dwa numery jeden pod drugim |
+| 125 | -"- | Eisfant vel Weinstock Henech | 7/1933/E / 7/1933/D | | | nazwisko podwójne: Eisfant vel Weinstock |
 
 Numery Lp. na stronie 22 leżą w oprawie i są częściowo zasłonięte; odczytane z ciągu (100 → 101).

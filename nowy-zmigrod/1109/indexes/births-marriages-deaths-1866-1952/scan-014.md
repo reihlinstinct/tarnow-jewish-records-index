@@ -20,11 +20,11 @@ years: 1896-1946
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 126 | 24.06.1896 | Eliasz Gitta | 20/1933/E / 20/1933/B | | | dwa numery jeden pod drugim |
-| 127 | -"- | Erreich Abraham | 6/1935/E / 6/1935/B | | | dwa numery jeden pod drugim |
-| 128 | -"- | Eichorn Alola [?] | 10/1935/E / 10/1935/B | | | dwa numery jeden pod drugim |
+| 126 | 24.06.1896 | Eliasz Gitta | 20/1933/E / 20/1933/D | | | dwa numery jeden pod drugim |
+| 127 | -"- | Erreich Abraham | 6/1935/E / 6/1935/D | | | dwa numery jeden pod drugim |
+| 128 | -"- | Eichorn Alola [?] | 10/1935/E / 10/1935/D | | | dwa numery jeden pod drugim |
 | 129 | -"- | England Moses | 11/1935/E / 11/1935/B | | | dwa numery jeden pod drugim |
-| 130 | -"- | Elfenbein vel Wzeniuł [?] Israel | 3/1940/E / 3/1940/B | | | nazwisko podwójne, imię Israel dopisane nad nazwiskiem |
+| 130 | -"- | Elfenbein vel Wzeniuł [?] Israel | 3/1940/E / 3/1940/D | | | nazwisko podwójne, imię Israel dopisane nad nazwiskiem |
 | 131 | -"- | Epstein Jakob | 3/1941/B | | | |
 | 132 | -"- | Erhardt Chana | | 1/1900 | | |
 | 133 | -"- | Erreich Sara | | 2/1900 | | |
@@ -37,7 +37,7 @@ years: 1896-1946
 | 140 | -"- | Eichner Jack | | 6/1927 | | |
 | 141 | -"- | Eichner Chaje | | 3/1930 | | |
 | 142 | -"- | Eichorn Jossel | | 1/1932 | | |
-| 143 | -"- | Eisenberg Gsear [?] | | 8/1932 | | nad numerem dopisek: Szt. 36 |
+| 143 | -"- | Eisenberg Gsear [?] | | 2/1932 | | nad numerem dopisek: Szt. 36 |
 | 144 | -"- | Engel Chane | | 2/1932 | | nad numerem dopisek: Szt. 36 |
 | 145 | -"- | Eliasz Hersch | | 4/1932 | | |
 | 146 | -"- | Eisenberg Gitta | | 1/1934 | | |
@@ -55,7 +55,7 @@ Pod tabelą odręczna uwaga: „c.d. – str. 93”.
 | 151 | 26.06.1896 | Engel Jakob | | | 6/1919 | |
 | 152 | -"- | Eisenberg Szymon | | | 9/1924 | |
 | 153 | -"- | Eisenberg Itta | | | 8/1925 | |
-| 154 | -"- | Eisenberg Alta [?] | | | 9/1926 | |
+| 154 | -"- | Eisenberg Alila [?] | | | 9/1926 | |
 | 155 | -"- | Erreich Mechel | | | 15/1926 | |
 | 156 | -"- | Eisenberg Rachela | | | 7/1928 | |
 | 157 | -"- | Eisenberg Hersch | | | 4/1929 | |
