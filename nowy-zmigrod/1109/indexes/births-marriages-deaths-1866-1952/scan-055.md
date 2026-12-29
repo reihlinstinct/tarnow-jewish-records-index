@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/b172f39559eb35ccfc3c3da2901fa51
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1887-1917
-verification: second pass done (v crops)
+verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 0 rows changed)
 ---
 
 # Skorowidz alfabetyczny, skan 55, strony 105–106 (folio 96–97)
@@ -93,3 +93,4 @@ Lp. 1–25, wpisy z 19.06.1996, wszystkie w kolumnie U (urodzenia). Litery ksią
 - Lp. 132 (strona 105) ma w polu nazwiska uwagę „(bezimienne)”.
 - Formy Spiro / Spira / Spiro, Schips / Szyps, Stachler / Stecher, Schuman / Schuman występują obocznie; zachowano zapis z każdego wiersza.
 - Drugi przebieg (kadry v/055*) wykonany przy powiększeniu 2,4x. Numery Lp. i daty wpisów odczytane z podglądu całej strony, treść wierszy z kadrów.
+- Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn (U | M | Z). Strona 105: 25 wierszy w kolumnie U; strona 106: 25 wierszy w kolumnie U, w tym pary E nad przekreślonym D/B od Lp. 11. Zapis zgodny, bez zmian.
