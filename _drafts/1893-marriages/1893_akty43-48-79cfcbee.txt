@@ -1,0 +1,256 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 20 (p020) — AKTY 43–48 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 20 (p020), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/da43a07d56d6810123915a37ba79c65014120fc7a24ce0669bdbf12310e81318_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 206 (x206), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/9e56c3d498fa8cd336062accd87c6376501ad2d9048679782ecf8de2df7b11c0_max
+
+NUMERACJA I UKŁAD STRONY — odczytane wprost z kolumny 1 obu kopii
+  Kolumna nr czyta się 43, 44, 45, 46, 47, 48 — ciąg dalszy numeracji roku 1893 (p019
+  skończyła się na akcie 42). Numerację sprawdzono w kolumnie „Post Nro” kopii DE
+  (43–48 bez restartu) i paskami w kolumnie 1 kopii PL. Kopia DE x206 ma te same sześć
+  aktów; strona podpisana „1893”, numer karty „390”.
+  Daty (kolumna 4 kopii PL, potwierdzone w kopii DE „Tag/Monat”): 18 VI, 19 VI, 20 VI,
+  18 VI[?], 25 VI, 26 VI. Wszystkie akty zawarte w Tarnowie.
+  UWAGA O KOLEJNOŚCI DAT: akty nie idą w porządku dat — akt 46 ma datę 18 czerwca,
+  czyli wcześniejszą niż akty 44 i 45. Tak w obu kopiach; nie poprawiano.
+
+UKŁAD STRONY I RĘKA
+  p020 (PL) to rozkładówka. LEWA strona (x 0–1816) = kolumny osobowe:
+  nr 0–216 | młody 216–691 | wiek młodego 691–802 | stan 802–966 | panna młoda
+  966–1397 | wiek 1397–1509 | stan 1509–1671. PRAWA strona (x 1816–3500) = dzień |
+  miesiąc | rok (1816–2075) | miejsce (2075–2272) | rejent („funkcyonującego przy
+  zaślubinach rabina (szkolnika)”) 2272–2647 | świadkowie 2647–2953 | Uwaga/Anmerkung
+  (wąska kolumna przy prawym marginesie, x ok. 2953–3440).
+  Pasma wierszy: prawa strona 482–866, 866–1251, 1251–1633, 1633–2015, 2015–2395,
+  2395–2781 (linie poziome czytelne); lewa strona 525–890, 890–1280, 1280–1670,
+  1670–2030, 2030–2410, 2410–2790 (linie między pierwszymi wierszami niewidoczne,
+  pasma wyliczone z podziału i sprawdzone odczytem).
+  Kopia DE x206 (3500x2970): Post Nro 104–178 | Tag 178–380 | Monat 380–463 |
+  Haus Nro 463–659 | Ort 659–1080 | młody 1080–1227 | stan+wiek | panna młoda
+  1227–1842 | stan+wiek | „Geburt und Alter des Bräutigams / der Braut” 1994–2371 |
+  „Namen der Trauungs-Zeugen und Wohnort” 2371–2753 | „Anmerkung” 2753–3069 |
+  „Fertigung des Matriken-Führers” 3069–3401.
+  Rejent i świadkowie podpisani; w kopii polskiej podpisy leżą wyżej niż linie tabeli,
+  więc świadków przypisano po odczytaniu całej komórki z marginesem.
+  UWAGA O STANIE CYWILNYM: pisze się „wolny”/„wolna”, nie „kawaler”/„panna”.
+  UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („29 / 7” = 29 lat 7 miesięcy).
+    Wieki w obu kopiach zgodne we wszystkich sześciu aktach (43: 29/7 i 21/2;
+    44: 39/6 i 43; 45: 34/1 i 36/6; 46: 23/11 i 22/6; 47: 24/5 i 35; 48: 50 i 44).
+  UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki.
+  UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu, nazwisku,
+  zawodzie albo miejscu, w pliku podano OBA brzmienia i wskazano kopię.
+  UWAGA O ADRESIE: po numerze domu stoi jeszcze jeden wyraz pisany tą samą ręką
+  (czytany „Grabowa”/„Grabówka”) — znaczenia nie ustalono (jak w aktach 31–42).
+  UWAGA O KOLUMNIE 7: kolumna Uwaga jest wąska i częściowo zasłonięta zgięciem karty;
+  odczyty podano jako fragmenty. Kopia DE ma w tej kolumnie krótsze wpisy
+  („Urkunden … Rabbinats Matrikel in Tarnów”), więc kolumny nie są dosłownym
+  tłumaczeniem jedna drugiej.
+
+====================================================================
+AKT 43 — data: 18 czerwca 1893 — miejsce: Tarnów
+Młody: Mojżesz Jakób[?] Gerson[?] (kopia PL czyta się „Mojżesz Jakób z im. Gerszon[?]”,
+  kopia DE „Moses Jakob Gerson[?]”)
+  urodzony w Tomaszowie Mazowieckim[?] (kopia DE „in Tomaszow, Kreis[?] … russisch
+    Polen[?]”)
+  zawód: przy ojcu, rzemiosło blacharskie[?] (kopia PL; w kopii DE nie odczytany)
+  zamieszkały w Tarnowie, pod L. 1 [Grabowa?]
+  ojciec: Mojżesz[?] Gerson[?], [zawód nieodczytany] (kopia DE „Prinzipal[?]”),
+    w Tomaszowie
+  matka: Cywja[?] z domu Landenbaum (kopia DE „geb. Landenbaum”)
+  wiek: 29 lat 7 miesięcy; stan: wolny
+Panna młoda: Sara Perc[?] / Perz[?] (kopia DE czyta się „Sara Merc[?]”)
+  urodzona w Tarnowie
+  ojciec: Mojżesz Perc[?], kupiec[?] (kopia PL); kopia DE „Ziegelmeister[?]”
+    — ROZBIEŻNOŚĆ zawodu
+  matka: Chana z domu Licht[?] (kopia PL); kopia DE „geb. Nater[?]” — ROZBIEŻNOŚĆ
+  wiek: 21 lat 2 miesiące; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Moses Neugasser, sługa bożniczy w Tarnowie; Israel Hinderfreund, kantor
+  w Tarnowie
+Uwaga (kol. 7): odczyt częściowy — „Metryka urodzenia, małżeństwa … Tarn. 1873 …
+  29 pkt 19 … 1910/1913 L. 47 … tego Mojżesz Perl[?]”.
+  Kopia DE (Anmerkung): „Urkunden von … Rabbinats Matrikel in Tarnów”.
+Nota ołówkowa pod podpisem rejenta: „Nr 29/6 924[?]”.
+
+AKT 44 — data: 19 czerwca 1893 — miejsce: Tarnów
+Młody: Mayer Lerner
+  urodzony w Mielcu
+  zawód: [właściciel?] blacharski[?] (brzmienie nieustalone)
+  zamieszkały w Tarnowie, pod L. 75 miasto
+  ojciec: Chryel[?] Lerner (kopia PL czytana „Grzegorz[?]”), rzezak[?]
+    (kopia DE „Schächter[?]”), w Chrzanowie[?]
+  matka: Chawa z domu Horner
+  wiek: 39 lat 6 miesięcy; stan: wolny
+Panna młoda: Chana Frajdel Felber (kopia PL czytana „Chawa Gribel z im. Felber”)
+  urodzona w Tarnowie
+  ojciec: Naftali Felber, bankier[?] (kopia PL „kupiec[?]”) — ROZBIEŻNOŚĆ zawodu
+  matka: Róża[?] z domu Chwat (obie kopie zgodne co do nazwiska panieńskiego)
+  wiek: 43 lata; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Nochem Eizner, nauczyciel prywatny[?] w Tarnowie; Emel[?] Torchstein[?],
+  [?] w Tarnowie
+Uwaga (kol. 7): odczyt częściowy — „Metryka urodzenia, małżeństwa Tarn. 11 akt 194
+  poz. 532 … dnia 4/8[?] 1893 … 26/4 1893 L. 439”.
+  Kopia DE (Anmerkung): „Urkunden von Israel Rapaport[?], Rabbinats Matrikel Tarnów”.
+
+AKT 45 — data: 20 czerwca 1893 — miejsce: Tarnów
+Młody: Abraham Schreiber
+  urodzony w Tarnowie
+  zawód: nieodczytany
+  zamieszkały w Tarnowie
+  ojciec: Józef Schreiber, pomocnik handlowy (kopia DE „Handelsgehilfe[?]”)
+  matka: Bejla[?] Schreiber
+  wiek: 34 lata 1 miesiąc; stan: wolny
+Panna młoda: Rachel Bakisch[?]
+  urodzona w Tarnowie
+  ojciec: Mojżesz Bakisch[?], nauczyciel prywatny[?] (kopia PL „nauczyciel
+    przygotowawczy[?]”)
+  matka: Chaja Ester[?] z domu Nerad[?] (kopia DE); kopia PL czyta się „Chaji Bakiery
+    z domu Perla[?]” — ROZBIEŻNOŚĆ
+  wiek: 36 lat 6 miesięcy; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Lejb Rosenthal[?], kupiec w Tarnowie; Lejzor Broder[?], kupiec w Tarnowie
+  (kopia PL drugi świadek czytany „Lejper[?] Brades[?]”)
+Uwaga (kol. 7): kolumna pusta w obu kopiach.
+
+AKT 46 — data: 18[?] czerwca 1893 — miejsce: Tarnów
+  UWAGA: data wcześniejsza niż w aktach 44 i 45; tak w obu kopiach (dzień do 7x).
+Młody: Josef Blattberg
+  urodzony w Brzesku
+  zawód: nieodczytany
+  zamieszkały w Brzesku
+  ojciec: Dawid Blattberg, [zawód nieodczytany], w Brzesku
+  matka: Róża z domu Elbenberg[?]
+  wiek: 23 lata 11 miesięcy; stan: wolny
+Panna młoda: Cypa[?] Blumenfreund[?]
+  urodzona w Tarnowie
+  ojciec: Jakób Blumenfreund[?], handlarz[?]
+  matka: Małka[?] z domu Lemberger[?]
+  wiek: 22 lata 6 miesięcy; stan: wolna
+Rejent: Naftali Goldberg[?] — podpis czytany „Naftali gold Berg / [?] w Tarnowie”;
+  w tym akcie rejent jest INNY niż w pozostałych pięciu (tam Josef Rapaport)
+Świadkowie: Moses Neugasser, sługa bożniczy w Tarnowie; Meyer Arzt[?] w Tarnowie
+  (kopia PL „kantor bożniczy”, kopia DE „Doctor[?]”) — ROZBIEŻNOŚĆ określenia
+Uwaga (kol. 7): odczyt częściowy — „Metryka urodzenia, małżeństwa Tarn. 2 akt 75
+  poz. 120 … zapowiedzi … 1893 L. 164 … świadectwo … Magistratu … tego Aron
+  Blattberg[?], Jakób Bauernfreund[?], podpisujący Lewi Bild”.
+
+AKT 47 — data: 25 czerwca 1893 — miejsce: Tarnów
+Młody: Nordke[?] Lejb Klein[?] (kopia PL czytana „Natile[?] Lejb z im. Mejer[?]”;
+  kopia DE „Nordke[?] Lejb Klein[?]”) — ROZBIEŻNOŚĆ imion i nazwiska
+  urodzony w Zabnie[?] (kopia DE „Zabno[?]”; kopia PL czytana „Rzeszów[?]”)
+    — ROZBIEŻNOŚĆ miejsca
+  zawód: nieodczytany
+  zamieszkały w Zabnie[?] / Rzeszowie[?]
+  ojciec: Israel[?] Klein, stolarz[?] (kopia DE „Tischler[?]”)
+  matka: [imię nieodczytane] Klein
+  wiek: 24 lata 5 miesięcy; stan: wolny
+Panna młoda: Matla Wasserstein[?]
+  urodzona w Dynastowie[?] (kopia DE „Dynastow[?]”; kopia PL czytana „Dobczyce[?]”)
+    — ROZBIEŻNOŚĆ miejsca
+  ojciec: Mojżesz Wasser[?], prywatny[?] (kopia DE „Privatier[?]”)
+  matka: Małka[?] z domu Perlmutter[?]
+  wiek: 35 lat; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Ascher Nachy[?] (kopia PL „Aszer Josel[?]”), nauczyciel w Tarnowie;
+  Meyer Arzt w Tarnowie
+Uwaga (kol. 7): odczyt częściowy — „Metryka urodzenia i małżeństwa Tarn. 1 akt 65 …
+  z dnia 14/5 1893 poz. 415 … 26/1893 L. 4 920”.
+
+AKT 48 — data: 26 czerwca 1893 — miejsce: Tarnów
+Młody: Szaul[?] Wasserzug[?]
+  urodzony w Jarosławiu (kopia DE „Jaroslau”)
+  zawód: szewc (kopia DE „Schuhmacher[?]”)
+  zamieszkały w Tarnowie, pod L. 193[?] [Grabówka?]
+  ojciec: Mendel Wasserzug[?], szewc (kopia DE „Tischler[?]” — ROZBIEŻNOŚĆ),
+    w Jarosławiu
+  matka: Chana Wasserzug[?]
+  wiek: 50 lat; stan: wolny
+Panna młoda: Rachel Brodstein[?]
+  urodzona w Przemyślu; zamieszkała w Tarnowie
+  ojciec: Efroim[?] Brod[?], handlarz win[?] (kopia DE „Weinhändler[?]”)
+  matka: Chawa z domu Ehrenreich[?] (kopia PL czytana „Ellenreich[?]”)
+  wiek: 44 lata; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Israel[?] Glaser[?] (kopia PL „Szyja[?] Glaser”), nauczyciel prywatny
+  w Tarnowie; Lewi Bild, pisarz gminy izrael. w Tarnowie
+Uwaga (kol. 7): odczyt częściowy — „Zaświadczenie urodzenia … przez … w Tarnowie
+  z d. 14/5 1893 L. … świadectwo … Przemyśl 29/6 1890”.
+Nota ołówkowa pod podpisem rejenta: „Nr 14/2 915[?] / Nr 16/8 1918[?]”.
+
+====================================================================
+DO SPRAWDZENIA (akty 43–48)
+1. AKT 43, młody: nazwisko — PL „z im. Gerszon[?]”, DE „Gerson[?]”; nie jest jasne,
+   czy „Gerson” to nazwisko, czy przydomek. Do 7x obu kopii.
+2. AKT 43, młody: miejsce urodzenia — PL „Tomaszów Mazowiecki[?]”, DE „Tomaszow,
+   Kreis … russisch Polen[?]”. Ustalić pełną nazwę miejscowości i powiatu.
+3. AKT 43, młody: zawód — PL „przy ojcu blacharskiego[?] rzemiosła[?]”; w DE nie
+   odczytany. Do 7x.
+4. AKT 43, młody: zawód ojca — w PL nieodczytany, DE „Prinzipal[?]”. Do 7x.
+5. AKT 43, panna młoda: nazwisko — PL „Perc[?]”, DE „Merc[?]”. Być może „Perz”;
+   do 7x obu kopii.
+6. AKT 43, panna młoda: ojciec — PL „kupiec[?]”, DE „Ziegelmeister[?]” (mistrz
+   cegielniany). Rozbieżność zawodu do rozstrzygnięcia.
+7. AKT 43, panna młoda: matka — PL „Chana z domu Licht[?]”, DE „geb. Nater[?]”.
+   Rozbieżność do 7x.
+8. AKT 43, kolumna 7: odczyt fragmentaryczny; rok „1873”, „29 pkt 19” i „1910/1913
+   L. 47” niepewne. Do 7x i do porównania z DE.
+9. AKT 44, młody: imię ojca — PL czytane „Grzegorz[?]”, DE „Chryel[?]”. Do 7x obu
+   kopii (imię rzadkie, prawdopodobnie „Chryel”).
+10. AKT 44, młody: zawód — PL „[właściciel?] blacharski[?]”, brzmienie nieustalone.
+11. AKT 44, młody: miejsce ojca — DE „in Chrzanów[?]”; sprawdzić, czy nie chodzi
+    o inne miejsce.
+12. AKT 44, panna młoda: imiona — PL „Chawa Gribel[?]”, DE „Chana Frajdel”. Do 7x.
+13. AKT 44, panna młoda: ojciec — PL „kupiec[?]”, DE „Bankier[?]”. Rozbieżność.
+14. AKT 44, świadek 2: „Emel[?] Torchstein[?]” — imię i zawód niepewne. Do 7x.
+15. AKT 44, kolumna 7: odczyt fragmentaryczny; „11 akt 194 poz. 532”, „4/8[?] 1893”
+    i „26/4 1893 L. 439” niepewne.
+16. AKT 45, młody: zawód nieodczytany (obie kopie).
+17. AKT 45, młody: matka „Bejla[?] Schreiber” — brak „z domu”; sprawdzić, czy to nie
+    nazwisko panieńskie matki.
+18. AKT 45, panna młoda: nazwisko „Bakisch[?]” — do 7x.
+19. AKT 45, panna młoda: matka — PL „Chaja Bakiery[?] z domu Perla[?]”, DE „Chaja
+    Ester[?] geb. Nerad[?]”. Rozbieżność do rozstrzygnięcia (7x obu kopii).
+20. AKT 45, świadek 2: PL „Lejper[?] Brades[?]”, DE „Lejzor Broder[?]”. Do 7x.
+21. AKT 46: data — „18[?] czerwca”, wcześniejsza niż w aktach 44 i 45. Odczytać dzień
+    w obu kopiach przy dużym powiększeniu (możliwe „23” albo „28”).
+22. AKT 46: rejent — „Naftali Goldberg[?]”, inny niż w pozostałych aktach. Odczytać
+    podpis i określenie („podrabin”? „rabin”?). Do 7x.
+23. AKT 46, młody: zawód nieodczytany; zawód ojca („Dawid Blattberg”) nieodczytany.
+24. AKT 46, panna młoda: nazwisko „Cypa[?] Blumenfreund[?]” i matka „Małka[?] z domu
+    Lemberger[?]” — do 7x.
+25. AKT 46, świadek 2: „Meyer Arzt” — PL „kantor bożniczy”, DE „Doctor[?]”.
+    Rozbieżność określenia; ustalić, czy „Arzt” to nazwisko, czy zawód.
+26. AKT 46, kolumna 7: odczyt fragmentaryczny (nazwiska „Aron Blattberg[?]” i „Jakób
+    Bauernfreund[?]” niepewne).
+27. AKT 47, młody: imiona i nazwisko — PL „Natile[?] Lejb z im. Mejer[?]”, DE
+    „Nordke[?] Lejb Klein[?]”. Rozbieżność zasadnicza; do 7x obu kopii.
+28. AKT 47, młody: miejsce urodzenia i zamieszkania — PL „Rzeszów[?]”, DE „Zabno[?]”.
+    Rozbieżność do rozstrzygnięcia.
+29. AKT 47, młody: ojciec „Israel[?] Klein, stolarz[?]” i matka (imię nieodczytane) —
+    do 7x.
+30. AKT 47, panna młoda: miejsce urodzenia — PL „Dobczyce[?]”, DE „Dynastow[?]”.
+    Rozbieżność do rozstrzygnięcia; brzmienie „Dynastów” nieustalone.
+31. AKT 47, panna młoda: ojciec „Mojżesz Wasser[?], Privatier[?]” i matka „Małka[?]
+    z domu Perlmutter[?]” — do 7x.
+32. AKT 47, świadek 1: PL „Aszer Josel[?]”, DE „Ascher Nachy[?]”. Do 7x.
+33. AKT 47, kolumna 7: odczyt fragmentaryczny; „1 akt 65 … 14/5 1893 poz. 415” i
+    „26/1893 L. 4 920” niepewne.
+34. AKT 48, młody: imię i nazwisko — PL „Szaul[?] Wasserzug[?]”, DE „Saul Wasserzug[?]”.
+    Do 7x nazwiska.
+35. AKT 48, młody: zawód ojca — PL „szewc”, DE „Tischler[?]” (stolarz). Rozbieżność.
+36. AKT 48, panna młoda: nazwisko — „Brodstein[?]” (DE), w PL czytane niepewnie.
+37. AKT 48, panna młoda: ojciec „Efroim[?] Brod[?], Weinhändler[?]” i matka „Chawa
+    z domu Ehrenreich[?]” (PL „Ellenreich[?]”) — do 7x.
+38. AKT 48, świadek 1: PL „Szyja[?] Glaser”, DE „Israel[?] Glaser”. Do 7x.
+39. AKTY 43–48: kolumna 7 odczytana tylko fragmentarycznie; w kopii DE wpisy są
+    krótsze i nie stanowią dosłownego odpowiednika PL. Do drugiego przejścia z
+    marginesem i do porównania z „Anmerkung” kopii DE.
+40. AKTY 43, 44, 45, 47, 48: wyraz po numerze domu („Grabowa[?]”, „Grabówka[?]”) —
+    znaczenie nieustalone (jak w aktach 31–42). Do kwerendy w spisie ludności albo
+    w literaturze o numeracji domów Tarnowa.

@@ -1,6 +1,6 @@
 # 1893 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1893 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-42 so far.
+Working drafts of the Tarnów 1893 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-48 so far.
 
 1893 is its own year section and its own folder: the register numbers each year from act 1, so mixing years in one file would make the act numbers ambiguous. The 1892 drafts live in `_drafts/1892-marriages/` and end at act 94.
 
@@ -19,6 +19,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1893_akty25-30-a5486b4a.txt` | 25–30 (first full version, scan 17, DE copy x203 as control; DE age column not read) |
 | `1893_akty31-36-c41c1012.txt` | 31–36 (first full version, scan 18, DE copy x204 as control; DE age and marital-status columns read only sporadically) |
 | `1893_akty37-42-08325864.txt` | 37–42 (first full version, scan 19, DE copy x205 as control; DE age column read sporadically) |
+| `1893_akty43-48-79cfcbee.txt` | 43–48 (first full version, scan 20, DE copy x206 as control; DE Uwaga entries are shorter, not a literal equivalent) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here.
 
@@ -32,4 +33,5 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - Acts 25-30 (scan 17, `1893_akty25-30-a5486b4a.txt`) continue the year: p017 is a spread whose Polish copy is the base reading and the German copy x203 is the control, though the German age column ("Geburt und Alter") was not read for these acts. 104 readings are marked uncertain there and its own list of 20 open checks is at the end of that file, including the pencil notes under the registrar's signature ("Nr 31/I 909. / L. 29/II 910.", "Nr 23/II 912.") whose meaning is not established. The brackets and marks are kept exactly as delivered.
 - Acts 31-36 (scan 18, `1893_akty31-36-c41c1012.txt`) continue the year: p018 is a spread whose Polish copy is the base reading and the German copy x204 is the control, though the German "Geburt und Alter" and marital-status columns were read only sporadically, so the ages come from the Polish copy alone. 112 readings are marked uncertain there and its own list of 31 open checks is at the end of that file, the sharpest being the bride's surname in act 34 (PL "Margerz[?] Pariser[?]", DE "Harpin[?] Rauser[?]") and the unexplained word after the house number in acts 31, 34 and 36. The brackets and marks are kept exactly as delivered.
 - Acts 37-42 (scan 19, `1893_akty37-42-08325864.txt`) continue the year: p019 is the base reading and the German copy x205 the control, with the German age column read only where the band was legible. 106 readings are marked uncertain there and its own list of 37 open checks is at the end of that file; the recurring ones are the column 7 annotations, read only in fragments in acts 40-42 because of the fold and a covered card edge, and the unexplained word after the house number in acts 37, 40, 41 and 42. The brackets and marks are kept exactly as delivered.
+- Acts 43-48 (scan 20, `1893_akty43-48-79cfcbee.txt`) continue the year: p020 is the base reading and the German copy x206 the control, whose Uwaga column carries shorter entries that are not a literal equivalent of the Polish ones. 102 readings are marked uncertain there and its own list of 40 open checks is at the end of that file; the recurring ones are column 7 read only in fragments across all six acts and the unexplained word after the house number in acts 43, 44, 45, 47 and 48. The brackets and marks are kept exactly as delivered.
 - For acts 1-6 (scan 13, `1893_akty1-6-060d58fd.txt`), 73 readings are marked uncertain, and the file lists 11 open checks at the end, including a partly legible registrar's title in acts 2-5 and long, faint later annotations in the Uwaga column that need a better scan or an archival query.
