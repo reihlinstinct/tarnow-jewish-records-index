@@ -12,16 +12,17 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/043568f6a558dd921d08a0470a1d248
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1892-1940
-verification: second pass redone 29.12.2026 (v crops both pages + column-header check and 300-450% zooms on Lp. 134, 15, 22, 149; 27 rows changed in the column re-audit, plus 2 further rows in the double-number audit — Lp. 132 act, Lp. 140 M slot — 29 rows changed in total)
+verification: second pass redone 29.12.2026 (v crops both pages + column-header check and 300-450% zooms on Lp. 134, 15, 22, 149; 27 rows changed in the column re-audit, plus 2 further rows in the double-number audit — Lp. 132 act, Lp. 140 M slot — 29 rows changed in total); third pass 30.12.2026 on both pages, act columns row by row with the Lp. number drawn into each crop — page 97 at 2.8x (Lp. 126-150: column U for Lp. 126-134, column M for Lp. 135-150, column Z empty), page 98 at 2.2x (Lp. 1-9 in column M, Lp. 10-25 in column Z), plus a 16x zoom on the Lp. 11 Z digit compared against the 2 of Lp. 13: every cell matches the file, no corrections; on page 98 the first crop row is the header, so the Lp. 1 cell sits one row below the top rule — checked against the header before reading; names and dates not re-read in this pass
 ---
 
 # Skorowidz alfabetyczny, skan 51, strony 97–98 (folio 88–89)
 
-> **Uwaga: strona jest w trakcie ponownej weryfikacji.** Kontrola niezależna skanów 52–55
-> wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp. i numerów aktów na prawych
-> stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
-> numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
-> każdego skanu.
+> **Uwaga: numery aktów tej strony są już po kontroli niezależnej (30 XII), numeracja Lp. i nazwiska nie.**
+> Kontrola niezależna skanów 52–55 wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp.
+> i numerów aktów na prawych stronach, a „6” bywa czytane jako „8” w latach). Numery aktów tej
+> strony zostały 30 XII odczytane ponownie wiersz po wierszu, z numerem L.p. w kadrze — wynik jest
+> w linii `verification:` powyżej. Kolumna Lp., nazwiska i daty nie były w tym przebiegu czytane
+> ponownie, więc te wartości mogą się jeszcze zmienić.
 
 [Zdjęcie jednostki](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -106,3 +107,4 @@ Lp. 1–25, wpisy z 26.06.1996. Małżeństwa do Lp. 9, od Lp. 10 zgony. Na praw
 - Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn przy pełnej rozdzielczości. Zmiany: 25 wierszy przeniesiono do właściwej kolumny — strona 97 Lp. 135–150 (małżeństwa, poprzednio wpisane w kolumnie Z) i strona 98 Lp. 1–9 (małżeństwa, poprzednio w kolumnie U). Poprawiono też: Lp. 134 „8/1940/C nad 8/1940/B” → „8/1940/C nad 8/1940/D”; Lp. 15 (strona 98) imię „Perta [?]” → „Perla [?]”; numery narożne „122 / 135” → „132 / 133”. Razem 27 wierszy w tym przebiegu; z dwoma wierszami z audytu numerów podwójnych (Lp. 132 i Lp. 140) łącznie 29 wierszy.
 - Przy audycie podwójnych numerów (29.12.2026) odczytano każdy slot osobno w pasmach z Lp. + nazwiskiem: Lp. 132 „3/1938/C nad 3/1938/D” → „2/1938/C nad 2/1938/D” (cyfra to 2, nie 3); pozostałe wiersze Lp. 126–134 zgodne z plikiem.
 - Kolumna M, Lp. 139–140 (podwójne numery): Lp. 140 „1/1905 nad 1/1905” → „11/1905 nad 1/1905” (górny slot to 11, dolny 1); Lp. 139 „11/1905 nad 1/1905” zgodne z odczytem.
+- Trzeci przebieg (30.12.2026): obie strony, kolumny aktów wiersz po wierszu z numerem L.p. w kadrze — strona 97 w 2,8x (kolumna U dla Lp. 126-134, kolumna M dla Lp. 135-150, kolumna Z pusta), strona 98 w 2,2x (Lp. 1-9 w kolumnie M, Lp. 10-25 w kolumnie Z), dodatkowo 16x na cyfrze Lp. 11 w kolumnie Z w porównaniu z „2” z Lp. 13. Wszystkie komórki zgodne z plikiem, brak korekt. Na stronie 98 pierwszy kadr to wiersz nagłówkowy — komórka Lp. 1 leży o wiersz niżej.
