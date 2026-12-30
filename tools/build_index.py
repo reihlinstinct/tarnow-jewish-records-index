@@ -117,6 +117,9 @@ def read_home(root):
     Called before anything is written, so a refusal leaves the tree untouched.
     """
     home = Path(root) / 'index.md'
+    if home.is_dir():
+        raise ScanListError(
+            'index.md: is a directory, so the scan list cannot be checked')
     if not home.is_file():
         raise ScanListError('index.md: file is missing, so the scan list cannot be checked')
     text = home.read_text(encoding='utf-8')
@@ -224,18 +227,17 @@ def build(root):
         json.dumps(search, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 
     home = root / 'index.md'
-    if home.is_file():
-        text = home_text
-        begin, end = SCANLIST_BEGIN, SCANLIST_END
-        bullets = ['']
-        for scan in scans:
-            meta = frontmatter(scan.read_text(encoding='utf-8'))
-            rel = str(scan.relative_to(root)).replace('.md', '')
-            label = f"Scan {meta.get('scan', '?')}, pages {meta.get('pages', '?')}, {meta.get('letters', '?')}, {meta.get('years', '?')}"
-            bullets.append(f'- [{label}]({rel})')
-        bullets.append('')
-        text = text[:text.index(begin) + len(begin)] + '\n'.join(bullets) + text[text.index(end):]
-        home.write_text(text, encoding='utf-8')
+    text = home_text
+    begin, end = SCANLIST_BEGIN, SCANLIST_END
+    bullets = ['']
+    for scan in scans:
+        meta = frontmatter(scan.read_text(encoding='utf-8'))
+        rel = str(scan.relative_to(root)).replace('.md', '')
+        label = f"Scan {meta.get('scan', '?')}, pages {meta.get('pages', '?')}, {meta.get('letters', '?')}, {meta.get('years', '?')}"
+        bullets.append(f'- [{label}]({rel})')
+    bullets.append('')
+    text = text[:text.index(begin) + len(begin)] + '\n'.join(bullets) + text[text.index(end):]
+    home.write_text(text, encoding='utf-8')
     return len(names), len(rows)
 
 
