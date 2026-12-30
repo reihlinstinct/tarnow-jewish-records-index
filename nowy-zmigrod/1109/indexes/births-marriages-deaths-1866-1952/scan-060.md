@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/9c9e1533c14f071888c8cc69a2a317c
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: T
 years: 1887-1952
-verification: pierwszy przebieg 29.12.2026 (odczyt wstępny), drugi przebieg 29.12.2026 wiersz po wierszu na wycinkach w natywnej rozdzielczości (240–900%), przypisanie kolumn U/M/Z sprawdzone montażem nagłówka i wiersza w tym samym oknie poziomym. Zmienione 6 rzeczy względem pierwszego przebiegu: numeracja Lp. strony 115 (26–50, w pierwszym przebiegu błędnie 35–59), nazwiska i imiona wierszy Lp. 26–33 i 40–50, numer aktu Lp. 47 (8/1928), dolny zapis Lp. 31 (4/1914/D, nie 4/1917/D), kolumna aktu Lp. 40–50 (M do Lp. 42, Z od Lp. 43), numer i kolumna aktu na stronie 116 (56/1952 w Z, nie 70/1952 w M). Dwa odczyty niepewne oznaczone [?]: pierwsza cyfra numeru Lp. 44 i imię Lp. 51.
+verification: pierwszy przebieg 29.12.2026 (odczyt wstępny), drugi przebieg 29.12.2026 wiersz po wierszu na wycinkach w natywnej rozdzielczości (240–900%), przypisanie kolumn U/M/Z sprawdzone montażem nagłówka i wiersza w tym samym oknie poziomym. Zmienione 6 rzeczy względem pierwszego przebiegu: numeracja Lp. strony 115 (26–50, w pierwszym przebiegu błędnie 35–59), nazwiska i imiona wierszy Lp. 26–33 i 40–50, numer aktu Lp. 47 (8/1928), dolny zapis Lp. 31 (4/1914/D, nie 4/1917/D), kolumna aktu Lp. 40–50 (M do Lp. 42, Z od Lp. 43), numer i kolumna aktu na stronie 116 (56/1952 w Z, nie 70/1952 w M). Dwa odczyty niepewne oznaczone [?]: pierwsza cyfra numeru Lp. 44 i imię Lp. 51. Trzeci przebieg 30.12.2026: wszystkie 25 komórek aktu na stronie 115 i jedyna na stronie 116 odczytane ponownie na wycinkach wierszowych w powiększeniu 4–7× (numery Lp. w kadrze razem z komórką), kolumna Lp. odczytana montażem 25 komórek (26–50 bez przerwy), adnotacja ołówkiem przy Lp. 48 sprawdzona. Zmienione 2 rzeczy: zdjęto [?] z pierwszej cyfry aktu Lp. 44 (7/1924, cyfra odczytana na 7×) i z nazwiska Lp. 49 (Tabisel). Numery aktów bez zmian. Kontrola w księdze zgonów 1905–1936 potwierdza nazwisko i numer aktu w siedmiu kolejnych wierszach: 3/1924 Marjem Teschuwer (Lp. 43), 7/1924 Sara Tencer (Lp. 44), 6/1925 Benjamin Wolf Teschuwer (Lp. 45), 6/1928 Chaim Simche Teschuwer (Lp. 46), 8/1928 Leib Tancer (Lp. 47), 7/1933 Mendel Facher (Lp. 48), 5/1936 Majer Tabisel (Lp. 49).
 ---
 
 # Skorowidz alfabetyczny, skan 60, strony 115–116 (folio 106–107)
@@ -47,12 +47,12 @@ Lp. 26–50, wpisy z 18.06.1996 (data zapisana przy Lp. 26, niżej znaki powtór
 | 41 | 18.06.1996 | Teller Baruch | | 8/1925 | | |
 | 42 | 18.06.1996 | Teitelbaum Henoch | | 3/1932 | | |
 | 43 | 18.06.1996 | Treschnower Masjem[?] | | | 3/1924 | |
-| 44 | 18.06.1996 | Tancer Sara | | | 7/1924[?] | |
+| 44 | 18.06.1996 | Tancer Sara | | | 7/1924 | |
 | 45 | 18.06.1996 | Tresniower Benjamin | | | 6/1925 | |
 | 46 | 18.06.1996 | Treschnower Chaim | | | 6/1928 | |
 | 47 | 18.06.1996 | Tancer Leib | | | 8/1928 | |
 | 48 | 18.06.1996 | Tächer Mendel | | | 7/1933 | Fächer |
-| 49 | 18.06.1996 | Tabisel[?] Majer | | | 5/1936 | |
+| 49 | 18.06.1996 | Tabisel Majer | | | 5/1936 | |
 | 50 | 18.06.1996 | Tresniower Syma | | | 90/1947 | |
 
 ## Strona 116 — litera T (jeden wpis)
@@ -71,8 +71,9 @@ Lp. 26–50, wpisy z 18.06.1996 (data zapisana przy Lp. 26, niżej znaki powtór
 - Lp. 48, kolumna Uwagi: jedyny wpis na stronie 115 — odręczne ołówkiem „Fächer”.
 - Lp. 27: w miejscu imienia adnotacja „(bezimienne)”.
 - Lp. 30: nazwisko z dierezą, czytane „Thüler” (możliwe też „Thaler”).
-- Lp. 43: imię czytane „Masjem” — nietypowe, do potwierdzenia w księdze (możliwe „Maksjem”).
-- Lp. 49: nazwisko czytane „Tabisel” (możliwe „Trabisel”).
-- Lp. 44: pierwsza cyfra numeru aktu niepewna — „7/1924” przy odczycie na 900%, przy mniejszym powiększeniu wygląda jak „3/1924”. Lp. 43 ma 3/1924, więc dwa różne numery są bardziej prawdopodobne niż powtórzenie.
+- Lp. 43: imię zapisane w indeksie jako „Masjem”; księga zgonów pod aktem 3/1924 ma „Marjem Teschuwer”, więc zapis to najpewniej „Marjem” oddane tym charakterem pisma (środkowe litery nie do rozstrzygnięcia). Komórki nie zmieniono.
+- Lp. 49: nazwisko czyta się „Tabisel” — księga zgonów, akt 5/1936, to Majer Tabisel; wcześniejsza niepewność („Trabisel”) zdjęta.
+- Lp. 44: pierwsza cyfra numeru aktu to „7” — na powiększeniu 7× widać płaską górną poprzeczkę z długą odsłoną, inaczej niż „3” w Lp. 43. Księga zgonów, akt 7/1924, to Sara Tencer, żona Lejba Tencera; zgadza się z nazwiskiem w indeksie, więc niepewność zdjęta.
 - Lp. 51: imię czytane „Matka” na powiększeniu 450%; możliwe „Malka” — do potwierdzenia w księdze zgonów.
 - Strona 116 ma tylko jeden wpis; kolumny U i M oraz Uwagi puste.
+- Kontrola w księdze zgonów (`acts/deaths-1905-1936`): p037 akt 3/1924 Marjem Teschuwer, p038 akt 7/1924 Sara Tencer, p045 akt 6/1925 Benjamin Wolf z im. Teschuwer, p061 akty 6/1928 Chaim Simche Teschuwer i 8/1928 Leib Tancer, p088 akt 7/1933 Mendel Facher, p103 akt 5/1936 Majer Tabisel. Lp. 50 (90/1947) i Lp. 51 (56/1952) leżą poza zakresem tej księgi — bez kontroli.
