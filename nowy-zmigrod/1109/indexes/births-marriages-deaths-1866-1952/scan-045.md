@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/cf1e8392fb3ca1ed88b1aaeddb17b01
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: N, O
 years: 1868-1957
-verification: second pass redone 29.12.2026 (v crops both pages row by row + act-column re-check in aligned bands; 7 rows with corrected act numbers on page 86, plus 2 name corrections on page 86 — Lp. 3, Lp. 5 — 9 rows changed in total); independent third pass 30.12.2026, columns U/M/Z row by row at 3x with 10-16x single-cell zooms — page 85 Lp. 26-36 all match (U/M at Lp. 26-30, Z at Lp. 31-36); page 86 Lp. 1-20 all match except four cells now corrected: Lp. 3 U 3/1871/A -> 8/1871/A, Lp. 4 U 29/1872/A -> 25/1872/A, Lp. 18 M 5/1908 -> 5/1928, Lp. 20 U 99/1957 -> 89/1957; Lp. 10 U left at 52/1884/B with both readings flagged; Lp. column and names were not re-read cell by cell in this pass
+verification: second pass redone 29.12.2026 (v crops both pages row by row + act-column re-check in aligned bands; 7 rows with corrected act numbers on page 86, plus 2 name corrections on page 86 — Lp. 3, Lp. 5 — 9 rows changed in total); independent third pass 30.12.2026, columns U/M/Z row by row at 3x with 10-16x single-cell zooms — page 85 Lp. 26-36 all match (U/M at Lp. 26-30, Z at Lp. 31-36); page 86 Lp. 1-20 all match except four cells now corrected: Lp. 3 U 3/1871/A -> 8/1871/A, Lp. 4 U 29/1872/A -> 25/1872/A, Lp. 18 M 5/1908 -> 5/1928, Lp. 20 U 99/1957 -> 89/1957; Lp. 10 U left at 52/1884/B with both readings flagged; Lp. column and names were not re-read cell by cell in this pass Piąty przebieg 30.12.2026 (kontrola roczników o jednym akcie): strona 86 Lp. 19 kolumna Z — rok 1932 -> 1922 (5x, potwierdzone księgą zgonów: rocznik 1932 ma akty 1-7); Lp. 20 kolumna U — 89/1957 odczytane na 5x, znacznik [?] zdjęty, rok poza zakresem zapisany jak w źródle.
 ---
 
 # Skorowidz alfabetyczny, skan 45, strony 85–86 (folio 78–79)
@@ -70,8 +70,8 @@ Lp. od 1, wpisy z 14.06.1996 (Lp. 1) i 17.06.1996 (Lp. 4). Lp. 1–7 w kolumnie 
 | 16 | -"- | Ochwet Jente | | 1/1931 | | |
 | 17 | -"- | Oliver Breindla | | 3/1926 | | |
 | 18 | -"- | Ochwet Arnold | | 5/1928 | | |
-| 19 | -"- | Ochwet Lifke [?] | | | 10/1932 | |
-| 20 | -"- | Orgler Mats | 89/1957 [?] | | | rok poza zakresem ksiąg 1866–1952 |
+| 19 | -"- | Ochwet Lifke [?] | | | 10/1922 | |
+| 20 | -"- | Orgler Mats | 89/1957 | | | rok poza zakresem ksiąg 1866–1952; numer przechodzi przez linię kolumny |
 
 ## Uwagi
 
@@ -83,3 +83,5 @@ Lp. od 1, wpisy z 14.06.1996 (Lp. 1) i 17.06.1996 (Lp. 4). Lp. 1–7 w kolumnie 
 - Lp. 20 (Orgler Mats) ma numer 99/1957, czyli rok późniejszy niż zakres ksiąg urodzeń 1866–1952; numer przepisany bez poprawiania, oznaczony [?].
 - Drugi przebieg (kadry v/045*) wykonany; poprawiono kadrowanie prawej strony i potwierdzono numery aktów Lp. 1–20. Przy powtórnym przebiegu (29.12.2026) poprawiono imię Lp. 3 z „Jabra” na „Dobra” i Lp. 5 z „Feige” na „Feiga”; sprawdzono też dolną połowę lewej strony — pusta, żadnych wierszy nie pominięto.
 - Przy ponownym odczycie kolumny aktów (29.12.2026, pasma z Lp. + nazwiskiem + aktem, 330%) poprawiono 7 numerów na stronie 86: Lp. 9 „29/1882/B” → „69/1882/B”; Lp. 10 „32/1884/B” → „52/1884/B”; Lp. 11 „38/1885/B” → „58/1885/B”; Lp. 12 „14/1887/B” → „44/1887/B”; Lp. 13 „31/1896/E nad 31/1896/B” → „34/1916/E nad 34/1916/B”; Lp. 14 „3/1916/E nad 3/1916/B” → „3/1918/E nad 3/1918/B”; Lp. 15 „5/1916/E nad 5/1916/B” → „5/1918/E nad 5/1918/B”. Każdy wiersz odczytany ponownie w paśmie obejmującym Lp., nazwisko i numer aktu, więc przyporządkowanie wierszy jest pewne.
+- Lp. 19, kolumna Z: rok poprawiony 30.12.2026 z 1932 na **1922** (odczyt 5x: trzecia cyfra ma ten sam kształt co ostatnia, to „2”, nie „3”). Potwierdza to księga zgonów: rocznik 1932 ma akty 1–7, więc akt 10/1932 nie istnieje, a akt 10/1922 to „Rifka Lehwet [?]” — to samo nazwisko co w indeksie (Ochwet/Lehwet).
+- Lp. 20, kolumna U: „89/1957” odczytane 30.12.2026 na powiększeniu 5x, znacznik [?] zdjęty — cyfry są czytelne, choć zapis przechodzi przez linię kolumny. Rok 1957 leży poza zakresem z tytułu skorowidza (1866–1952); zapisano jak w źródle.
