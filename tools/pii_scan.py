@@ -12,7 +12,10 @@ PATTERNS = {
     'phone': re.compile(r'(?<![\w/.-])(?:\+|00)\d{1,3}[\s-]?\(?\d{1,4}\)?[\s-]?\d{3}[\s-]?\d{3,4}\b'),
     'local-phone': re.compile(r'(?<![\w/.-])0\d{1,2}[\s-]\d{3}[\s-]?\d{4}\b'),
     'id-number': re.compile(r'(?<![\w/.-])\d{9,11}(?![\w/.-])'),
-    'pesel-like-label': re.compile(r'(?i)\b(?:pesel|teudat|passport|ssn)\b\s*[:=]?\s*\d'),
+    # A labelled identifier, not the Yiddish given name Pesel: the digits after
+    # the label must form a number (at least five digits and separators), so
+    # "Chawa Pesel 2-im. Kostrefil" in a transcription is not a finding.
+    'pesel-like-label': re.compile(r'(?i)\b(?:pesel|teudat|passport|ssn)\b\s*[:=]?\s*\d[\d\s-]{4,}'),
     'token': re.compile(r'\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|AGE-SECRET-KEY-[A-Z0-9]+|xox[abp]-[A-Za-z0-9-]{10,})\b'),
     'private-key': re.compile(r'-----BEGIN [A-Z ]*PRIVATE KEY-----'),
     'long-hex': re.compile(r'(?<![\w/])[0-9a-f]{40,}(?![\w])'),
