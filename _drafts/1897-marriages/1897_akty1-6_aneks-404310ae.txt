@@ -1,0 +1,78 @@
+ANEKS — 1897, akty 1-6: porównanie kopii polskiej (PL) i niemieckiej (DE)
+DE: skan x272 (rozkładówka 3500x2979). Nagłówek roku w komórce: 1897.
+    Post-Nr 1-6, data w kolumnie Tag/Monat: 5 I, 6 I, 10 I, 12 I, 16 I, 17 I.
+    (ODCZYT KOMÓRKOWY 4x, poprawiony — patrz „DATY" niżej.)
+PL: skan 86, daty 5 I, 6 I, 10 I, 12 I, 16 I, 17 I.
+STAN ODCZYTU DE: przeglądowy (2x), nie komórkowy — nazwiska pewne tylko
+tam, gdzie zaznaczono; reszta z [7]. Do drugiego przebiegu 3-4x.
+
+GRANICA ROKU W DE (ustalona): x271 = Post-Nr 91-92 z nagłówkiem 1896
+(zamknięcie 1896), x272 = Post-Nr 1-6 z nagłówkiem 1897 (otwarcie 1897).
+Czyli rocznik 1897 w DE zaczyna się na x272, a nie na x275, jak wcześniej
+przypuszczałem. Akty 1-24 rozłożone na x272-x275.
+
+ROZSTRZYGNIĘCIA I SPRZECZNOŚCI
+
+AKT 1
+- Pan młody: „Szymon Grünbaum", kupiec, ur. i zam. Borysław — DE potwierdza
+  Borysław (PL miał [7]) i zawód kupiec.
+- Ojciec: „Leib Nute Grünbaum" — DE potwierdza dwuczłonowe imię (Lejb Nute),
+  więc to jedna osoba, nie dwaj rodzice.
+- Matka pana młodego: DE czyta „Rachel Schorr"[7], PL „Hudla z domu Schorr"[7].
+  SPRZECZNE — imię do rozstrzygnięcia.
+- Panna młoda: „Frymet Róża Brand", córka „Jakóba Branda, handlarza winem"
+  (DE Wein[händler]) — zawód potwierdzony.
+- Matka panny młodej: DE „Lea Frydel", PL „Lea z domu Frygel"[7] — SPRZECZNE
+  w pisowni nazwiska (Frydel / Frygel).
+
+AKT 2
+- Miejsce urodzenia pana młodego: DE „Tarnobrzeg" — PL „Tarnobrzeg[7]" 
+  ROZSTRZYGNIĘTE na Tarnobrzeg.
+- Pan młody: DE „Moses Urow Heimrath"[7] — zgodne z PL (Urow + drugie imię
+  Heimrath).
+- Ojciec: „Josel Heimrath"[7] (PL „Józef Heimrath/Heinbaum"[7]).
+- Matka pana młodego: DE „… Perl"[7] (może „Lea Perl"), PL „Lea z domu
+  Beimzilb"[7]. SPRZECZNE — do drugiego odczytu.
+- Panna młoda: „Sara Gitel Schildkraut" — DE potwierdza, że Schildkraut jest
+  nazwiskiem, nie drugim imieniem (wbrew wątpliwości w PL).
+- Matka panny młodej: DE „Rachela Perel"[7], PL „Rachela z domu
+  Bezemekil/Bozemekil"[7]. SPRZECZNE.
+
+AKT 3
+- Pan młody: DE „Jakób Schnüssel/Sarnüssel"[7], ur. i zam. „Mazowsze"[7] —
+  miejscowość potwierdzona jako Mazowsze w obu kopiach.
+- Ojciec: DE „Lejbus/Jakób Schnüssel"[7] z żoną „Fejga Schlüssel" — czyli
+  matka nosi formę „Schlüssel", co wspiera poprawkę nazwiska małżeńskiego
+  na „Schlüssel" (Uwaga PL).
+- Panna młoda: „Hena Hesa Schiff", córka „Józefa Schiffa, krawca" i „Sary
+  Racheli Forschner" — DE potwierdza zawód krawiec i nazwisko Forschner.
+
+AKT 4
+- Pan młody: DE „Jakób Abeles[7] Grauzer"[7] — druga forma „Grauer" z PL
+  nie potwierdzona; do drugiego odczytu komórkowego.
+- Rodzice: „Bernard …"[7] i „Sara … Orenstein"[7] — nazwisko matki nadal
+  nieodczytane w obu kopiach.
+- Panna młoda: DE „Adele[7] Marschel/Maschler"[7], matka „… Orenstein" —
+  zgodne z PL co do Orenstein.
+
+DATY — ROZSTRZYGNIĘTE (odczyt komórkowy 3-4x, obie kopie osobno)
+Wcześniejsza notatka o różnicach (DE 7 I i 14 I) była BŁĘDEM PRZEGLĄDU:
+wiersze w podglądzie policzyłem o jeden w dół. Odczyt komórek:
+ PL (skan 86): 5 I, 6 I, 10 I, 12 I, 16 I, 17 I
+ DE (x272):    5 I, 6 I, 10 I, 12 I, 16 I, 17 I
+-> ZGODNE we wszystkich sześciu aktach. Różnicy nie ma.
+   Akt 2 = 6 stycznia, akt 5 = 16 stycznia (obie kopie).
+
+DO SPRAWDZENIA PO ANEKSIE
+1. Akt 1: matka pana młodego — Rachel (DE) czy Hudla (PL); matka panny
+   młodej — Frydel (DE) czy Frygel (PL).
+2. Akt 2: matka pana młodego („Perl"[7] vs „Beimzilb"[7]) i matka panny
+   młodej („Perel"[7] vs „Bezemekil"[7]).
+3. (ZAMKNIĘTE) Akt 2 i 5: daty w obu kopiach zgodne — 6 I i 16 I.
+4. Akt 4: nazwisko pana młodego (Grauzer vs Grauer), imię „Abeles"[7],
+   nazwisko panieńskie matki.
+5. Akty 1-6: świadkowie i Uwagi — DE jeszcze nie porównane komórkowo;
+   DE ma kolumnę „Geburt und Alter" z wiekiem obojga, której PL nie ma
+   w tej formie (uzupełni brakujące wieki).
+6. Drugi przebieg DE dla aktów 1-6 komórkowo 3-4x — obecny odczyt jest
+   przeglądowy.

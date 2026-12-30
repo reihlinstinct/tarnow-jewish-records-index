@@ -1,0 +1,88 @@
+ANEKS — 1897, akty 19-24: porównanie kopii polskiej (PL, skan 89)
+i niemieckiej (DE, skan x275, Post-Nr 19-24)
+STAN ODCZYTU DE: przeglądowy (1,5x) + komórkowy (4x) dla aktów 19-20
+oraz kolumna „Geburt und Alter" (3x) dla 19-23. Reszta nazwisk — do
+drugiego przebiegu komórkowego.
+
+DATY — zgodne z PL w kolejności i dniach:
+ 19 — 9 II, 20 — 11 II, 21 — 21 II, 22 — 22/23 II[?], 23 — 23 II,
+ 24 — 1 III.
+
+WIEK I MIEJSCE URODZENIA (kolumna DE „Geburt und Alter")
+DE podaje miejsce urodzenia ORAZ wiek w latach i miesiącach — tego
+PL nie ma. Zestawienie (DE / PL):
+ 19 — p.mł.: „Netańców"[?], 23 J. 4 M. / PL 23, „Netańcowie"[?]
+      p.młd.: Tarnów, 25 J. / PL 25
+ 20 — p.mł.: „Wiślice", 23 J. 1 M. / PL 23 (poprawione)
+      p.młd.: Tarnów, 19 J. 1 M. / PL 19
+ 21 — p.mł.: „Oleśna", 24 J. / PL 24 (poprawione)
+      p.młd.: „Rzegocin"[?], 21 J. 5 M. / PL 21
+ 22 — p.mł.: „Kołomyja", 24 J. / PL 24 (poprawione)
+      p.młd.: Tarnów, 21 J. / PL 21
+ 23 — p.mł.: „Myślenice"[?], 25 J. 6 M. / PL 25, „Nowy Sącz"[?]
+      p.młd.: Tarnów, 25 J. 9 M. / PL 25
+ 24 — wiek nie odczytany w tym przebiegu (wiersz poniżej kadru).
+ROZSTRZYGNIĘTE (ponowny odczyt komórek PL, skan 89, 4x): w kolumnie
+wieku PL stoi „23 , 1 wolny" (akt 20), „24 , wolny" (21) i „24 , wolny"
+(22). Czyli PL i DE są ZGODNE: 23, 24, 24 lata. Wcześniejsze 28/26/26
+w pliku PL było błędem odczytu (cyfra przy 20 i 22 była w podglądzie
+zasłonięta). Kolumna DE „Geburt und Alter" podaje dodatkowo miesiące:
+23 J. 1 M., 24 J., 24 J.
+
+ROZSTRZYGNIĘCIA I SPRZECZNOŚCI
+
+AKT 19
+- P.mł.: DE „Chaim Schenk Rein"[?] — zgodne z PL (nazwisko pisane
+  rozłącznie i razem).
+- Miejsce urodzenia: kolumna DE „Netańców"[?] — POTWIERDZA niepewne
+  PL „Netańcowie"[?]. W kolumnie imion ta sama miejscowość powtórzona
+  z dopiskiem „in Galizien".
+- Ojciec: DE „David Schenk Rein"[?]; zawód ojca w DE czyta się jako
+  „Bierbrauer"[?] (piwowar), PL podaje „szewca"[?] — SPRZECZNE.
+- Matka: DE „Reinella"[?] z domu „Duchner"[?] — zgodne z PL.
+- P.młd.: „Marya Blausilich"[?], córka „Herscha Blausilicha"[?];
+  matka w DE czyta się na „…Leber/Lesser"[?], PL „Maltka z domu
+  Lauber"[?] — nie rozstrzygnięte.
+
+AKT 20
+- P.mł.: „Leib Nüssenbaum"[?], rodzice „Abraham Nüssenbaum"[?]
+  i „Deiza Ladensichler"[?] — zgodne z PL. Miejsce „Wiślice w Polsce"
+  potwierdzone w obu kopiach.
+- P.młd.: „Frende Sachswald"[?], ojciec „Hersch"[?], matka „Fejla"[?]
+  — zgodne z PL; nazwisko panieńskie matki (PL „Michelsern"[?]) nadal
+  nieczytelne w DE.
+
+AKT 21
+- P.mł.: „Mendel Thür"[?] — zgodne z PL. Miejsce urodzenia „Oleśna"
+  (PL: „Oleśnie"[?]) — POTWIERDZONE.
+- P.młd.: „Jesel"[?] „Goldfinger"[?], ur. „Rzegocin"[?] — zgodne z PL;
+  miejscowość potwierdzona w kolumnie urodzenia.
+
+AKT 22
+- P.mł.: imię w DE czyta się raczej „Berl"[?] niż PL „Bert"[?]; reszta
+  (Kołomyja, rodzice Beila Schiffler / Jankiel Postener[?]) — do
+  drugiego odczytu. Uwaga PL o możliwym dziecku nieślubnym stoi.
+
+AKT 23
+- P.mł.: „Salomon Spatz"[?] — zgodne z PL. MIEJSCE URODZENIA: DE
+  „Myślenice"[?] vs PL „Nowy Sącz"[?] — SPRZECZNE, do rozstrzygnięcia.
+- P.młd.: „Rywna Wachsberg"[?], ur. Tarnów, 25 J. 9 M. — zgodne z PL.
+
+AKT 24
+- P.mł.: „Dawid Mojżesz Israel"[?], ur. Tarnów — zgodne z PL.
+- P.młd.: „Dyna Ross"[?] — zgodne z PL; miejsce urodzenia i wiek
+  w DE nieodczytane (wiersz poza kadrem).
+- Świadkowie: PL „Elias Teiwel"[?] i Moses Wicht — w DE nie sprawdzone.
+
+DO SPRAWDZENIA PO ANEKSIE
+1. (ZAMKNIĘTE) Wiek pana młodego w aktach 20-22: PL i DE zgodne —
+   23, 24, 24 lata. Do poprawienia plik PL 1897_akty19-24.txt
+   (miał 28[?], 26, 26[?]).
+2. Akt 23: miejsce urodzenia pana młodego — Myślenice (DE) czy Nowy
+   Sącz (PL).
+3. Akt 19: zawód ojca pana młodego — Bierbrauer (DE) czy szewc (PL).
+4. Akt 19: nazwisko panieńskie matki panny młodej — Lauber (PL) czy
+   Leber/Lesser (DE).
+5. Akty 19-24: świadkowie w DE (komórki pojedynczo) — czy w 20-23
+   istotnie stała para Neugosser + Hirschek, jak sugeruje przegląd.
+6. Akty 22 i 24: drugi przebieg komórkowy nazwisk.
