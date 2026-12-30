@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/3740f1bb751540f57caf6c558399725
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1871-1884
-verification: second pass redone 29.12.2026 (v crops both pages + 250-300% zooms on Lp. 33, 34, 41; 2 rows changed)
+verification: second pass redone 29.12.2026 (v crops both pages + 250-300% zooms on Lp. 33, 34, 41; 2 rows changed); independent third pass 30.12.2026 redone row by row on 2.6x crops with the Lp. label in frame (about 2.3x after display scaling) plus 4x zooms on Lp. 27-29: 49 of 50 act numbers match, Lp. 28 corrected 20/1871/A -> 29/1871/A; names corrected at Lp. 27, Lp. 7 and Lp. 20
 ---
 
 # Skorowidz alfabetyczny, skan 49, strony 93–94 (folio 84–85)
@@ -34,8 +34,8 @@ Lp. 26–50, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 26–27
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
 | 26 | 14.06.1996 | Rosenbeck Marcus | 15/1871/A | | | |
-| 27 | -"- | Rosen Schlama Wigdor [?] | 19/1871/A | | | |
-| 28 | 17.06.1996 | Rendel Juda | 20/1871/A | | | |
+| 27 | -"- | Rosen Schulim Wigdor [?] | 19/1871/A | | | |
+| 28 | 17.06.1996 | Rendel Juda | 29/1871/A | | | |
 | 29 | -"- | Reichman Hersch Moses | 36/1871/A | | | |
 | 30 | -"- | Raby Jakob | 41/1871/A | | | |
 | 31 | -"- | Libel Leibisch [?] | 15/1872/A | | | |
@@ -71,7 +71,7 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 17.06.1996. Wszystkie nu
 | 4 | -"- | Roth Greindel | 10/1880/B | | | |
 | 5 | -"- | Reich Chaskel | 12/1880/B | | | |
 | 6 | -"- | Reichman Zessel | 21/1880/B | | | |
-| 7 | -"- | Reichmann Efraim | 25/1880/B | | | |
+| 7 | -"- | Reichmann Efroim | 25/1880/B | | | |
 | 8 | -"- | Rabi Chajem | 37/1880/B | | | |
 | 9 | -"- | Rosenthal Reisel | 43/1880/B | | | |
 | 10 | -"- | Rosner Ester | 57/1880/B | | | |
@@ -84,7 +84,7 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 17.06.1996. Wszystkie nu
 | 17 | -"- | Rubin Michael | 47/1882/B | | | |
 | 18 | -"- | Rabi (nazy) Malke [?] | 6/1882/B | | | |
 | 19 | -"- | Rössler (bezimienne) | 18/1883/B | | | |
-| 20 | -"- | Reichmann Efraim | 45/1883/B | | | |
+| 20 | -"- | Reichmann Efroim | 45/1883/B | | | |
 | 21 | -"- | Reinhald Chaim | 49/1883/B | | | |
 | 22 | -"- | Rosenthal Jakub | 73/1883/B | | | |
 | 23 | -"- | Roth Chiel | 3/1884/B | | | |
@@ -98,3 +98,5 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 17.06.1996. Wszystkie nu
 - Nazwiska Reich / Reichman / Reichmann oraz Rössler / Rossler zapisane obocznie w kolejnych wierszach; zachowano zapis z każdego wiersza.
 - Drugi przebieg (kadry v/049*) wykonany przy powiększeniu 2,4x.
 - Przy powtórnym przebiegu (29.12.2026) poprawiono dwa wiersze: Lp. 33 „Reinhalt Leie” → „Reinhald Lele” oraz Lp. 34 „Lonbel” → „Ronhel”. Lp. 41 potwierdzone jako „Czere”. Pozostałe 48 wierszy bez zmian.
+- Trzeci przebieg (30.12.2026), powtórzony na kadrach 2,6x z widoczną kolumną L.p.: 49 z 50 numerów aktów zgodnych z plikiem. Poprawiono Lp. 28 „20/1871/A” → „29/1871/A” — przy 4x druga cyfra ma pętlę i wydłużoną nogę schodzącą pod linię, jak dziewiątka w „19” w wierszu wyżej, a nie owal zera. Potwierdzenie z księgi urodzeń 1866–1876, s. 12: Eisig Kohn to akt 28/1871 (wiersz 03), Juda Rendel to następny wpis (wiersz 04), a Reichman w wierszu 11 ma w indeksie 36/1871 — osiem wierszy dalej, osiem numerów dalej, czyli numeracja biegnie bez przerw. Poprawiono jedno nazwisko — Lp. 27 „Schlama” → „Schulim” (przy 4x odczyt S-c-h-u-l-i-m, końcówka m/n niepewna, dlatego znak [?] pozostaje). Imię w Lp. 7 i 20 poprawiono z „Efraim” na „Efroim” (przy 4,2x wyraźne okrągłe o i kropka nad i).
+- Uwaga do Lp. 28: odczyt „9” w numerze aktu nie opiera się wyłącznie na obrazie — potwierdza go numeracja księgi urodzeń 1866–1876 (s. 12), gdzie Eisig Kohn to akt 28/1871, Juda Rendel jest następnym wpisem, a Reichman osiem wierszy dalej ma 36/1871, czyli numeracja biegnie bez przerw.
