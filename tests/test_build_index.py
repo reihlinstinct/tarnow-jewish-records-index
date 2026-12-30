@@ -62,6 +62,10 @@ class BuildIndexTest(unittest.TestCase):
         scan_dir.mkdir(parents=True)
         shutil.copytree(ROOT / '_data', tmp / '_data')
         (scan_dir / 'scan-900.md').write_text(SCAN, encoding='utf-8')
+        # The repository always has a home page with one ordered marker pair;
+        # the fixture mirrors that, because a missing index.md is now an error.
+        (tmp / 'index.md').write_text(
+            '# Home\n\n<!-- SCANLIST:BEGIN -->\n<!-- SCANLIST:END -->\n', encoding='utf-8')
         self.addCleanup(shutil.rmtree, tmp)
         return tmp
 
@@ -128,6 +132,8 @@ class NumericUncertaintyTest(unittest.TestCase):
         scan_dir.mkdir(parents=True)
         shutil.copytree(ROOT / '_data', tmp / '_data')
         (scan_dir / 'scan-901.md').write_text(SCAN_NUMERIC_UNCERTAIN, encoding='utf-8')
+        (tmp / 'index.md').write_text(
+            '# Home\n\n<!-- SCANLIST:BEGIN -->\n<!-- SCANLIST:END -->\n', encoding='utf-8')
         self.addCleanup(shutil.rmtree, tmp)
         return tmp
 
@@ -202,6 +208,13 @@ class NumericUncertaintyTest(unittest.TestCase):
         with self.assertRaises(build_index.ScanListError) as ctx:
             build_index.build(tmp)
         self.assertIn('appears before', str(ctx.exception))
+
+    def test_missing_home_page_is_an_error(self):
+        tmp = self.make_repo()
+        (tmp / 'index.md').unlink()
+        with self.assertRaises(build_index.ScanListError) as ctx:
+            build_index.build(tmp)
+        self.assertIn('file is missing', str(ctx.exception))
 
     def test_main_reports_the_marker_error(self):
         tmp = self.make_repo()
