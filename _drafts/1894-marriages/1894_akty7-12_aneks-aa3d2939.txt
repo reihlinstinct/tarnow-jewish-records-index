@@ -1,0 +1,92 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+ANEKS do aktów 7–12 roku 1894 — kolumny 4–7 (data, rejent, świadkowie, Uwaga) z KOPII POLSKIEJ
+Źródło: skan 33 (p033), LEWA strona — kolumny 4–7 aktów 7–12.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA
+
+JAK DOPASOWANO STRONĘ KOLUMN 4–7 DO STRONY NAZWISK (dowód wiersz po wierszu)
+  Strona kolumn nie ma kolumny Nr, więc dopasowanie nie opiera się na kolejności skanów,
+  lecz na trzech niezależnych zgodnościach w każdym wierszu:
+  (a) DATA w wierszu = data, którą kopia niemiecka (x218) podaje dla tej samej pary,
+  (b) MIEJSCE (kolumna „Ort”) = miejsce wynikające z aktu (np. Chrzanów przy Wildsteinie),
+  (c) ŚWIADKOWIE w wierszu = lista świadków, którą kopia niemiecka podaje dla tej pary.
+  Wiersz 1: 7 II, Chrzanów, świadkowie Mendel Müllers[?] + Meyer Arzt — DE dla Wildsteina:
+    7 II, świadkowie „Mendel Weller[?]” + „Meyer Arzt”; miejsce urodzenia młodego Chrzanów.
+  Wiersz 2: 9 II, Tarnów — DE dla Wolfa: 9 II. (Świadkowie DE „Moses Kirchheim[?]” +
+    „Markus Keller[?]” NIE zgadzają się z wierszem — patrz lista A4.)
+  Wiersz 3: 11 II, Tarnów, świadkowie Moses Neugasse + Moses Lipschütz — DE dla
+    Zilbersteina: 11 II, świadkowie Moses Lipschütz + Moses Neugasel. ZGODNE.
+  Wiersz 4: 13 II, Tarnów, świadkowie Pinkas Nürnberger[?] + Moses Lipschütz — DE dla
+    Müllersa/Kellera: 13 II, świadkowie Moses Lipschütz + Moses Neugasel. Data zgodna,
+    świadkowie częściowo.
+  Wiersz 5: 16 II, Tarnów, świadkowie Mendel Müllers[?] + Moses Lipschütz — DE dla
+    Osela/Behra: 16 II, świadkowie Moses Lipschütz + Mendel Keller[?]. ZGODNE (Keller =
+    Müllers[?], patrz A4).
+  Wiersz 6: 19 II, miejsce nieczytelne („Wola ...”), świadkowie Mendel Müllers[?] +
+    Markus Danikstein[?] — DE dla Korbela: 19 II, świadkowie Mendel Keller[?] +
+    Moses Pfeffer[?]. Data zgodna; miejsce i drugi świadek do sprawdzenia (A5).
+  Wniosek: sześć wierszy strony kolumn odpowiada aktom 7–12 w tej samej kolejności;
+  daty 7, 9, 11, 13, 16, 19 lutego 1894 są identyczne z datami DE, a miejsca i świadkowie
+  potwierdzają przyporządkowanie w wierszach 1, 3 i 5.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 7 (Wildstein + Eleas) — 7 lutego 1894, Chrzanów
+  REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”; ołówkiem „za 29/I 1910[?]”,
+    „za 15/9 1915[?]”.
+  ŚWIADKOWIE: Mendel Müllers[?], sługa bożniczy w Tarnowie (ołówkiem „za 15/9 1915[?]”);
+    Meyer Arzt, kantor bożniczy w Tarnowie.
+  UWAGA: zaświadczenie, m.in. „ze strony c.k. ...”, „1893”, „31/324”.
+
+AKT 8 (Wolf + Beer/Feier) — 9 lutego 1894, Tarnów
+  REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”; ołówkiem „Nr 11/XII 1915[?]”.
+  ŚWIADKOWIE: Moses Lipschütz, kantor bożniczy w Tarnowie; Mojżesz Müllers[?] /
+    „Markus Abr. Waechs[?]”, „kanclerz[?] prywatny[?] w Tarnowie” (zapis niejasny).
+  UWAGA: metryki — „1878 Tom 2 str. 45 poz. 2”, „26/II 1893”, „L. 417”, „1893”,
+    „L. 962”, „10/XI 1893”, „Tom 10 str. 315 poz. 289”, ołówkiem „w 24/6 1914[?]”.
+
+AKT 9 (Zilberstein + Teufel) — 11 lutego 1894, Tarnów
+  REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”.
+  ŚWIADKOWIE: Moses Neugasse, sługa bożniczy w Tarnowie; Moses Lipschütz[?]
+    (nazwisko ucięte dołem strony).
+  UWAGA: metryki — „1874 Tom 2 str. 9 poz. 175”, „1893”, „1894 L. 260”, „1894 L. 979/1899”,
+    „14/1 1894”.
+
+AKT 10 (Müllers/Keller + Brand) — 13 lutego 1894, Tarnów
+  REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”.
+  ŚWIADKOWIE: Pinkas Nürnberger[?], sługa bożniczy[?] w Tarnowie; Moses Lipschütz,
+    kantor bożniczy w Tarnowie.
+  UWAGA: nota o zeznaniu — „jak to ojciec zaświadczył personalnie ... na podstawie
+    zeznania ...”; podpis „Jakób[?] B'nai[?]” (nazwisko nieczytelne).
+
+AKT 11 (Osel/Behr + Kleindienstag) — 16 lutego 1894, Tarnów
+  REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”.
+  ŚWIADKOWIE: Mendel Müllers[?], sługa bożniczy w Tarnowie; Moses Lipschütz, kantor
+    bożniczy w Tarnowie.
+  UWAGA: brak wpisu.
+
+AKT 12 (Korbel + Scheindfraund) — 19 lutego 1894, miejsce „Wola ...”[?] (nieczytelne)
+  REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”.
+  ŚWIADKOWIE: Mendel Müllers[?], sługa bożniczy w Tarnowie; Markus[?] Danikstein[?],
+    szewc[?] w Tarnowie, „zastępujący Dawida Bilda[?]”.
+  UWAGA: „Metryka nowoz. ... 1869 Tom 1 str. 37 poz. 13”, „w Plecewie[?]”, „1894 L. 21”.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (aneks)
+
+A. ROZBIEŻNOŚCI PL / DE
+ 1. Data aktu 12: PL 19 II — DE 19 II. ZGODNE (wcześniej data aktu 12 brana tylko z DE).
+ 2. Akt 13 (osobny plik): kolumny 4–7 z PL — data 20 II, nie 26 II jak w DE.
+ 3. Nazwa świadka: PL „Mendel Müllers[?]” w aktach 7, 11, 12; DE czyta to samo nazwisko
+    jako „Mendel Weller[?]” (akt 7) i „Mendel Keller[?]” (akty 11, 12) — prawdopodobnie
+    jedna osoba, forma PL „Müllers[?]” do potwierdzenia.
+ 4. Akt 8: świadkowie w PL (Moses Lipschütz + Mojżesz Müllers[?]/Waechs[?]) nie zgadzają
+    się ze świadkami w DE (Moses Kirchheim[?] + Markus Keller[?]). Do rozstrzygnięcia.
+ 5. Akt 12: miejsce zawarcia w PL czyta się „Wola ...” (może „Wola Rzędzińska[?]”),
+    podczas gdy młodzi są z Dąbrowy i Mościsk Wielkich. Do potwierdzenia.
+
+B. ODCZYT POLSKI
+ 6. Noty w kolumnie Uwaga (metryki, zaświadczenia, adnotacje ołówkiem) — tylko
+    fragmentarycznie; wymagają osobnego przejścia przy większym powiększeniu.
+ 7. Adnotacje ołówkiem („za 29/I 1910”, „za 15/9 1915”, „Nr 11/XII 1915”, „w 24/6 1914”)
+    — sens nieustalony (daty późniejszych wpisów?).
+ 8. Akt 10: podpis w kolumnie Uwaga („Jakób[?] ...”) — nazwisko nieczytelne.
+ 9. Akt 11: kolumna Uwaga pusta — potwierdzić, że to nie przeoczenie skanu.
