@@ -12,16 +12,17 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/a26dace6ab1e5e21810339b80a5fd8b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: P
 years: 1867-1906
-verification: second pass redone 29.12.2026 (v crops row by row + full-page check; 8 rows changed: 4 name corrections and 4 act numbers, each act re-read at 1600% in a single-row crop)
+verification: second pass redone 29.12.2026 (v crops row by row + full-page check; 8 rows changed: 4 name corrections and 4 act numbers, each act re-read at 1600% in a single-row crop); independent third pass 30.12.2026 on page 88, columns U/M/Z row by row at 2.6x with a 16x zoom on Lp. 1 — Lp. 2-25 all match origin, Lp. 1 U corrected 57/1867/A -> 27/1867/A (a 2 with its base stroke, not a 5); page 87 is a blank verso with no entries, nothing to read there; Lp. column and names were not re-read cell by cell in this pass
 ---
 
 # Skorowidz alfabetyczny, skan 46, strona 88 (folio 80)
 
-> **Uwaga: strona jest w trakcie ponownej weryfikacji.** Kontrola niezależna skanów 52–55
-> wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp. i numerów aktów na prawych
-> stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
-> numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
-> każdego skanu.
+> **Uwaga: numery aktów tej strony są już po kontroli niezależnej (30 XII), numeracja Lp. i nazwiska nie.**
+> Kontrola niezależna skanów 52–55 wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp.
+> i numerów aktów na prawych stronach, a „6” bywa czytane jako „8” w latach). Kolumny numerów
+> aktów (U/M/Z) tej strony zostały 30 XII odczytane ponownie wiersz po wierszu — wynik jest
+> w linii `verification:` powyżej. Kolumna Lp. i nazwiska nie były w tym przebiegu czytane
+> ponownie, więc te wartości mogą się jeszcze zmienić.
 
 [Skan 46](https://photos.szukajwarchiwach.gov.pl/a26dace6ab1e5e21810339b80a5fd8b14dcf48c17cff6c13154bb91936cc4a6e_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -37,7 +38,7 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 1–7) i
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 1 | 14.06.1996 | Peller Hersch Lejb | 57/1867/A | | | |
+| 1 | 14.06.1996 | Peller Hersch Lejb | 27/1867/A | | | |
 | 2 | -"- | Pastrog Jekob Izaak | 5/1868/A | | | |
 | 3 | -"- | Pacher Abraham [?] | 13/1868/A | | | |
 | 4 | -"- | Pacher Seme [?] | 18/1869/A | | | |

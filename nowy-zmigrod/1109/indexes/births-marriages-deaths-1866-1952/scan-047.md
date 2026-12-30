@@ -12,16 +12,17 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/ab312b60c80144f9758293756a506c2
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: P
 years: 1901-1947
-verification: second pass redone 29.12.2026 (v crops both pages + 240% zooms on the M column; 7 rows changed; Lp. 3 surname re-read Prinz at 800% 29.12.2026)
+verification: second pass redone 29.12.2026 (v crops both pages + 240% zooms on the M column; 7 rows changed; Lp. 3 surname re-read Prinz at 800% 29.12.2026); independent third pass 30.12.2026, columns U/M/Z row by row at 2.6x on both pages — page 89 Lp. 26-43 (U, including all twelve stacked E/B cells) and Lp. 44-50 (M), page 90 Lp. 1-3 (M) and Lp. 4-5 (Z): every cell matches the file, no corrections; Lp. column and names were not re-read cell by cell in this pass
 ---
 
 # Skorowidz alfabetyczny, skan 47, strony 89–90 (folio 81–82)
 
-> **Uwaga: strona jest w trakcie ponownej weryfikacji.** Kontrola niezależna skanów 52–55
-> wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp. i numerów aktów na prawych
-> stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
-> numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
-> każdego skanu.
+> **Uwaga: numery aktów tej strony są już po kontroli niezależnej (30 XII), numeracja Lp. i nazwiska nie.**
+> Kontrola niezależna skanów 52–55 wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp.
+> i numerów aktów na prawych stronach, a „6” bywa czytane jako „8” w latach). Kolumny numerów
+> aktów (U/M/Z) tej strony zostały 30 XII odczytane ponownie wiersz po wierszu — wynik jest
+> w linii `verification:` powyżej. Kolumna Lp. i nazwiska nie były w tym przebiegu czytane
+> ponownie, więc te wartości mogą się jeszcze zmienić.
 
 [Skan 47](https://photos.szukajwarchiwach.gov.pl/ab312b60c80144f9758293756a506c26ea901652fc7f0239810c85805ffd54a1_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
