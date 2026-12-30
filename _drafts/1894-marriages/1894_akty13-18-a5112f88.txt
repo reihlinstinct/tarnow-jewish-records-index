@@ -1,0 +1,153 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 32 (p032: prawa strona = kol. 1–3, LEWA strona = kol. 4–7 tych samych aktów) — AKTY 13–18 ROKU 1894 (marzec 1894)
+WERSJA 1 (30 XII) — pierwszy odczyt; odczyt roboczy.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA O NUMERACJI
+  Kopia polska numeruje te wiersze 13–18 (w kolumnie Nr czytelne „15”, „17”, „18”;
+  przy 13, 14, 16 numer zasłonięty skrzywieniem/brzegiem).
+  Kopia niemiecka (x218) kończy się parą, która w PL jest aktem 13 (Sznajndling +
+  Szymsze), z datą 26 II 1894 — czyli DE jest o JEDEN AKT ZA POLSKĄ również tutaj
+  (potwierdza ustalenie ze skanu 31). Akty PL 14–18 = akty DE 13–17, do odczytu
+  na skanie 219.
+  DATY w tym pliku pochodzą po raz pierwszy z KOPII POLSKIEJ (lewa strona skanu 32);
+  DE służy tu tylko jako kontrola przy akcie 13.
+
+UWAGA O POPRAWKACH
+  To jest DRUGIE przejście (komórka po komórce). Poprawiło ono odczyt zgrubny
+  z notatki roboczej: akt 15 — miejsce urodzenia młodego (Gostyce[?], nie Jastrząb[?]),
+  akt 15 — nazwisko ojca panny młodej (Duber[?], nie Dyftel[?]), akt 16 — imiona obojga
+  młodych (Izaak Degen + Beila Kranz, nie „Rojza Krong”), akt 17 — miejsce urodzenia
+  młodego (Jezierna[?]) i zawód ojca (ekonom[?]), akt 18 — rejent (nie Saul Rapaport,
+  lecz Cheskel[?] Elend[?]).
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU — kolumny 1–7): jedn. 5832176, skan 32 (p032), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/c14d8e06b76923d7e0382e32ca8093e3160b95d67fdbda94a15d8a1211f72d7e_max
+  kopia niemiecka (KONTROLNIE — tylko akt 13 = DE 12): jedn. 5832175, skan 218 (x218):
+    https://photos.szukajwarchiwach.gov.pl/995a0b74283b7d40e2a9154f61c66025035ebd4f8d133e8bd674e096186f31c4_max
+  kopia niemiecka dla aktów 14–18 (jeszcze nieodczytana): jedn. 5832175, skan 219 (x219).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 13 — 7 marca 1894, Tarnów
+
+MŁODY: Lejzer Józef[?] Sznajndling[?], rodem w Złoczowie[?], „właściciel dóbr”, zam.
+  w Złoczowie; syn Eliasza[?] Sznajndlinga[?], właściciela dóbr i Chai z domu Freis[?],
+  w Złoczowie; wiek 29, wolny.
+  (DE, akt 12: „Leiser[?] Jozef[?] Schnein-Oling[?]”, miejsce urodzenia „Żółkiew[?]”;
+  rodzice zgodni co do imion, forma nazwiska inna — patrz lista A1.)
+PANNA MŁODA: Breindel[?] Szymsze[?], rodem w Tarnowie; córka Berla[?] Szymsze,
+  właściciela kamienic[?] i Chai z domu Geiger[?] (Geigen[?]), w Tarnowie; wiek 24, wolna.
+  (DE: „Breindel[?] Simche[?]” — zgodne co do imion; nazwisko inne — patrz lista A1.)
+ŚWIADKOWIE: Józef Chaim[?] Eibenschütz[?], kupiec w Tarnowie; Beind[?] Isenberg[?],
+  zam. w Bochni[?].
+REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”; ołówkiem pod spodem
+  „za 29/IV 92” i „18/10 94”.
+UWAGA: długa nota; czytelne tylko fragmenty — „1869”, „Nr 297”, „zaświadczenie”.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 14 — 8 marca 1894, Tarnów
+
+MŁODY: Efrain[?] Wasser, rodem w Sołotwinie[?], nauczyciel szkoły[?] ludowej[?], zam.
+  w Brzeżanach[?]; syn Berka Wassera, szewca[?] i Bejły z domu Chiser[?] (Chajes[?]),
+  w Brzeżanach[?]; wiek 30, wolny.
+PANNA MŁODA: Roza[?] Fersztand[?], rodem w Tarnowie; córka Josefa[?] Fersztanda,
+  kasjera[?] i Chai z domu Frist[?], w Tarnowie pod L. 91 miasto; wiek 18 / 6, wolna.
+ŚWIADKOWIE: Hirsz[?] Chrowiński[?], handlarz w Tarnowie; Alter Ziegler[?],
+  magazynier[?] piaskowy[?] w Tarnowie.
+REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”.
+UWAGA: metryki — czytelne „1870”, „Tom I str. 197”, „6/XI”, „Kirszenbaum[?]”.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 15 — 11 marca 1894, Tarnów
+
+MŁODY: Nesanel[?] Degner[?], rodem w Gostycach[?] („w Gosticach[?]”), pomocnik[?]
+  handlowy[?], zam. w Gostycach[?]; syn Samuela Dawida Degnera, kupca[?] i Chany
+  z domu Szwarc[?], w Gostycach[?]; wiek 26 / 4, wolny.
+PANNA MŁODA: Bejła[?] Hinda, 2-gie im. Duber[?], rodem w Tarnowie; córka Anszela[?]
+  Dubera[?], kupca zboża i Fejcy z domu Szmeidler[?], w Tarnowie; wiek 26 / 5, wolna.
+ŚWIADKOWIE: Meyer[?] Arzt[?], kantor bożniczy w Tarnowie; Moses Neugasse[?],
+  sługa bożniczy w Tarnowie.
+REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”.
+UWAGA: metryki — czytelne „1873”, „1870”, „1875” oraz daty 1893 (m.in. „24/XI 1893”,
+  „6/IX 1893”).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 16 — 12 marca 1894, Tarnów
+
+MŁODY: Izaak[?] Degen[?], rodem w Bełchowie[?] (Bełzie[?]), kawaler, gorzelnik[?], zam.
+  w Rudce[?] Małopolskiej[?]; syn Kalmana Szymona[?] Degena[?], propinatora[?] i Perli
+  z domu Rothenhauser[?] (Rothenberg[?]), w Bełchowie[?]; wiek 26, wolny.
+PANNA MŁODA: Beila[?] Kranz[?], rodem w Mościskach[?]; córka Szeftela[?] (Szulima[?])
+  Kranza[?], właściciela dóbr i Itty z domu Leifer[?], w Mościskach[?]; wiek 20, wolna.
+ŚWIADKOWIE: Szmil[?] Nürnberger[?], kupiec ... w Tarnowie (dalsze określenie nieczytelne);
+  Wolf[?] Engel[?], „przybyły z Tarnowic[?]”.
+REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”.
+UWAGA: „metryka ... Tom 3 str. 9[?]” (górna linia noty ucięta brzegiem strony).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 17 — 13 marca 1894, Tarnów
+
+MŁODY: Salomon Swendlinder[?] (Szwajdlinger[?]), rodem w Jeziernej[?], kawaler, zam.
+  w Mościskach małych[?]; syn Heszla[?] Szwajdlingera[?], ekonoma[?] i Liby z domu
+  Goldberg[?], w Mościskach małych[?]; wiek 30, wolny.
+PANNA MŁODA: Chaja[?] Wozglück[?] (Wozelbuch[?]), rodem w Mościskach małych[?]; córka
+  Wolfa Wozglücka[?], rzeźnika[?] i Chany z domu Schild[?], w Mościskach małych[?];
+  wiek 20, wolna.
+ŚWIADKOWIE: Meyer[?] Arzt[?], kantor bożniczy w Tarnowie; Moses Neugasse[?],
+  sługa bożniczy w Tarnowie.
+REJENT: „Saul Rapaport[?], Zastępca Rabina w Tarnowie”.
+UWAGA: „metryka ... Tom 3 str. 9, pag. 9”; data „4/IX 1891”; nazwiska „Sara Spring[?]”,
+  „Pinkas[?] Straus[?]” (kontekst: przysposobienie/przybranie — nieczytelny).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 18 — 14 marca 1894, Tarnów
+
+MŁODY: Salomon Lejb, 2-gie im. Balsam, rodem w Tarnowie, pomocnik[?] handlowy[?], zam.
+  w Tarnowie; syn Mojżesza Balsama, rzeźnika[?] i Fejgi Bejły z domu Nadler[?],
+  w Tarnowie; wiek 27 / 5, wolny.
+PANNA MŁODA: Chaja[?] Brand[?], rodem w Tarnowie; córka Berka Branda, handlarza[?]
+  i Frejdy z domu Batist[?], w Tarnowie pod L. 146 „Grabówka[?]”; wiek 18, wolna.
+ŚWIADKOWIE: Lejbe[?] Bild[?], pisarz[?] ... w Tarnowie (określenie urzędu nieczytelne);
+  Manes[?] Milland[?], sługa bożniczy w Tarnowie.
+REJENT: „Cheskel[?] Elend[?], szkolnik[?] w Tarnowie” — INNY rejent niż w aktach 13–17
+  (tam Saul Rapaport[?]); przy akcie nie ma adnotacji o zastępstwie.
+UWAGA: „zaświadczenie nowozaślubionej ... z d. 14/XI 1892”.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. ROZBIEŻNOŚCI PL / DE
+ 1. Akt 13 (Sznajndling + Szymsze): ta sama para w DE jako akt 12, ale DE podaje datę
+    26 II 1894, PL 7 III 1894; miejsce urodzenia młodego PL „Złoczów[?]”, DE „Żółkiew[?]”;
+    forma nazwiska młodego PL „Sznajndling[?]”, DE „Schnein-Oling[?]”; nazwisko panny
+    młodej PL „Szymsze[?]”, DE „Simche[?]”. Do rozstrzygnięcia w obu kopiach.
+ 2. Akty 14–18: kopia niemiecka (x219) jeszcze nieodczytana — brak kontroli nazwisk
+    i dat dla tego zakresu.
+
+B. ODCZYT POLSKI
+ 3. Akt 13: rejent „Saul Rapaport[?]” — forma imienia (Saul/Jakob/Josef/Naftali) nie
+    ujednolicona; w tym pliku zapisano tak, jak na stronie.
+ 4. Akt 13: adnotacja ołówkiem „za 29/IV 92” i „18/10 94” — sens nieustalony (data
+    ślubu cywilnego? uzupełnienie aktu?), nie wciągnięto do treści aktu.
+ 5. Akt 14: zawód młodego „nauczyciel szkoły[?] ludowej[?]” — dwa wyrazy niepewne;
+    miejsce urodzenia „Sołotwina[?]” i zamieszkania „Brzeżany[?]” — do potwierdzenia.
+ 6. Akt 15: miejsce urodzenia i zamieszkania młodego — „Gostyce[?]”/„Gosticach[?]”;
+    zapis niepewny (możliwe też „Gostynin[?]”).
+ 7. Akt 16: miejsce urodzenia młodego — „Bełchów[?]” albo „Bełz[?]”; ta sama miejscowość
+    przy rodzicach. Zawód „gorzelnik[?]” i „propinator[?]” do potwierdzenia.
+ 8. Akt 16: nazwisko panny młodej „Kranz[?]” (możliwe „Krong[?]”); imię ojca
+    „Szeftel[?]”/„Szulim[?]”; miejsce „Mościska[?]” (małe/wielkie nie ustalone).
+ 9. Akt 17: nazwisko młodego „Swendlinder[?]”/„Szwajdlinger[?]”; miejsce urodzenia
+    „Jezierna[?]”; nazwisko panny młodej „Wozglück[?]”/„Wozelbuch[?]”.
+10. Akt 18: rejent „Cheskel[?] Elend[?]” — odczyt niepewny (pierwsza litera imienia);
+    urząd świadka „Lejbe[?] Bild[?]” nieczytelny.
+11. Akty 14–17: noty w kolumnie Uwaga (metryki, przysposobienia) — odczytane tylko
+    fragmentarycznie; wymagają osobnego przejścia przy większym powiększeniu.
+12. Kolumna Nr przy aktach 13, 14, 16 — numer zasłonięty; numeracja 13–18 wynika
+    z ciągłości (12 = Korbel na skanie 31) i czytelnych „15”, „17”, „18”.
+
+C. BRAKI
+13. Akty 19 i dalsze — następny skan PL (33) i kopia DE (x219).
+14. Data ślubu aktu 6 (Bawon + Mendel) — nadal nieznana; patrz dopisek w pliku
+    1894_akty1-6.txt.
