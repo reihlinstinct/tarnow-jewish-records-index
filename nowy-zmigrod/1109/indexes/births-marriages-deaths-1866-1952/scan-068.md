@@ -21,6 +21,8 @@ verification: pierwszy przebieg 30.12.2026 (podgląd całej strony tylko do ukł
 
 Numeracja robocza (kolejność skanów). Rogi: strona lewa ołówkowe „120”, obok atramentem „168”; strona prawa ołówkowe „121”, obok atramentem liczba przekreślona i nieczytelna.
 
+**Numeracja L.p. strony prawej jest przyjęta, nie odczytana:** kolumna leży w zgięciu karty i cyfry dziesiątek ucina cień zgięcia, więc numery biegną jako ciąg rosnący.
+
 Nagłówek formularza na obu stronach: „Urząd Stanu cywilnego w ……”, w wykropkowane miejsce wpisano odręcznie „Nowy Żmigród”. Kolumny: L.p. | Data | NAZWISKO I IMIĘ (imiona) | U Nr aktu | M Nr aktu | Z Nr aktu | Uwagi.
 
 **Obie strony należą do bloku litery Z.** Strona lewa: 25 wpisów (L.p. 26–50, koniec bloku z poprzedniej rozkładówki). Strona prawa: 25 wpisów (L.p. 1–25, nowy podblok).
