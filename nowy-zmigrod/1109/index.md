@@ -43,7 +43,7 @@ Do tego dochodzą ubytki w samych księgach: strony 17–20 księgi urodzeń 186
 
 Objaśnienia mówią wprost, że skorowidz obejmuje **wszystkie osoby zapisane w posiadanych przez USC księgach** okręgu metrykalnego. Skorowidz jest więc spisem ksiąg urzędu stanu cywilnego, a nie tylko ksiąg przekazanych do archiwum. Dlatego zawiera numery aktów dla roczników, których w tym zespole nie ma: urodzeń po 1889 r. i zgonów po 1936 r. Te wpisy to nie luka w odpisie, lecz wskazówka, gdzie szukać dalej — w księgach, które pozostają w urzędzie albo trafiły gdzie indziej.
 
-Liczby wpisów w skorowidzu według typu aktu i roku są w plikach `scan-0NN.md`; zestawienie zbiorcze według roczników nie zostało jeszcze wykonane i jest osobnym zadaniem.
+Liczby wpisów w skorowidzu według typu aktu i roku są w plikach `scan-0NN.md`. Zestawienia zbiorcze są już policzone: [wpisy według rocznika](indexes/births-marriages-deaths-1866-1952/roczniki.md) pokazuje, ile wpisów skorowidz przypisuje do każdego roku i typu aktu, a [akty z indeksu, których nie ma w księgach zespołu](zamowienia.md) zbiera 709 aktów w 72 rocznikach, których nie da się sprawdzić w księgach /1, /2, /4 i /5, i które trzeba zamówić w USC albo w archiwum.
 
 ## Poza tym zespołem
 
