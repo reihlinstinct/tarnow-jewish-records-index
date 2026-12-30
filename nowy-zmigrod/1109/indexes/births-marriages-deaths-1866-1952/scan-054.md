@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/374d5ca005d14d2d0ff54c007985c2a
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1882-1887
-verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 25 rows changed 29.12.2026: Lp. renumbered 101-125, book letter C->B, entry date 19.06->18.06.1996; 29.12.2026 letter column of page 103 re-read row by row at 800-1600% - C confirmed, 0 rows changed)
+verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 25 rows changed 29.12.2026: Lp. renumbered 101-125, book letter C->B, entry date 19.06->18.06.1996; 29.12.2026 letter column of page 103 re-read row by row at 800-1600% - C confirmed, 0 rows changed; 30.12.2026 third pass, obie strony wiersz po wierszu w kadrach 3,8x z komórką Lp. obok komórki aktu, każda cyfra wątpliwa w kadrze 16x: strona 103 Lp. 76-100 (25 wierszy, wszystkie C) bez zmian, strona 104 Lp. 101-125 (25 wierszy, wszystkie B) - 1 wiersz zmieniony: Lp. 116 pierwsza cyfra to 5, nie 6: górna kreska otwarta jak chorągiewka, bez zamkniętej pętli nad brzuchem (kontrola kształtu: 5 z Lp. 123 i 124 mają tę samą otwartą górę, 6 z Lp. 112 i 113 mają zamkniętą pętlę u góry); zapis 5/1886/B, origin miał 6/1886/B)
 ---
 
 # Skorowidz alfabetyczny, skan 54, strony 103–104 (folio 94–95)
@@ -74,7 +74,7 @@ Lp. 101–125, wpisy z 18.06.1996, wszystkie w kolumnie U (urodzenia), wszystkie
 | 113 | -"- | Sierz Elieser [?] | 67/1885/B | | | |
 | 114 | -"- | Springet Sische | 1/1886/B | | | |
 | 115 | -"- | Siff Salamon [?] | 3/1886/B | | | |
-| 116 | -"- | Segener Wolf | 6/1886/B | | | |
+| 116 | -"- | Segener Wolf | 5/1886/B | | | |
 | 117 | -"- | Schloss Moses | 12/1886/B | | | |
 | 118 | -"- | Stillman (bezimienne) | 40/1886/B | | | |
 | 119 | -"- | Spicer Mendel [?] | 42/1886/B | | | |
@@ -95,3 +95,5 @@ Lp. 101–125, wpisy z 18.06.1996, wszystkie w kolumnie U (urodzenia), wszystkie
 - Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn (U | M | Z). Strona 103: 25 wierszy w kolumnie U, zgodnie z zapisem; strona 104: 25 wierszy w kolumnie U, zgodnie z zapisem. Numery narożne potwierdzone: „94 (138)” i „95 (139)”. Bez zmian.
 - 29.12.2026 (kontrola niezależna, litera księgi strony 103): litera w kolumnie Nr aktu U odczytana wiersz po wierszu, każda w kadrze 800–1600% obejmującym samą literę (Lp. 76–100). Wszystkie 25 wierszy mają tę samą małą, zamkniętą pętelkę bez laski, o wysokości cyfr roku — to C tego pisarza, nie B. Dowód różnicy: na stronie 104 tej samej ręki i daty litera B ma wysoką pętlę wychodzącą nad wysokość cyfr, z brzuchem i ogonkiem (por. 1/1885/B, 10/1885/B), a na 055 Lp. 156 litera C jest szerokim, płasko zaczętym haczykiem. Zapisy C pozostają bez zmian (0 wierszy).
 - 29.12.2026 (kontrola liter ksiąg i numeracji): strona 104 przenumerowana z Lp. 1–25 na Lp. 101–125 (ogonki numerów przy szczelinie: 101.–104., a strona 103 kończy się na 100). Litera księgi na stronie 104 to B (wysoka pętla z brzuchem, jak na 053), nie C; C ma kształt małego otwartego haczyka bez laski (por. strona 103 i 055 Lp. 156 „2/1895/C”). Data wpisu na stronie 104 to 18.06.1996 (nie 19.06). Razem 25 wierszy zmienionych.
+
+- 30.12.2026 (trzeci przebieg): Lp. 116 odczytane jako 5/1886/B. Origin/main ma 6/1886/B. Rozstrzygnięcie po kształcie: pierwsza cyfra ma otwartą górną kreskę (chorągiewkę) i brzuch u dołu, bez zamkniętej pętli nad brzuchem - to 5 tego pisarza (por. Lp. 123 „51”, Lp. 124 „53”); 6 na tej stronie (Lp. 112 „66”, Lp. 113 „67”) ma wyraźnie zamkniętą pętlę u góry. Pozostałe 49 wierszy bez zmian. Skala: kadry 3,8x z komórką Lp., cyfry wątpliwe 16x.
