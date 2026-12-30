@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/06d4b77bf18301d804e83f5dd59ec1b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: M, N
 years: 1867-1935
-verification: second pass redone 29.12.2026 (v crops + targeted zooms; 3 rows changed; Lp. 10 act year re-read 1877 at 900% 29.12.2026)
+verification: second pass redone 29.12.2026 (v crops + targeted zooms; 3 rows changed; Lp. 10 act year re-read 1877 at 900% 29.12.2026); 30.12.2026 re-read of the cells where two independent transcriptions disagreed — Lp. 76-78 confirmed as 76/77/78 (not 26-28), names Margalies / Meisner / Maltz confirmed, Z at Lp. 77 corrected 7/1934 -> 2/1934, U at Lp. 3 corrected 34/1869/A -> 37/1869/A (digit after 3 still not fully certain); Lp. 5 U read as 20/1870/A against 40/1870/A and Lp. 8 U as 10/1873/A against 30/1873/A, both left unchanged at 13x because the first digit could not be settled; Lp. 9-25 not re-read in this pass
 ---
 
 # Skorowidz alfabetyczny, skan 44, strony 83–84 (folio 76–77)
@@ -34,7 +34,7 @@ Tylko trzy wpisy, resztę strony zostawiono wolną. Wpisy z 26.06.1996, wszystki
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
 | 76 | 26.06.1996 | Margalies Marje | | | 3/1934 | |
-| 77 | -"- | Meisner Rojsel | | | 7/1934 | |
+| 77 | -"- | Meisner Rojsel | | | 2/1934 | |
 | 78 | -"- | Maltz Chaja | | | 10/1935 | |
 
 ## Strona 84 — litera N (początek)
@@ -45,7 +45,7 @@ Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (Lp. 1–6) i z 22.06.199
 |---|---|---|---|---|---|---|
 | 1 | 14.06.1996 | Nebel Moses | 1/1867/A | | | |
 | 2 | -"- | Nebel Gittel | 32/1868/A | | | akt nr. zniszczony |
-| 3 | -"- | Nebel Laser | 34/1869/A | | | |
+| 3 | -"- | Nebel Laser | 37/1869/A | | | cyfra po 3 niepewna (37/34) |
 | 4 | -"- | Neber(l) Berl [?] | 46/1869/A | | | nazwisko poprawiane w księdze |
 | 5 | -"- | Nebel Genzler | 40/1870/A | | | |
 | 6 | -"- | Nebel Freide | 10/1871/A | | | |
