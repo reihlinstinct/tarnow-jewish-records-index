@@ -12,16 +12,17 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/3740f1bb751540f57caf6c558399725
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1871-1884
-verification: second pass redone 29.12.2026 (v crops both pages + 250-300% zooms on Lp. 33, 34, 41; 2 rows changed)
+verification: second pass redone 29.12.2026 (v crops both pages + 250-300% zooms on Lp. 33, 34, 41; 2 rows changed); independent third pass 30.12.2026 on both pages, act columns row by row at 1.45x plus a 6x zoom on Lp. 50 — all 50 act numbers match the file, one name corrected (Lp. 27)
 ---
 
 # Skorowidz alfabetyczny, skan 49, strony 93–94 (folio 84–85)
 
-> **Uwaga: strona jest w trakcie ponownej weryfikacji.** Kontrola niezależna skanów 52–55
-> wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp. i numerów aktów na prawych
-> stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
-> numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
-> każdego skanu.
+> **Uwaga: numery aktów tej strony są już po kontroli niezależnej (30 XII), numeracja Lp. nie.**
+> Kontrola niezależna skanów 52–55 wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp.
+> i numerów aktów na prawych stronach, a „6” bywa czytane jako „8” w latach). Numery aktów tej
+> strony zostały 30 XII odczytane ponownie wiersz po wierszu — wynik jest w linii `verification:`
+> powyżej; nazwiska były w tym przebiegu czytane wybiórczo, kolumna Lp. nie była czytana ponownie.
+> Wartości w kolumnie Lp. mogą się jeszcze zmienić.
 
 [Skan 49](https://photos.szukajwarchiwach.gov.pl/3740f1bb751540f57caf6c5583997256a7c7a2a258740e99c82c2b7617889816_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -34,7 +35,7 @@ Lp. 26–50, wszystkie w kolumnie U (urodzenia). Wpisy z 14.06.1996 (Lp. 26–27
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
 | 26 | 14.06.1996 | Rosenbeck Marcus | 15/1871/A | | | |
-| 27 | -"- | Rosen Schlama Wigdor [?] | 19/1871/A | | | |
+| 27 | -"- | Rosen Schulim Wigdor [?] | 19/1871/A | | | |
 | 28 | 17.06.1996 | Rendel Juda | 20/1871/A | | | |
 | 29 | -"- | Reichman Hersch Moses | 36/1871/A | | | |
 | 30 | -"- | Raby Jakob | 41/1871/A | | | |
@@ -98,3 +99,4 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 17.06.1996. Wszystkie nu
 - Nazwiska Reich / Reichman / Reichmann oraz Rössler / Rossler zapisane obocznie w kolejnych wierszach; zachowano zapis z każdego wiersza.
 - Drugi przebieg (kadry v/049*) wykonany przy powiększeniu 2,4x.
 - Przy powtórnym przebiegu (29.12.2026) poprawiono dwa wiersze: Lp. 33 „Reinhalt Leie” → „Reinhald Lele” oraz Lp. 34 „Lonbel” → „Ronhel”. Lp. 41 potwierdzone jako „Czere”. Pozostałe 48 wierszy bez zmian.
+- Trzeci przebieg (30.12.2026): wszystkie 50 numerów aktów zgodne z plikiem. Poprawiono jedno nazwisko — Lp. 27 „Schlama” → „Schulim” (przy 4x odczyt S-c-h-u-l-i-m, końcówka m/n niepewna, dlatego znak [?] pozostaje). Imię w Lp. 7 i 20 czyta się jak „Efroim”, w pliku „Efraim” — pozostawiono bez zmian.
