@@ -18,15 +18,33 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Scan for personal data patterns and run tests
         run: |
-          python3 tools/pii_scan.py
-          python3 tools/check_root_layout.py
-          python3 tools/gloss_check.py
-          python3 tools/act_check.py
-          python3 -m unittest discover -s tests
+          set +e
+          status=0
+          results=""
+          run_check() {
+            name="$1"
+            shift
+            if "$@"; then
+              results="${results}- ${name}: pass"$'\n'
+            else
+              results="${results}- ${name}: FAIL"$'\n'
+              status=1
+            fi
+          }
+          run_check "PII scan" python3 tools/pii_scan.py
+          run_check "Root layout" python3 tools/check_root_layout.py
+          run_check "Gloss check" python3 tools/gloss_check.py
+          run_check "Act check" python3 tools/act_check.py
+          run_check "Unit tests" python3 -m unittest discover -s tests
           {
             echo "### PII scan and tests"
             echo "Scanned tracked text files for emails, phones, ID-like numbers and tokens; checked the repository root carries no XML files; checked transcription rows carry no English glosses; checked act-page structure (frontmatter identity, act-number agreement, Nr aktu row, table shape); ran unit tests."
+            echo
+            echo "Every check above runs even when an earlier one fails, so one run reports all of them; the job still fails if any check failed."
+            echo
+            echo "$results"
           } >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
   signed-commits:
     runs-on: ubuntu-24.04
     steps:
