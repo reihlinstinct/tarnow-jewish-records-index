@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/865e6e794e3c5cf2e840f21cab2192a
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: J
 years: 1870-1929
-verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
+verification: komórka po komórce, 30.12.2026 — 4 poprawki (Lp. 1, 2, 5, 8)
 ---
 
 # Skorowidz alfabetyczny, skan 29, strony 53–54
@@ -27,14 +27,14 @@ Nagłówek odręczny: „Nowy Żmigród”. Wpisy 1–2 z 14 i 17.06.1996, wpisy
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 1 | 14.06.1996 | Just Joser | 4/1870/A | | | |
-| 2 | 17.06.1996 | Just Isaac | 2/1873/A | | | |
+| 1 | 14.06.1996 | Just Löser | 4/1870/A | | | |
+| 2 | 17.06.1996 | Just Isaac | 12/1873/A | | | |
 | 3 | -"- | Just (bezimienne) | 13/1874/B | | | imię nie podane w księdze |
 | 4 | -"- | Jakubowicz Neche | 19/1879/B | | | |
-| 5 | -"- | Just Judes | 22/1881/B | | | |
+| 5 | -"- | Just Judes | 32/1881/B | | | |
 | 6 | -"- | Jakubowicz Malke | 15/1882/B | | | |
 | 7 | -"- | Just Baruch | 52/1883/B | | | |
-| 8 | -"- | Jakobowicz Izak | 23/1885/B | | | |
+| 8 | -"- | Jakobowicz Izaak | 23/1885/B | | | |
 | 9 | -"- | Just Josef | 81/1888/B | | | |
 | 10 | -"- | Jakobowicz Aron | 51/1887/B | | | |
 | 11 | -"- | Jakób Raca | | 5/1929 | | |
@@ -46,3 +46,12 @@ Nagłówek odręczny: „Nowy Żmigród”. Wpisy 1–2 z 14 i 17.06.1996, wpisy
 - Lp. 3: w księdze w miejscu imienia wpisano „(bezimienne)”.
 - Lp. 11 i 12 mają numery aktów w kolumnach M i Z, nie w U.
 - Litera J zaczyna się na stronie 54 i nie kończy na skanie 29.
+
+## Weryfikacja (30.12.2026)
+
+- Lp. 1: imię "Löser" (nie "Joser"); w księdze z dierezą.
+- Lp. 2: numer aktu 12/1873/A (nie 2/1873/A).
+- Lp. 5: numer aktu 32/1881/B (nie 22/1881/B); pierwsza cyfra ma dwa brzuśce, inaczej niż "2" w Lp. 8.
+- Lp. 8: imię "Izaak" (nie "Izak").
+- Lp. 3, 4, 6, 7, 9, 10, 11, 12 potwierdzone bez zmian.
+- Strona 53 jest pusta; wszystkie wpisy są na stronie 54.
