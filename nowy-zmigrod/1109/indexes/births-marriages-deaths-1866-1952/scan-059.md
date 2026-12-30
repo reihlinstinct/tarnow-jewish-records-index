@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/4463d6f759f67ffc8b7072be40b1fd4
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S, T
 years: 1868-1947
-verification: pierwszy przebieg 29.12.2026 (odczyt wstępny), drugi przebieg 29.12.2026 wiersz po wierszu na wycinkach pojedynczych komórek w natywnej rozdzielczości (900–2400%), nagłówki kolumn na 200%. Zmienione 4 wiersze: Lp. 325 (nazwisko), Lp. 1 (nazwisko), Lp. 25 (numer aktu), Lp. 6 (wpis w Uwagach). Wszystkie 25 numerów aktów strony 114 potwierdzone pojedynczo.
+verification: pierwszy przebieg 29.12.2026 (odczyt wstępny), drugi przebieg 29.12.2026 wiersz po wierszu na wycinkach pojedynczych komórek w natywnej rozdzielczości (900–2400%), nagłówki kolumn na 200%. Zmienione 4 wiersze: Lp. 325 (nazwisko), Lp. 1 (nazwisko), Lp. 25 (numer aktu), Lp. 6 (wpis w Uwagach). Wszystkie 25 numerów aktów strony 114 potwierdzone pojedynczo. | trzeci przebieg 30.12.2026 — wszystkie 27 numerów Lp. i 27 komórek numeru aktu (str. 113: Lp. 325–326; str. 114: Lp. 1–25) odczytane wiersz po wierszu na powiększeniach 2,6–4,2× z kolumną Lp. w kadrze; komórki wątpliwe (Lp. 25, wpis w Uwagach) na 800–1100%. Zmieniony 1 wiersz: wpis z kolumny Uwagi przeniesiony z Lp. 6 na Lp. 7 — leży w komórce wiersza Lp. 7, w tym samym wierszu co data 17.06.1996. Numery aktów i numery Lp. bez zmian.
 ---
 
 # Skorowidz alfabetyczny, skan 59, strony 113–114 (folio 104–105)
@@ -43,8 +43,8 @@ Lp. 1–25. Data pełna przy Lp. 1 („14.06.1996”) i przy Lp. 7 („17.06.199
 | 3 | - | Trachman Simche | 15/1869/A | | | |
 | 4 | - | Trachman Emiase [?] | 21/1869/A | | | |
 | 5 | - | Trachman Chayé Sara | 1/1870/A | | | |
-| 6 | - | Thaler Tobe | 2/1870/A | | | [?] „…między Tel Aw…” (nieczytelne) |
-| 7 | 17.06.1996 | Trachman (imię nie wpisane) | 15/1872/A | | | |
+| 6 | - | Thaler Tobe | 2/1870/A | | | |
+| 7 | 17.06.1996 | Trachman (imię nie wpisane) | 15/1872/A | | | [?] „…między Tel Aviv…” (pierwszy wyraz nieczytelny, prawa krawędź ucięta linią kolumny) |
 | 8 | - | Trachman Chane Selde | 43/1872/A | | | |
 | 9 | - | Trachman Leibisch [?] | 53/1872/A | | | |
 | 10 | - | Trachman Pincas | 27/1875/A | | | |
@@ -79,3 +79,6 @@ Lp. 1–25. Data pełna przy Lp. 1 („14.06.1996”) i przy Lp. 7 („17.06.199
 - Lp. 6 (str. 114), kolumna Uwagi: jedyny wpis w tej kolumnie na stronie 114 — odręczny, w nawiasie, częściowo ucięty przy krawędzi kolumny; czytelne „…między Tel Aw…”, całości nie udało się odczytać (powiększenia 1100–1500%).
 - Numery aktów strony 114 sprawdzone pojedynczo (komórka po komórce): wszystkie w kolumnie U, format akt/rok/litera księgi. Lp. 24 i Lp. 25 mają różne numery (47/1886/B oraz 42/1882/B) — to nie jest kopia jednej komórki w drugą.
 - Lp. 325 (str. 113) potwierdzony na powiększeniu 700% jako „Sperling Sara”, Lp. 326 jako „Stecher Feiga”; numery Z strony 113 potwierdzone na powiększeniu 800%: 92/1946 oraz 114/1947.
+- Trzeci przebieg (30.12.2026): kolumna Uwagi strony 114 — jedyny wpis leży w komórce wiersza Lp. 7 (ten sam wiersz, w którym zmienia się data na 17.06.1996), nie Lp. 6; w poprzednim zapisie był przypisany do Lp. 6. Treść bez zmian: nawias, pierwszy wyraz nieczytelny, dalej „…między Tel Aviv…”, prawa krawędź ucięta linią kolumny (powiększenia 800–1100%).
+- Kontrola krzyżowa z odpisem księgi urodzeń 1877–1889 (jednostka 22557765, pliki akt w repo): akt 47/1886 = Chajem, syn Leib Fintlig, urodzenie nieślubne (p358); akt 42/1882 = Chajm, syn Hersz Eisenberg, urodzenie nieślubne (p203). Lp. 24 (Teitelbaum Chaim, 47/1886/B) zgadza się imieniem; Lp. 25 (Teitelbaum Josef, 42/1882/B) nie zgadza się imieniem — w księdze dziecko ma na imię Chajm. Numeru ani roku nie zmieniam; rubryka 4a odpisu podaje tylko imię, a przy urodzeniu nieślubnym nazwisko w indeksie może pochodzić od matki. Konflikt zapisany, nierozstrzygnięty.
+- Numery aktów strony 114 potwierdzone ponownie pojedynczo na powiększeniach 4,2× (Lp. 1–25), numery Z strony 113 na 2,6×: 92/1946 (Lp. 325) i 114/1947 (Lp. 326). Wszystkie zgodne z poprzednim zapisem.
