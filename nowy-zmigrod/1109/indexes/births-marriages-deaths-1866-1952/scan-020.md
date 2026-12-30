@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/6a4c0680be0eab520ff1254e08147d1
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: F, G
 years: 1867-1950
+verification: drugi przebieg kolumny Nr aktu U/M/Z w powiększeniu 2,2x, wiersz po wierszu, 2026-12-30 — Lp. 226 oraz Lp. 1-24 zgodne z plikiem; Lp. 25 niepewne (24/1876/A czytane też jako 44/1876/A), do sprawdzenia w większym powiększeniu; kolumny Lp., Data i Nazwisko nie były w drugim przebiegu czytane ponownie
 ---
 
 # Skorowidz alfabetyczny, skan 20, strony 35–36

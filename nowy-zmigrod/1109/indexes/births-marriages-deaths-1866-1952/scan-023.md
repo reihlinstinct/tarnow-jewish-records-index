@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/c2ffb21c15c8d6433cf88c3ddbc8053
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: G
 years: 1888-1940
+verification: drugi przebieg kolumny Nr aktu U/M/Z w powiększeniu 2,2x, wiersz po wierszu, 2026-12-30 — Lp. 126-142 i 151-175 zgodne z plikiem; Lp. 143-146, 149 i 151 dolna przekreślona litera księgi czytana jako D, w pliku B, do sprawdzenia; Lp. 150 niepewne (47/1933/E czytane też jako 14/1933/E); kolumna nazwisk nie była w drugim przebiegu czytana ponownie
 ---
 
 # Skorowidz alfabetyczny, skan 23, strony 41–42

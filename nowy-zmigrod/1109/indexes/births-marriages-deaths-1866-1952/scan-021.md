@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/54d8aee84f6a4dcb4ebdccc549747bb
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: G
 years: 1876-1885
+verification: drugi przebieg kolumny Nr aktu U/M/Z w powiększeniu 2,2x, wiersz po wierszu, 2026-12-30 — Lp. 26-46 i 48-75 zgodne z plikiem; Lp. 47 niepewne (35/1880/B czytane też jako 15/1880/B); kolumna nazwisk czytana ponownie dla Lp. 26-37 i 51-62, pozostałych nazwisk nie sprawdzano ponownie
 ---
 
 # Skorowidz alfabetyczny, skan 21, strony 37–38
