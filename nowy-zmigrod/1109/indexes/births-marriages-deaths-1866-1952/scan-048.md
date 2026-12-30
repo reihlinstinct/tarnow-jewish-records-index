@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/2a442d7d019bc11632d461d920492e5
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1866-1871
-verification: second pass redone 29.12.2026 (v crops both pages + 250% zoom on the U column; 1 row changed)
+verification: second pass redone 29.12.2026 (v crops both pages + 250% zoom on the U column; 1 row changed); independent third pass 30.12.2026 on page 92, column U row by row at 2.6x for Lp. 1-25 — every cell matches the file, no corrections; page 91 is a blank verso with no entries; Lp. column and names were not re-read cell by cell in this pass
 ---
 
 # Skorowidz alfabetyczny, skan 48, strona 92 (folio 83)
@@ -22,6 +22,9 @@ verification: second pass redone 29.12.2026 (v crops both pages + 250% zoom on t
 > stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
 > numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
 > każdego skanu.
+
+> Przebieg z 30 XII na tej stronie szedł w powiększeniu ok. 2,0×, czyli poniżej progu 2,2×
+> przyjętego dla kontroli komórka po komórce, więc nie zamyka tej uwagi; strona czeka na powtórkę.
 
 [Skan 48](https://photos.szukajwarchiwach.gov.pl/2a442d7d019bc11632d461d920492e507e3b601a860205fc049b659e9ab3b6db_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
