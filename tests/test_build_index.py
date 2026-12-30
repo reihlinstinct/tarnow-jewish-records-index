@@ -171,6 +171,43 @@ class NumericUncertaintyTest(unittest.TestCase):
         self.assertEqual(by_surname['Springer']['p'], '142')
         self.assertEqual(by_surname['Springer']['x'], 'pozycyj')
 
+    def write_home(self, tmp, block):
+        (tmp / 'index.md').write_text(block, encoding='utf-8')
+
+    def test_scan_list_block_still_regenerates(self):
+        tmp = self.make_repo()
+        self.write_home(tmp, 'Home\n\n<!-- SCANLIST:BEGIN -->\nold\n<!-- SCANLIST:END -->\n')
+        build_index.build(tmp)
+        home = (tmp / 'index.md').read_text(encoding='utf-8')
+        self.assertIn('](tarnow/', home)
+        self.assertNotIn('\nold\n', home)
+
+    def test_missing_end_marker_is_an_error(self):
+        tmp = self.make_repo()
+        self.write_home(tmp, 'Home\n\n<!-- SCANLIST:BEGIN -->\n')
+        with self.assertRaises(build_index.ScanListError) as ctx:
+            build_index.build(tmp)
+        self.assertIn('found 1 start and 0 end', str(ctx.exception))
+
+    def test_duplicate_begin_marker_is_an_error(self):
+        tmp = self.make_repo()
+        self.write_home(tmp, '<!-- SCANLIST:BEGIN -->\n<!-- SCANLIST:BEGIN -->\n<!-- SCANLIST:END -->\n')
+        with self.assertRaises(build_index.ScanListError) as ctx:
+            build_index.build(tmp)
+        self.assertIn('found 2 start', str(ctx.exception))
+
+    def test_reversed_markers_are_an_error(self):
+        tmp = self.make_repo()
+        self.write_home(tmp, '<!-- SCANLIST:END -->\n<!-- SCANLIST:BEGIN -->\n')
+        with self.assertRaises(build_index.ScanListError) as ctx:
+            build_index.build(tmp)
+        self.assertIn('appears before', str(ctx.exception))
+
+    def test_main_reports_the_marker_error(self):
+        tmp = self.make_repo()
+        self.write_home(tmp, 'no markers here\n')
+        self.assertEqual(build_index.main(str(tmp)), 1)
+
     def test_real_repo_output_is_fresh(self):
         before = {p.name: p.read_text(encoding='utf-8') for p in (ROOT / 'surnames').glob('*.md')}
         before_home = (ROOT / 'index.md').read_text(encoding='utf-8')

@@ -11,6 +11,13 @@ import sys
 import unicodedata
 from pathlib import Path
 
+SCANLIST_BEGIN = '<!-- SCANLIST:BEGIN -->'
+SCANLIST_END = '<!-- SCANLIST:END -->'
+
+
+class ScanListError(RuntimeError):
+    """Raised when index.md does not carry exactly one ordered scan-list marker pair."""
+
 NUM = r'(?:\d+(?:\s*\[\?\])?|-)'
 ROW = re.compile(r'^\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|\s*(\d{4})\s*\|\s*(' + NUM + r')\s*\|\s*(' + NUM + r')\s*\|\s*$')
 PAGE = re.compile(r'^## Page (\d+)')
@@ -199,22 +206,36 @@ def build(root):
     home = root / 'index.md'
     if home.exists():
         text = home.read_text(encoding='utf-8')
-        begin, end = '<!-- SCANLIST:BEGIN -->', '<!-- SCANLIST:END -->'
-        if begin in text and end in text:
-            bullets = ['']
-            for scan in scans:
-                meta = frontmatter(scan.read_text(encoding='utf-8'))
-                rel = str(scan.relative_to(root)).replace('.md', '')
-                label = f"Scan {meta.get('scan', '?')}, pages {meta.get('pages', '?')}, {meta.get('letters', '?')}, {meta.get('years', '?')}"
-                bullets.append(f'- [{label}]({rel})')
-            bullets.append('')
-            text = text[:text.index(begin) + len(begin)] + '\n'.join(bullets) + text[text.index(end):]
-            home.write_text(text, encoding='utf-8')
+        begin, end = SCANLIST_BEGIN, SCANLIST_END
+        # A missing marker used to leave index.md untouched, so the drift check
+        # had nothing to compare and passed while the home page had lost its
+        # scan links (#314, #377). Refuse to generate from an index.md whose
+        # marker pair is not exactly one begin then one end.
+        starts, ends = text.count(begin), text.count(end)
+        if starts != 1 or ends != 1:
+            raise ScanListError(
+                f'index.md: expected exactly one {begin} and one {end}, '
+                f'found {starts} start and {ends} end marker(s)')
+        if text.index(end) < text.index(begin):
+            raise ScanListError(f'index.md: {end} appears before {begin}')
+        bullets = ['']
+        for scan in scans:
+            meta = frontmatter(scan.read_text(encoding='utf-8'))
+            rel = str(scan.relative_to(root)).replace('.md', '')
+            label = f"Scan {meta.get('scan', '?')}, pages {meta.get('pages', '?')}, {meta.get('letters', '?')}, {meta.get('years', '?')}"
+            bullets.append(f'- [{label}]({rel})')
+        bullets.append('')
+        text = text[:text.index(begin) + len(begin)] + '\n'.join(bullets) + text[text.index(end):]
+        home.write_text(text, encoding='utf-8')
     return len(names), len(rows)
 
 
 def main(root='.'):
-    names, rows = build(root)
+    try:
+        names, rows = build(root)
+    except ScanListError as exc:
+        print(f'index.md scan list: {exc}', file=sys.stderr)
+        return 1
     print(f'surname index: {names} surnames, {rows} entries')
     return 0
 
