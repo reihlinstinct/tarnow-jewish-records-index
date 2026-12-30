@@ -1,6 +1,6 @@
 # 1895 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1895 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-60 transcribed (scans 50-56 and 58-60 read in full; 57 is the same leaf as 56).
+Working drafts of the Tarnów 1895 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-66 transcribed (scans 50-56 and 58-61 read in full; 57 is the same leaf as 56).
 
 1895 is its own year section and its own folder, for the same reason as the years before it: the register numbers each year from act 1, so mixing years in one folder would make the act numbers ambiguous. The 1892 drafts are in `_drafts/1892-marriages/`, the 1893 drafts in `_drafts/1893-marriages/`, which ends at act 104, and the 1894 drafts in `_drafts/1894-marriages/`, which ends at act 110 — scan 50 opens this year, so 1894 is closed there.
 
@@ -24,6 +24,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1895_akty43-48-2a5ffcb5.txt` | 43–48 (first draft, scan 58, a wide leaf bound sideways) |
 | `1895_akty49-54-4009d8d5.txt` | 49–54 (first draft, scan 59, the printed bilingual form begins here) |
 | `1895_akty55-60-28dccd7a.txt` | 55–60 (first draft, scan 60; June 1895, same printed bilingual form) |
+| `1895_akty61-66-365e2ebd.txt` | 61–66 (first draft, scan 61; acts 65 and 66 sit out of date order in the book itself) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here. Where two deliveries cover the same acts, both are kept and the newer one is the current reading.
 
@@ -45,3 +46,4 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - Acts 43-48 (`1895_akty43-48-2a5ffcb5.txt`) come from scan 58, a wide leaf bound sideways: turned 90 degrees, the left page carries columns 1-3 and the right page 4-7. They cover the end of May and the start of June 1895. Two open checks stand out: the German control has not been done for this batch, because the earlier mapping puts PL 43 in x223 and PL 44 onward in x224 while x224 skips PL 44, so which German leaf covers these acts still has to be established; and the batch again lists places to confirm (Kunigród[?] among Strzyżów, Dębica, Oświęcim and Tarnów read with confidence). 79 lines carry an uncertain mark (153 marks in all) and its own list of 20 open checks is at the end.
 - Acts 49-54 (`1895_akty49-54-4009d8d5.txt`) open the **printed bilingual form** in 1895: scan 59's leaf needs no rotation, but its column headings are printed in Polish and German together (miesiąc / Monat, wolny / ledig, wdowiec / Witwer), which is the same change 1894 made at its act 49 and it changes how every later batch is read. The acts cover early June 1895. The German control is again not done and again because of mapping: the earlier mapping puts the German x225 on PL 49-54 but shifted, so the pairs have to be matched by name rather than by number. 99 lines carry an uncertain mark (207 marks in all) and its own list of 22 open checks is at the end, the longest yet.
 - Acts 55-60 (`1895_akty55-60-28dccd7a.txt`) carry June 1895 on the same printed bilingual form as the batch before, on a leaf that needs no rotation but has buffy paper and grey, sometimes faint ink. The German control is again not done, and this time the mapping note is more specific: x226 covers PL 55-57, 59 and 60 with PL 61 standing as its own act 60, so the pairs must be matched by name and act 58's place in the German copy still has to be found. 122 lines carry an uncertain mark (239 marks in all) and its own list of 25 open checks is at the end.
+- Acts 61-66 (`1895_akty61-66-365e2ebd.txt`) close June and open July 1895 on the same printed bilingual form. **Acts 65 and 66 are out of date order in the book itself**, which the batch records rather than correcting. 111 lines carry an uncertain mark (205 marks in all) and its own list of 24 open checks is at the end.
