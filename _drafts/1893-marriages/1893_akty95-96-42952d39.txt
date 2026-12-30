@@ -1,0 +1,87 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 28 (p028) — AKTY 95–96 ROKU 1893 (grudzień; domknięcie roku)
+WERSJA 1 (30 XII) — pierwsze zestawienie; odczyt roboczy.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 28 (p028), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/3c2bc65235444ba329d5a5aabde1cffe6a3fe7e1edd7134d55629863b5132755_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 214 (x214), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/1ff87b5ef36c1290c8a7cdb2f28f3660624054bfe02582e39cd0935fe7ad2d59_max
+
+NUMERACJA
+  PL p028: 95 Michterne[?] (13 XII), 96 Grossbart[?] (12 XII) — kolejność niechronologiczna,
+  tak jak w księdze; nie poprawiamy jej w odczycie.
+  DE x214: 95 Grossbart (7 XII), 96 Nichterne[?] („Decembr”) — czyli akty 95 i 96 są
+  w kopii DE w odwrotnej kolejności niż w PL (PL 95 = DE 96, PL 96 = DE 95).
+  Numerów nie ujednolicamy; przy akcie podano oba.
+  Oba śluby zawarte w Tarnowie. Rok 1893 zamyka się na akcie 96.
+
+GEOMETRIA (p028, PL 3500x3185)
+  Pasma: akt 95 ok. 1930–2310, akt 96 ok. 2310–2700. Prawa strona: data | rejent
+  (duży podpis + legenda) | świadkowie | Uwaga (2990–3420).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 95 — 13 grudnia 1893, Tarnów; nr DE 96
+
+MŁODY: Mejer Michterne[?] (DE: „Moses Nichterne[?]”) — imię i nazwisko rozbieżne;
+  rodem w Tarnowie, introligator[?] (DE zawodu nie podaje), zam. w Tarnowie pod
+  L. 619[?]; syn Judy Michterne[?] (DE: „Juda Nichterne[?]”) i Bejli Matli z domu
+  Grünbaum[?] (DE: „Bejla Matla Grünbaum”), w Tarnowie; wiek 45, wolny.
+PANNA MŁODA: Frajda[?] Bersohn[?] (DE: „Frajda Bersohn”), rodem w Tarnowie; córka
+  Mojżesza Bersohna[?] (DE: „Moses Bersohn”) i Endli z domu Teinrich[?] (DE: „Endel
+  Teinrich[?]”), w Tarnowie; wiek 43, wolna.
+ŚWIADKOWIE: Izaak[?] Bień[?], przy [sądzie?] w Tarnowie; Chaim[?] Kamel[?] — legenda
+  drugiego częściowo pod następnym wierszem, do 7x.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie.
+UWAGA (kol. 7): wpis gęsty, odczyt tylko szczątkowy (m.in. „…sądownictwa własności[?]”
+  i formuła „…prosimy o 1…”); do 5x.
+OŁÓWKIEM: brak (do potwierdzenia).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 96 — 12 grudnia 1893, Tarnów; nr DE 95
+
+MŁODY: Pinkas Grossbart[?], rodem w Żabnie[?], prywatny[?], zam. w Żabnie; syn Chaima[?]
+  Grossbarta[?] i Matli (DE: „Chaim Grossbart[?] und Matla Blitz[?]”), w Żabnie;
+  wiek 80[?] — cyfra niepewna (może 30), do 7x; wolny.
+PANNA MŁODA: Rosa Melk[?], rodem w Żabnie[?]; córka Izaaka[?] Melka[?], przechowywacza[?]
+  (DE: „Israel Melk[?]”) i Cywji[?] (DE: „Frejda[?]”), w Żabnie[?]; wiek 21 / 2, wolna.
+ŚWIADKOWIE: Salomon[?] Friedmann[?]; Jozef[?] Sprangal[?] — legendy do 7x.
+REJENT: Salomon Auer[?].
+UWAGA (kol. 7, częściowo): „Metryka urodz. naznacz. z t. 1870, Tom 1[?], poz. 26, wydana
+  przez prowadzącego metryki w Żabnie 6/10 1893”; dalej zaświadczenie „… 6/9/1893
+  L. 774[?]”; oświadczenie matki narzeczonej zeznaniem.
+OŁÓWKIEM: brak (do potwierdzenia).
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. AKT 95
+ 1. Imię i nazwisko młodego: PL „Mejer Michterne[?]”, DE „Moses Nichterne[?]” — 7x.
+ 2. Zawód młodego „introligator[?]” — 7x.
+ 3. Numer domu „619[?]” — 7x.
+ 4. Imię matki młodego: PL „Bejla Matla”, DE „Bejla Matla” — zgodne, ale zapis PL niepewny.
+ 5. Nazwisko matki panny młodej „Teinrich[?]” — 7x.
+ 6. Imię panny młodej „Frajda[?]” — 7x.
+ 7. Świadkowie: „Izaak[?] Bień[?]” i „Chaim[?] Kamel[?]” — 7x, w tym legenda drugiego.
+ 8. Kol. 7 — pełny odczyt na 5x.
+
+B. AKT 96
+ 9. Nazwisko młodego „Grossbart[?]” (DE zgodnie) — 7x.
+10. Wiek młodego: „80[?]” czy „30” — 7x, ewentualnie z kopii DE.
+11. Imię ojca młodego „Chaim[?]” — 7x.
+12. Nazwisko matki młodego: PL nieczytelne, DE „Blitz[?]” — 7x.
+13. Miejsce urodzenia i zamieszkania panny młodej („Żabno[?]”) — 7x.
+14. Imię ojca panny młodej: PL „Izaak[?]”, DE „Israel[?]” — dwie formy.
+15. Zawód ojca panny młodej „przechowywacz[?]” — 7x.
+16. Matka panny młodej: PL „Cywja[?]”, DE „Frejda[?]” — 7x.
+17. Świadkowie „Salomon[?] Friedmann[?]” i „Jozef[?] Sprangal[?]” — 7x.
+18. Nazwisko rejenta „Salomon Auer[?]” — 7x.
+19. Kol. 7 — pełny odczyt na 5x (metryka 1870, Żabno; L. 774).
+
+C. WSPÓLNE
+20. Kolejność aktów 95/96 różna w kopiach — ustalić, która jest pierwotna (daty:
+    PL 13 XII i 12 XII, DE 7 XII i „Decembr”).
+21. Imię rejenta: sprawa dla całej księgi (Josef — Jakob — Saul) pozostaje otwarta,
+    nie ujednolica się.
+22. Rok 1893 zamknięty na akcie 96; następny krok — 1894 od aktu 1 (skan 29 / x215).
