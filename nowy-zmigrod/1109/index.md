@@ -26,6 +26,9 @@ Stan na 30 grudnia 2026: **zespół jest odpisany w całości na poziomie jednos
 
 ## Czego w zespole nie ma — braki w rocznikach
 
+Ile osób skorowidz przypisuje do każdego rocznika i których roczników nie ma w księgach, policzone z plików odpisu: [wpisy według rocznika](indexes/births-marriages-deaths-1866-1952/roczniki.md).
+
+
 Przepisane z [objaśnień do skorowidza (skan 4, strona 1)](indexes/births-marriages-deaths-1866-1952/scan-004.md), które są adnotacją archiwum o stanie ksiąg:
 
 | Typ | Braki roczników |

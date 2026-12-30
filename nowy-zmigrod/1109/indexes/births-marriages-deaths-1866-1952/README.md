@@ -4,6 +4,8 @@
 
 Źródło: Archiwum Państwowe w Rzeszowie, Oddział w Sanoku, [jednostka 60/1109/0/-/3 w serwisie Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766).
 
+Zestawienie wpisów według rocznika i typu aktu, policzone mechanicznie z plików odpisu: [roczniki.md](roczniki.md).
+
 ## Zakres skanów i stron
 
 Katalog zawiera 71 skanów. W spisie fizycznym wyróżniono 138 pozycji: strony na rozkładówkach oraz samodzielne obrazy. Numeracja ołówkowa obejmuje 124 strony: jedną stronę objaśniającą i 123 strony tabel. Pozostałe pozycje nie należą do tej numeracji. Numery skanów, stron ołówkowych i drugiej numeracji na kartach nie są zamienne.
