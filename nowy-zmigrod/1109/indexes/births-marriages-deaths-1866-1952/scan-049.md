@@ -72,7 +72,7 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 17.06.1996. Wszystkie nu
 | 4 | -"- | Roth Greindel | 10/1880/B | | | |
 | 5 | -"- | Reich Chaskel | 12/1880/B | | | |
 | 6 | -"- | Reichman Zessel | 21/1880/B | | | |
-| 7 | -"- | Reichmann Efraim | 25/1880/B | | | |
+| 7 | -"- | Reichmann Efroim | 25/1880/B | | | |
 | 8 | -"- | Rabi Chajem | 37/1880/B | | | |
 | 9 | -"- | Rosenthal Reisel | 43/1880/B | | | |
 | 10 | -"- | Rosner Ester | 57/1880/B | | | |
@@ -85,7 +85,7 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 17.06.1996. Wszystkie nu
 | 17 | -"- | Rubin Michael | 47/1882/B | | | |
 | 18 | -"- | Rabi (nazy) Malke [?] | 6/1882/B | | | |
 | 19 | -"- | Rössler (bezimienne) | 18/1883/B | | | |
-| 20 | -"- | Reichmann Efraim | 45/1883/B | | | |
+| 20 | -"- | Reichmann Efroim | 45/1883/B | | | |
 | 21 | -"- | Reinhald Chaim | 49/1883/B | | | |
 | 22 | -"- | Rosenthal Jakub | 73/1883/B | | | |
 | 23 | -"- | Roth Chiel | 3/1884/B | | | |
@@ -99,4 +99,4 @@ Lp. 1–25, wszystkie w kolumnie U (urodzenia), wpisy z 17.06.1996. Wszystkie nu
 - Nazwiska Reich / Reichman / Reichmann oraz Rössler / Rossler zapisane obocznie w kolejnych wierszach; zachowano zapis z każdego wiersza.
 - Drugi przebieg (kadry v/049*) wykonany przy powiększeniu 2,4x.
 - Przy powtórnym przebiegu (29.12.2026) poprawiono dwa wiersze: Lp. 33 „Reinhalt Leie” → „Reinhald Lele” oraz Lp. 34 „Lonbel” → „Ronhel”. Lp. 41 potwierdzone jako „Czere”. Pozostałe 48 wierszy bez zmian.
-- Trzeci przebieg (30.12.2026): wszystkie 50 numerów aktów zgodne z plikiem. Poprawiono jedno nazwisko — Lp. 27 „Schlama” → „Schulim” (przy 4x odczyt S-c-h-u-l-i-m, końcówka m/n niepewna, dlatego znak [?] pozostaje). Imię w Lp. 7 i 20 czyta się jak „Efroim”, w pliku „Efraim” — pozostawiono bez zmian.
+- Trzeci przebieg (30.12.2026): wszystkie 50 numerów aktów zgodne z plikiem. Poprawiono jedno nazwisko — Lp. 27 „Schlama” → „Schulim” (przy 4x odczyt S-c-h-u-l-i-m, końcówka m/n niepewna, dlatego znak [?] pozostaje). Imię w Lp. 7 i 20 poprawiono z „Efraim” na „Efroim” (przy 4,2x wyraźne okrągłe o i kropka nad i).
