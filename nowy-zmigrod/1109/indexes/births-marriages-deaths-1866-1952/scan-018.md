@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/94a1f60e820115094529277b741445f
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: F
 years: 1915-1943
-verification: 30.12.2026 — numer aktu i litera księgi w każdym wierszu czytane z osobnego powiększenia (obie strony); poprawiono 8 wpisów; kolumna nazwisk pozostaje z pierwszego odczytu
+verification: 30.12.2026 — numer aktu i litera księgi w każdym wierszu czytane z osobnego powiększenia (obie strony); poprawiono 8 wpisów; kolumna nazwisk odczytana komórka po komórce na obu stronach (poprawki nazwisk: strona 31 — 128, 135, 139, 144, 146; strona 32 — 153, 154, 156, 164, 165, 167, 170, 171, 172, 174)
 ---
 
 # Skorowidz alfabetyczny, skan 18, strony 31–32
