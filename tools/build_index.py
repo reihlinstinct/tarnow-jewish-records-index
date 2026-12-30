@@ -111,8 +111,28 @@ def guide_panel(root, lang='pl'):
         '    </tbody>\n  </table>\n</section>\n')
 
 
+def read_home(root):
+    """Return index.md's text, or raise if its scan-list markers are not one ordered pair.
+
+    Called before anything is written, so a refusal leaves the tree untouched.
+    """
+    home = Path(root) / 'index.md'
+    if not home.is_file():
+        raise ScanListError('index.md: file is missing, so the scan list cannot be checked')
+    text = home.read_text(encoding='utf-8')
+    starts, ends = text.count(SCANLIST_BEGIN), text.count(SCANLIST_END)
+    if starts != 1 or ends != 1:
+        raise ScanListError(
+            f'index.md: expected exactly one {SCANLIST_BEGIN} and one {SCANLIST_END}, '
+            f'found {starts} start and {ends} end marker(s)')
+    if text.index(SCANLIST_END) < text.index(SCANLIST_BEGIN):
+        raise ScanListError(f'index.md: {SCANLIST_END} appears before {SCANLIST_BEGIN}')
+    return text
+
+
 def build(root):
     root = Path(root)
+    home_text = read_home(root)
     scans = sorted(root.glob('tarnow/*/indexes/*/scan-*.md'),
                    key=lambda p: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', str(p))])
     rows = []
@@ -204,25 +224,9 @@ def build(root):
         json.dumps(search, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 
     home = root / 'index.md'
-    if not home.exists():
-        # A missing home page used to skip the scan list silently: build()
-        # returned success and index-fresh compared nothing, the same
-        # green-pass-with-lost-home-page class as #314 and #377.
-        raise ScanListError('index.md: file is missing, so the scan list cannot be checked')
-    if home.exists():
-        text = home.read_text(encoding='utf-8')
+    if home.is_file():
+        text = home_text
         begin, end = SCANLIST_BEGIN, SCANLIST_END
-        # A missing marker used to leave index.md untouched, so the drift check
-        # had nothing to compare and passed while the home page had lost its
-        # scan links (#314, #377). Refuse to generate from an index.md whose
-        # marker pair is not exactly one begin then one end.
-        starts, ends = text.count(begin), text.count(end)
-        if starts != 1 or ends != 1:
-            raise ScanListError(
-                f'index.md: expected exactly one {begin} and one {end}, '
-                f'found {starts} start and {ends} end marker(s)')
-        if text.index(end) < text.index(begin):
-            raise ScanListError(f'index.md: {end} appears before {begin}')
         bullets = ['']
         for scan in scans:
             meta = frontmatter(scan.read_text(encoding='utf-8'))
@@ -239,7 +243,7 @@ def main(root='.'):
     try:
         names, rows = build(root)
     except ScanListError as exc:
-        print(f'index.md scan list: {exc}', file=sys.stderr)
+        print(f'scan list: {exc}', file=sys.stderr)
         return 1
     print(f'surname index: {names} surnames, {rows} entries')
     return 0

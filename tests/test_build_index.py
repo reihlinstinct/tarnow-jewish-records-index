@@ -209,6 +209,19 @@ class NumericUncertaintyTest(unittest.TestCase):
             build_index.build(tmp)
         self.assertIn('appears before', str(ctx.exception))
 
+    def test_refusal_leaves_the_tree_untouched(self):
+        tmp = self.make_repo()
+        self.write_home(tmp, 'Home with no markers\n')
+        with self.assertRaises(build_index.ScanListError):
+            build_index.build(tmp)
+        self.assertFalse((tmp / 'surnames').exists())
+        self.assertFalse((tmp / 'search-index.json').exists())
+
+    def test_main_returns_one_for_a_missing_home_page(self):
+        tmp = self.make_repo()
+        (tmp / 'index.md').unlink()
+        self.assertEqual(build_index.main(str(tmp)), 1)
+
     def test_missing_home_page_is_an_error(self):
         tmp = self.make_repo()
         (tmp / 'index.md').unlink()
