@@ -2,6 +2,8 @@
 
 Working drafts of the Tarnów 1895 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-114 transcribed, the whole year (scans 50-56 and 58-69 read in full; 57 is the same leaf as 56).
 
+**The year is complete at act 114**, and 1896 begins in `_drafts/1896-marriages/`.
+
 1895 is its own year section and its own folder, for the same reason as the years before it: the register numbers each year from act 1, so mixing years in one folder would make the act numbers ambiguous. The 1892 drafts are in `_drafts/1892-marriages/`, the 1893 drafts in `_drafts/1893-marriages/`, which ends at act 104, and the 1894 drafts in `_drafts/1894-marriages/`, which ends at act 110 — scan 50 opens this year, so 1894 is closed there.
 
 **Status: unverified. Nothing in this folder is a published transcription.** The files are the transcriber's current versions, stored as delivered so they are not lost and so the work is in git. They have not been checked against the scans in a second independent pass, and several readings inside them are marked uncertain by the transcriber's own notation (`[?]`).
