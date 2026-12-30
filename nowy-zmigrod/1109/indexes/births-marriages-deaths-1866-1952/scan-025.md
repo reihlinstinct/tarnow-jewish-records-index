@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/e734aa35e57f6b40f1634241410fc7d
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: H
 years: 1867-1884
-verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
+verification: komórka po komórce — 30.12.2026 — 25 wierszy (Lp. 1-25); poprawki: akt 12 48/1877/B → 46/1877/B, nazwiska 3 Izaak → Izack, 6 Herszberg → Herschberg, 9 Herschkranitz → Herschkanitz, zdjęte znaki zapytania przy 5 (Isek) i 14 (81/1877/B)
 ---
 
 # Skorowidz alfabetyczny, skan 25, strony 45–46
@@ -29,21 +29,21 @@ Data wpisu: 14.06.1996 dla Lp. 1-6, 17.06.1996 od Lp. 7. Wszystkie numery w kolu
 |---|---|---|---|---|---|---|
 | 1 | 14.06.1996 | Herold Scheindel | 29/1867/A | | | akt nr. zniszczony |
 | 2 | -"- | Her Jacob | 36/1867/A | | | |
-| 3 | -"- | Herz Izaak | 1/1868/A | | | |
+| 3 | -"- | Herz Izack | 1/1868/A | | | |
 | 4 | -"- | Hirsch Marcus Wolf | 8/1870/A | | | |
-| 5 | -"- | Herz Isek [?] | 9/1870/A | | | imię niepewne |
-| 6 | -"- | Herszberg Saul Moses | 28/1870/A | | | |
+| 5 | -"- | Herz Isek | 9/1870/A | | | |
+| 6 | -"- | Herschberg Saul Moses | 28/1870/A | | | |
 | 7 | 17.06.1996 | Hirsch Aleksander | 40/1872/A | | | |
 | 8 | -"- | Herz Baruch | 19/1872/A | | | |
-| 9 | -"- | Herschkranitz Ette | 2/1872/A | | | |
+| 9 | -"- | Herschkanitz Ette | 2/1872/A | | | |
 | 10 | -"- | Herz Eisig | 5/1873/A | | | |
-| 11 | -"- | Herzchkowiz Simeas [?] | 52/1876/A | | | nazwisko i imię niepewne |
-| 12 | -"- | Herz Chaim Sewel | 48/1877/B | | | |
+| 11 | -"- | Herzchkowiz Simeas [?] | 52/1876/A | | | imię niepewne |
+| 12 | -"- | Herz Chaim Sewel | 46/1877/B | | | |
 | 13 | -"- | Herbst (beimdenne) [?] | 23/1881/B | | | nawias nieczytelny |
-| 14 | -"- | Haber Scheindel | 81/1877/B [?] | | | numer aktu niepewny |
+| 14 | -"- | Haber Scheindel | 81/1877/B | | | |
 | 15 | -"- | Herz Meier | 39/1878/B | | | |
 | 16 | -"- | Hersch Liwsza | 56/1878/B | | | |
-| 17 | -"- | Herzchkowiz Sara Itom [?] | 46/1879/B | | | nazwisko i imię niepewne |
+| 17 | -"- | Herzchkowiz Sara Itom [?] | 46/1879/B | | | imię niepewne (Itom / Jtom) |
 | 18 | -"- | Herz Ester | 6/1880/B | | | |
 | 19 | -"- | Hiller Beile | 40/1881/B | | | |
 | 20 | -"- | Händler Efroim | 57/1881/B | | | |
@@ -59,3 +59,5 @@ Data wpisu: 14.06.1996 dla Lp. 1-6, 17.06.1996 od Lp. 7. Wszystkie numery w kolu
 - Wszystkie wpisy to urodzenia, numery z literą księgi A (Lp. 1-11) i B (Lp. 12-25).
 - Lp. 1 ma w uwagach "akt nr. zniszczony" — akt w księdze nie zachował się.
 - Litera H zaczyna się na tym skanie i jest kontynuowana na skanie 26.
+- Wszystkie 25 wierszy (Lp. 1-25) odczytane komórka po komórce; każdy numer aktu i litera księgi sprawdzone w powiększeniu pojedynczej komórki.
+- Lp. 23: numer aktu 29/1883/B — druga cyfra ma ogon schodzący pod linię, jak przy 9 w Lp. 5; możliwe też 20/1883/B.

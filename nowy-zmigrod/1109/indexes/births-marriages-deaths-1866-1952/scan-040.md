@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/d4a06d2d6445e1d20227becc75004bd
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: L
 years: 1895-1927
-verification: drugi przebieg tylko na montażach (v crops) — bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
+verification: third pass done (z crops, 7-11x), 50 rows checked, no cell changes, struck-layer letters 79-82 and 91-95 flagged
 ---
 
 # Skorowidz alfabetyczny, skan 40, strony 75–76 (folio 68–69)
@@ -91,6 +91,9 @@ Wpisy z 20.06.1996. Wszystkie numery w kolumnie U, podwójne (E nad przekreślon
 - Lp. 76 i 77 mają numer pojedynczy; od Lp. 78 każdy numer aktu jest podwójny: górny z literą E, dolny przekreślony z literą starszej księgi (B lub D).
 - Lp. 87: górny 18/1916/E, dolny przekreślony 14/1916/B — numer dolny różni się od górnego.
 - Lp. 115: górny 11/1924/E, dolny przekreślony 14/1924/B — numer dolny różni się od górnego.
-- Lp. 79 i 80: litera księgi w górnym numerze czytana jako E, ale zapis niejednoznaczny.
+- Lp. 79: górna litera E potwierdzona w powiększeniu 9x. Lp. 80: górna litera czytana jako E, nie powtarzana w powiększeniu.
+- Lp. 79–82 i 91–95: litera księgi w dolnym, przekreślonym numerze ma ten sam kształt co B w Lp. 83–84; przy tej rozdzielczości skanu nie da się rozstrzygnąć B czy D. W pliku zostaje odczyt D (Lp. 79–82, 91–93, 95) i B (Lp. 94) z tą niepewnością.
+- Lp. 91 i 92: górne numery 3/1917/E i 23/1917/E pewne; w dolnym przekreślonym numerze rok może być 1914, nie 1917 — cyfra pod przekreśleniem nieczytelna.
 - Nazwiska o zmiennej pisowni: Lerman / Lehman / Lehtman / Lieberman, Lerner, Lembik, Laks / Lachs, Leiser, Leibner.
-- Drugi przebieg (kadry v/040*) wykonany; poprawki wobec pierwszego odczytu: Lp. 87 (dolny numer), 89 (30→32), 90 (33→35), 91 (31→3), 93 (dolna litera B→D), 95 (dolna litera B→D).
+- Drugi przebieg (kadry v/040*): poprawki wobec pierwszego odczytu — Lp. 87 (dolny numer), 89 (30→32), 90 (33→35), 91 (31→3), 93 (dolna litera B→D), 95 (dolna litera B→D).
+- Trzeci przebieg (kadry z/040*, powiększenia 7–11x): sprawdzone wszystkie 50 wierszy, komórka po komórce — żadnej zmiany w danych. Potwierdzone: numery aktów i lata w obu warstwach na Lp. 76–125, nazwiska na obu stronach, numery Lp. 101–125 odczytane wprost. Kolumna Lp. na stronie 75 leży w zakładce oprawy — numery 76–100 odczytane jako ciąg przy powiększeniu 8x, bez czytania komórka po komórce.

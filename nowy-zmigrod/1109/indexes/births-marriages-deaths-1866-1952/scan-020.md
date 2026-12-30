@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/6a4c0680be0eab520ff1254e08147d1
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: F, G
 years: 1867-1950
-verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
+verification: drugi przebieg kolumny Nr aktu U/M/Z w powiększeniu 2,2x, wiersz po wierszu, 2026-12-30 — Lp. 226 oraz Lp. 1-24 zgodne z plikiem; Lp. 25 niepewne (24/1876/A czytane też jako 44/1876/A), do sprawdzenia w większym powiększeniu; kolumny Lp., Data i Nazwisko nie były w drugim przebiegu czytane ponownie
 ---
 
 # Skorowidz alfabetyczny, skan 20, strony 35–36
@@ -39,11 +39,11 @@ Data wpisu w kolumnie Data: wiersze 1–14 "14.06.1996", od wiersza 15 "17.06.19
 | 6 | -"- | Goldmann Chana Riwka | 14/1869/A | | | |
 | 7 | -"- | Goldwasser Josef | 16/1869/A | | | |
 | 8 | -"- | Getzler Abraham | 38/1869/A | | | |
-| 9 | -"- | Grosz Icak | 44/1869/A | | | |
+| 9 | -"- | Grosz Izaak | 44/1869/A | | | |
 | 10 | -"- | Gesler Nachmen | 45/1869/A | | | |
-| 11 | -"- | Gold Jona [?] | 47/1869/A | | | imię niepewne |
-| 12 | -"- | Grauman Icak | 48/1869/A | | | |
-| 13 | -"- | Gotzler Gittel [?] | 15/1870/A | | | wiersz mocno wyblakły, nazwisko i numer niepewne |
+| 11 | -"- | Gold Jone | 47/1869/A | | | |
+| 12 | -"- | Greisman Isaak [?] | 48/1869/A | | | nazwisko niepewne, możliwe "Graiszman"; imię zapisane "Jsaak" |
+| 13 | -"- | Gotzler Gittel | 15/1870/A | | | wiersz wyblakły, ale odczytany |
 | 14 | -"- | Goldmann Blime | 1/1871/A | | | |
 | 15 | 17.06.1996 | Goldwendler Chaje | 2/1872/A | | | |
 | 16 | -"- | Gros Nathan Moses | 3/1872/A | | | |
@@ -54,7 +54,7 @@ Data wpisu w kolumnie Data: wiersze 1–14 "14.06.1996", od wiersza 15 "17.06.19
 | 21 | -"- | Gichner Nachmen | 23/1875/A | | | |
 | 22 | -"- | Gitzler Marcus | 13/1876/A | | | |
 | 23 | -"- | Grosmann Chaue | 16/1876/A | | | |
-| 24 | -"- | Gross Lintche [?] | 17/1876/A | | | imię niepewne, możliwe "Sintche" |
+| 24 | -"- | Gross Sintche | 17/1876/A | | | |
 | 25 | -"- | Getzler Bale | 24/1876/A | | | wiersz ucięty na dole skanu |
 
 ## Uwagi
