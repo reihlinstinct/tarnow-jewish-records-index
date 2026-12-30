@@ -1,0 +1,160 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 28 (p028) — AKTY 91–94 ROKU 1893 (koniec roku 1893)
+WERSJA 1 (30 XII) — pierwsze zestawienie tego skanu; odczyt roboczy.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 28 (p028), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/3c2bc65235444ba329d5a5aabde1cffe6a3fe7e1edd7134d55629863b5132755_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 214 (x214), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/1ff87b5ef36c1290c8a7cdb2f28f3660624054bfe02582e39cd0935fe7ad2d59_max
+
+NUMERACJA — KOPIE ROZCHODZĄ SIĘ (ciąg dalszy rozbieżności ze skanu 27)
+  PL p028: 91 Mechlówicz, 92 Boral, 93 Grünspan, 94 Wohnstetel, 95 Michterne[?],
+  96 Grünbart/Grossbart[?].
+  DE x214 (Post Nro): 91 Ungar (21 XI), 92 Boral (28 XI), 93 Grünspan (28 XI, Żabno),
+  94 Wohnstetel (29 XI), 95 Grossbart (7 XII, Żabno), 96 Nichterne[?] (XII, Tarnów).
+  Czyli:
+    - PL 91 (Mechlówicz/Mehlhauer, 14 XI) = DE 90 (11 XI) — akt z poprzedniej strony DE,
+    - PL 90 (Ungar, 21 XI) = DE 91 (21 XI) — pierwszy wiersz x214,
+    - akty 95 i 96 są w kopii DE w odwrotnej kolejności niż w PL.
+  Numerów nie ujednolicamy; przy każdym akcie podano numer PL i numer DE.
+  Daty (PL): 14, 28, 28, 29 listopada 1893. Grudniowe akty (95, 96) poza zakresem tej partii.
+  Wszystkie śluby zawarte w Tarnowie.
+  Uwaga do aktu 93: w kolumnie „Ort” kopii PL dopisano u góry „Żabno powiat”, sama data
+  i miejsce ślubu — Tarnów; rodzina panny młodej w Żabnie/Głogowie (patrz niżej).
+
+GEOMETRIA p028 (PL, 3500x3185)
+  Strona ma więcej, niższych wierszy niż p027: pasma ok. 283–290 px.
+  Nagłówek do ok. 390; wiersze: 91 ok. 400–700, 92 ok. 710–1010, 93 ok. 1290–1620,
+  94 ok. 1630–1960 (pomiar zgrubny, do potwierdzenia — wiersze 92/93 przedzielone
+  szerszym pasmem).
+  Lewa strona: Nr | młody | wiek (lata/miesiące) | stan | panna młoda | wiek | stan.
+  Prawa strona: data | rejent (duży podpis + legenda) | świadkowie | Uwaga.
+  Kopia DE x214 (3500x2940): układ „Post Nro | Tag | Monat | Haus No | Ort | młody |
+  stan | panna młoda”; strona prawa: data | rejent | świadkowie | Anmerkung.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 91 — 14 listopada 1893 (DE: 11 XI), Tarnów; nr DE 90
+  (akt otwiera skan 28, ale w kopii DE zamyka poprzednią stronę)
+
+MŁODY: Majer Mechlówicz[?] (DE: „Meyer Mehlhauer[?]”) — nazwisko rozbieżne; rodem
+  w Baranowie, „przy watahy[?]” (DE zawodu nie podaje w tym miejscu), zam. w Baranowie;
+  syn Lejba[?] Mechlówicza, właściciela domu[?] i Chaje Mechlówicz, w Baranowie;
+  wiek 25, wolny.
+PANNA MŁODA: Rachel Fisch[?] (DE: „Rachel Fisch”), rodem w Niedźwiedzicach[?],
+  zam. w Niedźwiedzicach[?]; córka Markusa Dawida Fischa[?] i Chawy[?] Fisch
+  (DE: „Markus Dawid Fisch”, matka nieczytelna), w Niedźwiedzicach[?]; wiek 23 / 6, wolna.
+ŚWIADKOWIE: Salomon Leser[?], prywatny w Tarnowie; Pinkas Unterberger, handlarz[?]
+  w Tarnowie (DE: „Pinkas Unterberger[?]”). Kolejność PL i DE zgodna.
+REJENT: Chaskel Ellend[?], zastępca[?] rabina w Tarnowie (DE: „Chaskel Ellend[?]”).
+UWAGA (kol. 7, częściowo): „Metryka urodz. naznacz. z r. 1868, Tom 3, pag. 3[?] …
+  wydana przez prowadzącego metryki w Baranowie … 26/10 1893”; dalej zaświadczenie
+  c.k. Sądu[?] / Starostwa w Tarnowie „… 26/10 1893 L. 59 650[?]”.
+OŁÓWKIEM: „m. 2/9 910[?]” pod podpisem rejenta.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 92 — 28 listopada 1893, Tarnów; nr DE 92
+
+MŁODY: Dr Henryk[?] Boral (DE: „Herz[?] Heinrich[?] Boral”), rodem w Dąbrowie[?]
+  (DE: „Zolkiew[?]” — rozbieżne), adwokat[?] (DE zawodu nie podaje), zam. w Tarnowie;
+  syn Michała[?] Borala (DE: „Nute[?] Boral”), kupca[?], i Chawy[?] z domu Fechel[?]
+  (DE: „Chane[?] Fechel[?]”), w Dąbrowie[?] (DE: „in Kamionka[?]”); wiek 36 / 1, wolny.
+PANNA MŁODA: Róża[?] Zorn[?] (DE: „Klara[?] Zorn”) — imię rozbieżne; rodem w Tarnowie;
+  córka Dawida[?] Zorna[?], kupca[?], i Róży[?] z domu Kaufmann[?] (DE: „Basche[?]”),
+  w Tarnowie pod L. 934[?]; wiek 18 / 6, wolna.
+ŚWIADKOWIE: Moses Neigasser, [sługa bożniczy?] w Tarnowie; Meyer Arzt, nauczyciel bożniczy
+  w Tarnowie (DE zgodnie, ta sama dwójka).
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie (PL i DE zgodnie).
+UWAGA (kol. 7, częściowo): oświadczenie dotyczące ojca panny młodej (podpis
+  „Dawid Zorn[?]”); wzmianka o „…zamieszkałej w Tarnowie … L. 128[?]”. Całość do 5x.
+OŁÓWKIEM: brak (do potwierdzenia).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 93 — 28 listopada 1893, Tarnów (w kol. „Ort” dopisane „Żabno powiat”); nr DE 93
+
+MŁODY: Benzion Grünspan, rodem w Rzeszowie, prywatny[?], zam. w Rzeszowie; syn Abrahama
+  Grünspana, handlarza[?] towarów łokciowych[?] (DE: zawodu nie podaje) i Feigi z domu
+  Weinstein[?] (DE: „Feige Wand[?]…”), w Rzeszowie; wiek 26, wolny.
+PANNA MŁODA: Rywka Hönigsmann[?], rodem w Głogowie[?] (DE: „Preszow[?]”/„Żabno[?]” —
+  rozbieżne), zam. w Głogowie[?]; córka Jakoba Hönigsmanna[?], kupca[?] i Lejzwanny[?]
+  (DE: „Lea Ries[?]”), w Głogowie[?]; wiek 19, wolna.
+ŚWIADKOWIE: Maurycy[?] Müller, kupiec zbożowy w Tarnowie; Mojżesz Ginschik[?] (nazwisko
+  do 7x). DE: „Moses Lipschütz[?], Cantor in Tarnów”; „Mendel Müller[?], Hausierer[?]
+  in Tarnów” — kopie różnią się imionami i zawodami.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie (PL); DE: „Saul Rapaport, Rabbinats
+  Verwalter[?] in Tarnów”.
+UWAGA (kol. 7, częściowo): „Metryka urodz. naznacz. z t. 1869, Tom 4, str. 49[?],
+  poz. 425, wydana przez prowadzącego metryki w Rzeszowie 4/11 1893 L. 348”; dalej
+  oświadczenie dotyczące małżeństwa jego; podpis „Jakob Hönigsmann[?]”.
+OŁÓWKIEM: brak (do potwierdzenia).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 94 — 29 listopada 1893, Tarnów; nr DE 94
+
+MŁODY: Jakób Wohnstetel[?], rodem w Wojniczu[?], prywatny[?], zam. w Wojniczu[?];
+  syn Salamona Wohnstetla[?], krawca[?] i Chany z domu Tinkelsfelda[?], w Wojniczu[?];
+  wiek 26, wolny. (DE: „Jakob Wohnstetel[?], wohnhaft Tarnów, Sohn des Salamon
+  Wohnstetel[?] und Chana Tinkelsfeld[?], in Tarnów” — DE podaje Tarnów jako miejsce
+  zamieszkania, PL Wojnicz; rozbieżne.)
+PANNA MŁODA: Chana Ascher, rodem w Tarnowie; córka Arona Aschera, straganiarza[?]
+  (DE: zawodu nie podaje) i Sary[?] z domu Grünhaber[?] (DE: „Feige[?] Segal[?]” —
+  rozbieżne), w Tarnowie; wiek 23, wolna.
+ŚWIADKOWIE: Marek[?] Müller, kupiec zbożowy w Tarnowie; Pinkas Unterberger[?]
+  (legenda częściowo pod kolejnym wierszem). DE: „Moses Lipschütz[?]”; „Mendel Müller”
+  — do sprawdzenia, przypisanie wierszy w DE niepewne.
+REJENT: Naftali Goldstein, Zastępca[?] Rabina w Tarnowie.
+UWAGA (kol. 7, częściowo): „…zaświadczenie … naznaczonego … 2 od 1/10 1870[?]”;
+  „…zaświadczenie matki narzeczonej zeznaniem … małżeństwa jego”; podpis
+  „Aron Ascher[?] / oświadczający Łow? Bień[?]”.
+OŁÓWKIEM: brak (do potwierdzenia).
+
+KONIEC ROKU 1893 — akty 1–94. Akty 95 i 96 (grudzień 1893) pozostają do zrobienia
+przy okazji roku 1894; w pliku ich nie ma.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. NUMERACJA
+ 1. Ustalić pierwotną kolejność i numerację aktów 87–91 i 95–96 (kopia DE stawia je
+    inaczej niż PL; patrz też plik 1893_akty85-90.txt, punkty A1–A2).
+ 2. Daty rozbieżne: akt 91 — PL 14 XI, DE 11 XI; akt 89 — PL 9 XI, DE 19 XI;
+    akty 85 i 86 — PL 22 X, DE 24 X.
+ 3. Czy „Żabno powiat” w kolumnie „Ort” aktu 93 dotyczy miejsca ślubu, czy zamieszkania
+    rodziny — 5x.
+
+B. AKT 91
+ 4. Nazwisko młodego: PL „Mechlówicz[?]”, DE „Mehlhauer[?]” — 7x w obu kopiach.
+ 5. Zawód młodego: PL „przy watahy[?]” — niejasne, 7x.
+ 6. Miejsce urodzenia i zamieszkania panny młodej („Niedźwiedzice[?]”) — 7x.
+ 7. Imię matki panny młodej „Chawa[?]” — 7x.
+ 8. Nazwisko rejenta „Chaskel Ellend[?]” — 7x.
+ 9. Kol. 7: pełny odczyt (metryka 1868, Baranów; L. 59 650) — 5x.
+
+C. AKT 92
+10. Miejsce urodzenia młodego: PL „Dąbrowa[?]”, DE „Zolkiew[?]” — 7x.
+11. Imię ojca młodego: PL „Michał[?]”, DE „Nute[?]” — 7x.
+12. Imię panny młodej: PL „Róża[?]”, DE „Klara[?]” — 7x.
+13. Matka panny młodej: PL „Róża z domu Kaufmann[?]”, DE „Basche[?]” — 7x.
+14. Numer domu „934[?]” — 7x.
+15. Kol. 7: pełny odczyt — 5x.
+
+D. AKT 93
+16. Miejsce urodzenia panny młodej: PL „Głogów[?]”, DE „Preszow[?]”/„Żabno[?]” — 7x.
+17. Matka panny młodej: PL „Lejzwanna[?]”, DE „Lea Ries[?]” — 7x.
+18. Świadkowie: PL Müller + Ginschik[?], DE Lipschütz[?] + Müller — ustalić skład.
+19. Nazwisko drugiego świadka „Ginschik[?]” — 7x.
+
+E. AKT 94
+20. Nazwisko młodego „Wohnstetel[?]” i miejsce zamieszkania (PL Wojnicz, DE Tarnów) — 7x.
+21. Matka panny młodej: PL „Sara z domu Grünhaber[?]”, DE „Feige[?] Segal[?]” — 7x.
+22. Świadkowie aktu 94 w DE — przypisanie wierszy niepewne, do powtórzenia.
+23. Kol. 7: pełny odczyt — 5x.
+
+F. WSPÓLNE
+24. Kol. 7 na p028 również jest zapisana gęsto; wszystkie wpisy tylko częściowo.
+25. Wpisy ołówkiem: akt 91 „m. 2/9 910[?]” — do rozczytania; pozostałe wiersze
+    do przejrzenia na 5x.
+26. Imię rejenta: na p028 „Saul Rapaport” (akty 92, 93); sprawa dla całej księgi
+    (Josef — Jakob — Saul) pozostaje otwarta, nie ujednolica się.
+27. Akty 95–96 (grudzień 1893) nie są objęte tym plikiem — do zrobienia z rokiem 1894.
