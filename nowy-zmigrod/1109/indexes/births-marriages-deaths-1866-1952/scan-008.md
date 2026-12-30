@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/b679f3a8ff3a6c7c6141c64a702a4d0
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: B
 years: 1902-1950
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 8, strony 9–10

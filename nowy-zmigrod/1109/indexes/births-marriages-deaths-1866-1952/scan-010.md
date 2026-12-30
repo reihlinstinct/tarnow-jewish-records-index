@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/b7c2923a9406395a0009f06fac3ada9
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: C, D
 years: 1866-1930
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 10, strony 15–16

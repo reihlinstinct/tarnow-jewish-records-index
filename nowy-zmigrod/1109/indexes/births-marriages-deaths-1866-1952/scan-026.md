@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/933a3b1849ca4683694149f1c01ede2
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: H
 years: 1884-1925
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 26, strony 47–48

@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/6a4c0680be0eab520ff1254e08147d1
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: F, G
 years: 1867-1950
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 20, strony 35–36

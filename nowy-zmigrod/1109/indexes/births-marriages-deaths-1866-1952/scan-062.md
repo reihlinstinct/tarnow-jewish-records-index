@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/53cb02bee81ade0c19ccdedefd912c4
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: W
 years: 1866-1877
-verification: pierwszy przebieg 30.12.2026 (pasma 225% z numerem L.p. w kadrze), drugi przebieg 30.12.2026 na montażach pojedynczych komórek — 25 numerów aktów przy 310–340%, nazwiska i imiona przy 320–500%, kolumna L.p. sprawdzona u góry i u dołu strony. Drugi przebieg poprawił 3 pola względem pierwszego: numer aktu Lp. 21 (24/1877/B, nie 21/1877/B), imię Lp. 10 (Reisel), imię Lp. 12 (Küstec). Wszystkie 25 wierszy przeszło oba przebiegi. Odczyt niepewny oznaczony [?]: nazwisko Lp. 4, imię Lp. 12, adnotacja w Uwagach Lp. 20.
+verification: pierwszy przebieg 30.12.2026 (pasma 225% z numerem L.p. w kadrze), drugi przebieg 30.12.2026 na montażach pojedynczych komórek — 25 numerów aktów przy 310–340%, nazwiska i imiona przy 320–500%, kolumna L.p. sprawdzona u góry i u dołu strony. Drugi przebieg poprawił 3 pola względem pierwszego: numer aktu Lp. 21 (24/1877/B, nie 21/1877/B), imię Lp. 10 (Reisel), imię Lp. 12 (Küstec). Wszystkie 25 wierszy przeszło oba przebiegi. Odczyt niepewny oznaczony [?]: nazwisko Lp. 4, imię Lp. 12, adnotacja w Uwagach Lp. 20. Kolumna L.p. strony prawej leży w zakładce (zgięciu) karty i była czytana tylko jako ciąg rosnący, nie cyfra po cyfrze.
 ---
 
 # Skorowidz alfabetyczny, skan 62, strony 119–120 (folio 110–111)

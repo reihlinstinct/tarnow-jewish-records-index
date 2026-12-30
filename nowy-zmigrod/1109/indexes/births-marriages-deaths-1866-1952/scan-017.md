@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/ae96a7eb52b421ef25164c9fad20b2d
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: F
 years: 1884-1914
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 17, strony 29–30

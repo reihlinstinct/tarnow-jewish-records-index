@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/be0fe4fa3901fcc7dd3a7cb1f4dfcc9
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: L
 years: 1897-1941
-verification: second pass done (v crops)
+verification: drugi przebieg tylko na montażach (v crops) — bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 41, strony 77–78 (folio 70–71)

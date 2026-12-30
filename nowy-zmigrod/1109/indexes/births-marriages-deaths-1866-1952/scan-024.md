@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/6def2f2c62bba8083da9865d86592e3
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: G
 years: 1905-1947
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 24, strony 43–44
