@@ -44,7 +44,7 @@ verification: kontrola 30.12.2026 — komórki numerów aktów czytane pojedyncz
 | 96 | -"- | Bergman Moses | 27/1925/E / 27/1925/B | | | |
 | 97 | -"- | Bobker Mania [?] | 11/1926/E / 11/1926/B | | | |
 | 98 | -"- | Berger Majer | 2/1927/E / 2/1927/B | | | |
-| 99 | -"- | Brand Mechel | 24/1937/E / 24/1937/B | | | |
+| 99 | -"- | Brand Mechel | 24/1937/E / 24/1937/B | | | nad nazwiskiem dopisek piórem vel Storach (kreska nad wyrazem, możliwe też Storch) |
 | 100 | -"- | Bobker Mendel | 6/1938/E / 6/1938/B | | | |
 
 Wiersz 99 ma nad nazwiskiem dopisek piórem, nieczytelny.
@@ -85,4 +85,5 @@ Kontrola 30.12.2026: wiersze parowane z wydrukowanymi numerami L.p. na stronie l
 Strona lewa — poprawki: L.p. 79 10/1914 (pierwsza cyfra to jedynka, jak w 11/1914 w wierszu 80), L.p. 94 30/1924, L.p. 96 27/1925. Wszystkie komórki tej strony niosą dwa zapisy o tym samym numerze i roku (księga E i B).
 Strona prawa — litery ksiąg: cztery ostatnie wiersze z aktem urodzenia (Bronner Sara 1937, Brand Sitta 1939, Berger Feiga 1939, Bobker Beile 1939) mają C, nie E — kształt otwarty, bez trzech belek; dolny zapis (przekreślony) pozostaje B. Wiersz Brück Chana ma tylko akt małżeństwa, czytany przy 5x jako 1/1893 (wcześniejszy przepis 1/1933; trzecią cyfrą jest 9 z wydłużoną nogą).
 Nazwisko w wierszu 2/1939 zapisano Brand Sitta (podwójne t, bez znaku zapytania); litera B odczytana ponownie, bo w tym piśmie B i G bywają podobne, a Brand występuje w tym bloku czterokrotnie.
-Wiersz 99 (Brand Mechel) ma nad nazwiskiem dopisek piórem, nadal nieodczytany — do osobnego zbliżenia.
+
+Nazwiska, kontrola 30.12.2026: strona lewa wiersze 82-91 czytane przy 2,2-2,6x — wszystkie zgodne z przepisem (82 Brenner Beile, 83 Beer Leiser, 84 Berger Mendel, 85 Bergman Chaskel, 86 Bobker Golda, 87 Bobker Chaskel, 88 Berger Jacheta, 89 Blaugrund Israel, 90 Brand Abraham, 91 Bergman Feige). Wiersz 99: dopisek nad nazwiskiem odczytany przy 4x — „vel Storach”, pisany z kreską nad wyrazem, więc lekturę trzeba traktować jako prawdopodobną (możliwe też Storch); zapisano w Uwagach.
