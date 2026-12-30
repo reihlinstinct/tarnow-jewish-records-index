@@ -217,6 +217,32 @@ class NumericUncertaintyTest(unittest.TestCase):
         self.assertFalse((tmp / 'surnames').exists())
         self.assertFalse((tmp / 'search-index.json').exists())
 
+    def test_refusal_keeps_previous_output_byte_for_byte(self):
+        """The guard runs before anything is written, so a refusal must leave
+        the output of an earlier run exactly as it was. A fresh fixture only
+        proves nothing was created; this proves nothing was rewritten or
+        deleted, which is the failure the old ordering caused."""
+        tmp = self.make_repo()
+        self.write_home(tmp, 'Home\n\n<!-- SCANLIST:BEGIN -->\n<!-- SCANLIST:END -->\n')
+        build_index.build(tmp)
+        stale = tmp / 'surnames' / 'old.md'
+        stale.write_text('stale page from an earlier run\n', encoding='utf-8')
+        before_page = stale.read_text(encoding='utf-8')
+        before_search = (tmp / 'search-index.json').read_text(encoding='utf-8')
+        before_home = (tmp / 'index.md').read_text(encoding='utf-8')
+
+        self.write_home(tmp, 'Home with no markers\n')
+        with self.assertRaises(build_index.ScanListError):
+            build_index.build(tmp)
+
+        self.assertTrue(stale.is_file())
+        self.assertEqual(stale.read_text(encoding='utf-8'), before_page)
+        self.assertEqual((tmp / 'search-index.json').read_text(encoding='utf-8'),
+                         before_search)
+        self.assertEqual((tmp / 'index.md').read_text(encoding='utf-8'),
+                         'Home with no markers\n')
+        self.assertNotEqual(before_home, 'Home with no markers\n')
+
     def test_main_returns_one_for_a_missing_home_page(self):
         tmp = self.make_repo()
         (tmp / 'index.md').unlink()
@@ -228,6 +254,19 @@ class NumericUncertaintyTest(unittest.TestCase):
         with self.assertRaises(build_index.ScanListError) as ctx:
             build_index.build(tmp)
         self.assertIn('file is missing', str(ctx.exception))
+
+    def test_directory_named_index_md_is_an_error(self):
+        """A directory called index.md is not a missing file; it must reach the
+        same refusal with a message that names the real problem."""
+        tmp = self.make_repo()
+        (tmp / 'index.md').unlink()
+        (tmp / 'index.md').mkdir()
+        with self.assertRaises(build_index.ScanListError) as ctx:
+            build_index.build(tmp)
+        self.assertIn('is a directory', str(ctx.exception))
+        self.assertFalse((tmp / 'surnames').exists())
+        self.assertFalse((tmp / 'search-index.json').exists())
+        self.assertEqual(build_index.main(str(tmp)), 1)
 
     def test_main_reports_the_marker_error(self):
         tmp = self.make_repo()
