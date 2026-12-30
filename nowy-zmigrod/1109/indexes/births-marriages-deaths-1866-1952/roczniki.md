@@ -91,7 +91,7 @@ Kolumna „W zespole” mówi, czy księga tego rocznika jest w tym zespole: U �
 | 1928 | 22 | 11 | 13 | M Z |  |
 | 1929 | 23 | 7 | 16 | M Z |  |
 | 1930 | 19 | 7 | 13 | M Z |  |
-| 1931 | 24 | 6 | 8 | M Z |  |
+| 1931 | 23 | 6 | 8 | M Z |  |
 | 1932 | 15 | 10 | 4 | M Z |  |
 | 1933 | 17 | 6 | 17 | M Z |  |
 | 1934 | 17 | 6 | 7 | M Z |  |
@@ -111,7 +111,7 @@ Kolumna „W zespole” mówi, czy księga tego rocznika jest w tym zespole: U �
 | 1948 |  |  | 1 | — |  |
 | 1949 |  |  | 2 | — |  |
 | 1950 | 1 |  | 4 | — |  |
-| 1951 |  |  |  | — |  |
+| 1951 | 1 |  |  | — |  |
 | 1952 |  |  | 2 | — |  |
 | 1953 |  |  |  | — |  |
 | 1954 |  |  |  | — |  |
@@ -151,9 +151,9 @@ Osobno: objaśnienia mówią, że w rocznikach 1874–1875 i 1892–1913 urodzen
 
 - Skorowidz jest inwentarzem USC z 1996 r. Wpisany rocznik znaczy „USC miał wtedy akty z tego roku”, a nie „akty te istnieją dziś”.
 - Znaczniki `[?]` w plikach odpisu dotyczą pojedynczych cyfr i liter; błędnie odczytany rok przenosi akt do sąsiedniego wiersza tabeli. Przykład z 30 XII 2026: skan 038, Lp. 388 — rok poprawiony z 1931 na 1951 po odczycie na powiększeniu 6–10×.
-- Zestawienie powstało z wierszy tabel plików odpisu, nie z całego tekstu plików: wcześniejsza wersja liczyła też rok wspomniany w linii `verification:` i dlatego miała jednoaktowe "1951", którego w indeksie nie ma (30 XII 2026: 1931 U 23 -> 24, 1951 U 1 -> 0; suma bez zmian).
+- Zestawienie liczy tylko wiersze tabel plików odpisu, nie tekst linii `verification:`. Jedyny akt rocznika 1951 to skan 038, Lp. 388, komórka `2[?]32/1951` w kolumnie U (rok odczytany przy 6–10×; numer aktu zostaje z `[?]`). Ten sam wpis bywał wcześniej liczony jako 1931 — dlatego 1931 U = 23, a 1951 U = 1.
 - Liczby dotyczą wpisów w indeksie, nie osób: jedna osoba może mieć dwa akty (dwie księgi), a jedna rodzina kilka osób o tym samym nazwisku.
-- Roczniki z jednym aktem (U: 1865, 1950, 1957; Z: 1896, 1897, 1948, 1952) to zwykle pojedyncze komórki, nie roczniki. Każdą trzeba sprawdzić w skanie, zanim uzna się ją za wpis z tego roku — przy jednym akcie błędnie odczytana cyfra roku tworzy cały fałszywy rocznik.
-- Te siedem roczników sprawdzono komórkowo 30 XII 2026 (skany 027 Lp. 122 oraz 124-125, 052 Lp. 176-177, 061 Lp. 2, 070 Lp. 153; powiększenia 2,6-8x): wszystkie potwierdzone tak, jak są w plikach — żadna z tych komórek nie była błędem odczytu. Roczniki 1922 i 1932 wypadły z tej listy po korekcie skanu 045 (Lp. 19, kolumna Z: 10/1932 -> 10/1922, potwierdzone księgą zgonów — rocznik 1932 ma akty 1-7).
+- Roczniki z jednym aktem (U: 1865, 1950, 1951, 1957; Z: 1896, 1897, 1948, 1952) to zwykle pojedyncze komórki, nie roczniki. Każdą trzeba sprawdzić w skanie, zanim uzna się ją za wpis z tego roku — przy jednym akcie błędnie odczytana cyfra roku tworzy cały fałszywy rocznik.
+- Te osiem roczników sprawdzono komórkowo 30 XII 2026 (skany 027 Lp. 122 oraz 124-125, 052 Lp. 176-177, 061 Lp. 2, 070 Lp. 153; powiększenia 2,6-8x; 1951 to skan 038 Lp. 388 czytany przy 6-10x): wszystkie potwierdzone tak, jak są w plikach — żadna z tych komórek nie była błędem odczytu. Roczniki 1922 i 1932 wypadły z tej listy po korekcie skanu 045 (Lp. 19, kolumna Z: 10/1932 -> 10/1922, potwierdzone księgą zgonów — rocznik 1932 ma akty 1-7).
 - U 1865 to akt 56/1865/A (skan 061, Lp. 2, Uman Sara Sponice), zapisany w indeksie wyraźnie. Księga urodzeń tego zespołu (1866-1876) roku 1865 nie ma poza osobnym arkuszem z 1908 r. na s. 30 (Sender, syn Sury Weinstein) — to inna osoba, więc aktu 56/1865/A w tym zespole nie ma i sprawdzić go może tylko USC albo archiwum.
 - Indeks nie jest pełnym spisem aktów z ksiąg — spisuje osoby, które w księgach zapisano; przy nieczytelnych wpisach księgi A sam to zastrzega.
