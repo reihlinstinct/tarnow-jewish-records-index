@@ -1,0 +1,65 @@
+Tarnów — księga małżeństw 1892-1898
+ANEKS KONTROLNY DO AKTÓW 31–36 ROKU 1894 — odczyt kopii niemieckiej (jedn. 5832175)
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA
+
+CO TO JEST
+  Kontrola aktów 31–36 odczytanych z kopii polskiej (skan 36, p036).
+  Kopia niemiecka: jedn. 5832175, skan 222 (x222), strona 422/423, kolumna „Post No” 31–36.
+  https://photos.szukajwarchiwach.gov.pl/7f662154cc970a5e80efb3afd3ebd569b14780731a8039a1eb89c52eab9b22fb_max
+
+NUMERACJA — KOPIA NIEMIECKA NIE IDZIE PO KOLEI
+  DE 31 = akt PL 31 · DE 32 = PL 34 · DE 33 = PL 33 · DE 34 = PL 35 · DE 35 = PL 36[?] ·
+  DE 36 = akt następny, spoza skanu 36 (Abraham Sobel[?] + Mirel[?] Gottlieb[?] — czyli PL 37).
+  Czyli kopia niemiecka ma zamienione miejscami akty PL 33 i PL 34, a aktu PL 32 (Gerson
+  Goldstein + Frymet[?] Gross) na tej stronie NIE MA — jest na poprzedniej stronie
+  niemieckiej, jako ostatni wiersz x221 (DE 30). To domyka pytanie otwarte z aneksu 27–30.
+  Wniosek: numerować wyłącznie po kopii polskiej; kopię niemiecką wiązać parami nazwisk.
+
+POTWIERDZENIA (kopia niemiecka zgadza się z polską)
+  Akt 31: syn Barucha[?] i Beili z domu Blatt[?]; panna młoda, córka Benjamina[?] — zgodne
+    co do struktury, formy nazwisk różne (DE „Ber Krane[?]” / PL „Ber Honig[?]”;
+    DE „Hude Leben[?]” / PL „Chaja Lieber[?]”).
+  Akt 33: DE „Nussen Leib Wenger[?]”, syn Abe[?] Beera[?] Wengera[?] i Breine[?];
+    panna młoda „Hudes Klar[?]”, córka Salomona Klara i … „Olsztein[?]” (PL: Drusdzin[?]).
+  Akt 35: DE „Moses Mandel”, syn Abrahama Mandla i Beili Glässcheib[?] — zgodne.
+
+POPRAWKI I KONFLIKTY
+  A. KANTOR TARNOWSKI: nazwisko, które w kopii polskiej czytałem „Moses Lyrschitz[?]”,
+     brzmi w kopii niemieckiej „Moses Lipschütz[?]” (x221 i x222). Forma „Lipschütz” jest
+     prawdopodobna także dla aktów 25, 26 i 35 kopii polskiej — do poprawienia.
+  B. AKT 30, panna młoda — ROZSTRZYGNIĘTE na korzyść kopii niemieckiej. Odczyt kopii
+     polskiej przy powiększeniu 2,8x daje „Ester Israel”, córka Salomona Israela i Matli
+     z domu Schneidel[?]. Wcześniejsze „Babet[?] Strauel[?]” było błędem odczytu.
+  C. AKT 36, panna młoda — KONFLIKT NIEROZSTRZYGNIĘTY. Kopia polska przy 2,8x:
+     „Babet[?] Klein[?], córka Mayera[?] Kleina, szewca[?], i Racheli[?]”. Kopia niemiecka:
+     „Ester Klien, Tochter des Josef Klien und Rachel Kreindel[?]”. Różnią się oba imiona
+     (Babet/Ester, Mayer/Josef). Albo DE 35 to inna para niż PL 36, albo jedna z kopii
+     przekręca imiona. Do rozstrzygnięcia trzecim odczytem (alegata) — NIE wybierać po cichu.
+  D. AKT 34: kopia polska „Nusen[?] Lejb[?], 2-gie im. Finkler[?], rodem w Ryglicach[?]”;
+     kopia niemiecka „Hillel Leib[?] …” — imię i miejsce urodzenia do sprawdzenia.
+
+DATY (PL vs DE) — obok siebie, bez wyboru
+  akt 31: PL 26 III · DE 29 III
+  akt 32: PL 28 III · DE — (na x221 jako DE 30: 28 III) zgodne
+  akt 33: PL 25 III · DE 28 III
+  akt 34: PL 27 III · DE 27 III (DE 32) zgodne
+  akt 35: PL 8 IV · DE 9 IV (DE 34)
+  akt 36: PL 8 IV · DE 8 IV (DE 35) zgodne
+  Uwaga: w kopii polskiej akty NIE są w kolejności dat (26, 28, 25, 27 III, 8, 8 IV) —
+  numeracja idzie według kolejności wpisu, nie według daty ślubu.
+
+ŚWIADKOWIE I REJENT (kopia niemiecka)
+  Rejent: Saul Rapaport, Zastępca Rabina w Tarnowie — we wszystkich sześciu wierszach.
+  Świadkowie: Meyer Arzt[?], kantor w Tarnowie; Pinkus Unterberger[?], sługa bożniczy;
+  Moses Lipschütz[?], kantor; Moses Neugasse[?], sługa bożniczy.
+  UWAGA: w kopii polskiej akty 31 i 34 mają w kolumnie rejenta podpis + „Chaskiel Offner[?],
+  członek[?]”, a akt 33 „Izaak/Naftali Goldberg[?]” — kopia niemiecka tego nie potwierdza
+  (wszędzie Rapaport). Do trzeciego odczytu kolumny 5 kopii polskiej.
+
+DO SPRAWDZENIA (aneks 31–36)
+ B1. Akt 36, panna młoda: Babet/Mayer Klein (PL) czy Ester/Josef Klien (DE).
+ B2. Kantor: Lipschütz (DE) czy Lyrschitz (PL) — poprawić we wszystkich aktach.
+ B3. Kolumna rejenta w PL dla aktów 31, 33, 34 — czy istotnie nie Rapaport.
+ B4. Akt 34: imię młodego i miejsce urodzenia (Nusen Lejb/Ryglice vs Hillel Leib/?).
+ B5. Akt 31: formy nazwisk (Honig/Krane, Lieber/Leben).
+ B6. Noty w kolumnie Uwaga (PL, akty 27–36) — nadal tylko fragmenty.
