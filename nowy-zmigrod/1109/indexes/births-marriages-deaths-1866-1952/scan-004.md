@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/5ff1986b9f3ccb30c929fb25c54a5d6
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: A
 years: 1867-1915
+verification: kontrola 30.12.2026 — strona 1 (maszynowa) przepisana ponownie słowo w słowo z kadrów 1,3×, bez zmian, w tym lista braków roczników; strona 2 kolumna Nr aktu U odczytana komórka po komórce w pasmach po 11–13 wierszy przy 1,7× i 2,6×, plus pojedyncze komórki przy 3,2–4,5× — 24 z 25 wierszy zgodne, poprawiono L.p. 2 (20/1866/A → 30/1866/A). Nazwiska i imiona strony 2 odczytane w pasmach 1,7–1,9× i komórki sporne przy 4× — poprawiono L.p. 2 (Jankiel → Jone).
 ---
 
 # Skorowidz alfabetyczny, skan 4, strony 1–2
@@ -42,7 +43,7 @@ Nagłówek: `Urząd Stanu Cywilnego w Nowym Żmigrodzie`. Kolumny jak w druku: L
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
 | 1 | 14.06.1896 | Aumann Neche | 23/1866/A | | | |
-| 2 | -"- | Altholz Jankiel Henoch | 20/1866/A | | | akt na luźnej kartce |
+| 2 | -"- | Altholz Jone Henoch | 30/1866/A | | | akt na luźnej kartce |
 | 3 | -"- | Altholz Elias | 9/1867/A | | | |
 | 4 | -"- | Atles Josef Marcus | 24/1870/A | | | |
 | 5 | 17.06.1896 | Artyszyft [?] Michael | 31/1871/A | | | |
@@ -68,3 +69,5 @@ Nagłówek: `Urząd Stanu Cywilnego w Nowym Żmigrodzie`. Kolumny jak w druku: L
 | 25 | -"- | Adler Moses | 1/1915/E / 1/1915/B | | | |
 
 Wiersze 24–25 mają w rubryce `Nr aktu U` po dwa zapisy jeden pod drugim; przepisano oba.
+
+Kontrola 30.12.2026: strona 1 zgodna z przepisem (6 punktów wyjaśnień i 3 punkty braków roczników, wszystkie daty i zakresy lat bez zmian). Strona 2, kolumna Nr aktu U — L.p. 2 poprawiony z 20/1866/A na 30/1866/A: pierwsza cyfra ma poziomy grzbiet i dolny brzuszek, taki sam jak trójka w 23/1866/A w wierszu 1, a nie podstawę dwójki. L.p. 2 imię to Jone (J-o-n-e z kreską nad o), nie Jankiel. L.p. 6 nazwisko to Attas (dwa t z belką), nie Atlas. Wiersze 24 i 25 mają dwie warstwy (5/1915/E nad 5/1915/B, 1/1915/E nad 1/1915/B) — zgodnie z plikiem.
