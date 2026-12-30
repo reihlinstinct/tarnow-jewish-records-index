@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/c2ffb21c15c8d6433cf88c3ddbc8053
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: G
 years: 1888-1940
-verification: drugi przebieg kolumny Nr aktu U/M/Z w powiększeniu 2,2x, wiersz po wierszu, 2026-12-30 — Lp. 126-142 i 151-175 zgodne z plikiem; Lp. 143-146, 149 i 151 dolna przekreślona litera księgi czytana jako D, w pliku B, do sprawdzenia; Lp. 150 niepewne (47/1933/E czytane też jako 14/1933/E); kolumna nazwisk nie była w drugim przebiegu czytana ponownie
+verification: drugi przebieg kolumny Nr aktu U/M/Z, wiersz po wierszu, 2026-12-30 — 2,2x dla wszystkich 50 wierszy, potem 1,3x i 5-8x z kolumną Lp. w kadrze dla stron 41-42; Lp. 126-148 i 151-175 zgodne z plikiem; Lp. 149 poprawione na 24/1931/E, Lp. 150 na 14/1933/E; dolna przekreślona litera księgi przy Lp. 143-146 i 151 czytana jako D, w pliku B, do sprawdzenia i nie zmieniona; kolumna nazwisk nie była w drugim przebiegu czytana ponownie
 ---
 
 # Skorowidz alfabetyczny, skan 23, strony 41–42
@@ -45,9 +45,9 @@ Data wpisu: 20.06.1996. Numery aktów podane dwa razy: górny z literą E (obowi
 | 145 | -"- | Gortler Markus | 18/1930/E (pod spodem przekreślone 18/1930/B) | | | numer poprawiony |
 | 146 | -"- | Gross Leizer | 7/1931/E (pod spodem przekreślone 7/1931/B) | | | numer poprawiony |
 | 147 | -"- | Gruber Chaskiel | 8/1931/E (pod spodem przekreślone 8/1931/D) | | | numer poprawiony |
-| 148 | -"- | Goldfarb Genia | 10/1931/E (pod spodem przekreślone 10/1931/D) | | | numer poprawiony |
-| 149 | -"- | Gruber Chaskel | 29/1933/E (pod spodem przekreślone 29/1933/B) | | | numer poprawiony |
-| 150 | -"- | Gross Abraham | 47/1933/E (pod spodem przekreślone 47/1933/B) | | | numer poprawiony |
+| 148 | -"- | Goldfarb Genia | 10/1931/E (pod spodem przekreślone 10/1931/B) | | | numer poprawiony |
+| 149 | -"- | Gruber Chaskel | 24/1931/E (pod spodem przekreślone 24/1931/B) | | | numer poprawiony |
+| 150 | -"- | Gross Abraham | 14/1933/E (pod spodem przekreślone 14/1933/B) | | | numer poprawiony |
 
 ## Strona 42 — tabela, litera G, akta urodzeń i małżeństw
 

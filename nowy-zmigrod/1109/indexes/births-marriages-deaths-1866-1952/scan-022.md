@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/e853f11455206ded8e7afad68a53b6d
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: G
 years: 1885-1920
-verification: drugi przebieg kolumny Nr aktu U/M/Z w powiększeniu 2,2x, wiersz po wierszu, 2026-12-30 — Lp. 76-99 i 102-112 zgodne z plikiem; Lp. 100 nie sprawdzone; Lp. 101 niepewne (25/1889/B czytane też jako 55/1889/B); Lp. 114-119 dolna przekreślona litera księgi czytana jako D, w pliku B, do sprawdzenia; Lp. 125 niepewne (30/1920/E czytane też jako 20/1920/E); kolumna nazwisk nie była w drugim przebiegu czytana ponownie
+verification: drugi przebieg kolumny Nr aktu U/M/Z, wiersz po wierszu, 2026-12-30 — 2,2x dla wszystkich 50 wierszy, potem 1,3x i 6-7x z kolumną Lp. w kadrze dla stron 39-40; Lp. 76-99 i 102-125 zgodne z plikiem, w tym dolna przekreślona litera B przy Lp. 114-119; Lp. 101 poprawione na 55/1889/B; Lp. 100 czytane jako 50/1889/B, w pliku 53/1889/B, do sprawdzenia i nie zmienione; kolumna nazwisk nie była w drugim przebiegu czytana ponownie
 ---
 
 # Skorowidz alfabetyczny, skan 22, strony 39–40
@@ -55,9 +55,9 @@ Data wpisu: 19.06.1996. Od Lp. 106 numer aktu jest wpisany dwa razy: górny z li
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 101 | 19.06.1996 | Getzler Laje | 25/1889/B | | | |
-| 102 | -"- | Gertner Teute [?] | 28/1889/B | | | imię niepewne (Teute / Tente) |
-| 103 | -"- | Gelb Hersz | 32/1889/B | | | |
+| 101 | 19.06.1996 | Getzler Laje | 55/1889/B | | | |
+| 102 | -"- | Gertner Teute [?] | 28/1889/B | | | nazwisko i imię niepewne |
+| 103 | -"- | Gelb Hesse [?] | 32/1889/B | | | imię niepewne, możliwe "Hersz" |
 | 104 | -"- | Gross Dawid | 34/1889/B | | | |
 | 105 | -"- | Getzler Marcus | 3/1892/C | | | |
 | 106 | -"- | Götzler Izack | 1/1893/E (pod spodem przekreślone 1/1893/C) | | | numer poprawiony |
