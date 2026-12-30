@@ -12,6 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/09ac6287337bd72e2ad31d7c0232836
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: K
 years: 1914-1927
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 35, strony 65–66

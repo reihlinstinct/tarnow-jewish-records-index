@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/4b593c81cbbe1a457dc81b2189bf2b9
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: K
 years: 1866-1870
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 30, strony 55–56

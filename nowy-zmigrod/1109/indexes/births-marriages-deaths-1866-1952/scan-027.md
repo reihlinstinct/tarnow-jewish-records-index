@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/ec920616929afeea8a040e9438e0e67
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: H
 years: 1911-1950
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 27, strony 49–50

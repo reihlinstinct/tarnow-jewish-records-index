@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/865e6e794e3c5cf2e840f21cab2192a
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: J
 years: 1870-1929
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 29, strony 53–54

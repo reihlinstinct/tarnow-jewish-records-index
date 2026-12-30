@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/cab3ef1d69a7aff5c643f14cfdfcfb1
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: F
 years: 1866-1876
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 15, strony 25–26

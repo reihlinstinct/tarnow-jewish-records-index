@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/b796ce0d351862101597a6fb36940b9
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: A, B
 years: 1867-1939
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 5, strony 3–4

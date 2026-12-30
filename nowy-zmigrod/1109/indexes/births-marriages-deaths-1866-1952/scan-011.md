@@ -10,6 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/557d6567445e816537158214e59ec9a
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: D, E
 years: 1866-1940
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 11, strony 17–18

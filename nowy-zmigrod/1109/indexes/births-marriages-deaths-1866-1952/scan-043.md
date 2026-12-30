@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/1bf690731e50420f6b53eeca7363e82
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: M
 years: 1885-1942
-verification: second pass done (v crops)
+verification: drugi przebieg tylko na montażach (v crops) — bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 43, strony 81–82 (folio 74–75)

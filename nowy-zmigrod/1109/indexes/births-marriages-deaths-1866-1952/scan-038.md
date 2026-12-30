@@ -12,6 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/37ae2693aa89a54b09035d0fdbdb37b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: K, L
 years: 1866-1950
+verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
 ---
 
 # Skorowidz alfabetyczny, skan 38, strony 71–72 (folio 64–65)
