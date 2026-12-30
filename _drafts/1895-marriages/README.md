@@ -1,6 +1,6 @@
 # 1895 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1895 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-108 transcribed (scans 50-56 and 58-68 read in full; 57 is the same leaf as 56).
+Working drafts of the Tarnów 1895 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-114 transcribed, the whole year (scans 50-56 and 58-69 read in full; 57 is the same leaf as 56).
 
 1895 is its own year section and its own folder, for the same reason as the years before it: the register numbers each year from act 1, so mixing years in one folder would make the act numbers ambiguous. The 1892 drafts are in `_drafts/1892-marriages/`, the 1893 drafts in `_drafts/1893-marriages/`, which ends at act 104, and the 1894 drafts in `_drafts/1894-marriages/`, which ends at act 110 — scan 50 opens this year, so 1894 is closed there.
 
@@ -32,6 +32,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1895_akty91-96-19cff510.txt` | 91–96 (first draft, scan 66; October into November 1895) |
 | `1895_akty97-102-8a883a2e.txt` | 97–102 (first draft, scan 67; November into December 1895, read from a spread) |
 | `1895_akty103-108-c4f1063c.txt` | 103–108 (first draft, scan 68; November and December 1895, act 108 dated before the December acts) |
+| `1895_akty109-114-77270361.txt` | 109–114 (first draft, scan 69; December 1895 and the end of the year) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here. Where two deliveries cover the same acts, both are kept and the newer one is the current reading.
 
@@ -61,3 +62,4 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - Acts 91-96 (`1895_akty91-96-19cff510.txt`) run from October into November 1895 on the same form. 107 lines carry an uncertain mark (208 marks in all) and its own list of 25 open checks is at the end.
 - Acts 97-102 (`1895_akty97-102-8a883a2e.txt`) run from November into December 1895 and are read from a spread — both pages side by side, no rotation — which is the layout the earlier scans also used but stated here explicitly. 117 lines carry an uncertain mark (231 marks in all) and its own list of 26 open checks is at the end, the longest so far.
 - Acts 103-108 (`1895_akty103-108-c4f1063c.txt`) close the December series on scan 68, another spread read without rotation. The book's disorder continues: act 108 is dated 14 November but written after the December acts, and the batch keeps the order and the numbering rather than sorting or renumbering. Acts 103-106 cite certificates from November-December 1895, which is consistent with the sequence despite the misplaced date. 120 lines carry an uncertain mark (216 marks in all) and its own list of 24 open checks is at the end.
+- Acts 109-114 (`1895_akty109-114-77270361.txt`) close December 1895 on scan 69, and **1895 ends at act 114**: the transcriber checked scan 70 and it opens 1896 at act 1. So the year is complete in this folder, the same way 1893 ends at 104 and 1894 at 110. 118 lines carry an uncertain mark (239 marks in all) and its own list of 24 open checks is at the end.
