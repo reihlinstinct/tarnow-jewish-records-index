@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/89f2d863a3db0ce6e5fd7155eb058b3
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: F
 years: 1890-1950
-verification: 30.12.2026 — kolumny Nr aktu U, M i Z oraz nazwiska na obu stronach czytane komórka po komórce z wycinków pojedynczych komórek; poprawiono Lp. 180 (M), 225 (Z) oraz nazwiska 176, 184, 185, 203, 209, 214 i 220
+verification: 30.12.2026 — kolumny Nr aktu U, M i Z oraz nazwiska na obu stronach czytane komórka po komórce z wycinków pojedynczych komórek; poprawiono Lp. 180 (M), 225 (Z), po drugim niezależnym odczycie 191 (M: 11/1922 → 10/1922) i 216 (Z: 5/1928 → 9/1928) oraz nazwiska 176, 184, 185, 203, 209, 214 i 220
 ---
 
 # Skorowidz alfabetyczny, skan 19, strony 33–34
@@ -38,7 +38,7 @@ Od tego miejsca numery siedzą w kolumnie M (małżeństwa), a nie w kolumnie U.
 | 188 | -"- | Feder Mina | | 1/1922 | | |
 | 189 | -"- | Flaster Estera | | 8/1922 | | |
 | 190 | -"- | Feld Samuel | | 10/1922 | | |
-| 191 | -"- | Feder Etta | | 11/1922 | | |
+| 191 | -"- | Feder Etta | | 10/1922 | | |
 | 192 | -"- | Findling Sina | | 2/1923 | | |
 | 193 | -"- | Freilich Moses | | 2/1925 | | |
 | 194 | -"- | Fisch Marga | | 5/1925 | | |
@@ -68,7 +68,7 @@ Od tego miejsca numery siedzą w kolumnie M (małżeństwa), a nie w kolumnie U.
 | 213 | -"- | Findling Simon | | | 4/1925 | |
 | 214 | -"- | Fröhling Chaja | | | 14/1926 | |
 | 215 | -"- | Findling Hendla | | | 8/1927 | |
-| 216 | -"- | Findling Leib | | | 5/1928 | |
+| 216 | -"- | Findling Leib | | | 9/1928 | |
 | 217 | -"- | Feder Leizer | | | 11/1929 | |
 | 218 | -"- | Feder Reizla | | | 4/1932 | |
 | 219 | -"- | Feder Moses | | | 10/1933 | |
@@ -81,4 +81,4 @@ Od tego miejsca numery siedzą w kolumnie M (małżeństwa), a nie w kolumnie U.
 
 ## Weryfikacja
 
-Kolumny Nr aktu U, M i Z obu stron odczytano komórka po komórce z powiększonych wycinków pojedynczych komórek (siatka 25 wierszy na stronę). Poprawiono: Lp. 180 (M) i Lp. 225 (Z, usunięto niepewność). Kolumna nazwisk obu stron również odczytana komórka po komórce; poprawiono Lp. 176, 184, 185, 203, 209, 214 i 220.
+Kolumny Nr aktu U, M i Z obu stron odczytano komórka po komórce z powiększonych wycinków pojedynczych komórek (siatka 25 wierszy na stronę). Poprawiono: Lp. 180 (M) i Lp. 225 (Z, usunięto niepewność), a po drugim, niezależnym odczycie Lp. 191 (M: 11/1922 → 10/1922, ten sam numer co w wierszu 190) i Lp. 216 (Z: 5/1928 → 9/1928). Kolumna nazwisk obu stron również odczytana komórka po komórce; poprawiono Lp. 176, 184, 185, 203, 209, 214 i 220.
