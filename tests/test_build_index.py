@@ -115,6 +115,18 @@ class BuildIndexTest(unittest.TestCase):
         self.assertEqual(by_surname['Rosenbluth']['x'], 'surname')
         self.assertNotIn('x', by_surname['Rosenberg'])
 
+    def test_search_result_links_carry_the_site_prefix(self):
+        """The search box also renders on nested collection and act pages. A
+        bare "surnames/<slug>" href resolves against the nested page there, so
+        every result link has to be built from the site prefix, the same way
+        the Dukla result links already are (#422)."""
+        js = (ROOT / 'assets' / 'search.js').read_text(encoding='utf-8')
+        self.assertIn("esc(base + '/' + r.u)", js)
+        self.assertNotIn("""'<a href="' + esc(r.u) + '"'""", js)
+        # The prefix comes from the script's own URL, so it is the site root
+        # however deep the page that loaded it is.
+        self.assertIn('document.querySelector(\'script[src$="search.js"]\')', js)
+
     def test_search_js_renders_uncertainty_for_every_field(self):
         js = (ROOT / 'assets' / 'search.js').read_text(encoding='utf-8')
         self.assertIn('r.x', js)

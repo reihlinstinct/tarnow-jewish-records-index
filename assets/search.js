@@ -54,7 +54,7 @@
       '<th scope="col" lang="en">Act (karty/pozycyj)</th>' +
       '<th scope="col" lang="en">Scan</th></tr></thead><tbody>';
     names.slice(0, 200).forEach(function (r) {
-      html += '<tr><td><a href="' + esc(r.u) + '">' + esc(r.s) + unc(r, 'surname') + '</a></td><td>' + esc(r.g) + unc(r, 'given') +
+      html += '<tr><td><a href="' + esc(base + '/' + r.u) + '">' + esc(r.s) + unc(r, 'surname') + '</a></td><td>' + esc(r.g) + unc(r, 'given') +
         '</td><td>' + esc(r.y) + '</td><td>' + esc(r.k) + unc(r, 'karty') + '/' + esc(r.p) + unc(r, 'pozycyj') +
         '</td><td><a href="' + esc(r.o) + '" lang="en">scan ' + esc(r.n) + '</a></td></tr>';
     });
