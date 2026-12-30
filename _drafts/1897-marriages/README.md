@@ -1,6 +1,6 @@
 # 1897 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1897 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-36 transcribed.
+Working drafts of the Tarnów 1897 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-42 transcribed.
 
 1897 is its own year section and its own folder, for the same reason as the years before it: the register numbers each year from act 1, so mixing years in one folder would make the act numbers ambiguous. The 1892 drafts are in `_drafts/1892-marriages/`, 1893 in `_drafts/1893-marriages/` (ends at act 104), 1894 in `_drafts/1894-marriages/` (ends at act 110), 1895 in `_drafts/1895-marriages/` (ends at act 114) and 1896 in `_drafts/1896-marriages/` (ends at act 92). Scan 86 opens this year at act 1, which also confirms that 1896 closed at act 92: the marginal numbering on scan 86 runs 1, 2, 3, 4, 5, 6 and act 1 is the first entry after the 1896 closing entry dated 31 December 1896.
 
@@ -21,6 +21,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1897_akty31-36-6bdbf6aa.txt` | 31–36 (first draft, scan 91) — **superseded by the corrected file below** |
 | `1897_akty31-36-bad4a436.txt` | 31–36 (corrected draft, scan 91; current, with the German-control corrections folded in) |
 | `1897_akty31-36_aneks-a29f4fc1.txt` | 31–36 German-control annex (DE copy x277, fol. 532, Post-Nr 31-36) |
+| `1897_akty37-42-e0a7903e.txt` | 37–42 (first draft, scan 92) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here. Where two deliveries cover the same acts, both are kept and the newer one is the current reading.
 
@@ -39,3 +40,4 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - Acts 31-36 (`1897_akty31-36-6bdbf6aa.txt`) continue 1897 on scan 91, same spread and bilingual form. 116 lines carry an uncertain mark (201 marks in all) and its own list of 21 open checks is at the end.
 - Acts 31-36 exist in two versions and the corrected one is current: `1897_akty31-36-bad4a436.txt` supersedes `1897_akty31-36-6bdbf6aa.txt`, which is kept as delivered. The correction folds in the German control, so three readings changed: act 31's mother is **Dymes** (PL read Dymer) and the bride's surname **Bock** (PL read Boh), and act 34's groom is **Norymmer/Norzimmer** with the z the German copy shows. 113 lines carry an uncertain mark (195 marks in all) and 21 open checks.
 - The German-control annex (`1897_akty31-36_aneks-a29f4fc1.txt`) is the first 1897 batch read against the German copy: DE x277, folio 532 in the pencil numbering, Post-Nr 31-36, and **the numbering matches the Polish acts one for one, with no shift and no gap**. It confirms Sygall, Bock, Schützer, Greibach, Sambor, Gryb, Löw, Cyzla Richter, Norzimmer and Petrikow, and settles act 31's spelling question: the three-part father's name in both copies is two spellings of one surname, not a surname plus an epithet. It leaves real disagreements unresolved rather than picking a side — act 31's home town (PL "Hetanowie", DE "Nicallau"), act 32's bride's surname (PL Morgenstern against DE's "Udel Morgen Hirsch", with the father Szymon Hirsch in both, which makes Hirsch likely and Morgenstern doubtful), the fathers' trades in acts 32 and 33 (PL szames and krawiec against DE Fleischer and Handelsmann), act 34's father's name (PL Berek, DE Berl) and the bride's surname there (Berstädter against Brandstädter). 42 lines carry an uncertain mark (52 marks in all) and it has its own 18 open checks.
+- Acts 37-42 (`1897_akty37-42-e0a7903e.txt`) continue 1897 on scan 92, same printed bilingual form, dated 24 March, 25 March, 6 April and 9 April 1897. The file opens with the row geometry measured off the scan, so later acts on this card can be cut the same way. The German control is not done for these acts. 58 lines carry an uncertain mark (109 marks in all) and its own list of 15 open checks is at the end.
