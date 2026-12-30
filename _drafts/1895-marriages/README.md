@@ -1,6 +1,6 @@
 # 1895 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1895 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-90 transcribed (scans 50-56 and 58-65 read in full; 57 is the same leaf as 56).
+Working drafts of the Tarnów 1895 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-96 transcribed (scans 50-56 and 58-66 read in full; 57 is the same leaf as 56).
 
 1895 is its own year section and its own folder, for the same reason as the years before it: the register numbers each year from act 1, so mixing years in one folder would make the act numbers ambiguous. The 1892 drafts are in `_drafts/1892-marriages/`, the 1893 drafts in `_drafts/1893-marriages/`, which ends at act 104, and the 1894 drafts in `_drafts/1894-marriages/`, which ends at act 110 — scan 50 opens this year, so 1894 is closed there.
 
@@ -29,6 +29,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1895_akty73-78-3e8c232b.txt` | 73–78 (first draft, scan 63; August 1895, act 78 dated before act 77) |
 | `1895_akty79-84-ccf1d70d.txt` | 79–84 (first draft, scan 64; crosses from August into September 1895) |
 | `1895_akty85-90-077b3d48.txt` | 85–90 (first draft, scan 65; September into October 1895) |
+| `1895_akty91-96-19cff510.txt` | 91–96 (first draft, scan 66; October into November 1895) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here. Where two deliveries cover the same acts, both are kept and the newer one is the current reading.
 
@@ -55,3 +56,4 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - Acts 73-78 (`1895_akty73-78-3e8c232b.txt`) finish August 1895 on scan 63, and again the book does not run in date order: act 78 is dated 21 August but written after act 77's 25 August, so the sequence reads 25 then 21. The batch keeps the book's order. It also notes that Mendel Müller, who appears in act 73, is a witness in acts 67, 68 and elsewhere, so the same name recurs on both sides of the register. 99 lines carry an uncertain mark (176 marks in all) and its own list of 22 open checks is at the end.
 - Acts 79-84 (`1895_akty79-84-ccf1d70d.txt`) cross from August into September 1895 between acts 81 and 82, with act 82 the first September entry (1 September), and the book again does not follow the calendar order. 85 lines carry an uncertain mark (141 marks in all) and its own list of 22 open checks is at the end.
 - Acts 85-90 (`1895_akty85-90-077b3d48.txt`) run from September into October 1895, and the later acts of the scan are already October, so the batch again keeps the book's order rather than sorting. 105 lines carry an uncertain mark (218 marks in all) and its own list of 24 open checks is at the end.
+- Acts 91-96 (`1895_akty91-96-19cff510.txt`) run from October into November 1895 on the same form. 107 lines carry an uncertain mark (208 marks in all) and its own list of 25 open checks is at the end.
