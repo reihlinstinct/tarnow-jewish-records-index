@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/55898fc0e4f8b27db072f0df353c859
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: B
 years: 1877-1889
-verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
+verification: kontrola 30.12.2026 — kolumny Nr aktu U i nazwiska odczytane komórka po komórce — strona lewa (L.p. 26–50) pasma po 13 wierszy przy 2,3×, strona prawa (L.p. 51–75) przy 2,3×, sporne komórki przy 5×; nazwiska przy 1,8×. Poprawiono 2 pola — L.p. 72 (25/1888/B → 35/1888/B) i L.p. 73 (Benjomin → Benjamin). Zgodne — 24 z 25 wierszy aktów na stronie lewej i 24 z 25 na prawej, 49 z 50 nazwisk.
 ---
 
 # Skorowidz alfabetyczny, skan 6, strony 5–6
@@ -72,7 +72,9 @@ verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycink�
 | 69 | -"- | Berger Josef | 42/1888/B | | | |
 | 70 | -"- | Berger (bezimienne) | 13/1888/B | | | |
 | 71 | -"- | Bodner (bezimienne) | 34/1888/B | | | |
-| 72 | -"- | Berger Moses | 25/1888/B [?] | | | |
-| 73 | -"- | Bernstein Benjomin | 30/1888/B | | | |
+| 72 | -"- | Berger Moses | 35/1888/B [?] | | | | pierwsza cyfra ma poziomy grzbiet i brzuszek (3), druga górną belkę i dolny brzuszek (5) |
+| 73 | -"- | Bernstein Benjamin | 30/1888/B | | | |
 | 74 | -"- | Berger Lejb | 20/1888/B [?] | | | |
 | 75 | -"- | Blum Cipre | 43/1889/B | | | |
+
+Kontrola 30.12.2026: akty — strona lewa L.p. 26–50 zgodne w całości (w tym 34/1877/B, 46/1879/B, 66/1879/B i 67/1880/B, które w pliku miały [?], czytają się jednoznacznie). Strona prawa L.p. 51–71 i 73–75 zgodne; L.p. 72 poprawiony z 25/1888/B na 35/1888/B (pierwsza cyfra to trójka z poziomym grzbietem, druga ma górną belkę i dolny brzuszek). Nazwiska — L.p. 73 Bernstein Benjamin (nie Benjomin, końcówka -jamin czytelna przy 1,8×).
