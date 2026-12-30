@@ -14,6 +14,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | --- | --- |
 | `1897_akty1-6-c5368cc6.txt` | 1–6 (first draft, scan 86; the scan opens the year) |
 | `1897_akty7-12-40f1b5e7.txt` | 7–12 (first draft, scan 87) |
+| `1897_akty7-12_aneks-68b7c181.txt` | annex to 7–12 (3× cell re-read, scan 87) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here. Where two deliveries cover the same acts, both are kept and the newer one is the current reading.
 
@@ -25,3 +26,4 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - The German control for 1897 is not started; there is no counterpart in the German copy yet for acts 1-6, and the batch says to pair by the couple's names rather than by act number.
 - Acts 1-6 (`1897_akty1-6-c5368cc6.txt`) are one delivery. 112 lines carry an uncertain mark (186 marks in all) and its own list of 27 open checks is at the end.
 - Acts 7-12 (`1897_akty7-12-40f1b5e7.txt`) continue 1897 on scan 87, same spread and bilingual form. 125 lines carry an uncertain mark (239 marks in all) and its own list of 28 open checks is at the end.
+- The annex (`1897_akty7-12_aneks-68b7c181.txt`) re-reads the names cells of acts 7-12 one by one at 3× (the Uwaga notes at 2.6×), because the first pass over whole rows left too many question marks. It supersedes specific cells in the main file rather than replacing it: act 12's groom is **Springer**, not Siringer, and his bride **Malinger**, not Malzinger; act 11's bride reads Malia/Malcia Engelberg with a mother carrying two names (Chaja Sara); act 8's groom stays uncertain as Cusiel, and his mother's maiden name ends in "-wasser" but is not read. Act 7's Uwaga holds a father's-consent formula with unread lines below it. Dates, registrars and witnesses are unchanged. 19 lines carry an uncertain mark (26 marks in all) and it adds 5 open checks, numbered on from the main file's list.
