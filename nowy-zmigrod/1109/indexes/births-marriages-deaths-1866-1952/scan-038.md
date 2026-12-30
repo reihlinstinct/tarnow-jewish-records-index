@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/37ae2693aa89a54b09035d0fdbdb37b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: K, L
 years: 1866-1950
-verification: jeden przebieg (pasma 225%) — bez drugiego odczytu i bez wycinków pojedynczych komórek; wartości nie były weryfikowane komórka po komórce.
+verification: komórka po komórce, 30.12.2026 — 15 poprawek w 11 wierszach (str. 71 — Lp. 381, 390, 391; str. 72 — Lp. 1, 4, 6, 11, 12, 13, 14, 17)
 ---
 
 # Skorowidz alfabetyczny, skan 38, strony 71–72 (folio 64–65)
@@ -32,7 +32,7 @@ Wpisy z 26.06.1996. Numery aktów w kolumnie Z (zgony), z wyjątkiem Lp. 388.
 | 378 | -"- | Kremer Cypra | | | 5/1931 | |
 | 379 | -"- | Kreitblat Jenta | | | 6/1931 | |
 | 380 | -"- | Krebs Sara | | | 7/1931 | |
-| 381 | -"- | Kaufman Szymon | | | 2/1932 | |
+| 381 | -"- | Kaufman Szymon | | | 7/1932 | |
 | 382 | -"- | Kessler Jafa | | | 2/1935 | |
 | 383 | -"- | Kalber Jochel | | | 8/1935 | |
 | 384 | -"- | Kapner Mendel | | | 9/1935 | |
@@ -41,8 +41,8 @@ Wpisy z 26.06.1996. Numery aktów w kolumnie Z (zgony), z wyjątkiem Lp. 388.
 | 387 | -"- | Kratzer Hersch | | | 21/1936 | |
 | 388 | -"- | Kolber Józef | 332/1931 | | | numer w kolumnie U, między wierszami zgonów |
 | 389 | -"- | Kolber Helena | | | 88/1946 | |
-| 390 | -"- | Kolber Irena | | | 10/1949 | |
-| 391 | -"- | Kolber Beri | | | 11/1949 | |
+| 390 | -"- | Kolber Irena | | | 40/1949 | |
+| 391 | -"- | Kolber Berl | | | 41/1949 | |
 | 392 | -"- | Klein Hirsch | | | 19/1950 | |
 | 393 | -"- | Klein Liba | | | 20/1950 | |
 
@@ -56,23 +56,23 @@ Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (od Lp. 18: 17.06.1996). 
 
 | Lp. | Data | Nazwisko i imię | Nr aktu U | Nr aktu M | Nr aktu Z | Uwagi |
 |---|---|---|---|---|---|---|
-| 1 | 14.06.1996 | Lang Jukas [?] | 11/1866/A | | | imię niepewne |
+| 1 | 14.06.1996 | Lang Srikas | 11/1866/A | | | |
 | 2 | -"- | Leht Ellias | 13/1866/A | | | |
 | 3 | -"- | Lang Ellias | 14/1867/A | | | |
-| 4 | -"- | Laxenberg Hersch Wolf | 15/1867/A | | | |
+| 4 | -"- | Luxenberg Hersch Wolf | 15/1867/A | | | |
 | 5 | -"- | Lang Scheindel | 21/1867/A | | | |
-| 6 | -"- | Landesman Chaja Itte | 21/1867/A | | | |
+| 6 | -"- | Landesman Chaja Jtte | 31/1867/A | | | |
 | 7 | -"- | Leibner Efraim | 24/1868/A | | | |
 | 8 | -"- | Lorber Simon | 26/1868/A | | | |
 | 9 | -"- | Laks Fradel | 30/1868/A | | | |
 | 10 | -"- | Leht Ellias | 40/1868/A | | | |
-| 11 | -"- | Lech Meir Bar | 32/1869/A | | | |
-| 12 | -"- | Lang Simon | 33/1869/A | | | |
-| 13 | -"- | Landman Leie | 35/1869/A | | | akt nr. zniszczony |
-| 14 | -"- | Laxenberg Sara Licta | 52/1869/A | | | |
+| 11 | -"- | Lech Meir Bär | 22/1869/A | | | |
+| 12 | -"- | Lang Simon | 23/1869/A | | | |
+| 13 | -"- | Landzman Leie | 35/1869/A | | | akt nr. zniszczony |
+| 14 | -"- | Luxenberg Sara Liosta | 52/1869/A | | | |
 | 15 | -"- | Lang Simon | 13/1870/A | | | |
 | 16 | -"- | Lang Marjem | 25/1870/A | | | akt nr. zniszczony |
-| 17 | -"- | Leht Chaim | 4/1871/A | | | |
+| 17 | -"- | Leht Chaime | 4/1871/A | | | |
 | 18 | 17.06.1996 | Lech Feige | 32/1871/A | | | |
 | 19 | -"- | Landsman Freide | 38/1871/A | | | |
 | 20 | -"- | Lorber Hinda Freide | 1/1872/A | | | |
@@ -88,6 +88,24 @@ Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (od Lp. 18: 17.06.1996). 
 - Od litery L numery aktów urodzeń mają po numerze roku literę księgi, tu „A” (np. 11/1866/A).
 - Lp. 13 i 16: w księdze „akt nr. zniszczony”.
 - Lp. 2 i 10 to dwie różne osoby „Leht Ellias” (13/1866 i 40/1868); Lp. 3 „Lang Ellias” to trzecia osoba.
-- Lp. 12 i 15 to dwie różne osoby „Lang Simon” (33/1869 i 13/1870).
-- Lp. 6: drugie imię zapisane „Chaja Jtte”; odczyt „Itte” niepewny.
+- Lp. 12 i 15 to dwie różne osoby „Lang Simon” (23/1869 i 13/1870).
+- Lp. 6: drugie imię zapisane „Chaja Jtte” — inicjał to „J” z wydłużeniem pod linią, nie „I”.
+- Lp. 383, 385, 388–391: druga litera nazwiska waha się między „a” i „o” („Kalber”/„Kolber”); w pliku zostawiono odczyt pierwszego przejścia, patrz Weryfikacja.
 - Na prawym marginesie strony 72 widoczne są zakładki literowe (indeks palcowy) A–Z wycięte w bloku kart.
+
+## Weryfikacja (30.12.2026)
+
+- Lp. 381: numer aktu 7/1932 (w pliku 2/1932) — pierwsza cyfra to pozioma laska z długim ogonem, czyli „7”, nie „2”.
+- Lp. 390: numer aktu 40/1949 (w pliku 10/1949) — pierwsza cyfra to „4” z ukośną laską i poprzeczką.
+- Lp. 391: numer aktu 41/1949 (w pliku 11/1949); imię „Berl” (w pliku „Beri”) — końcowa laska wysoka, bez kropki, jak w Lp. 385.
+- Lp. 1 (str. 72): imię „Srikas” (w pliku „Jukas [?]”) — inicjał to „S” o tym samym kształcie co w „Sara” w Lp. 22; znacznik [?] usunięty.
+- Lp. 4: nazwisko „Luxenberg” (w pliku „Laxenberg”) — po „L” stoi „u” z dwóch lasek, nie „a”.
+- Lp. 6: imię „Chaja Jtte” (w pliku „Chaja Itte”); numer aktu 31/1867/A (w pliku 21/1867/A) — pierwsza cyfra ma górną poprzeczkę i wcięcie w środku, czyli „3”.
+- Lp. 11: numer aktu 22/1869/A (w pliku 32/1869/A); imię „Bär” z dwiema kropkami (w pliku „Bar”).
+- Lp. 12: numer aktu 23/1869/A (w pliku 33/1869/A) — jak w Lp. 11, pierwsza cyfra to „2”.
+- Lp. 13: nazwisko „Landzman” (w pliku „Landman”) — między „d” i „m” stoi małe „z”.
+- Lp. 14: nazwisko „Luxenberg” (w pliku „Laxenberg”); imię „Liosta” (w pliku „Licta”) — po „Li” zamknięte „o”, potem „s-t-a”.
+- Lp. 17: imię „Chaime” (w pliku „Chaim”) — na końcu „e”.
+- Potwierdzone bez zmian: str. 71 Lp. 376–380, 382–389, 392, 393 (w tym Lp. 388 z numerem 332/1931 w kolumnie U); str. 72 Lp. 2, 3, 5, 7–10, 15, 16, 18–25.
+- Lp. 383, 385, 388–391: druga litera nazwiska czytana wielokrotnie w powiększeniu 6–12×; raz wygląda jak „a” (jak w „Sara”, Lp. 22), raz jak zamknięte „o” (jak w „Lorber”, Lp. 8). Odczyt niejednoznaczny — w pliku został zapis z pierwszego przejścia.
+- Każdy wiersz czytany z powiększenia obejmującego Lp., nazwisko i numer aktu w jednym kadrze. Uwaga metodyczna: na str. 71 wiersz Lp. 376 leży o jeden takt pod górną linią tabeli (pierwszy takt to nagłówek), więc pasy liczone od linii nagłówka przesuwają odczyt o jeden wiersz.
