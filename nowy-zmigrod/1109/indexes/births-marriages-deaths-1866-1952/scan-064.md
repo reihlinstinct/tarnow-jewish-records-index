@@ -23,7 +23,7 @@ Numeracja robocza (kolejność skanów). Rogi: strona lewa „112” z mniejszym
 
 Nagłówek formularza na obu stronach: „Urząd Stanu cywilnego w ……”, w wykropkowane miejsce wpisano odręcznie „Nowy Żmigród”. Kolumny: L.p. | Data | NAZWISKO I IMIĘ (imiona) | U Nr aktu | M Nr aktu | Z Nr aktu | Uwagi, wzdłuż krawędzi zewnętrznej pionowy słup liter A–Z.
 
-Rozkładówka kontynuuje blok litery W ze skanu 63. Strona lewa: L.p. 76–100, strona prawa: L.p. 101–125 (numeracja czytelna na obu stronach). Wszystkie wpisy stoją w kolumnie U; kolumny M i Z są puste na obu stronach.
+Rozkładówka kontynuuje blok litery W ze skanu 63. Strona lewa: L.p. 76–100, czytana komórka po komórce; strona prawa: L.p. 101–125, przyjęte jako kontynuacja numeracji — kolumna L.p. strony prawej leży w zakładce karty i nie została odczytana cyfra po cyfrze. Wszystkie wpisy stoją w kolumnie U; kolumny M i Z są puste na obu stronach.
 
 Kolumna Data: 19.06.1996 przy L.p. 76 (strona lewa) i przy L.p. 101 (strona prawa), dalej znaki powtórzenia do końca każdej strony.
 

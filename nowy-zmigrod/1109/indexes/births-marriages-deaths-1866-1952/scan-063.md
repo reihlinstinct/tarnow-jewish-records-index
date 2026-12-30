@@ -31,7 +31,7 @@ Nagłówek formularza na obu stronach: „Urząd Stanu cywilnego w ……”, w 
 
 Rozkładówka kontynuuje blok litery W otwarty na skanie 62. Strona lewa: L.p. 26–50 (numeracja ciągła po skanie 62, który kończył się na L.p. 25). Strona prawa: 25 dalszych wpisów tego samego bloku. Wszystkie 50 wpisów stoi w kolumnie U (urodzenia); kolumny M i Z są puste na obu stronach. W kolumnie Uwagi nie ma żadnych wpisów na tej rozkładówce.
 
-Numeracja L.p. strony prawej jest wpisana w zagięcie kartki i w skanie wypada w czarnym cieniu — czytelne są tylko końcówki cyfr. Numeracja L.p. 51–75 dla strony prawej wynika z ciągłości bloku (strona lewa kończy na 50, strona prawa ma 25 wierszy); do potwierdzenia na skanie 64.
+Numeracja L.p. strony prawej jest wpisana w zagięcie kartki i w skanie wypada w czarnym cieniu — czytelne są tylko końcówki cyfr. Numeracja L.p. 51–75 dla strony prawej wynika z ciągłości bloku (strona lewa kończy na 50, strona prawa ma 25 wierszy); skan 64 tej numeracji również nie potwierdza odczytem komórek.
 
 ## Strona 121 — litera W
 
