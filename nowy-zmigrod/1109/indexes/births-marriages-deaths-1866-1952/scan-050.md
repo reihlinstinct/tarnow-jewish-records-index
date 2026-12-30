@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/9b1a3c939aa0d7927c10c1d0cac3de4
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: R
 years: 1884-1929
-verification: second pass redone 29.12.2026 (v crops both pages + 600% zoom on Lp. 92; 1 row changed); 29.12.2026: Lp. 3-5 numer górny poprawiony (26/1917, 17/1919, 21/1919) po odczycie 800% – plik powtarzał numer dolny
+verification: second pass redone 29.12.2026 (v crops both pages + 600% zoom on Lp. 92; 1 row changed); 29.12.2026: Lp. 3-5 numer górny poprawiony (26/1917, 17/1919, 21/1919) po odczycie 800% – plik powtarzał numer dolny; independent third pass 30.12.2026 redone on row-band crops at 2.2x (displayed ~1.9x), row alignment anchored on the two Uwagi notes („c.d. na luźnej karcie” at Lp. 102, „DEPINY” at Lp. 120), plus 3.4x zooms on Lp. 90-94, Lp. 101-105 and Lp. 113-117: all 50 act cells, every stacked E/B cell included, match the file — no corrections; Lp. column and names not re-read cell by cell in this pass
 ---
 
 # Skorowidz alfabetyczny, skan 50, strony 95–96 (folio 86–87)
@@ -105,3 +105,4 @@ Lp. 101–125, wszystkie w kolumnie U (urodzenia), wpisy z 20.06.1996. Przeważn
 - Drugi przebieg (kadry v/050*) wykonany przy powiększeniu 2,4x.
 - Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i poprawiono jeden wiersz: Lp. 92 „7/1894/E nad 7/1894/C” → „1/1874/E nad 1/1874/C” (przy 600% powiększeniu cyfra to 1, a rok 1874, nie 1894; pasuje do uwagi z frontmatteru o 1–8 aktach rocznie w latach 1874–1875). Uwagę Lp. 92 odczytano jako nieczytelną (poprzednio wpisano błędnie „zobacz”). Pozostałe 49 wierszy bez zmian.
 - 29.12.2026: strona 96 przenumerowana z Lp. 1–25 na Lp. 101–125 (numeracja biegnie przez całą księgę; grzbiety numerów widoczne przy szczelinie to 113–118 i 123–125). Lp. 115 „41/1925” → „14/1925” (obie kratki, 1100%). Lp. 3–5: numer górny poprawiony na 26/1917, 17/1919, 21/1919 (plik powtarzał numer dolny).
+- Trzeci przebieg (30.12.2026): obie strony odczytane ponownie wiersz po wierszu (pasy wierszowe 2,2x z kotwiczeniem na uwagach Lp. 102 i 120 oraz zbliżenia 3,4x na Lp. 90-94, 101-105 i 113-117), wszystkie 50 wierszy zgodne z plikiem, w tym wszystkie numery podwójne E nad B na stronie 96 i para Lp. 92 „1/1874/E nad 1/1874/C”. Brak korekt.

@@ -17,12 +17,14 @@ verification: second pass redone 29.12.2026 (v crops both pages + 250% zoom on t
 
 # Skorowidz alfabetyczny, skan 48, strona 92 (folio 83)
 
-> **Uwaga: numery aktów tej strony są już po kontroli niezależnej (30 XII), numeracja Lp. i nazwiska nie.**
-> Kontrola niezależna skanów 52–55 wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp.
-> i numerów aktów na prawych stronach, a „6” bywa czytane jako „8” w latach). Kolumny numerów
-> aktów (U/M/Z) tej strony zostały 30 XII odczytane ponownie wiersz po wierszu — wynik jest
-> w linii `verification:` powyżej. Kolumna Lp. i nazwiska nie były w tym przebiegu czytane
-> ponownie, więc te wartości mogą się jeszcze zmienić.
+> **Uwaga: strona jest w trakcie ponownej weryfikacji.** Kontrola niezależna skanów 52–55
+> wykazała błędy systemowe (cień zagięcia karty zasłania cyfry Lp. i numerów aktów na prawych
+> stronach, a „6” bywa czytane jako „8” w latach), które mogą dotyczyć także tej strony. Wpisy,
+> numery Lp. i aktów oraz daty mogą się jeszcze zmienić; poprawki wprowadzimy osobno dla
+> każdego skanu.
+
+> Przebieg z 30 XII na tej stronie szedł w powiększeniu ok. 2,0×, czyli poniżej progu 2,2×
+> przyjętego dla kontroli komórka po komórce, więc nie zamyka tej uwagi; strona czeka na powtórkę.
 
 [Skan 48](https://photos.szukajwarchiwach.gov.pl/2a442d7d019bc11632d461d920492e507e3b601a860205fc049b659e9ab3b6db_max) · [Jednostka archiwalna](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
