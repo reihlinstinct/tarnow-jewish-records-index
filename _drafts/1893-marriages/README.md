@@ -1,6 +1,6 @@
 # 1893 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1893 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-36 so far.
+Working drafts of the Tarnów 1893 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-42 so far.
 
 1893 is its own year section and its own folder: the register numbers each year from act 1, so mixing years in one file would make the act numbers ambiguous. The 1892 drafts live in `_drafts/1892-marriages/` and end at act 94.
 
@@ -18,6 +18,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1893_akty19-24-dd4c2356.txt` | 19–24 (first full version, scan 16, DE copy x202 as control; DE date column not read) |
 | `1893_akty25-30-a5486b4a.txt` | 25–30 (first full version, scan 17, DE copy x203 as control; DE age column not read) |
 | `1893_akty31-36-c41c1012.txt` | 31–36 (first full version, scan 18, DE copy x204 as control; DE age and marital-status columns read only sporadically) |
+| `1893_akty37-42-08325864.txt` | 37–42 (first full version, scan 19, DE copy x205 as control; DE age column read sporadically) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here.
 
@@ -30,4 +31,5 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - Acts 19-24 (scan 16, `1893_akty19-24-dd4c2356.txt`) continue the year: the Polish copy p016 is the base reading and the German copy x202 is the control, though the German date column was not read for these acts. 61 readings are marked uncertain there and its own list of 15 open checks is at the end of that file; the brackets and marks are kept exactly as delivered.
 - Acts 25-30 (scan 17, `1893_akty25-30-a5486b4a.txt`) continue the year: p017 is a spread whose Polish copy is the base reading and the German copy x203 is the control, though the German age column ("Geburt und Alter") was not read for these acts. 104 readings are marked uncertain there and its own list of 20 open checks is at the end of that file, including the pencil notes under the registrar's signature ("Nr 31/I 909. / L. 29/II 910.", "Nr 23/II 912.") whose meaning is not established. The brackets and marks are kept exactly as delivered.
 - Acts 31-36 (scan 18, `1893_akty31-36-c41c1012.txt`) continue the year: p018 is a spread whose Polish copy is the base reading and the German copy x204 is the control, though the German "Geburt und Alter" and marital-status columns were read only sporadically, so the ages come from the Polish copy alone. 112 readings are marked uncertain there and its own list of 31 open checks is at the end of that file, the sharpest being the bride's surname in act 34 (PL "Margerz[?] Pariser[?]", DE "Harpin[?] Rauser[?]") and the unexplained word after the house number in acts 31, 34 and 36. The brackets and marks are kept exactly as delivered.
+- Acts 37-42 (scan 19, `1893_akty37-42-08325864.txt`) continue the year: p019 is the base reading and the German copy x205 the control, with the German age column read only where the band was legible. 106 readings are marked uncertain there and its own list of 37 open checks is at the end of that file; the recurring ones are the column 7 annotations, read only in fragments in acts 40-42 because of the fold and a covered card edge, and the unexplained word after the house number in acts 37, 40, 41 and 42. The brackets and marks are kept exactly as delivered.
 - For acts 1-6 (scan 13, `1893_akty1-6-060d58fd.txt`), 73 readings are marked uncertain, and the file lists 11 open checks at the end, including a partly legible registrar's title in acts 2-5 and long, faint later annotations in the Uwaga column that need a better scan or an archival query.
