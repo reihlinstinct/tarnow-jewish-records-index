@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/d21cf2fb53159443f9f728a33fbcfc7
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1918-1931
-verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 0 rows changed)
+verification: second pass redone 29.12.2026 (v crops both pages + column-header check + corner-number check; 0 rows changed; 30.12.2026 trzeci przebieg, obie strony wiersz po wierszu w kadrach 3,4-3,6x z komórką Lp. obok komórki aktu, każda komórka piętrowa w kadrze wysokim obejmującym obie warstwy: strona 107 Lp. 176-200 (25 wierszy) - 0 zmian, obie warstwy zgodne z zapisem, w tym Lp. 179 (22/1919 nad 21/1919) i Lp. 186 (21/1921 nad 2/1921); strona 108 Lp. 1-25 (25 wierszy, numeracja od 1) - 0 zmian, obie warstwy zgodne, w tym Lp. 14-25 z dolna litera D; górna litera E odczytana we wszystkich 50 wierszach, dolna litera B/D czytana tylko częściowo - rozróżnienie B od D w dolnej warstwie pozostaje jak w zapisie)
 ---
 
 # Skorowidz alfabetyczny, skan 56, strony 107–108 (folio 98–99)
@@ -95,3 +95,5 @@ Lp. 1–25, wpisy z 21.06.1996, wszystkie w kolumnie U (urodzenia), numery podw�
 - Przy powtórnym przebiegu (29.12.2026) sprawdzono obie strony wiersz po wierszu i porównano położenie liczb z nagłówkiem kolumn (U | M | Z). Strona 107: 25 wierszy w kolumnie U; strona 108: 25 wierszy w kolumnie U. Numery narożne potwierdzone: „98 (142)” i „99 (143)”. Zapis zgodny, bez zmian.
 - Audyt podwójnych numerów (29.12.2026), strona folio 98, każdy slot osobno w pasmach z Lp. + nazwiskiem: Lp. 179 „24/1919/E nad 24/1919/D” → „22/1919/E nad 21/1919/D”; Lp. 186 „2/1921/E nad 2/1921/D” → „21/1921/E nad 2/1921/B” (górny slot to 21, ciąg aktów 17/1921 → 21/1921); Lp. 194 „29/1924/E nad 29/1924/D” → „19/1924/E nad 19/1924/D” (ciąg 33/1923 → 19/1924 → 28/1924 → 29/1924). Pozostałe wiersze Lp. 176–200 zgodne z plikiem.
 - Audyt podwójnych numerów (29.12.2026), strona folio 99, każdy slot osobno (pasma 330% + pojedyncze komórki 900%): Lp. 5 „21/1926/E nad 21/1926/B” → „12/1926/E nad 12/1926/B” (kolejność cyfr, ciąg 10/1926 → 12/1926 → 20/1926 → 27/1926); Lp. 6 „30/1926/E nad 30/1926/B” → „20/1926/E nad 20/1926/B” (pierwsza cyfra to 2, nie 3); Lp. 18 „13/1929/E nad 13/1929/D” → „12/1929/E nad 12/1929/D”. Pozostałe wiersze Lp. 1–25 zgodne z plikiem.
+
+- 30.12.2026 (trzeci przebieg): numery aktów i lata odczytane wiersz po wierszu w obu warstwach wszystkich 50 komórek; 0 zmian. Strona 108 zaczyna numerację Lp. od 1 (nie od 201) - zgodnie z zapisem. Dwie komórki mają różne numery w warstwach: Lp. 179 (22/1919 nad 21/1919) i Lp. 186 (21/1921 nad 2/1921) - potwierdzone. Górna litera księgi to E w każdym wierszu; dolnej litery B/D nie rozstrzygano w tym przebiegu.
