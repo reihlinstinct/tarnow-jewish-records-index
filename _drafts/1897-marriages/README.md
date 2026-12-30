@@ -1,0 +1,25 @@
+# 1897 marriages — unverified drafts, not published
+
+Working drafts of the Tarnów 1897 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-6 transcribed.
+
+1897 is its own year section and its own folder, for the same reason as the years before it: the register numbers each year from act 1, so mixing years in one folder would make the act numbers ambiguous. The 1892 drafts are in `_drafts/1892-marriages/`, 1893 in `_drafts/1893-marriages/` (ends at act 104), 1894 in `_drafts/1894-marriages/` (ends at act 110), 1895 in `_drafts/1895-marriages/` (ends at act 114) and 1896 in `_drafts/1896-marriages/` (ends at act 92). Scan 86 opens this year at act 1, which also confirms that 1896 closed at act 92: the marginal numbering on scan 86 runs 1, 2, 3, 4, 5, 6 and act 1 is the first entry after the 1896 closing entry dated 31 December 1896.
+
+**Status: unverified. Nothing in this folder is a published transcription.** The files are the transcriber's current versions, stored as delivered so they are not lost and so the work is in git. They have not been checked against the scans in a second independent pass, and several readings inside them are marked uncertain by the transcriber's own notation (`[?]`).
+
+They sit under `_drafts/`, which Jekyll does not build and which the sitemap and surname-index tools skip, so nothing here renders on the site, appears in a sitemap, or enters `search-index.json`. Publishing means converting these into `tarnow/*/acts/**/*.md` pages through the normal verification and review path, not moving this folder.
+
+## Files
+
+| File | Acts |
+| --- | --- |
+| `1897_akty1-6-c5368cc6.txt` | 1–6 (first draft, scan 86; the scan opens the year) |
+
+The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here. Where two deliveries cover the same acts, both are kept and the newer one is the current reading.
+
+## What this batch says
+
+- Acts 1-6 open 1897 on scan 86, a spread read without rotation, on the same printed bilingual form as scans 79-85. Six filled rows at the top and the form empty below them.
+- The acts run in date order with no back-dating: 5, 6, 10, 12, 16 and 17 January 1897, all in Tarnów.
+- "Lewi Bild" signs again as first witness (act 6), continuing the formula that ran through 1894, 1895 and 1896.
+- The German control for 1897 is not started; there is no counterpart in the German copy yet for acts 1-6, and the batch says to pair by the couple's names rather than by act number.
+- Acts 1-6 (`1897_akty1-6-c5368cc6.txt`) are one delivery. 112 lines carry an uncertain mark (186 marks in all) and its own list of 27 open checks is at the end.
