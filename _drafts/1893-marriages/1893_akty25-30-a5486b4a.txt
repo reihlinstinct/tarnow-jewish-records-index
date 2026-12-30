@@ -1,0 +1,219 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 17 (p017) — AKTY 25–30 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 17 (p017), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/9f3b5196c6c2c2bae069c062ea3548c2124b46e02a19bc3bc468d126dc5f20a8_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 203 (x203), plik _max:
+    https://ae1e2c9da1c223b60743946ffc5be5eec507cd409776c8d2cc8a553c244b394e_max
+
+NUMERACJA I UKŁAD STRONY — odczytane wprost z kolumny 1 obu kopii
+  Kolumna nr czyta się 25, 26, 27, 28, 29, 30 — ciąg dalszy numeracji roku 1893 (p016
+  skończyła się na akcie 24). Numerację sprawdzono paskami po jednym na wiersz; brak
+  restartu. Kopia DE x203 ma te same sześć aktów pod numerami 25–30, z nagłówkiem „1893”.
+  Daty (kolumna 4 kopii PL, potwierdzone w kopii DE): 24 III, 26 III, 29 III, 12 IV, 16 IV,
+  3 V. W komórce kopii polskiej wpisany jest dzień, nazwa miesiąca, rok i miejsce („Tarnów”).
+  Wszystkie akty zawarte w Tarnowie.
+
+UWAGI O SKANIE I RĘCE
+  p017 (PL) to rozkładówka: lewa strona = kolumny osobowe, prawa strona = data, rejent,
+  świadkowie, Uwaga. Rejent i świadkowie podpisani; w kopii polskiej podpisy leżą wyżej niż
+  linie tabeli, więc świadków przypisano po odczytaniu całej komórki z marginesem.
+  UWAGA O STANIE CYWILNYM: pisze się „wolny”/„wolna”, nie „kawaler”/„panna”.
+  UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („28 / 6” = 28 lat 6 miesięcy).
+  UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki.
+  UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu, nazwisku, zawodzie
+  albo miejscu, w pliku podano OBA brzmienia i wskazano kopię — nie wybierano jednego.
+  UWAGA O KOLUMNIE 7: adnotacje gęste, pisane dwiema rękami (atrament + ołówek); podano
+  odczyt częściowy. Akt 28 nie ma wpisu w tej kolumnie (komórka pusta w kopii PL).
+
+====================================================================
+AKT 25 — data: 24 marca 1893 — miejsce: Tarnów
+Młody: Abraham Jozef Engländer[?] (kopia DE „Abraham Jozef Engländer”)
+  urodzony w Trzebini[?] (kopia DE „geb. in Trzebinia, Gal.”)
+  zawód: [wyraz nieczytelny w kopii PL]
+  zamieszkały w Tarnowie
+  ojciec: Mojżesz Chaim[?] Engl[?] (kopia DE „Jozef Moses Aron[?] Engländer, Partikulier[?]”),
+    w Trzebini[?]
+  matka: Brucha[?] Reizla[?] z domu Brun[?] (kopia DE „geb. Brun[?]”), w Trzebini[?]
+  wiek: 24 lata; stan: wolny
+Panna młoda: Rachela[?] Finger...[?] (końcówka nazwiska nieczytelna w obu kopiach)
+  urodzona w Trzebini[?]
+  ojciec: Abraham[?] Finger...[?], handlarz[?], w Trzebini[?]
+  matka: Małka[?] (Malka[?]) z domu Neuman[?], w Trzebini[?]
+  wiek: 22 lata; stan: wolna
+Rejent: Josef Rapaport, zastępca Rabina w Tarnowie
+  Nota ołówkiem pod podpisem: „Nr 31/I 909. / L. 29/II 910.”
+Świadkowie: Mausell[?] Miller (kopia DE „Moses[?] Müller[?]”), sługa izrael.[?] w Tarnowie;
+  Elias Brausepfel[?] (Braunhofer[?]), kantor bożniczy w Tarnowie (glosa: „A.t. Dyrektor[?] /
+  Elias Brausepfel[?] / kantor bożniczy w Tarnowie”)
+Uwaga (odczyt częściowy): nota gęsta, dwie ręce. Czytelne fragmenty: „…wydano za
+  pozwoleniem[?] … metryki[?] w księgach[?] … 1893 … L. … 1892”. Podpis na dole komórki
+  („Josef[?] Rapaport[?]”).
+
+====================================================================
+AKT 26 — data: 26 marca 1893 — miejsce: Tarnów
+Młody: Samuel Wachtel
+  urodzony w Zgórzu[?] (kopia DE „geb. in Zgórze b. Krak[au][?]”)
+  zawód: krawiec[?] (PL; wyraz czytany też jako „buchhalter”) / kopia DE „Fleischer[?]”
+  zamieszkały w Dębicy[?] (kopia DE „ansässig in Dębica”)
+  ojciec: — (syn nieślubny)
+  matka: Dina[?] Wachtel, w Zgórzu[?] (kopia DE „unehelicher Sohn der Dine[?] Wachtel
+    in Zgórze[?]”)
+  wiek: 26 lat; stan: wolny
+Panna młoda: Ester Schwalbe
+  urodzona w Tarnowie
+  ojciec: Mojżesz[?] Michl[?] Schwalbe, blacharz[?], w Tarnowie
+  matka: Łaba[?] z domu Goldglas[?], w Tarnowie
+  zamieszkała w Tarnowie, pod L. 187
+  wiek: 20 lat; stan: wolna
+Rejent: Josef Rapaport, zastępca Rabina w Tarnowie
+  Nota ołówkiem pod podpisem: „Nr 31/I 909. / L. 29/II 910.”
+Świadkowie: Moses Neugasser, sługa bożniczy w Tarnowie; Meyer Arzt, kantor bożniczy
+  w Tarnowie
+Uwaga (odczyt częściowy): „Małżeństwo osób, małżeństwa[?] 2-go[?] … 1864[?] … art.[?] 15[?] …
+  wydano za pozwoleniem … metryki w księgach[?] … od 28/1 1893 … L. 104”. Podpis:
+  „Mojżesz[?] Schwalbe[?]”.
+
+====================================================================
+AKT 27 — data: 29 marca 1893 — miejsce: Tarnów
+Młody: Józef Schwarz
+  urodzony w Tarnowie
+  zawód: blacharz[?] (kopia DE „Schwarzfärber[?]”)
+  zamieszkały w Tarnowie, pod L. 148
+  ojciec: Hersz[?] Lejb[?] Schwarz, blacharz[?] (kopia DE „Herr[?] Lejb[?] Schwarz,
+    Schwarzfärber[?]”), w Tarnowie
+  matka: Chaja[?] Małka[?] z domu Lichtenberg[?] (kopia DE „Chaja[?] Malcha[?] geb.
+    Lichtenberg”), w Tarnowie
+  wiek: 57 lat; stan: wdowiec[?]
+Panna młoda: Genendel[?] Engelberg[?]
+  urodzona w Kierszanach[?] (kopia DE „geb. in Kierszanie[?]”)
+  ojciec: Jakób[?] Kirszenbaum[?], handlarz[?], w Kierszanach[?]
+  matka: Rywka[?] z domu Engelberg[?], w Kierszanach[?]
+  wiek: 28 lat 6 miesięcy; stan: wolna
+Rejent: Josef Rapaport, zastępca Rabina w Tarnowie
+  Nota ołówkiem pod podpisem: „Nr 31/I 909. / L. 29/II 910.”
+Świadkowie: Feiwel[?] (Naftali[?]) Józef Löwy[?], z glosą „Naftali Józef Löwy …”;
+  Scholem Dawid Baron[?], kupiec wełny[?] w Tarnowie
+Uwaga (odczyt częściowy, dwie noty): 1) „Małżeństwo osób, małżeństwa[?] 2-go[?] … 1864[?]
+  Tarn. … art.[?] 41[?] … wydano za pozwoleniem, metryki w księgach Tarn. od 8/11 1890
+  L. 100”. 2) „… 1890 Tarn. … 174 … 152”.
+
+====================================================================
+AKT 28 — data: 12 kwietnia 1893 — miejsce: Tarnów
+Młody: Israel Beer Offermann[?] (kopia DE „Israel Beer Offermann[?] sen.”)
+  urodzony w Trzebini[?] (kopia DE „geb. in Trzebinia”)
+  zawód: szewc (kopia DE „Schuster[?]”)
+  zamieszkały w Tarnowie, pod L. 328/162[?]
+  ojciec: Mojżesz[?] Offermann[?], krawiec[?] (kopia DE „des Moses[?] … Offermann[?]”),
+    w Trzebini[?]
+  matka: Chaja[?] Szyja[?] z domu Klug[?] (kopia DE „Chaje[?] Majzner[?]”), w Trzebini[?]
+  wiek: 68 lat; stan: wolny
+Panna młoda: Blume Ostring[?] (Ost[?]ring[?])
+  urodzona w Wiśniczu (kopia DE „geb. in Wisnicz”; w kopii PL miejsce nieczytelne)
+  ojciec: Feiwel[?] Ostring[?] (PL „Fiszel[?]”), szewc[?], w Wiśniczu
+  matka: Rywka[?] z domu Offermann[?], w Wiśniczu
+  wiek: 45 lat; stan: wolna
+Rejent: Josef Rapaport, zastępca Rabina w Tarnowie
+  Nota ołówkiem pod podpisem: „Nr 31/I 909. / L. 29/II 910.”
+Świadkowie: Elias Wüngel[?] (Wingel[?]), sługa bożniczy w Tarnowie; Abraham Lichtiger[?],
+  majster[?] krawiecki[?] w Tarnowie
+Uwaga: brak wpisu.
+
+====================================================================
+AKT 29 — data: 16 kwietnia 1893 — miejsce: Tarnów
+Młody: Chaskiel[?] Süszel[?] Oberstain[?] (kopia DE „Casel[?] Süszel[?] Oberstain[?]”)
+  urodzony w Mościskach[?] (kopia DE „geb. in Mosciska[?]”)
+  zawód: kupiec towarami bławatnymi[?] (kopia DE „Schnitthändler[?] von Hause[?]”)
+  zamieszkały w Tarnowie, pod L. 27?3[?]
+  ojciec: Tobiasz[?] Oberstain[?] (kopia DE „Nochem[?] Oberstain[?]”), kupiec towarami
+    bławatnymi[?], w Mościskach[?]
+  matka: Szyfa[?] z domu Krug[?] (kopia DE „Feige[?] geb. Hersz[?]”), w Mościskach[?]
+  wiek: 29 lat; stan: wolny
+Panna młoda: Chawa[?] Leia[?] Goldflam[?]
+  urodzona w Krakowie (kopia DE „geb. in Krakau”; w kopii PL miejsce nie odczytane)
+  ojciec: … Goldflam[?], kupiec towarami bławatnymi[?] (kopia DE „Schnittwarenhändler[?]”)
+  matka: Estera[?] z domu …[?], w …[?]
+  wiek: 27 lat 5 miesięcy; stan: wolna
+Rejent: Josef Rapaport, zastępca Rabina w Tarnowie
+  Nota ołówkiem pod podpisem: „Nr 23/II 912.”
+Świadkowie: Salomon Bierster[?] (Biersthin[?]), kupiec w Tarnowie; Sincher[?] Helle[?],
+  handlarz bydła[?] w Tarnowie
+Uwaga (odczyt częściowy, dwie noty): 1) „Małżeństwo osób, małżeństwa[?] 2-go[?] … 1864[?]
+  Tarn. … art.[?] 77[?] … wydano za pozwoleniem, metryki w księgach Tarn. od 17/2 1893 L. 21.
+  Poświadczenie[?] zapowiedzi[?] … wobec wystąpienia[?] z c.k. Starostwa w Tarnowie z d.
+  17/1 1893 L. 34767”. 2) „Małżeństwo osób, małżeństwa[?] 2-go[?] … 1864[?] … art.[?] 236[?] …
+  wydano za pozwoleniem, metryki w księgach Tarn. od 16/7 1892”.
+
+====================================================================
+AKT 30 — data: 3 maja 1893 — miejsce: Tarnów
+Młody: Tomas[?] Mohr[?] (Mauer[?]; kopia DE „Tomas Mohr[?]”)
+  urodzony w Tarnowie
+  zawód: handlarz[?] (kopia DE „Hausierer[?]”)
+  zamieszkały w Tarnowie, pod L. 97[?]
+  ojciec: Gerszon[?] Chaim[?] Mohr[?], miejscowy[?] (kopia DE „Gerschon[?] Mohr[?]”),
+    w Tarnowie
+  matka: Lieba[?] z domu Resler[?] (kopia DE „Liebe[?] geb. Resler[?]”), w Tarnowie
+  wiek: 50 lat; stan: [nie odczytany w kopii PL]
+Panna młoda: Mechla[?] Barys[?]
+  urodzona w Krakowie (kopia DE „geb. in Krakau”)
+  ojciec: Jakób[?] Barys[?], miejscowy[?] (kopia DE „Jakob[?] Barys[?]”), w Krakowie[?]
+  matka: Łaja[?] Cyla[?] z domu Cymerman[?] (Cymber…[?]; kopia DE „geb. Cymber[?]”),
+    w Krakowie[?]
+  wiek: 44 lata 10 miesięcy; stan: wolna
+Rejent: Josef Rapaport, zastępca Rabina w Tarnowie
+  Nota ołówkiem pod podpisem: „Nr 31/I 909. / L. 29/II 910.”
+Świadkowie: Lewi Bild, pisarz[?] gminy izrael.[?] w Tarnowie; Samuel[?] Piller[?],
+  położny[?] w Tarnowie
+Uwaga (odczyt częściowy): „Małżeństwo osób, małżeństwa[?] 2-go[?] … 1848[?] … art.[?] 62[?] …
+  186 … wydano za pozwoleniem[?], metryki[?] w księgach[?] … od 20/2 1893”.
+
+====================================================================
+DO SPRAWDZENIA (p017 / x203)
+
+ 1. Akt 25, młody: nazwisko ojca — PL „Mojżesz Chaim[?] Engl[?]”, DE „Jozef Moses Aron[?]
+    Engländer”. Rozbieżność imion ojca między kopiami; imię młodego: PL „Abraham Jozef
+    Zim[?] Engländer[?]”, DE „Abraham Jozef Engländer” (człon „Zim” w PL niepotwierdzony).
+ 2. Akt 25, młody: miejsce zamieszkania — PL „w Tarnowie”, w komórce DE ciąg „war
+    unverehelicht[?] … Krakau[?]” (odczyt niepewny); do rozstrzygnięcia przez edytora.
+ 3. Akt 25, młody: zawód w kopii PL nieczytelny (komórka zamazana); DE nie podaje zawodu
+    (ojciec „Partikulier[?]”). Do 7x albo kwerendy.
+ 4. Akt 25, panna młoda: końcówka nazwiska („Finger…”) nieczytelna w obu kopiach — do 7x
+    i do porównania z aktem 25 kopii DE.
+ 5. Akt 25, świadek 1: „Mausell[?] Miller” — imię czytane też jako „Moses”; glosa „sługa
+    izrael.[?] w Tarnowie” (drugi wyraz glosy nieustalony).
+ 6. Akt 25, świadek 2: podpis czytany „Elias Brausepfel[?]” i „Elias Braunhofer[?]”;
+    glosa zaczyna się od niezrozumiałego „A.t. Dyrektor[?]”. Do 7x.
+ 7. Akt 26, młody: zawód — PL „krawiec[?]” (albo „buchhalter”), DE „Fleischer[?]”;
+    rozbieżność zawodów, podano oba brzmienia.
+ 8. Akt 26, młody: miejsce urodzenia „Zgórze[?]” (DE „b. Krak[au]”) — brzmienie niepewne.
+ 9. Akt 27, młody: zawód — PL „blacharz[?]”, DE „Schwarzfärber[?]”; stan cywilny
+    „wdowiec[?]” do potwierdzenia (kolumna stanu kopii DE nieodczytana).
+10. Akt 28, młody: „Israel Beer Offermann[?] sen.” — drugie imię „Beer” potwierdzone tylko
+    w kopii DE (PL czyta „Bet[?] Zim[?]”); matka: PL „Chaja[?] Szyja[?] z d. Klug[?]”,
+    DE „Chaje[?] Majzner[?]”. Rozbieżność do rozstrzygnięcia.
+11. Akt 28, panna młoda: miejsce urodzenia — PL nieczytelne, DE „Wisnicz” (Wiśnicz);
+    nazwisko „Ostring[?]” (też „Ost[?]ring[?]”).
+12. Akt 29, młody: imię „Chaskiel[?]” (DE „Casel[?]”), nazwisko „Oberstain[?]”; miejsce
+    urodzenia „Mościska[?]” (w PL czytane też jako „… Wyższe[?]”). Ojciec: PL „Tobiasz[?]”,
+    DE „Nochem[?]” — rozbieżność; matka: PL „Szyfa[?] z d. Krug[?]”, DE „Feige[?] geb.
+    Hersz[?]” — rozbieżność.
+13. Akt 29, panna młoda: imię ojca i nazwisko panieńskie matki nie odczytane (komórka
+    częściowo ucięta przy marginesie); wiek 27 lat 5 miesięcy.
+14. Akt 29, świadek 1: „Salomon Bierster[?]” (też Biersthin[?]); świadek 2: „Sincher[?]
+    Helle[?]”, zawód „handlarz bydła[?]” — do 7x.
+15. Akt 30, młody: nazwisko „Mohr[?]” (też „Mauer[?]”); stan cywilny nie odczytany w PL;
+    numer domu „L. 97[?]”.
+16. Akt 30, panna młoda: matka „Łaja[?] Cyla[?] z d. Cymerman[?]” (DE „geb. Cymber[?]”) —
+    brzmienie nazwiska panieńskiego do potwierdzenia.
+17. Akt 30, świadek 2: „Samuel[?] Piller[?]”, zawód „położny[?] w Tarnowie” — odczyt
+    niepewny, do 7x.
+18. Kolumna 7 (akty 25, 26, 27, 29, 30): adnotacje gęste, dwiema rękami; odczyt tylko
+    częściowy (fragmenty o metrykach, zapowiedziach, zaświadczeniach starostwa i liczbach
+    ksiąg). Do ponownego odczytu z lepszego skanu albo kwerendy.
+19. Kolumna „Geburt und Alter” kopii DE (wieki) nie odczytana dla tych sześciu aktów —
+    wieki podano wyłącznie z kopii PL.
+20. Noty ołówkowe pod podpisem rejenta: „Nr 31/I 909. / L. 29/II 910.” (akty 25, 26, 27,
+    28, 30) oraz „Nr 23/II 912.” (akt 29) — odczyt niepewny, znaczenie nieustalone.
