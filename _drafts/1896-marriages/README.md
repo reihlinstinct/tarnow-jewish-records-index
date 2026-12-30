@@ -1,8 +1,8 @@
 # 1896 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1896 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-90 transcribed.
+Working drafts of the Tarnów 1896 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-92 transcribed — the year closes at act 92.
 
-1896 is its own year section and its own folder, for the same reason as the years before it: the register numbers each year from act 1, so mixing years in one folder would make the act numbers ambiguous. The 1892 drafts are in `_drafts/1892-marriages/`, 1893 in `_drafts/1893-marriages/` (ends at act 104), 1894 in `_drafts/1894-marriages/` (ends at act 110) and 1895 in `_drafts/1895-marriages/` (ends at act 114). Scan 70 opens this year at act 1.
+1896 is its own year section and its own folder, for the same reason as the years before it: the register numbers each year from act 1, so mixing years in one folder would make the act numbers ambiguous. The 1892 drafts are in `_drafts/1892-marriages/`, 1893 in `_drafts/1893-marriages/` (ends at act 104), 1894 in `_drafts/1894-marriages/` (ends at act 110) and 1895 in `_drafts/1895-marriages/` (ends at act 114). 1896 ends at act 92 on scan 85, the transcriber's reading of the closing entry, still to be confirmed on scan 86. Scan 70 opens this year at act 1.
 
 **Status: unverified. Nothing in this folder is a published transcription.** The files are the transcriber's current versions, stored as delivered so they are not lost and so the work is in git. They have not been checked against the scans in a second independent pass, and several readings inside them are marked uncertain by the transcriber's own notation (`[?]`).
 
@@ -27,6 +27,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1896_akty73-78-3e97e8d9.txt` | 73–78 (first draft, scan 82) |
 | `1896_akty79-84-20646026.txt` | 79–84 (first draft, scan 83) |
 | `1896_akty85-90-3dbefc6b.txt` | 85–90 (first draft, scan 84) |
+| `1896_akty91-92-1621a747.txt` | 91–92 (first draft, scan 85; the year closes here) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here. Where two deliveries cover the same acts, both are kept and the newer one is the current reading.
 
@@ -49,4 +50,5 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - Acts 73-78 (`1896_akty73-78-3e97e8d9.txt`) continue 1896 on scan 82, same spread and bilingual form. 123 lines carry an uncertain mark (199 marks in all) and its own list of 25 open checks is at the end.
 - Acts 79-84 (`1896_akty79-84-20646026.txt`) continue 1896 on scan 83, same spread and bilingual form. 104 lines carry an uncertain mark (173 marks in all) and its own list of 30 open checks is at the end.
 - Acts 85-90 (`1896_akty85-90-3dbefc6b.txt`) continue 1896 on scan 84, same spread and bilingual form. 91 lines carry an uncertain mark (132 marks in all) and its own list of 36 open checks is at the end.
+- Acts 91-92 (`1896_akty91-92-1621a747.txt`) close 1896 on scan 85. Scan 85 is a spread with only two filled rows at the top and the printed form empty below them, so the year ends at act 92; a closing entry runs across the right page under the table, dated Tarnów 31 December 1896 with an illegible chairman's signature. Both acts carry the same date. The year-closing count is the transcriber's reading and waits on scan 86 to confirm. 57 lines carry an uncertain mark (90 marks in all) and its own list of 25 open checks is at the end.
 - 103 lines carry an uncertain mark (174 marks in all) and its own list of 24 open checks is at the end of the file.
