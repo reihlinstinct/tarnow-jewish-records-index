@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/94a1f60e820115094529277b741445f
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: F
 years: 1915-1943
-verification: 30.12.2026 — numer aktu i litera księgi w każdym wierszu czytane z osobnego powiększenia (obie strony); poprawiono 8 wpisów; kolumna nazwisk odczytana komórka po komórce na obu stronach (poprawki nazwisk: strona 31 — 128, 135, 139, 144, 146; strona 32 — 153, 154, 156, 164, 165, 167, 170, 171, 172, 174)
+verification: 30.12.2026 — numer aktu i litera księgi w każdym wierszu czytane z osobnego powiększenia (obie strony); poprawiono 9 wpisów; kolumna nazwisk odczytana komórka po komórce na obu stronach (poprawki nazwisk: strona 31 — 128, 135, 139, 144, 146; strona 32 — 153, 154, 156, 164, 165, 167, 170, 171, 172, 174)
 ---
 
 # Skorowidz alfabetyczny, skan 18, strony 31–32
@@ -57,7 +57,7 @@ Kolumna Lp. wchodzi w oprawę; numery odtworzone z sekwencji (151–175).
 |---|---|---|---|---|---|---|
 | 151 | 20.06.1896 | Feld Regina | 26/1924/E / 26/1924/B [?] | | | dwa numery jeden pod drugim, dolna litera niepewna |
 | 152 | -"- | Fenig Lazar | 11/1925/E / 11/1925/B [?] | | | dwa numery jeden pod drugim, dolna litera niepewna |
-| 153 | -"- | Freund Mendel | 26/1925/E / 26/1925/D | | | dwa numery jeden pod drugim |
+| 153 | -"- | Freund Mendel | 26/1926/E / 26/1925/D | | | dwa numery jeden pod drugim, dolny numer przekreślony |
 | 154 | -"- | Feilich Jakob | 5/1926/E / 5/1926/D | | | dwa numery jeden pod drugim |
 | 155 | -"- | Findling Bina | 5/1927/E / 5/1927/B [?] | | | dwa numery jeden pod drugim, dolna litera niepewna |
 | 156 | -"- | Freund Jakob | 17/1927/E / 17/1927/B [?] | | | dwa numery jeden pod drugim, dolna litera niepewna |
