@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/b172f39559eb35ccfc3c3da2901fa51
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1887-1917
-verification: korekta 29.12.2026 po kontroli niezależnej (kolumna Nr aktu czytana przy 400-800% na oryginale; poprawiono 7 numerów aktów, literę księgi na całej stronie 105, numerację Lp. strony 106, dwa nazwiska i 12 dolnych liter księgi na stronie 106; imię w Lp. 172 potwierdzone przy 600-700% - Rachella, nie Racheba)
+verification: korekta 29.12.2026 po kontroli niezależnej (kolumna Nr aktu czytana przy 400-800% na oryginale; poprawiono 7 numerów aktów, literę księgi na całej stronie 105, numerację Lp. strony 106, dwa nazwiska i 12 dolnych liter księgi na stronie 106; imię w Lp. 172 potwierdzone przy 600-700% - Rachella, nie Racheba; 30.12.2026 trzeci przebieg, obie strony wiersz po wierszu w kadrach 3,4-3,8x z komórką Lp. obok komórki aktu, komórki piętrowe dodatkowo w kadrach wysokich 3,4x obejmujących oba zapisy: strona 105 Lp. 126-150 (25 wierszy, numery i lata zgodne) - 0 zmian; strona 106 Lp. 151-175 (25 wierszy) - 0 zmian, wszystkie 15 komórek piętrowych Lp. 161-175 mają w obu warstwach ten sam numer i rok (5/1914, 23/1914, 30/1914, 32/1914, 36/1914, 2/1915, 3/1915, 7/1915, 7/1916, 19/1916, 36/1916, 1/1917, 13/1917, 14/1917, 24/1917), litery ksiąg na stronie 106 potwierdzone dla Lp. 151-160 (B, B, B, B, B, C, E, E, E, E); litery ksiąg na stronie 105 w tym przebiegu nie były ponownie czytane (w kadrach wierszowych wypadły za prawą krawędź komórki) - pozostają jak w zapisie)
 ---
 
 # Skorowidz alfabetyczny, skan 55, strony 105–106 (folio 96–97)
@@ -97,3 +97,5 @@ Lp. 151–175, wpisy z 19.06.1996, wszystkie w kolumnie U (urodzenia). Litery ks
 - Lp. 160 to nazwisko na literę Z („Zuta Chaje”) wpisane w blok litery S — wiersz stoi tam, gdzie go zapisano.
 - Lp. 132 ma w polu nazwiska uwagę „(bezimienne)”.
 - Dolne litery księgi w wierszach 161–175 strony 106 czytane osobno, każda w kadrze 800% obejmującym samą literę (29.12.2026). Poprawiono D na B w dwunastu wierszach: 162, 163, 164, 166, 168, 169, 170, 171, 172, 173, 174, 175 — wszędzie widoczna jest ta sama dwupętlowa litera B (mała pętla u dołu, większa u góry, przekreślenie). Lp. 161 pozostaje przy D: ta litera to pojedyncza pętla z pionową prawą kreską, wyraźnie inny kształt, co potwierdza, że odczyt rozróżnia oba znaki. Lp. 165 i 167 miały już B i pozostały bez zmian.
+
+- 30.12.2026 (trzeci przebieg): numery aktów i lata odczytane wiersz po wierszu w kadrach 3,4-3,8x; 50 wierszy, 0 zmian. Komórki piętrowe Lp. 161-175 sprawdzone w kadrach wysokich: obie warstwy niosą ten sam numer i rok. Litery ksiąg strony 106 odczytane dla Lp. 151-160; przy Lp. 161-175 warstwy liter zachodzą na siebie i litera jest czytelna tylko częściowo. Liter strony 105 nie czytano ponownie w tym przebiegu.
