@@ -204,6 +204,11 @@ def build(root):
         json.dumps(search, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
 
     home = root / 'index.md'
+    if not home.exists():
+        # A missing home page used to skip the scan list silently: build()
+        # returned success and index-fresh compared nothing, the same
+        # green-pass-with-lost-home-page class as #314 and #377.
+        raise ScanListError('index.md: file is missing, so the scan list cannot be checked')
     if home.exists():
         text = home.read_text(encoding='utf-8')
         begin, end = SCANLIST_BEGIN, SCANLIST_END
