@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/ec920616929afeea8a040e9438e0e67
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: H
 years: 1911-1950
-verification: komórka po komórce, 30.12.2026 — 15 poprawek (Lp. 79, 80, 85, 86, 87, 93, 95, 107, 108, 109, 110, 115, 124, 125)
+verification: komórka po komórce, 30.12.2026 — 15 poprawek (Lp. 79, 80, 85, 86, 87, 93, 95, 107, 108, 109, 110, 115, 124, 125) Kontrola roczników o jednym akcie 30.12.2026: Lp. 122 kolumna U — 119/1950 odczytane przy 3x i 5x (cyfra roku to 5, otwarta góra z chorągiewką, nie 3), bez zmiany w pliku.
 ---
 
 # Skorowidz alfabetyczny, skan 27, strony 49–50
@@ -106,3 +106,4 @@ Data wpisu: 25.06.1996. Małżeństwa do Lp. 114, od Lp. 115 zgony, Lp. 122-123 
 - Lp. 109: imię "Eyna" (nie "Rywa").
 - Lp. 110: numer aktu 7/1935 (nie 2/1935).
 - Lp. 115: "vel Gratzer" (nie "vel Grajer").
+- Kontrola 30.12.2026 (roczniki o jednym akcie): Lp. 122, kolumna U — 119/1950 potwierdzone przy 3x (wiersze Lp. 120-122 razem) i 5x (sama komórka). Lp. 124 i 125, kolumna Z — 87/1948 potwierdzone; ten sam numer u czterech osób z rodziny Hirschberg (Lp. 124-125 tutaj, Lp. 126-127 na skanie 28) jest tak w księdze, nie jest błędem odpisu.
