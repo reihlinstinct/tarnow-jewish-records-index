@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/3145d9a04af5fbcc4e9ebeb1163f582
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1888-1942
-verification: second pass 29.12.2026 (v crops both pages + column-header check + Lp./Data zoom + corner check; 5 rows with corrected act numbers, kilkanaście poprawek pisowni nazwisk)
+verification: second pass 29.12.2026 (v crops both pages + column-header check + Lp./Data zoom + corner check; 5 rows with corrected act numbers, kilkanaście poprawek pisowni nazwisk; 30.12.2026 trzeci przebieg, obie strony wiersz po wierszu w kadrach 3,4x z komórką Lp. obok komórki aktu, każda komórka piętrowa w kadrze wysokim obejmującym obie warstwy: strona 109 Lp. 226-250 - 0 zmian, wszystkie 17 komórek piętrowych zgodnych w obu warstwach, Lp. 243-250 potwierdzone w kolumnie M (kolumna U pusta, w Lp. 244 znak powtórzenia w kolumnie U); strona 110 Lp. 251-275 - 0 zmian, wszystkie w kolumnie M, w tym ciąg niemonotoniczny Lp. 266-268 (7/1929, 7/1925, 2/1930) i Lp. 271-272 (3/1931, 4/1930); przy Lp. 250 pierwsza cyfra aktu ucięta przez krawędź kolumny - odczyt 2/1914 zgodny z zapisem)
 ---
 
 # Skorowidz alfabetyczny, skan 57, strony 109–110 (folio 100–101)
@@ -94,3 +94,5 @@ Lp. 251–275, wpisy z 25.06.1996, wszystkie w kolumnie M (małżeństwa). Nagł
 - Strona 110: przy Lp. 269 i 274 w kolumnie U znajdują się znaki powtórzenia („:").
 - Liczba przy folio 100 to „198”, choć poprzedni skan (folio 99) ma „143”; numer zapisany dosłownie, bez próby wyliczenia.
 - Kolumna Uwagi na obu stronach pusta (sprawdzone powiększeniem).
+
+- 30.12.2026 (trzeci przebieg): numery aktów odczytane wiersz po wierszu w obu warstwach wszystkich 50 komórek; 0 zmian. Nagłówek kolumn aktu sprawdzony powiększeniem: na stronie 109 kolejność U, M, Z (kolumna U x ~1040-1189, M ~1189-1336, Z ~1336-1495), na stronie 110 kolejność U, M, Z (U ~2400-2530, M ~2530-2682, Z ~2682-2833). Wpisy Lp. 243-250 leżą w kolumnie M, nie w U - zgodnie z zapisem. Nazwisk w tym przebiegu nie weryfikowano ponownie.
