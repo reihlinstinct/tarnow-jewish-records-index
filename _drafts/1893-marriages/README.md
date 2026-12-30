@@ -26,6 +26,17 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here.
 
+## Scan URL lists
+
+The two lists below are the scan images the readings above were taken from, one public archive URL per line, line number = scan number. They are kept here byte for byte as delivered, so a reading can be checked against its own scan after an environment reset.
+
+| File | Unit | Lines |
+| --- | --- | --- |
+| `scans_5832176_urls-5f8e697f.txt` | jedn. 5832176 (Polish copies, the base reading) | 124 |
+| `scans_5832175_urls-95618c9d.txt` | jedn. 5832175 (German control copies) | 304 |
+
+Both are plain lists: no header, no numbering column, nothing but the `_max` URL of each scan in order. They carry no personal data and no secrets, only the archive's own photo identifiers.
+
 ## Notes carried in the file
 
 - p013 (the Polish copy, scan 13) is the first card of 1893: the act column restarts at 1 and every date on it is January 1893. The German copy (x199) has the same six acts under the same numbers, with "1893" in the Jahr column.
