@@ -1,0 +1,77 @@
+TARNÓW — KSIĘGA MAŁŻEŃSTW 1892-1898
+ROK 1894, AKTY 55-60 — ANEKS: KOPIA POLSKA A KOPIA NIEMIECKA
+Kopia polska: skan 40 (strony 430/431).
+https://photos.szukajwarchiwach.gov.pl/a7e5e2cd54d8102751fdc35c807a83f939bdc1be563b6d6ad6f938750c230f57_max
+Kopia niemiecka: jednostka 5832175, x226 (strony 430/431, "Post Nro 55-60").
+https://photos.szukajwarchiwach.gov.pl/475aaea7877e91603feb12ded990ac1a0ec2559085c86f05f3114a78c7341c9b_max
+Szkic roboczy, niezweryfikowany. [?] = odczyt niepewny. Kopią podstawową jest
+polska; niemiecka służy jako kontrola nazwisk.
+
+================================================================
+USTALENIE KOLEJNOŚCI (po parach, nie po numerach)
+Kopia niemiecka na stronach 430/431 nie idzie numer w numer z polską. Pary
+dobrane po imionach i rodzicach:
+
+  PL 55  ↔  DE 55   (Lejb Heller / Matel Hönig — zgodne)
+  PL 56  ↔  DE 56   (Hillel Heuman / Karolina Silberstein — zgodne)
+  PL 57  ↔  DE 57   (panna młoda Ester Laufer zgodna; pan młody inny)
+  PL 58  ↔  brak odpowiednika na tych stronach
+  PL 59  ↔  DE 58   (rodzice panny młodej: Osias/Ozeasz, matka z domu Bau)
+  PL 60  ↔  DE 59   (rodzice panny młodej: Nisen Traun, matka z domu Klein)
+  PL 61? ↔  DE 60   (akt ze skanu 41; para: Marcus Rother / Rysel Heller)
+
+================================================================
+ZESTAWIENIE NAZWISK
+
+AKT 55
+  PL: Lejb Heller / Matel Hönig[?]
+  DE: Lejb Heller / Matel Hönig
+  Zgodne. Ojciec pana młodego: PL "Wigdor Heller, szynkarz" — DE "Wigdor Heller".
+
+AKT 56
+  PL: Hillel Heuman / Karolina Silberstein
+  DE: Hillel Heuman / Karolina Silberstein
+  Zgodne. Ojciec panny młodej: PL "Josef Silberstein, kapitalista" — DE
+  "Josef Silberstein"; matka: PL "Lota z domu Deiches" — DE "Loty z domu Deiches".
+
+AKT 57
+  PL: Alter Abel Kauffman 2-im. / Ester Laufer
+  DE: Alter Markus 2-im. Süsskind / Ester Laufer
+  Panna młoda zgodna. Pan młody: rozbieżność imion i nazwiska. W obu kopiach
+  ten sam zapis "2-im." (drugie imię). Do rozstrzygnięcia — nie wybierać
+  jednej wersji bez dalszej kontroli.
+
+AKT 58
+  PL: Ludwik Ber Halpern 2-im. / Melania Schützer
+  DE: brak odpowiednika na stronach 430/431.
+  Akt wyróżnia się też podpisem w komórce rejenta ("Dr Landau[?] z Krakowa")
+  i trzema świadkami, w tym dwoma adwokatami z Krakowa.
+
+AKT 59
+  PL: Izaak Lewin / Rachel Halpfeld[?]
+  DE: Schmaje Lewin / Rachel Stau[?]feld
+  Pan młody: PL "Izaak", DE "Schmaje" — rozbieżność imienia. Panna młoda:
+  PL "Halpfeld", DE "Stau[?]feld" — prawdopodobnie to samo nazwisko czytane
+  inaczej. Zgodne: ojciec panny młodej Osias/Ozeasz, matka z domu Bau.
+
+AKT 60
+  PL: Berysz Fisser[?] / Mechamina Traun[?]
+  DE: Berisch Sisser / Nechuma Traun
+  Nazwisko pana młodego: PL "Fisser", DE "Sisser" (F/S). Imię panny młodej:
+  PL "Mechamina", DE "Nechuma". Zgodne: nazwisko Traun, ojciec Nisen, matka
+  z domu Klein (PL "Chaja Rasa", DE "Raje").
+
+DE 60 (poza skanem 40)
+  Marcus Rother / Rysel Heller, córka Josefa Hellera i Ester Leiser.
+  Para nie występuje w aktach 55-60 kopii polskiej — przypuszczalnie akt 61.
+
+================================================================
+DO SPRAWDZENIA
+1. AKT 57 — pan młody: "Alter Abel Kauffman" (PL) czy "Alter Markus Süsskind"
+   (DE)? Sprawdzić przy wyższym zbliżeniu komórki imion w obu kopiach.
+2. AKT 59 — pan młody: "Izaak" (PL) czy "Schmaje" (DE) Lewin?
+3. AKT 59 — nazwisko panny młodej: "Halpfeld" czy "Stau[?]feld"?
+4. AKT 60 — "Fisser" czy "Sisser"; "Mechamina" czy "Nechuma".
+5. Czy kopia niemiecka pomija akt PL 58 (Halpern/Schützer), czy ma go zapisany
+   gdzie indziej? Sprawdzić początek x226 i koniec x225.
+6. Czy DE 60 to istotnie PL 61 — potwierdzić po odczytaniu skanu 41.
