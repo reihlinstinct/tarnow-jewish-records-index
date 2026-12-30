@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/cf1e8392fb3ca1ed88b1aaeddb17b01
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: N, O
 years: 1868-1957
-verification: second pass redone 29.12.2026 (v crops both pages row by row + act-column re-check in aligned bands; 7 rows with corrected act numbers on page 86, plus 2 name corrections on page 86 — Lp. 3, Lp. 5 — 9 rows changed in total)
+verification: second pass redone 29.12.2026 (v crops both pages row by row + act-column re-check in aligned bands; 7 rows with corrected act numbers on page 86, plus 2 name corrections on page 86 — Lp. 3, Lp. 5 — 9 rows changed in total); independent third pass 30.12.2026, columns U/M/Z row by row at 3x with 10-16x single-cell zooms — page 85 Lp. 26-36 all match (U/M at Lp. 26-30, Z at Lp. 31-36); page 86 Lp. 1-20 all match except four cells now corrected: Lp. 3 U 3/1871/A -> 8/1871/A, Lp. 4 U 29/1872/A -> 25/1872/A, Lp. 18 M 5/1908 -> 5/1928, Lp. 20 U 99/1957 -> 89/1957; Lp. 10 U left at 52/1884/B with both readings flagged; Lp. column and names were not re-read cell by cell in this pass
 ---
 
 # Skorowidz alfabetyczny, skan 45, strony 85–86 (folio 78–79)
@@ -53,14 +53,14 @@ Lp. od 1, wpisy z 14.06.1996 (Lp. 1) i 17.06.1996 (Lp. 4). Lp. 1–7 w kolumnie 
 |---|---|---|---|---|---|---|
 | 1 | 14.06.1996 | Ochwet Meier | 5/1868/A | | | |
 | 2 | -"- | Ochwet Mendel | 18/1870/A | | | akt nr. zniszczony |
-| 3 | -"- | Oman Dobra | 3/1871/A | | | |
-| 4 | 17.06.1996 | Ornstein Abraham [?] | 29/1872/A | | | |
+| 3 | -"- | Oman Dobra | 8/1871/A | | | |
+| 4 | 17.06.1996 | Ornstein Abraham [?] | 25/1872/A | | | |
 | 5 | -"- | Ochwet Feiga | 1/1873/A | | | |
 | 6 | -"- | Ochwet Zeujamir Wolf [?] | 10/1876/A | | | |
 | 7 | -"- | Orenstein Marcus | 11/1877/A | | | |
 | 8 | -"- | Orgler Chaim | 25/1882/B | | | |
 | 9 | -"- | Ochwet Spriace | 69/1882/B | | | może być jako FINAUS |
-| 10 | -"- | Orgler Hersch | 52/1884/B | | | |
+| 10 | -"- | Orgler Hersch | 52/1884/B | | | pierwsza cyfra niepewna (52/32) |
 | 11 | -"- | Ochwat Markus | 58/1885/B | | | |
 | 12 | -"- | Ochwet Chaje | 44/1887/B | | | |
 | 13 | -"- | Orgler Bersch | 34/1916/E nad 34/1916/B | | | |
@@ -68,9 +68,9 @@ Lp. od 1, wpisy z 14.06.1996 (Lp. 1) i 17.06.1996 (Lp. 4). Lp. 1–7 w kolumnie 
 | 15 | -"- | Cereret Stanislaw [?] | 5/1918/E nad 5/1918/B | | | |
 | 16 | -"- | Ochwet Jente | | 1/1931 | | |
 | 17 | -"- | Oliver Breindla | | 3/1926 | | |
-| 18 | -"- | Ochwet Arnold | | 5/1908 | | |
+| 18 | -"- | Ochwet Arnold | | 5/1928 | | |
 | 19 | -"- | Ochwet Lifke [?] | | | 10/1932 | |
-| 20 | -"- | Orgler Mats | 99/1957 [?] | | | rok poza zakresem ksiąg 1866–1952 |
+| 20 | -"- | Orgler Mats | 89/1957 [?] | | | rok poza zakresem ksiąg 1866–1952 |
 
 ## Uwagi
 
