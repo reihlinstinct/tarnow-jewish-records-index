@@ -34,5 +34,5 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - Acts 25-30 (`1896_akty25-30-b65f2ca7.txt`) continue 1896 on scan 74, same spread and bilingual form. 105 lines carry an uncertain mark (185 marks in all) and its own list of 23 open checks is at the end.
 - Acts 31-36 (`1896_akty31-36-0ac855db.txt`) continue 1896 on scan 75, same spread and bilingual form. 95 lines carry an uncertain mark (152 marks in all) and its own list of 20 open checks is at the end.
 - Acts 37-42 (`1896_akty37-42-4b453277.txt`) continue 1896 on scan 76, same spread and bilingual form. 82 lines carry an uncertain mark (120 marks in all) and its own list of 22 open checks is at the end.
-- Acts 43-48 (`1896_akty43-48-6337bc38.txt`) continue 1896 on scan 77, same spread and bilingual form. 96 lines carry an uncertain mark (154 marks in all) and its own list of 11 open checks is at the end.
+- Acts 43-48 (`1896_akty43-48-6337bc38.txt`) continue 1896 on scan 77, same spread and bilingual form. 96 lines carry an uncertain mark (154 marks in all) and its own list of 20 open checks is at the end.
 - 103 lines carry an uncertain mark (174 marks in all) and its own list of 24 open checks is at the end of the file.
