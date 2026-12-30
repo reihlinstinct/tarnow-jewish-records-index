@@ -1,0 +1,201 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 34 (p034): LEWA strona = kol. 1–3 (nazwiska) · PRAWA strona = kol. 4–7
+AKTY 19–24 ROKU 1894 (luty–marzec 1894)
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+SPROSTOWANIE WOBEC PLIKU 1894_akty13-18.txt (wersja 2, punkt C14)
+  Tamten plik podawał, że kolumny 4–7 aktów 19–24 leżą na LEWEJ stronie skanu 32
+  (daty 7, 8, 11, 12, 13, 14 marca). To było przypuszczenie z pierwszego przejścia
+  i jest NIEAKTUALNE. Kolumny 4–7 aktów 19–24 są na PRAWEJ stronie skanu 34 (p034),
+  a ich daty to 26, 25, 27 lutego i 8, 8, 11 marca 1894 — zgodnie z kolumną Nr
+  i z kontrolą w kopii niemieckiej. Patrz niżej „POWIĄZANIE STRON”.
+
+POWIĄZANIE STRON — jak dowiedzione, że prawa strona p034 to kolumny 4–7 aktów 19–24
+  (dowód na poziomie wiersza, nie kolejności skanów)
+  1. Numeracja. W kolumnie Nr obu stron widoczne są te same numery 19, 20, 21, 22, 23,
+     24, w tej samej kolejności od góry; żaden numer nie powtarza się ani nie przeskakuje.
+  2. Wiersz 21 — metryka urodzenia. W kolumnie Uwaga wiersza 21 stoi: „Metryka urodzenia
+     … Tom 1 str. 62 poz. 784, wydana przez przełożonego gminy w Trzebini z d. 25/1 1893
+     L. 102”. Jedyny młody w tym zestawie urodzony w Trzebini to Samuel Langer (akt 21,
+     kol. 1–3: „rodem w Trzebini”). Zgadza się osoba, miejscowość i to, że metrykę wydała
+     gmina w Trzebini.
+  3. Wiersz 19 — metryka zgonu pierwszego męża. Uwaga wiersza 19 zawiera „metryka śmierci
+     1-go męża mojego … z d. 23/2 1894” oraz „zaświadczenie … jej ojca z d. 6/2 1894”.
+     Jedyna panna młoda z tego zestawu, która jest wdową po pierwszym mężu i której ojciec
+     żyje, to Chaja Anschel (akt 19, kol. 1–3: „25 l., 4 l. wdowa”).
+  4. Wiersz 20 — metryka z innej gminy. Uwaga wiersza 20: „Metryka urodzenia, małżeńskiego
+     Tom 3 str. 209 wydana przez przełożonego miejscowej Gminy … d. 20/8 1893 L. 203”.
+     Jedyny młody w tym zestawie urodzony poza Tarnowem (Jarosław) to Izaak Herś Hindeberg
+     (akt 20) — akt 20 jest jedynym, przy którym trzeba było sprowadzać metrykę z obcej gminy.
+  5. Kontrola kopią niemiecką (x220, jedn. 5832175, s. 216/418). DE ma te same pary,
+     ale o jeden akt wcześniej (DE 18 = PL 19; DE 24 = PL 25, czyli pierwszy akt
+     następnego zestawu). Zgodność parami:
+       DE 18 (26 II, Pleszna)  = PL 19 Holländer + Anschel
+       DE 19 (25 II, Tarnów)   = PL 20 Hindeberg + Salzsman
+       DE 20 (26 II, Tarnów)   = PL 21 Langer + Wolf
+       DE 21 (8 III)           = PL 22 Rausch + Schlesinger
+       DE 22 (8 III)           = PL 23 Balsam + Liechtinger
+       DE 23 (11 III)          = PL 24 Jakobsohn + Rapaport
+     Kolumna Ort wiersza 19 („26 lutego 1894, Pleszna”) zgadza się w obu kopiach.
+  6. Ciągłość urzędowa. Rejentem w wierszach 19, 21, 22, 23, 24 jest Saul Rapaport,
+     w wierszu 20 Mozes Stiler — nie ma tu sprzeczności z żadnym wierszem kol. 1–3.
+  Uwaga o granicach dowodu: punkty 1–4 wiążą wiersze po osobach i po treści noty,
+  punkt 5 niezależnie potwierdza cały blok w drugiej kopii. Nie opieram tego wiązania
+  na kolejności skanów ani na sąsiedztwie stron.
+
+ŹRÓDŁA
+  kopia polska, kol. 1–3 (PODSTAWA): jedn. 5832176, skan 34 (p034), lewa strona, plik _max:
+    https://photos.szukajwarchiwach.gov.pl/64f83ca4cf5fb19e6739b0e9962261bff11108c70888739dacbb98c0e52f3696_max
+  kopia polska, kol. 4–7 (PODSTAWA): ten sam skan 34 (p034), prawa strona.
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 220 (x220):
+    https://photos.szukajwarchiwach.gov.pl/395760923430942d05b2f0582496b2d3a783d3b1db9c8ecb0d99e83be4575af8_max
+  kopia niemiecka, ostatni wiersz (akt PL 19 = DE 18): skan 219 (x219):
+    https://photos.szukajwarchiwach.gov.pl/fd1b747292497dc3f848146071579fec1d50a8b1b4b46183d9b99404459d5eba_max
+
+────────────────────────────────────────────────────────────────────────────
+AKT 19 — 26 lutego 1894, Pleszna[?] (nazwa miejsca; w DE „Pleszna”)
+
+MŁODY: Aba Holländer, rodem w Kowalowej[?], handlarz, zam. w Jaśle; syn Lejby
+  Holländera i Beily z domu Stamler, w Jaśle; wiek 31, wolny.
+PANNA MŁODA: Chaja Anschel, rodem w Tarnowie; córka Abrahama Anschela[?], kupca
+  i Ruchli z domu Berand[?] (Brand[?], Rand[?]), w Tarnowie; wiek 25, 4 lata wdowa.
+ŚWIADKOWIE: Eias[?] Bromberg[?], handlarz bożniczy[?] w Tarnowie (określenie nieczytelne);
+  Pinkus Lemberger[?], sługa bożniczy.
+REJENT: „Saul Rapaport, Zastępca Rabina w Tarnowie”.
+UWAGA: zaświadczenie ojca panny młodej z 6/2 1894; metryka zgonu jej pierwszego męża —
+  „Tom 3 str. 611/617 poz. 25”, wydana w Jaśle[?] 23/2 1894 „L. 26”.
+DE (x219, wiersz 18): ta sama para; młody „geb. Kowalowa … Jasło, Sohn des Leib Holländer
+  und Beile geb. Stamler in Jasło” — zgodne z PL; panna młoda „Tochter des Abraham Anschel
+  … mit Ruchla Rand[?] in Tarnów”; data 26 Februar, miejsce „Pleszna” — zgodne z PL.
+  W kolumnie miejsca przy tej parze DE podaje też „Kowalowa (Tarnów)” — niejasne, której
+  osoby dotyczy; PL: młody z Kowalowej, panna młoda z Tarnowa.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 20 — 25 lutego 1894, Tarnów
+
+MŁODY: Izaak Herś, 2-gie im. Hindeberg[?], rodem w Jarosławiu, blecharz; syn Sendera
+  Hindeberga[?], haftarza[?] bożniczego i Małki z domu Gottlieb; wiek 23 / 5, wolny.
+PANNA MŁODA: Szyfra Salzsman[?], rodem w Tarnowie; córka Markusa Salzsmana[?] i Feigi
+  z domu Wróbel; wiek 27, wdowa.
+ŚWIADKOWIE: Mozes Lyrschitz[?], sługa bożniczy; Mozes Neugasse, sługa bożniczy.
+REJENT: „Mozes Stiler[?], szkolnik w Tarnowie” (podpis „Mozes Stiler, szkolnik”;
+  ołówkiem „14/II 930[?]”).
+UWAGA: „Metryka urodzenia, małżeńskiego Tom 3 str. 209, wydana przez przełożonego
+  miejscowej Gminy … d. 20/8 1893 L. 203; zaświadczenie urodzenia … 13/8 1893”.
+DE (x220, wiersz 19): „Izaak Herś Hindeberg + Szyfra Salzsman”, 25 Februar, Tarnów —
+  data zgodna z PL.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 21 — 27 lutego 1894, Tarnów
+
+MŁODY: Samuel Langer, rodem w Trzebini, „prywatny[?] zamieszkały”; syn Hirsza Langera,
+  kupca i Sary Estery z domu Reiger; wiek 26, wolny.
+PANNA MŁODA: Towa Wolf, rodem w Tarnowie; córka Chyela[?] Wolfa, kupca i Chawy
+  z domu Blehsar[?]; wiek 21, 1 rok wdowa.
+ŚWIADKOWIE: Mozes Neugasse, sługa bożniczy; Eias[?] Bromberg[?] (przy nim adnotacja
+  „c.k. Sąd okr. L. 13853[?]”).
+REJENT: „Saul Rapaport, Zastępca Rabina w Tarnowie”.
+UWAGA: „Metryka urodzenia … Tom 1 str. 62 poz. 784, wydana przez przełożonego gminy
+  w Trzebini z d. 25/1 1893 L. 102; zaświadczenie ojca zeznającego oraz zaświadczenie
+  magistratu … z d. 4/8 1893”; podpis „Izrael Rausch[?], zastępujący Lejba Bilda[?]”.
+DE (x220, wiersz 20): „Samuel Langer + Towa Wolf”, 26 Februar, Tarnów — DE podaje 26 II,
+  PL 27 II; patrz lista A3.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 22 — 8 marca 1894, Tarnów
+
+MŁODY: Alter Chaim, 2-gie im. Rausch, rodem w Tarnowie, kupiec; syn Peisacha Rausch
+  i Estery z domu Reiger; wiek 24, wolny.
+PANNA MŁODA: Chawa Schlesinger[?], rodem w Tarnowie; córka Isera Wolfa Schlesingera[?],
+  kupca i Trejzy Schlesinger[?]; wiek 21, 10 lat wdowa.
+ŚWIADKOWIE: Jeremias Ungar, szkolnik; Josef Ghett[?], kupiec, „zastępujący Lejba Bilda[?]”.
+REJENT: „Saul Rapaport, Zastępca Rabina w Tarnowie”.
+UWAGA: brak.
+DE (x220, wiersz 21): „Alter Chaim Rausch + Chana Schlesel[?]”, 8 März — data zgodna;
+  forma nazwiska panny młodej w DE krótsza („Schlesel”) niż w PL („Schlesinger”).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 23 — 8 marca 1894, Tarnów
+
+MŁODY: Naftali Herś, 2-gie im. Balsam, rodem w Tarnowie, pomocnik handlowy, zam.
+  w Tarnowie „pod L. 17”[?]; syn Mojżesza Balsama, szklarza[?] i Feigi Resi z domu
+  Kirszenbaum[?] (Kirschner[?]); wiek 25 / 7, wolny.
+PANNA MŁODA: Matla Liechtinger[?], rodem w Tarnowie; córka Majera Liechtingera[?],
+  szynkarza[?] (najemnika[?]) i Estery z domu Fornert[?] (Turner[?]); wiek 26,
+  5 lat wdowa.
+ŚWIADKOWIE: Mozes Neugasse, sługa bożniczy; Mozes Lyrschitz[?], sługa bożniczy.
+REJENT: „Saul Rapaport, Zastępca Rabina w Tarnowie”.
+UWAGA: „Zaświadczenie na podstawie tego aktu, wydane o c.k. Sądzie obwodowym w Tarnowie
+  z d. 21/11 1913 …” (dalszy ciąg nieczytelny).
+DE (x220, wiersz 22): „Naftali Hirsch Balsam + Matla Liechtinger”, 8 März — data zgodna;
+  matka młodego w DE „Feige Rachel” (PL: „Feigi Resi”).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 24 — 11 marca 1894, Tarnów
+
+MŁODY: Salomon Jakobsohn[?], rodem w Tarnowie, kupiec; syn Wolfa Jakobsohna[?], kupca
+  i Sary Blumy z domu Weiler[?] (Weiss[?]), we Lwowie[?]; wiek 29 / 6, wolny.
+PANNA MŁODA: Resza Rapaport, rodem w Tarnowie; córka Izaaka[?] (Izydora[?]) Rapaporta,
+  winiarza[?] i Reizli z domu Daniel; wiek 20, 7 lat wdowa.
+ŚWIADKOWIE: Mozes Neugasse, sługa bożniczy; Mozes Lyrschitz[?], sługa bożniczy.
+REJENT: „Saul Rapaport, Zastępca Rabina w Tarnowie”; ołówkiem „21/III 911[?]”.
+UWAGA: brak.
+DE (x220, wiersz 23): „Salomon Jakobsohn + Resza Rapaport”, 11 März — data zgodna.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. ROZBIEŻNOŚCI PL / DE
+ 1. Akt 19: miejsce urodzenia młodego PL „Kowalowa”[?] — w DE przy tej parze występuje
+    „Kowalowa (Tarnów)”, co nie pasuje do PL (młody z Kowalowej, panna młoda z Tarnowa).
+    Sprawdzić, do której osoby należy miejsce w DE.
+ 2. Akt 19: nazwisko matki panny młodej PL „Berand[?]”, DE „Rand[?]” — do rozstrzygnięcia
+    (możliwe „Brand”).
+ 3. Akt 21: data PL 27 II 1894, DE 26 II 1894 — rozbieżność jednodniowa.
+ 4. Akt 22: nazwisko panny młodej PL „Schlesinger[?]”, DE „Schlesel[?]”; imię PL „Chawa”,
+    DE „Chana”.
+ 5. Akt 23: matka młodego PL „Feiga Resia[?]”, DE „Feige Rachel”.
+ 6. Przesunięcie kopii: dla aktów 19–24 kopia niemiecka (x220) biegnie DOKŁADNIE o jeden
+    akt wcześniej niż polska; akt PL 19 jest ostatnim wierszem skanu x219 (jako DE 18),
+    a DE 24 to już akt PL 25 (Hol? + Somer[?]) — nie należy do tego zestawu.
+
+B. ODCZYT POLSKI
+ 7. Akt 19: miejsce zawarcia „Pleszna”[?] — zapis zgodny w obu kopiach, ale nazwa miejsca
+    wymaga potwierdzenia (w pobliżu Tarnowa?).
+ 8. Akt 19: nazwisko panny młodej „Anschel[?]” (możliwe „Anschil”, „Anschütz”); imię ojca
+    „Abraham”[?]; określenie zawodu ojca („kupca”) niepewne.
+ 9. Akt 19: świadkowie „Eias[?] Bromberg[?]” i „Pinkus Lemberger[?]” — oba nazwiska
+    niepewne; określenie przy Brombergu („handlarz bożniczy”[?]) nieczytelne.
+10. Akt 20: nazwisko młodego „Hindeberg[?]” (2-gie imię „Herś”); zawód ojca „haftarz[?]
+    bożniczy”; zawód młodego „blecharz” pewny.
+11. Akt 20: rejent „Mozes Stiler[?], szkolnik w Tarnowie” — jedyny akt w tym zestawie
+    z rejentem innym niż Saul Rapaport; forma nazwiska niepewna.
+12. Akt 21: „prywatny[?] zamieszkały” — sens nieustalony (może „prywatny” = utrzymujący
+    się z własnych środków); imię ojca panny młodej „Chyel[?]”; nazwisko matki
+    „Blehsar[?]” niepewne.
+13. Akt 22: zawód i określenie ojca panny młodej „Iser Wolf Schlesinger, kupiec” — imiona
+    pewne, nazwisko do potwierdzenia; matka „Trejza”[?].
+14. Akt 23: adres „pod L. 17”[?] — numer pewny, nazwa ulicy nieczytelna; zawód ojca
+    młodego „szklarz[?]”; nazwisko matki „Kirszenbaum[?]” (możliwe „Kirschner”);
+    zawód ojca panny młodej „szynkarz[?]”/„najemnik[?]”; nazwisko matki „Fornert[?]”
+    (możliwe „Turner”).
+15. Akt 24: nazwisko młodego „Jakobsohn[?]” (możliwe „Jakobson”, „Jakobsohn”); miejsce
+    zamieszkania jego rodziców „we Lwowie[?]” — niejasne, bo młody urodzony w Tarnowie;
+    nazwisko matki „Weiler[?]” (możliwe „Weiss”); imię ojca panny młodej „Izaak[?]”
+    (możliwe „Izydor”); jego zawód „winiarz[?]”.
+16. Rejenci: forma imienia Rapaporta pozostaje nieujednolicona — zapis per strona,
+    zgodnie z zasadą przyjętą dla całej serii.
+17. Noty w kolumnie Uwaga (akty 19, 20, 21, 23) odczytane tylko fragmentarycznie;
+    wymagają osobnego przejścia przy większym powiększeniu.
+
+C. BRAKI / NASTĘPNE KROKI
+18. Akty 25–30: kolumny 1–3 do odnalezienia i zweryfikowania; kolumny 4–7 prawdopodobnie
+    na skanie 35 (do potwierdzenia tą samą metodą — dowód na poziomie wiersza, nie
+    kolejności skanów). Wstępny odczyt skanu 35 wskazywał siedem dat na sześć aktów
+    (16, 20, 25, 27 II oraz 3, 8, 11 III) — do rozstrzygnięcia.
+19. Lewa strona skanu 32 (kolumny 4–7 z datami marcowymi 7, 8, 11, 12, 13, 14 III)
+    należy do zestawu aktów, którego jeszcze nie zidentyfikowano — nie przypisywać
+    jej do aktów 19–24.
+20. Data ślubu aktu 6 (Bawon + Mendel) — nadal nieznana (patrz 1894_akty1-6.txt).
+21. Akt 104 roku 1893 — data, świadkowie i rejent nadal nieodnalezione
+    (patrz 1893_akty103-104.txt).
