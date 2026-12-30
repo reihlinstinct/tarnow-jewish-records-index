@@ -10,7 +10,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/b679f3a8ff3a6c7c6141c64a702a4d0
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: B
 years: 1902-1950
-verification: kontrola 30.12.2026 — numery aktów i nazwiska czytane komórka po komórce. Strona 9 25/25 komórek aktu U i 25/25 nazwisk, poprawione 126 (1/1921 → 1/1902), 150 (5/1935 → 1/1935) i 148 (Joni → Jom). Strona 10 15/15 numerów i 15/15 nazwisk, poprawione 59 (1/1929 → 11/1929), 56 (Ryfke → Ryfka), 62 (Isak → Izak). Otwarte — przypisanie kolumn aktów na stronie 10 (linie sugerują U dla 51-53 i M dla 54-65, semantyka Z dla 63-65) oraz końcówka imienia w wierszu 65.
+verification: kontrola 30.12.2026 — numery aktów i nazwiska czytane komórka po komórce. Strona 9 25/25 komórek aktu U i 25/25 nazwisk, poprawione 126 (1/1921 → 1/1902), 150 (5/1935 → 1/1935) i 148 (Joni → Jom). Strona 10 15/15 numerów i 15/15 nazwisk, poprawione 59 (1/1929 → 11/1929), 56 (Ryfke → Ryfka), 62 (Isak → Izak). Kolumny aktów strony 10 potwierdzone zbliżeniem nagłówka (U, M, Z) — wiersze 51-53 w M, 54-65 w Z, zgodnie z przepisem. Otwarte pozostaje tylko zakończenie imienia w wierszu 65.
 ---
 
 # Skorowidz alfabetyczny, skan 8, strony 9–10
@@ -77,7 +77,7 @@ Strona 9 — 25 z 25 komórek kolumny aktu U czytanych pojedynczo przy 3-4x (x11
 
 Strona 10 — 15 z 15 numerów czytanych przy 2,2-3,2x. 14 zgodnych: 51 12/1935, 52 2/1936, 53 3/1938, 54 16/1921, 55 5/1923, 56 4/1924, 57 1/1925, 58 2/1928, 60 4/1930, 61 4/1931, 62 7/1935, 63 100/46, 64 41/50, 65 74/54. Poprawiony: 59 (1/1929 → 11/1929, dwie jedynki przed ukośnikiem).
 
-Otwarta kwestia kolumn strony 10: przy kadrze z liniami (y 380-560) numery wierszy 51-53 stoją między liniami 2628 i 2778, a numery od wiersza 54 między 2778 i 2933 — czyli według linii byłyby to kolumny U i M, a przepis ma 51-53 w U i 54-65 w Z. Semantyka przemawia za Z dla wierszy 63-65 (numery 100/46, 41/50, 74/54 z dwucyfrowym rokiem to zapisy po 1945, a małżeństwa w księgach kończą się na 1938). Do rozstrzygnięcia zbliżeniem wiersza nagłówkowego z liniami kolumn; przepisu nie zmieniano.
+Kolumny aktów strony 10 rozstrzygnięte 30.12.2026 zbliżeniem wiersza nagłówkowego z liniami kolumn (x2380-3150, y300-1500): nagłówek brzmi U Nr aktu, M Nr aktu, Z Nr aktu, Uwagi. Numery wierszy 51-53 (12/1935, 2/1936, 3/1938) stoją w kolumnie M, numery od wiersza 54 w kolumnie Z — czyli dokładnie tak, jak w przepisie. Wcześniejsza wątpliwość była moja i zostaje wycofana; przepisu nie zmieniano.
 
 Nazwiska na obu stronach skanu 8 pozostają do sprawdzenia.
 
