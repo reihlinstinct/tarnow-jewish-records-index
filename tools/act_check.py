@@ -24,7 +24,8 @@ shape invariants every act page must keep:
    for a retrospective act with an uncertain prefix and readable digits,
    the scan-qualified file name, frontmatter and rubric must agree;
 4. every table row has at least two cells ('||' inside a cell is the
-   sub-entry separator, not a column break);
+   sub-entry separator, not a column break) and ends with its closing pipe,
+   so a row cannot run on into the next line unnoticed;
 5. an act identity has only one canonical file per unit; a duplicate
    printed act number can have multiple labelled tables in that file.
    The documented /40 pair of literal 39s uses distinct scan-row identities.
@@ -302,6 +303,8 @@ def check_file(path, root):
     for lineno, line in enumerate(text.splitlines(), 1):
         if not line.startswith('|') or HEADER.match(line) or SEPARATOR.match(line):
             continue
+        if not line.rstrip().endswith('|'):
+            problems.append(f'{rel}:{lineno}: table row has no closing pipe')
         cells = [c.strip() for c in SINGLE_PIPE.split(line.strip().strip('|'))]
         if len(cells) < 2:
             problems.append(f'{rel}:{lineno}: table row has {len(cells)} cell(s), expected at least 2')
