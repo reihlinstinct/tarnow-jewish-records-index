@@ -27,8 +27,11 @@ jobs:
             if "$@"; then
               results="${results}- ${name}: pass"$'\n'
             else
-              results="${results}- ${name}: FAIL"$'\n'
-              status=1
+              rc=$?
+              results="${results}- ${name}: FAIL (exit ${rc})"$'\n'
+              if [ "$status" -eq 0 ]; then
+                status=$rc
+              fi
             fi
           }
           run_check "PII scan" python3 tools/pii_scan.py
@@ -38,11 +41,10 @@ jobs:
           run_check "Unit tests" python3 -m unittest discover -s tests
           {
             echo "### PII scan and tests"
-            echo "Scanned tracked text files for emails, phones, ID-like numbers and tokens; checked the repository root carries no XML files; checked transcription rows carry no English glosses; checked act-page structure (frontmatter identity, act-number agreement, Nr aktu row, table shape); ran unit tests."
-            echo
-            echo "Every check above runs even when an earlier one fails, so one run reports all of them; the job still fails if any check failed."
+            echo "Covers personal-data patterns in tracked text files, the repository root layout, English glosses in transcription rows, act-page structure, and the unit tests. The job fails when any check fails; the list below says which."
             echo
             echo "$results"
+            echo "Every check runs even when an earlier one fails, so one run reports all of them."
           } >> "$GITHUB_STEP_SUMMARY"
           exit "$status"
   signed-commits:
