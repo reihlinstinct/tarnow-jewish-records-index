@@ -74,7 +74,7 @@ Skany krótkie idą znacznie szybciej: skan 70 ma trzy wpisy i zajął kilka min
 Co z tego wynika dla dalszej pracy:
 
 - **Weryfikacja skanów 020–043** (24 skany, 1023 wiersze): wykonana 30 XII. Blok domknięty; w plikach zostały tylko pojedyncze komórki oznaczone jako niepewne, każda z własną listą do sprawdzenia.
-- **Odczyt kolumny L.p. w skanach 062–068**: kilka godzin.
+- **Odczyt kolumny L.p. w skanach 062–068**: wykonany 30 XII i **zakończony wynikiem negatywnym**. Kolumna leży pod zgięciem karty; na 25 kadrach 6× na skan (jeden na wiersz) widać tylko prawe fragmenty cyfr — jednostki — a cyfry dziesiątek są ucięte. Numeracja tych siedmiu stron prawych pozostaje przyjęta jako ciąg rosnący, nie odczytana; każdy plik tak to opisuje. Rozstrzygnąć to może inny obraz tych stron (kopia archiwum bez cienia zgięcia) albo sprawdzenie w oryginale, nie lepszy odczyt tych skanów.
 - **Roczniki spoza zespołu** (urodzenia 1890–1925, zgony 1937–1959, małżeństwa 1937–1938): to nie skanowanie, lecz zamówienie kopii z USC i Archiwum Państwowego w Przemyślu. Czas zależy od archiwów, nie od nas.
 
 ## Stan weryfikacji
