@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/37ae2693aa89a54b09035d0fdbdb37b
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: K, L
 years: 1866-1950
-verification: komórka po komórce, 30.12.2026 — 15 poprawek w 11 wierszach (str. 71 — Lp. 381, 390, 391; str. 72 — Lp. 1, 4, 6, 11, 12, 13, 14, 17)
+verification: komórka po komórce, 30.12.2026 — 15 poprawek w 11 wierszach (str. 71 — Lp. 381, 390, 391; str. 72 — Lp. 1, 4, 6, 11, 12, 13, 14, 17) Czwarty przebieg 30.12.2026 (kontrola spójności wewnętrznej indeksu): Lp. 388, kolumna U — rok poprawiony 1931 -> 1951, numer 332 -> 2[?]32, odczyt na kadrach 6x i 10x z porównaniem kształtu cyfr w tym samym numerze.
 ---
 
 # Skorowidz alfabetyczny, skan 38, strony 71–72 (folio 64–65)
@@ -39,7 +39,7 @@ Wpisy z 26.06.1996. Numery aktów w kolumnie Z (zgony), z wyjątkiem Lp. 388.
 | 385 | -"- | Kalber Berl | | | 1/1936 | |
 | 386 | -"- | Keller Ryfka | | | 9/1936 | |
 | 387 | -"- | Kratzer Hersch | | | 21/1936 | |
-| 388 | -"- | Kolber Józef | 332/1931 | | | numer w kolumnie U, między wierszami zgonów |
+| 388 | -"- | Kolber Józef | 2[?]32/1951 | | | numer w kolumnie U, między wierszami zgonów; rok 1951, nie 1931 |
 | 389 | -"- | Kolber Helena | | | 88/1946 | |
 | 390 | -"- | Kolber Irena | | | 40/1949 | |
 | 391 | -"- | Kolber Berl | | | 41/1949 | |
@@ -106,6 +106,7 @@ Numeracja Lp. zaczyna się od nowa. Wpisy z 14.06.1996 (od Lp. 18: 17.06.1996). 
 - Lp. 13: nazwisko „Landzman” (w pliku „Landman”) — między „d” i „m” stoi małe „z”.
 - Lp. 14: nazwisko „Luxenberg” (w pliku „Laxenberg”); imię „Liosta” (w pliku „Licta”) — po „Li” zamknięte „o”, potem „s-t-a”.
 - Lp. 17: imię „Chaime” (w pliku „Chaim”) — na końcu „e”.
-- Potwierdzone bez zmian: str. 71 Lp. 376–380, 382–389, 392, 393 (w tym Lp. 388 z numerem 332/1931 w kolumnie U); str. 72 Lp. 2, 3, 5, 7–10, 15, 16, 18–25.
+- Potwierdzone bez zmian: str. 71 Lp. 376–380, 382–389, 392, 393 (w tym Lp. 388 — numer w kolumnie U, rok poprawiony 30.12.2026 na 1951); str. 72 Lp. 2, 3, 5, 7–10, 15, 16, 18–25.
 - Lp. 383, 385, 388–391: druga litera nazwiska czytana wielokrotnie w powiększeniu 6–12×; raz wygląda jak „a” (jak w „Sara”, Lp. 22), raz jak zamknięte „o” (jak w „Lorber”, Lp. 8). Odczyt niejednoznaczny — w pliku został zapis z pierwszego przejścia.
 - Każdy wiersz czytany z powiększenia obejmującego Lp., nazwisko i numer aktu w jednym kadrze. Uwaga metodyczna: na str. 71 wiersz Lp. 376 leży o jeden takt pod górną linią tabeli (pierwszy takt to nagłówek), więc pasy liczone od linii nagłówka przesuwają odczyt o jeden wiersz.
+- Lp. 388 (str. 71, kolumna U): numer aktu czytany ponownie 30.12.2026 na kadrach 6× i 10× (komórka leży między wierszami zgonów i jest zapisana drobniej niż sąsiednie). Rok to **1951**, nie 1931: trzecia cyfra ma otwartą górę i dolny łuk, inaczej niż „3” w tym samym numerze, a po „9” stoi „5”, nie „3”. Numer czytany „232”; pierwsza cyfra waha się między „2” (pętla i pozioma podstawa) a „3” — zostawiona z [?] jako 2[?]32. Wcześniejszy zapis „332/1931” pochodził z pierwszego przejścia i nie był nigdy potwierdzony na powiększeniu.
