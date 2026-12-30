@@ -1,6 +1,6 @@
 # 1896 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1896 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-18 transcribed.
+Working drafts of the Tarnów 1896 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-24 transcribed.
 
 1896 is its own year section and its own folder, for the same reason as the years before it: the register numbers each year from act 1, so mixing years in one folder would make the act numbers ambiguous. The 1892 drafts are in `_drafts/1892-marriages/`, 1893 in `_drafts/1893-marriages/` (ends at act 104), 1894 in `_drafts/1894-marriages/` (ends at act 110) and 1895 in `_drafts/1895-marriages/` (ends at act 114). Scan 70 opens this year at act 1.
 
@@ -15,6 +15,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1896_akty1-6-f7c5ef0d.txt` | 1–6 (first draft, scan 70; the scan opens the year) |
 | `1896_akty7-12-25d4364f.txt` | 7–12 (first draft, scan 71) |
 | `1896_akty13-18-5ee9f1f7.txt` | 13–18 (first draft, scan 72; February 1896) |
+| `1896_akty19-24-10f8c037.txt` | 19–24 (first draft, scan 73) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here. Where two deliveries cover the same acts, both are kept and the newer one is the current reading.
 
@@ -25,4 +26,5 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - The German control for 1896 is not done yet; the batch says to pair by names rather than numbers.
 - Acts 7-12 (`1896_akty7-12-25d4364f.txt`) continue 1896 on scan 71, same spread and same bilingual form, and are dated in January 1896 — acts 8-11 all on 21 January, with act 12 on 24 January. 96 lines carry an uncertain mark (174 marks in all) and its own list of 23 open checks is at the end.
 - Acts 13-18 (`1896_akty13-18-5ee9f1f7.txt`) continue 1896 on scan 72, same spread and bilingual form, dated February 1896 with acts 17 and 18 both on 18 February. 104 lines carry an uncertain mark (210 marks in all) and its own list of 23 open checks is at the end.
+- Acts 19-24 (`1896_akty19-24-10f8c037.txt`) continue 1896 on scan 73, same spread and bilingual form. 101 lines carry an uncertain mark (167 marks in all) and its own list of 21 open checks is at the end.
 - 103 lines carry an uncertain mark (174 marks in all) and its own list of 24 open checks is at the end of the file.
