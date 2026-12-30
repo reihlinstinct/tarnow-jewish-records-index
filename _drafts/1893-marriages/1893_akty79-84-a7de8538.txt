@@ -1,0 +1,192 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 26 (p026) — AKTY 79–84 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 26 (p026), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/a85f50a875cc412a7232fa159870eb5d569c76731c94f7fa59d2c06028599b47_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 212 (x212), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/43ceb9e8dfdb048d187b93a7fa4a7734bf4f29c24c198b9372bb4ea529fffae0_max
+
+NUMERACJA I UKŁAD STRONY
+  Kolumna 1 kopii PL czyta się 79, 80, 81, 82, 83, 84; kolumna „Post Nro” kopii DE
+  czyta się tak samo — sześć wierszy, bez przerwy w numeracji.
+  Daty: 27 września, 4, 5, 8, 11 i 13 października 1893. Październik zaczyna się od aktu 80.
+  Wszystkie akty zawarte w Tarnowie.
+  Pasma wierszy p026 (PL): 557–937, 937–1319, 1319–1698, 1698–2080, 2080–2462, 2462–2845.
+  Siatka pionowa lewej strony: 194 | 670 | 780 | 943 | 1371 | 1481 | 1644 | 1757 (ryza).
+  Prawa strona: 1817 | 2277 | 2956 | 3375 | krawędź. Kolumna świadków kopii PL leży
+  ok. 2615–2965 (nazwiska wpisane dużą ręką + podpis), kolumna Uwaga ok. 2965–3375.
+  UWAGA O GEOMETRII: kolumna wieku 670–780 zawiera DWIE liczby (lata i miesiące).
+  Kopia DE x212 (3500x2948), pasma wierszy: 404–770, 770–1176, 1176–1554, 1554–1940,
+  1940–2291, 2291–2699; siatka pionowa: 671 | 1094 | 1242 | 1681 | 1748 | 2327 | 2707 | 3024.
+  Ręka ta sama; kopia DE jest wyraźniejsza i rozstrzyga litery kopii PL.
+
+REJENT
+  Dla tej partii podpisu rejenta NIE odczytano — kolumna rejenta na p026 nie została
+  jeszcze zlokalizowana (na p025 podpis „Saul Rapaport, Zastępca Rabina w Tarnowie”
+  w każdym akcie). Do drugiego przejścia; sprawa imienia rejenta pozostaje otwarta
+  (Jakub/Jakob — Josef — Saul), nie ujednolica się.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 79 — 27 września 1893, Tarnów
+
+MŁODY: Izak Szaja Meyerhof (DE: Isak Schaje Meyerhof), ur. w Dąbrowie, wyrobnik
+  (DE: bez zawodu), zam. w Tarnowie pod L. 577/165 kaucyjne[?]; syn Abrahama Meyerhofa,
+  handlarza zbożem (DE: Getreidehändler), i Racheli z domu Scharfstein, w Tarnowie;
+  wiek 48 / 11[?], wolny.
+PANNA MŁODA: Szewa Perl Korn (PL i DE zgodnie), rodem w Tarnowie; córka Matesa[?] Korna,
+  kuśnierza (DE: Kürschner), i Sary Laubenbacht[?] (DE: „Sara Laubenbacht[?]”), w Tarnowie;
+  wiek 46, wolna.
+ŚWIADKOWIE: Józef Jassy, [zawód niepewny: PL „garbarz[?]”, DE „Lehrer”] w Tarnowie;
+  Chaim Leib Band, szynkarz w Tarnowie (DE: Restaurator). Kolejność PL i DE ta sama.
+UWAGA (kol. 7): wpis jest — odczyt fragmentaryczny: „… z d. 1844, … akt 91 …, …
+  Dąbrowy[?] d. 19/9/1893 L. 153”. Do drugiego przejścia (całość).
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 80 — 4 października 1893, Tarnów
+
+MŁODY: Abraham Spiegel, ur. w Tarnowie, agent handlowy[?], zam. w Tarnowie pod L. 101
+  kaucyjne[?]; syn Lejla[?] Spiegla (DE: „Leil Spiegel”) i Nechy Tisch[?], w Tarnowie;
+  wiek 53 / 10, wolny.
+PANNA MŁODA: Cyrel Kleinhändler, rodem w Tarnowie; córka Hersza Kleinhändlera, kupca
+  zbożowego (DE: Getreidehändler), i Maryem Blume Leiser[?] (PL: „Maryem Blume
+  Kleinhändler[?] Leiser[?]”), w Tarnowie; wiek 52, wolna.
+  UWAGA: ci sami rodzice co młodego w akcie 76 (Ejzyk Kleinhändler) — prawdopodobnie
+  rodzeństwo; do potwierdzenia w drugim przejściu.
+ŚWIADKOWIE: Chaim Leib Band, szynkarz w Tarnowie (DE: Restaurator); Aszer Ber
+  Wallerstein[?], kupiec (DE: „Ascher Ber Wallerstein, Kaufmann”). UWAGA: kopia DE podaje
+  ich w odwrotnej kolejności (Wallerstein pierwszy).
+UWAGA (kol. 7): brak (komórka pusta w PL).
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 81 — 5 października 1893, Tarnów
+
+MŁODY: Izak Freis (PL „Izak Freis”; DE niepewne: „Kreis/Treis”), ur. w Krzyżu[?] (wieś),
+  zam. w Tarnowie pod L. 176 „Rzeźnickie[?]”; syn Dawida Freisa, rzeźnika (DE: Fleischer),
+  i Chany Schindel, w Krzyżu[?]; wiek 32 / 6, wolny.
+PANNA MŁODA: Scheindel Buchholz, rodem w Tarnowie; córka Abrahama Buchholza, szynkarza
+  (DE: Schenker), i Frejdy Buchholz[?], w Tarnowie pod L. 176 „Rzeźnickie[?]”;
+  wiek 32 / 7, wolna.
+  UWAGA: rodzice panny młodej pod tym samym adresem co młody (L. 176) — do sprawdzenia.
+ŚWIADKOWIE: Efraim Schindler, pisarz Tory w Tarnowie (DE niepewne: „Efraim Sehin[?],
+  Oekonom[?]”); Dawid Hollman, dzierżawca młyna[?] w Tarnowie (DE niepewne).
+  Kolejność PL i DE ta sama.
+UWAGA (kol. 7): brak (komórka pusta w PL).
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 82 — 8 października 1893, Tarnów
+
+MŁODY: Izyja Brodman (DE: Ichyja Brodman), ur. w Wiśniczu, zam. w Tarnowie pod L. 24
+  „Ślubna[?]”; syn Josefa[?] Brodmana (DE: Josel) i Hudli Wiener[?]; wiek 37, wolny.
+PANNA MŁODA: Liebe Dintenfass, rodem w Tarnowie; córka Naftalego Dintenfassa, kupca[?]
+  (PL zawód niepewny, DE: Getreidehändler) i Hindy z domu Leichter[?], w Tarnowie;
+  wiek 31, wolna.
+ŚWIADKOWIE: Marek Dawid Blumenkranz, kupiec towarów norymberskich[?] (DE:
+  „Nürnbergerwaaren-Händler”), handlujący w Tarnowie; Lipa Gutwirth, handlarz[?]
+  (DE: „Hausierer[?]”) w Tarnowie. Kolejność PL i DE ta sama.
+UWAGA (kol. 7): do sprawdzenia w drugim przejściu.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 83 — 11 października 1893, Tarnów
+
+MŁODY: Abraham Berkowicz, ur. w Podgórzu[?] (PL „Padau[?]”), zam. w Tarnowie pod L. 118
+  „Grabów[?]”; syn Natana Berkowicza, pisarza[?] (DE: „Schreiber[?]”), i Maryi
+  Berkowicz[?]; wiek 51, wolny.
+PANNA MŁODA: Rachela Pölanczer, rodem w MIELCU (nie w Tarnowie); córka Abrahama
+  Pölanczera, rzeźnika (DE: Fleischer), i Cypli[?] z domu Leidner[?], w Mielcu;
+  wiek 46, wolna.
+ŚWIADKOWIE: Natan Feuerstein, krawiec[?] (PL „sznajder[?]”; DE: „Schneidermeister,
+  Händler”) w Tarnowie; Pinkas Unterberger, sługa bożniczy w Tarnowie. Kolejność PL i DE
+  ta sama.
+UWAGA (kol. 7): do sprawdzenia w drugim przejściu.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 84 — 13 października 1893, Tarnów
+
+MŁODY: Dawid Götler (PL: „Dawid Götzler”), ur. w Rymanowie, zam. w Jaśle; syn Markusa
+  Götlera, handlarza żelazem (DE: Eisenhändler), i Frejdy Wald, w Jaśle; wiek 29 / 6, wolny.
+PANNA MŁODA: Fradel Löwi, urodzona w Tarnowie; córka Izaaka[?] Löwi, oberżysty[?]
+  (kopia DE zawodu nie podaje) i Jachety z domu Schreiber, w Tarnowie; wiek 18 / 11, wolna.
+ŚWIADKOWIE: Mendel Müller, sługa bożniczy[?] w Tarnowie (DE: „…händler[?]”); Eliasz
+  Brandsdorfer, kantor bożniczy w Tarnowie (DE: „Eile[?] Brandstädter, Cantor”). UWAGA:
+  kopia DE podaje ich w odwrotnej kolejności (Brandsdorfer pierwszy).
+UWAGA (kol. 7): do sprawdzenia w drugim przejściu.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (numeracja ciągła w obrębie partii)
+
+A. AKT 79
+ 1. Zawód świadka Józefa Jassy'ego: PL czyta się „garbarz[?]”, DE „Lehrer” (nauczyciel) —
+    sprzeczność do rozstrzygnięcia (możliwe, że PL to „nauczyciel”).
+ 2. Kol. 7 — całość wpisu (fragmenty: „z d. 1844”, „akt 91”, „Dąbrowy[?] d. 19/9/1893
+    L. 153”). Do 5x, obie kopie.
+ 3. Imię ojca panny młodej „Mates[?]” (DE „Mates”) — do potwierdzenia.
+ 4. Nazwisko matki panny młodej „Laubenbacht[?]” — obie kopie niepewne.
+ 5. Wiek młodego „48 / 11[?]” — druga liczba (miesiące) do potwierdzenia.
+ 6. Adres młodego „pod L. 577/165 kaucyjne[?]” — dwa numery i nazwa części miasta do 7x.
+
+B. AKT 80
+ 7. Imię ojca młodego: DE „Leil”, PL nieczytelne — możliwe „Leib”.
+ 8. Matka panny młodej: PL „Maryem Blume Kleinhändler[?] Leiser[?]”, DE „Margem[?] Blume
+    Leiser” — dwie formy, do 5x; por. akt 76 (te same osoby).
+ 9. Pokrewieństwo z aktem 76 (Ejzyk Kleinhändler) — potwierdzić tożsamość rodziców.
+10. Zawód młodego „agent handlowy[?]” — do 7x.
+11. Kolejność świadków: PL Band, Wallerstein; DE odwrotnie.
+12. Forma nazwiska: PL „Wallerstein[?]”, DE „Wallerstein”; por. akt 75 („Waler/Wallerstein”).
+
+C. AKT 81
+13. Nazwisko młodego: PL „Freis”, DE czyta się niepewnie („Kreis/Treis”) — do 5x w DE.
+14. Nazwa wsi urodzenia młodego „Krzyż[?]” — do 7x w obu kopiach.
+15. Nazwa części Tarnowa przy L. 176: „Rzeźnickie[?]” — do 7x; ten sam adres u rodziców
+    panny młodej, do sprawdzenia czy nie przesunięcie wpisu.
+16. Zawód drugiego świadka (Hollman): PL „dzierżawca młyna[?]”, DE nieczytelne.
+17. Zawód pierwszego świadka (Schindler): PL „pisarz Tory”, DE niepewne („Sehin[?]”).
+18. Nazwisko matki panny młodej „Buchholz[?]” — może „z domu Buchholz” (to samo nazwisko
+    co ojca); do 7x.
+
+D. AKT 82
+19. Imię młodego: PL „Izyja”, DE „Ichyja” — dwie formy, nie ujednolicać bez decyzji.
+20. Imię ojca młodego: PL „Josef[?]”, DE „Josel”.
+21. Nazwisko matki młodego „Wiener[?]” — do 7x.
+22. Zawód ojca panny młodej: PL niepewny (wyraz po nazwisku), DE „Getreidehändler” — do 5x.
+23. Nazwisko matki panny młodej „Leichter[?]” — do 7x.
+24. Zawód pierwszego świadka: PL „towarów norymberskich[?]”, DE „Nürnbergerwaaren” —
+    zgodne co do sensu, litera do potwierdzenia.
+25. Imię drugiego świadka: PL „Lipa”, DE „Liepe[?]” — dwie formy.
+
+E. AKT 83
+26. Miejsce urodzenia młodego: PL „Padau[?]” — możliwe Podgórze; do 7x.
+27. Nazwa części Tarnowa przy L. 118: „Grabów[?]” — do 7x.
+28. Zawód ojca młodego: PL „pisarz[?]”, DE „Schreiber[?]” — do 5x.
+29. Matka młodego „Marya Berkowicz[?]” — imię i nazwisko do 7x (może inne nazwisko).
+30. Imię matki panny młodej: PL „Cypla[?]”, DE „Cyl” — dwie formy.
+31. Nazwisko matki panny młodej „Leidner[?]” — do 7x.
+32. Zawód pierwszego świadka (Feuerstein): PL „sznajder[?]”, DE „Schneidermeister,
+    Händler” — dwie informacje, do 5x.
+33. MIEJSCE: panna młoda i jej rodzice w Mielcu, nie w Tarnowie — poprawka wobec
+    wstępnego odczytu; potwierdzić w DE.
+
+F. AKT 84
+34. Nazwisko młodego: PL „Götzler”, DE „Götler” — dwie formy, nie ujednolicać.
+35. Zawód ojca panny młodej „oberżysta[?]” (DE zawodu nie podaje) — do 7x.
+36. Imię ojca panny młodej: PL „Izaak[?]”, DE „Isak”.
+37. Zawód pierwszego świadka (Müller): PL „sługa bożniczy[?]”, DE nieczytelne — do 5x.
+38. Imię drugiego świadka: PL „Eliasz”, DE „Eile[?]” — dwie formy.
+39. Kolejność świadków: PL Müller, Brandsdorfer; DE odwrotnie.
+
+G. WSPÓLNE
+40. Rejent: podpis nie odczytany dla aktów 79–84 (kolumna rejenta na p026 do zlokalizowania).
+41. Kol. 7: akt 79 — wpis (fragmentaryczny), akty 80 i 81 — puste; akty 82–84 — do
+    sprawdzenia; kopia DE „Anmerkung” nie odczytana dla tej partii.
+42. Wiek: kolumna 670–780 zawiera dwie liczby (lata / miesiące); druga liczba odczytana
+    tylko tam, gdzie jest wyraźna (79: 11[?], 80: 10, 81: 6 i 7, 84: 6 i 11).
+43. Akt 79: wiek panny młodej „46” (poprawka wobec wstępnego odczytu „16”).
+44. Ołówkiem: brak wpisów w całej partii (do potwierdzenia po odczycie DE).
