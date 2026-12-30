@@ -70,10 +70,10 @@ Skany krótkie idą znacznie szybciej: skan 70 ma trzy wpisy i zajął kilka min
 
 Co z tego wynika dla dalszej pracy:
 
-- **Weryfikacja skanów 009–043** (35 skanów, około 2000 wierszy, dziś oznaczone jako niezweryfikowane): około 10 godzin pracy przy tym samym standardzie, blok literowy po bloku literowym.
+- **Weryfikacja skanów 014–043** (30 skanów, około 1800 wierszy, dziś oznaczone jako niezweryfikowane): około 9 godzin pracy przy tym samym standardzie, blok literowy po bloku literowym.
 - **Odczyt kolumny L.p. w skanach 062–068**: kilka godzin.
 - **Roczniki spoza zespołu** (urodzenia 1890–1925, zgony 1937–1959, małżeństwa 1937–1938): to nie skanowanie, lecz zamówienie kopii z USC i Archiwum Państwowego w Przemyślu. Czas zależy od archiwów, nie od nas.
 
 ## Stan weryfikacji
 
-Każdy plik odpisu ma w nagłówku linię `verification:` z opisem przebiegów. Skany 004–008 są już po kontroli komórka po komórce (30 XII); skan 004 to strona objaśnień archiwum, nie tabela wpisów, ale i on przeszedł kontrolę. Skany 009–043 są oznaczone jako niezweryfikowane i w nagłówku każdego z nich jest napisane, na czym stał odczyt: 009–038 mają tylko jeden przebieg na pasmach, bez drugiego odczytu i bez wycinków pojedynczych komórek, a 039–043 tylko drugi przebieg na montażach, też bez wycinków pojedynczych komórek. Od skanu 044 wzwyż każdy plik ma udokumentowany drugi przebieg komórkowy.
+Każdy plik odpisu ma w nagłówku linię `verification:` z opisem przebiegów. Skany 004–013 są już po kontroli komórka po komórce (30 XII); skan 004 to strona objaśnień archiwum, nie tabela wpisów, ale i on przeszedł kontrolę. Skany 014–043 są oznaczone jako niezweryfikowane i w nagłówku każdego z nich jest napisane, na czym stał odczyt: 014–038 mają tylko jeden przebieg na pasmach, bez drugiego odczytu i bez wycinków pojedynczych komórek, a 039–043 tylko drugi przebieg na montażach, też bez wycinków pojedynczych komórek. Od skanu 044 wzwyż każdy plik ma udokumentowany drugi przebieg komórkowy.
