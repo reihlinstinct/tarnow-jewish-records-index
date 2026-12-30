@@ -1,0 +1,111 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 30 (p030, lewa strona) — AKTY 103–104 ROKU 1893 — DOPISANE PO ZAMKNIĘCIU 99–102
+WERSJA 1 (30 XII) — pierwszy odczyt; odczyt roboczy.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+POPRAWKA DO WCZEŚNIEJSZYCH RAPORTÓW
+  Rok 1893 NIE kończy się na akcie 102. Ostatnia strona rejestru 1893 (lewa strona skanu
+  30) zawiera jeszcze akty 103 i 104. Kopia niemiecka potwierdza akt 103 (data 31 grudnia
+  1893) i na nim się kończy; aktu 104 w kopii niemieckiej na stronie 1893 nie ma.
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 30 (p030), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/b6fd1107bc3d90141f95518faa42ac1fa3b8f962c983f5c541f9660eadc2cf04_max
+  kopia polska, strona z kolumnami 4–7 (Zapowiedzi/Ślub/Uwaga) dla aktu 103: skan 31 (p031):
+    https://photos.szukajwarchiwach.gov.pl/e88df10134b7be2b34c67704d20afed1d77ff47362d38c07f31843db5551594e_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 216 (x216), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/ab84d043a11232f0f7876e2f9ee984a0ec9044c112ef6317f027d5ed328dfc9e_max
+
+UKŁAD SKANU p030 — DWIE STRONY, DWIE RÓŻNE KSIĘGI
+  LEWA strona: ostatnia strona rejestru 1893 (formularz niemiecki, kolumny 1–3),
+  akty 103 i 104.
+  PRAWA strona: pierwsza strona rejestru 1894 (formularz polsko-niemiecki),
+  akty 1–6 — do zrobienia osobno.
+  Kolumny 4–7 (data ślubu, rejent, świadkowie, Uwaga) dla aktu 103 są na skanie 31
+  (lewa strona); dla aktu 104 — nie odnalezione na razie (patrz lista).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 103 — 31 grudnia 1893, Tarnów; nr DE 103 (ostatni akt 1893 w kopii DE)
+
+MŁODY: Samuel[?] Juda[?] (2-go imienia) Schorr[?], rodem w Rzeszowie, prowadzący[?]
+  nauczycielstwo[?] („prowadził nauczycielstwo[?]”), zam. w Rzeszowie; syn Chaima[?]
+  Schorra[?], nauczyciela[?] i Sary[?] z domu Hammersfeld[?], w Rzeszowie; wiek 26 / 1,
+  wolny. (DE: „Samuel Josua[?] Schorr, geb. in Rzeszów, Sohn des Chaim Schorr und Sara
+  Hammersfeld, Rzeszów” — zgodne.)
+PANNA MŁODA: Edel[?] Panzeranz[?], rodem w Tarnowie; córka Abrahama[?] Panzeranza[?],
+  nauczyciela[?] i Ruchli[?] z domu Neud[?] (nazwisko matki nieczytelne), w Tarnowie
+  pod Nr 78 „Zabułcze[?]”; wiek 18 / 11, wolna.
+  (DE: „Edel Panzer…[?], Tochter des Abraham … und Ruda[?] Neid[?] in Tarnów” — imię
+  matki do ustalenia.)
+ŚWIADKOWIE: Moses Lipschütz[?], kantor bożniczy w Tarnowie; Moses Neugresel[?]
+  („Neugröschel[?]”), sługa bożniczy w Tarnowie.
+REJENT: Naftali Goldstein[?], Zastępca[?] Rabina w Tarnowie.
+UWAGA (kol. 7, częściowo): „…z t. 1868 Tom 2-gi str. 30[?] poz. 264[?] … przez prowadz.
+  metryki w Tarnowie … d. 27/12 1893 L. 398”; w dalszej części wzmianka o „Salomonie
+  Panzererze[?]” jako poręczycielu[?] — do pełnego odczytu.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 104 — data nieustalona (kolumny 4–7 poza kadrem); Tarnów
+
+MŁODY: Obfume[?] Kreniwess[?] (nazwisko niepewne: „Kreniwess[?]”/„Kreiswess[?]”),
+  rodem w Rabce[?], rzeźnik[?], zam. w Tarnowie; syn Bezalela[?] Kreniwessa[?],
+  rzeźnika[?] i Ryfki[?] z domu Moszkowicza[?], w Rabce; wiek 29 / 7, wolny.
+PANNA MŁODA: Sara[?] Ceder[?] (2-go imienia Feldmann[?]), rodem w Tarnowie; córka
+  Izaaka[?] Feldmanna[?], piekarza[?] i Cywii[?] Gitli[?] z domu Dajczem[?],
+  w Tarnowie pod L. 31 „Zabułcze[?]”; wiek 31 / 7, wolna.
+ŚWIADKOWIE: do odczytu (kolumny 4–7 nie odnalezione).
+REJENT: do odczytu.
+UWAGA: brak wpisu w kadrze; ołówkiem u dołu: „miesiąc urodzenia[?] poz. 74/895[?]”.
+  Uwaga: w kolumnie młodego i panny młodej oba wpisy przekreślone ukośną kreską
+  (jak w aktach unieważnionych/sprostowanych) — sprawdzić znaczenie.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. AKT 103
+ 1. Imię młodego: PL „Samuel Juda[?]”, DE „Samuel Josua[?]” — 7x.
+ 2. Nazwisko młodego „Schorr[?]” i zawód „prowadzący nauczycielstwo[?]” — 7x.
+ 3. Nazwisko panieńskie matki młodego „Hammersfeld[?]” — 7x.
+ 4. Nazwisko panny młodej: „Panzeranz[?]”/„Panzer[?]” — ustalić formę (obie kopie).
+ 5. Matka panny młodej: PL „Ruchla[?] z domu Neud[?]”, DE „Ruda[?] Neid[?]” — 7x.
+ 6. Drugi świadek „Moses Neugresel[?]” — 7x.
+ 7. Kol. 7 — pełny odczyt (L. 398) — 5x.
+
+B. AKT 104
+ 8. Data ślubu — odnaleźć stronę z kolumnami 4–7 (prawdopodobnie dalsze skany
+    polskie albo kopia DE x217, jeśli akt przeszedł do księgi 1894).
+ 9. Imię młodego „Obfume[?]” — 7x.
+10. Nazwisko młodego „Kreniwess[?]”/„Kreiswess[?]” — 7x.
+11. Miejsce urodzenia „Rabka[?]” — 7x.
+12. Ojciec młodego „Bezalel[?]” i matka „Ryfka[?] z domu Moszkowicz[?]” — 7x.
+13. Panna młoda: „Sara[?] Ceder[?] 2-go im. Feldmann[?]”; ojciec „Izaak[?] Feldmann[?],
+    piekarz[?]”; matka „Cywia[?] Gitla[?] z domu Dajczem[?]” — 7x.
+14. Znaczenie przekreślenia obu wpisów — 5x.
+15. Świadkowie i rejent aktu 104 — do odczytu.
+
+C. WSPÓLNE
+16. Podać do korekty wcześniejsze raporty: 1893 ma 104 akty, nie 102.
+17. Imię rejenta: sprawa dla całej księgi (Josef — Jakob — Saul) pozostaje otwarta.
+18. Rok 1894 — akty 1–6 na prawej stronie skanu 30; od aktu 7 dalej na skanie 31
+    (prawa strona) i następnych.
+
+────────────────────────────────────────────────────────────────────────────
+DOPISEK (30 XII, po odczycie skanu 31 lewa strona) — KOLUMNY 4–7 AKTU 103
+
+Na skanie 31 (p031), lewa strona, wypełniony jest tylko JEDEN wiersz; pod nim strona jest
+pusta. Wiersz ten odpowiada aktowi 103 (data zgodna: 31 grudnia 1893):
+  Data i miejsce: 31 grudnia 1893, Tarnów.
+  Rejent (kolumna „funkcyonującego przy zaślubinach rabina”): zapis w dwóch liniach,
+  pierwszy wyraz niepewny („Ks.[?] Kofolski[?] Goldberg[?]”), nazwisko „Goldberg[?]” —
+  do sprawdzenia (7x).
+  Świadkowie: Moses Neugiesel[?], śpiewak (sługa) bożniczy w Tarnowie; Moses Lipschütz[?],
+  w Tarnowie.
+  Uwaga (kol. 7): dłuższy zapis odręczny, w którym czytelne są: „metryka[?]”, rok „1894”,
+  „zaświadczenie[?]” oraz nazwisko „Salomon Berneveau[?]”; pełny odczyt — 5x.
+Pod tabelą, na tej samej stronie: adnotacja zamykająca „Tarnów dnia 31 Grudnia 1893”
+z podpisem (funkcja: naczelnik powiatowy[?] / kierownik[?] — nieczytelne, 5x).
+
+WNIOSEK: kolumny 4–7 aktu 103 są na skanie 31 (lewa strona, górny wiersz). Kolumn 4–7
+aktu 104 nie ma ani na skanie 30, ani na skanie 31 (strona pusta poniżej) — pozostają
+nieodnalezione (poz. 8 i 15 listy wyżej nadal otwarte).
