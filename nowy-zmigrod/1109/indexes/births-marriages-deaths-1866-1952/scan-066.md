@@ -21,6 +21,8 @@ verification: pierwszy przebieg 30.12.2026 (podgląd całej strony tylko do ukł
 
 Numeracja robocza (kolejność skanów). Rogi: strona lewa ołówkowe „116”, obok atramentem „162”; strona prawa atramentem „163”, obok ołówkowe „117”. U dołu skanu znak wodny „Archiwum Państwowe w Rzeszowie”.
 
+**Numeracja L.p. strony prawej jest przyjęta, nie odczytana:** kolumna leży w zgięciu karty i cyfry dziesiątek ucina cień zgięcia, więc numery biegną jako ciąg rosnący.
+
 Nagłówek formularza na obu stronach: „Urząd Stanu cywilnego w ……”, w wykropkowane miejsce wpisano odręcznie „Nowy Żmigród”. Kolumny: L.p. | Data | NAZWISKO I IMIĘ (imiona) | U Nr aktu | M Nr aktu | Z Nr aktu | Uwagi, wzdłuż krawędzi zewnętrznej pionowy słup liter A–Z.
 
 Rozkładówka kontynuuje blok litery W. Strona lewa: L.p. 176–200. **Strona prawa zaczyna nowy podblok litery W i numerację L.p. od nowa: L.p. 1–25.**

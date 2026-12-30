@@ -21,6 +21,8 @@ verification: pierwszy przebieg 30.12.2026 (pasma 225% z numerem L.p. w kadrze),
 
 Numeracja robocza (kolejność skanów). Na stronie prawej odręczny numer „109” w prawym górnym rogu, pod nim mniejszy „35”. Strona lewa to czysta, liniowana kartka bez wpisów i bez numeru. U dołu skanu znak wodny „Archiwum Państwowe w Rzeszowie”.
 
+**Numeracja L.p. strony prawej jest przyjęta, nie odczytana:** kolumna leży w zgięciu karty i cyfry dziesiątek ucina cień zgięcia, więc numery biegną jako ciąg rosnący.
+
 Nagłówek formularza: „Urząd Stanu cywilnego w ……”, w wykropkowane miejsce wpisano odręcznie „Nowy Żmigród”. Kolumny: L.p. | Data | NAZWISKO I IMIĘ (imiona) | U Nr aktu | M Nr aktu | Z Nr aktu | Uwagi. Wzdłuż prawej krawędzi pionowy słup liter A–Z.
 
 Strona otwiera blok litery W: numeracja Lp. zaczyna się od 1, wszystkie nazwiska zaczynają się na W. Wszystkie 25 wpisów stoi w kolumnie U (urodzenia); kolumny M i Z są puste na całej stronie. Numeracja L.p. dochodzi do 25 i tam się kończy — dolna linia tabeli wypada pod Lp. 25.
