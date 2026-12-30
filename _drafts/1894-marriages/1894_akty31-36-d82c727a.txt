@@ -1,0 +1,152 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 36 (p036): LEWA strona = kol. 1–3 (nazwiska) · PRAWA strona = kol. 4–7
+AKTY 31–36 ROKU 1894 (marzec–kwiecień 1894)
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+POWIĄZANIE STRON
+  Skan 36 jest jednym otwarciem księgi: lewa połowa to kolumny 1–3 z numerami 31–36,
+  prawa to kolumny 4–7. Numery wierszy na lewej stronie są wpisane (31–36) i każdy wiersz
+  został odczytany razem z numerem, więc nazwiska nie są przypisane „po kolei”.
+  UWAGA: siatka wierszy prawej strony NIE pokrywa się dokładnie z siatką lewej — linie
+  wierszy prawej strony wypadają w innych miejscach (ok. 580, 909, 1276, 1707, 2025, 2404),
+  a lewej wyżej. Daty przypisano wierszom po kolei (wiersz 1 prawej = akt 31 itd.), co jest
+  założeniem; przy nietypowej kolejności dat (patrz niżej) trzeba to potwierdzić pomiarem
+  linii na obu stronach.
+
+DATY (kol. 4, odczyt komórkowy)
+  31 — 26 marca 1894, Tarnów
+  32 — 28 marca 1894, Tarnów
+  33 — 29[?] marca 1894, Tarnów (znak niepewny: „29”, możliwe „25”)
+  34 — 27 marca 1894, Tarnów
+  35 — 8 kwietnia 1894, Tarnów
+  36 — 8 kwietnia 1894, Tarnów
+  ALARM: daty nie są w kolejności rosnącej — po 28 III idzie 29[?] III, potem 27 III.
+  Albo kancelista wpisał akty nie po kolei (się zdarza), albo przypisanie dat do wierszy
+  jest przesunięte o jeden wiersz. Do rozstrzygnięcia pomiarem linii na skanie.
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA), skan 36 (p036):
+    https://photos.szukajwarchiwach.gov.pl/ddbef5d1aba1488df9ceab692fde39eaa78d67ae6c313d9c932a0d327dfbcdd0_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 222 (x222) — do odczytu w następnym przebiegu.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 31 — 26 marca 1894, Tarnów
+
+MŁODY: Ber[?] Honig[?], rodem w Żurominie[?] (możliwe „Rzeszowie[?]”), krawiec[?],
+  zamieszkały w Tarnowie; syn Barucha[?] Honiga[?] (Minca[?]) i Cyny[?] z domu Blatt[?],
+  w Tarnogrodzie[?] (możliwe „Tarnopolu[?]”); wiek 24, wolny.
+PANNA MŁODA: Chaja Lieber[?], rodem w Tarnowie; córka Benjamina Liebera[?] i Frajndli[?]
+  z domu Dyngal[?] (Dynay[?]), w Tarnowie, Nr 119 Grabówka; wiek 19, wolna.
+ŚWIADKOWIE: Meyer Arzt[?], kantor bożniczy w Tarnowie; Pinkus Unterberger[?], sługa
+  bożniczy w Tarnowie.
+REJENT: podpis nieczytelny + „Chaskiel Offner[?], członek[?] … w Tarnowie” — w tym wierszu
+  NIE Saul Rapaport; odczyt niepewny.
+UWAGA: nota kilkuwierszowa, tylko fragmenty („…zapowiedzi…”, „…Berka[?]…”).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 32 — 28 marca 1894, Tarnów
+
+MŁODY: Gerson Goldstein, rodem w Chrzanowie, kelner, zamieszkały w Tarnowie pod L. 1,
+  miasto; syn Jakuba Józefa Goldsteina, „przyjmującego[?]” (możliwe „przedsiębiorcy[?]”)
+  i Matli z domu Gross[?] (Gronet[?]), w Chrzanowie; wiek 36, wolny.
+PANNA MŁODA: Frymet[?] Gross[?], rodem w Chrzanowie[?] (kopia niemiecka: w Jaworznie);
+  córka Jakuba Grossa, „przyjmującego[?]” i Dwory[?] z domu Maner[?], w Chrzanowie[?];
+  wiek 36 / 2, wolna.
+ŚWIADKOWIE: Moses Neugasse[?], sługa bożniczy w Tarnowie; Elias Menzel[?], sługa bożniczy
+  w Tarnowie.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie.
+UWAGA: fragment „…na podstawie aktu ślubnego z 6/…”.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 33 — 29[?] marca 1894, Tarnów
+
+MŁODY: Nusen[?] Lejb[?] Węgier[?] (Męcier[?]), rodem w Tarnowie[?], krawiec[?], zamieszkały
+  w Tarnowie pod L. 4, miasto; syn Abe[?] Dawida[?] Węciesza[?] (Węglarza[?]), czapnika,
+  i Fejgi[?] Szefty[?] z domu Milgrom[?] (Milgengancwajch[?]), w Tarnowie; wiek 25 / 7, wolny.
+PANNA MŁODA: Hudes[?] Klar[?], rodem w Tarnowie; córka Salomona Klara[?] i Nejty[?] (Herty[?])
+  z domu Drusdzin[?], w Tarnowie pod L. 282, „Ławy[?]”; wiek 19, wolna.
+ŚWIADKOWIE: Mojżesz Lipióch[?] (Lipion[?]), kantor bożniczy w Tarnowie; Moses Neugasse[?],
+  sługa bożniczy w Tarnowie.
+REJENT: Izaak Goldberg[?] (podpis), obok Naftali Goldberg[?], członek[?] — odczyt niepewny.
+UWAGA: fragmenty metrykalne: „…Metryka urodzenia 1868, Tom 1463, s. 85…”, „…1893 f. 50…”.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 34 — 27 marca 1894, Tarnów
+
+MŁODY: Nusen[?] Lejb[?], 2-gie imię Finkler[?], rodem w Ryglicach[?], zamieszkały
+  w Tarnowie; syn Naftalego[?] Finklera[?], szynkarza[?], i Estery Ruchli[?] z domu
+  Najker[?] (Meiler[?]), w Ryglicach[?]; wiek 29, wolny.
+PANNA MŁODA: Frywica[?] Reisen[?], rodem w Dąbrowie; córka Jonasa[?] Reisena[?] i Sary
+  z domu Miller[?], w Tarnowie pod L. 38, miasto; wiek 20, wolna.
+ŚWIADKOWIE: Meyer Arzt[?], kantor bożniczy; Moses Neugasse[?], sługa bożniczy; Pinkus
+  Unterberger[?], sługa bożniczy — w tym wierszu trzy podpisy.
+REJENT: podpis + „Chaskiel Offner[?], członek[?] w Tarnowie” (nie Saul Rapaport); niepewne.
+UWAGA: fragment „…na podstawie aktu z 9/…”.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 35 — 8 kwietnia 1894, Tarnów
+
+MŁODY: Mojżesz Mandel, rodem w Tarnowie, „prywatny[?]”, zamieszkały w Tarnowie pod L. 18,
+  „Ławy[?]”; syn Abrahama Mandla[?], prywatnego, i Beili[?] z domu Glässchein[?]
+  (Gleisschein[?]), w Tarnowie; wiek 29, wolny.
+PANNA MŁODA: Jüdel[?] (Bidel[?]) Eisen[?], rodem w Dąbrowie; córka Arona[?] Eisena[?],
+  kramarza[?], i Chaji[?] z domu Rubin[?], w Tarnowie pod L. 197, „Ławy[?]”; wiek 19, wolna.
+ŚWIADKOWIE: Moses Lyrschitz[?], kantor bożniczy w Tarnowie; Moses Neugasse[?], sługa
+  bożniczy w Tarnowie.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie.
+UWAGA: nota kilkuwierszowa, tylko fragmenty („…c.k. Sąd powiatowy…”, „…318/15…”, „…L. 2267…”).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 36 — 8 kwietnia 1894, Tarnów
+
+MŁODY: Chaskiel[?] Teichmanaller[?] (Teichmann[?]), rodem w Tarnowie, szewc[?] (robotnik[?]),
+  zamieszkały w Tarnowie Nr 16, „Ławy[?]”; syn Izraela[?] (Lejzora[?]) Teichmanallera[?]
+  i Chany z domu Israel[?], w Tarnowie; wiek 29, wolny.
+PANNA MŁODA: Babet[?] (Böbel[?]) Klein[?], rodem w Tarnowie; córka Józefa[?] (Joznego[?])
+  Kleina[?], szewca, i Racheli[?] z domu …[?] (nieczytelne), w Tarnowie; wiek 24, wolna.
+ŚWIADKOWIE: Moses Lyrschitz[?], kantor bożniczy w Tarnowie; Moses Neugasse[?], sługa
+  bożniczy w Tarnowie.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie.
+UWAGA: nota kilkuwierszowa („…Ar.enchirien[?]…”, „…związek małżeński…”, „…c.k. … w Tarnowie…”,
+  „…L. 20799”).
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. NAJWAŻNIEJSZE
+ 1. Kolejność dat: 26, 28, 29[?], 27 III, 8, 8 IV — albo akty wpisano nie po kolei, albo
+    przypisanie dat do wierszy jest przesunięte. Zmierzyć linie wierszy na obu stronach skanu.
+ 2. Znak w dacie aktu 33: „29” czy „25”.
+ 3. Rejent aktu 31 i 34: nie Saul Rapaport, lecz podpis + „Chaskiel Offner[?], członek[?]”;
+    akt 33: „Izaak Goldberg[?]”/„Naftali Goldberg[?]”. Odczyt niepewny — ustalić, kto
+    podpisywał w tych trzech wierszach.
+ 4. Noty w kolumnie Uwaga (wszystkie sześć wierszy) — tylko fragmenty, do odczytu komórkowego.
+
+B. NAZWISKA NIEPEWNE (wszystkie z „[?]”)
+ 5. 31: Honig[?], Żuromin[?]/Rzeszów[?], Baruch[?]/Minca[?], Cyna[?] Blatt[?], Tarnogród[?];
+    Chaja Lieber[?], Benjamin Lieber[?], Frajndla[?] Dyngal[?].
+ 6. 32: matka młodego „Matla z domu Gross[?]/Gronet[?]”; matka panny młodej w PL „Dwora[?]
+    z domu Maner[?]”, w DE „Josefa Maner[?]” — konflikt; miejsce urodzenia panny młodej
+    PL Chrzanów[?] vs DE Jaworzno; wiek 36/2 przy młodym 36 — sprawdzić, czy nie 26.
+ 7. 33: Węgier[?]/Męcier[?], Abe[?] Dawid[?], Węciesz[?]/Węglarz[?], Szefta[?] Milgrom[?];
+    Hudes[?] Klar[?], Salomon Klar[?], Nefty[?] Drusdzin[?].
+ 8. 34: Finkler[?] jako 2-gie imię, Ryglice[?], Naftali[?], Estera Ruchla[?] Najker[?];
+    Frywica[?] Reisen[?], Jonas[?], Sara Miller[?].
+ 9. 35: „prywatny[?]”, Mandel[?], Beila[?] Glässchein[?]; Jüdel[?]/Bidel[?] Eisen[?],
+    Aron[?] Eisen[?], Chaja[?] Rubin[?].
+10. 36: Teichmanaller[?], Izrael[?]/Lejzor[?], Chana[?] Israel[?]; Babet[?] Klein[?],
+    Józef[?] Klein[?], nazwisko matki nieczytelne.
+11. Nazwa „Ławy[?]” powtarza się przy numerach domów 18, 16 i 197 (akty 33, 35, 36) —
+    ustalić, czy to nazwa ulicy, dzielnicy czy przekręcenie innej nazwy.
+
+C. KONTROLA KOPIĄ NIEMIECKĄ (x222)
+12. Porównać formy nazwisk aktów 31–36 i daty; ustalić, o ile wierszy kopia niemiecka
+    wyprzedza polską na tym skanie (na x221 wyprzedzała o jeden).
+
+D. BRAKI POPRZEDNIE
+13. Akty 27–30: otwarte punkty w `1894_akty27-30_aneks.txt` (m.in. panna młoda aktu 30:
+    Ester Israel czy Babet Strauel; daty PL 26, 28, 29 III).
+14. Akty 37 i dalej: następny skan (p037) — do ustalenia, czy znowu obie połowy na jednym
+    zdjęciu.
+15. Data ślubu aktu 6 (Bawon + Mendel) — nieznana.
+16. Akt 104 roku 1893 — data, świadkowie i rejent nieodnalezione.
