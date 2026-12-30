@@ -111,6 +111,19 @@ class ActCheckTest(unittest.TestCase):
         self.assertEqual(problems, [])
         self.assertEqual(advisories, [])
 
+    def test_row_without_closing_pipe_is_caught(self):
+        # A last row whose closing pipe is missing parses as a row with its
+        # cells intact, so nothing caught it until 21 Tarnów 1893 pages landed
+        # with the Uwaga cell running to the end of the line.
+        problems, _ = self.problems(
+            text=ACT.replace('| Imię dziecka | Jozef Dawid |', '| Imię dziecka | Jozef Dawid')
+        )
+        self.assertTrue(any('no closing pipe' in p for p in problems), problems)
+
+    def test_clean_row_keeps_its_closing_pipe_check_quiet(self):
+        problems, _ = self.problems()
+        self.assertFalse(any('closing pipe' in p for p in problems))
+
     def test_act_number_mismatch_is_caught(self):
         problems, _ = self.problems(text=ACT.replace('act: 19/1902', 'act: 20/1902'))
         self.assertTrue(any('file name act' in p for p in problems))
