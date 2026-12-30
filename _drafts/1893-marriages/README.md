@@ -1,6 +1,6 @@
 # 1893 marriages — unverified drafts, not published
 
-Working drafts of the Tarnów 1893 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-54 so far.
+Working drafts of the Tarnów 1893 marriage register (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, jednostka 5832176, "Księga małżeństw 1892-1898"), acts 1-60 so far.
 
 1893 is its own year section and its own folder: the register numbers each year from act 1, so mixing years in one file would make the act numbers ambiguous. The 1892 drafts live in `_drafts/1892-marriages/` and end at act 94.
 
@@ -21,6 +21,7 @@ They sit under `_drafts/`, which Jekyll does not build and which the sitemap and
 | `1893_akty37-42-08325864.txt` | 37–42 (first full version, scan 19, DE copy x205 as control; DE age column read sporadically) |
 | `1893_akty43-48-79cfcbee.txt` | 43–48 (first full version, scan 20, DE copy x206 as control; DE Uwaga entries are shorter, not a literal equivalent) |
 | `1893_akty49-54-92fb5b14.txt` | 49–54 (first full version, scan 21, DE copy x207 as control; PL and DE readings kept side by side where they differ) |
+| `1893_akty55-60-5bcb1ffd.txt` | 55–60 (first full version, scan 22, DE copy x208 as control; acts 55 and 56 sit in opposite row order in the two copies) |
 
 The name suffix is the content hash from the transcriber's delivery; the files are kept byte for byte, with no edits here.
 
@@ -36,4 +37,5 @@ The name suffix is the content hash from the transcriber's delivery; the files a
 - Acts 37-42 (scan 19, `1893_akty37-42-08325864.txt`) continue the year: p019 is the base reading and the German copy x205 the control, with the German age column read only where the band was legible. 106 readings are marked uncertain there and its own list of 37 open checks is at the end of that file; the recurring ones are the column 7 annotations, read only in fragments in acts 40-42 because of the fold and a covered card edge, and the unexplained word after the house number in acts 37, 40, 41 and 42. The brackets and marks are kept exactly as delivered.
 - Acts 43-48 (scan 20, `1893_akty43-48-79cfcbee.txt`) continue the year: p020 is the base reading and the German copy x206 the control, whose Uwaga column carries shorter entries that are not a literal equivalent of the Polish ones. 102 readings are marked uncertain there and its own list of 40 open checks is at the end of that file; the recurring ones are column 7 read only in fragments across all six acts and the unexplained word after the house number in acts 43, 44, 45, 47 and 48. The brackets and marks are kept exactly as delivered.
 - Acts 49-54 (scan 21, `1893_akty49-54-92fb5b14.txt`) continue the year: p021 is a spread whose Polish copy is the base reading and the German copy x207 the control. 142 readings are marked uncertain there and its own list of 55 open checks is at the end of that file. Where the two copies disagree in a name, a trade, a place or a date both readings are recorded with the copy they come from, and neither was chosen; the file's open-check list is the place to settle them. The brackets and marks are kept exactly as delivered.
+- Acts 55-60 (scan 22, `1893_akty55-60-5bcb1ffd.txt`) continue the year: p022 is the base reading and the German copy x208 the control. Acts 55 and 56 stand in opposite row order in the two copies, and the witnesses of 55, 56, 58 and 60 are listed in the reverse order too; the file follows the Polish numbering and records the German arrangement beside it rather than renumbering either. 127 readings are marked uncertain there and its own list of 55 open checks is at the end of that file, including the editor's decision on the row order. The brackets and marks are kept exactly as delivered.
 - For acts 1-6 (scan 13, `1893_akty1-6-060d58fd.txt`), 73 readings are marked uncertain, and the file lists 11 open checks at the end, including a partly legible registrar's title in acts 2-5 and long, faint later annotations in the Uwaga column that need a better scan or an archival query.
