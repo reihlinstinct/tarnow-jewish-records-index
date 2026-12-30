@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/036653c2f59697f437713661f139266
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: S
 years: 1919-1946
-verification: first pass 29.12.2026; second pass 29.12.2026 — pełny przebieg wiersz po wierszu na powiększeniach komórkowych 300–900%: wszystkie 50 wierszy (Lp. 276–325) odczytane osobno (Lp., nazwisko i imię, numer aktu z rokiem), nagłówki kolumn U/M/Z potwierdzone na powiększeniu 200% przed przypisaniem numerów, kolumny Uwagi na obu stronach odczytane i puste. Zmieniony 1 wiersz: Lp. 304 — Schawer → Schauer (krop 466%: „Schauér”).
+verification: 30.12.2026 — pełny przebieg wiersz po wierszu na powiększeniach komórkowych 220–340% z kolumną Lp. w kadrze: wszystkie 50 numerów Lp. i 50 komórek numeru aktu (Lp. 276–325) odczytane osobno (kolumna M do Lp. 288, Z od Lp. 289); komórki Lp. 322–325 dodatkowo na powiększeniu 600%. Zmieniony 1 wiersz: Lp. 322 — 106/1946 → 116/1946 (trzy cyfry: podwójna kreska „11” i 6 z zamkniętą pętlą, nie owal zera). Nazwiska sprawdzone wyrywkowo na powiększeniu (Lp. 298–300: Schuman Józef, Stecher Leib, Schuman Hersch); kolumna nazwisk nie była w tym przebiegu czytana w całości. | poprzedni przebieg (29.12.2026): first pass 29.12.2026; second pass 29.12.2026 — pełny przebieg wiersz po wierszu na powiększeniach komórkowych 300–900%: wszystkie 50 wierszy (Lp. 276–325) odczytane osobno (Lp., nazwisko i imię, numer aktu z rokiem), nagłówki kolumn U/M/Z potwierdzone na powiększeniu 200% przed przypisaniem numerów, kolumny Uwagi na obu stronach odczytane i puste. Zmieniony 1 wiersz: Lp. 304 — Schawer → Schauer (krop 466%: „Schauér”).
 ---
 
 # Skorowidz alfabetyczny, skan 58, strony 111–112 (folio 102–103)
@@ -80,7 +80,7 @@ Lp. 301–325, wpisy z 26.06.1996. Kolumny U i M puste, wszystkie numery w kolum
 | 319 | - | Storek Chaim | | | 13/1935 | |
 | 320 | - | Schuman Rajzla | | | 4/1936 | |
 | 321 | - | Schachner Laje | | | 12/1936 | |
-| 322 | - | Schips Channa | | | 106/1946 | |
+| 322 | - | Schips Channa | | | 116/1946 | |
 | 323 | - | Summer Laja | | | 117/1946 | |
 | 324 | - | Summer Mojżesz | | | 117/1946 | |
 | 325 | - | Summer Anna | | | 117/1946 | |
@@ -95,3 +95,4 @@ Lp. 301–325, wpisy z 26.06.1996. Kolumny U i M puste, wszystkie numery w kolum
 - Trzy wpisy na stronie 111 mają imię zakryte przez sklejenie/podklejenie karty (Lp. 282, 283, 288); pozostawiono „(imię zakryte)” bez próby uzupełnienia.
 - Liczby przy folio: „200” przy folio 102, „201” przy folio 103; zapisane dosłownie, bez próby wyliczenia.
 - Kolumna Uwagi na obu stronach pusta (sprawdzone powiększeniem).
+- Lp. 322: numer aktu odczytany na powiększeniu 600% jako 116/1946 (w poprzednim zapisie 106/1946). Trzy cyfry: podwójna kreska „11” i 6 z zamkniętą pętlą; brak owalu zera. Lp. 323–325 pozostają 117/1946, każda komórka czytana osobno. Lp. 322–325 to jedyne komórki trzycyfrowe na stronie 112.
