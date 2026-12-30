@@ -12,7 +12,7 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/f0349f56874e5dbfc730a45ec3e0e28
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: W
 years: 1905-1939
-verification: pierwszy przebieg 30.12.2026 (pasma 1,65× z numerem L.p. w kadrze, osobno strona lewa i prawa), drugi przebieg 30.12.2026 na wycinkach pojedynczych komórek — numery aktów przy 3× z autokontrastem, nazwiska i imiona przy 1,65–2,2×, kolumna Uwag przy 2,2–3,2×, rogi przy 3×. Drugi przebieg poprawił 3 przypisania kolumn i 2 numery w rogach: L.p. 23–25 strony prawej stoją w kolumnie M (małżeństwa), nie U — pierwszy przebieg czytał je jako urodzenia, bo górna linia siatki wypadała o wiersz wyżej, a dolne trzy komórki wypadły z kadru; rogi: strona lewa „114” z atramentowym „160” (nie „120”), strona prawa atramentowe „161” z ołówkowym „115” (nie „115” z „3”). Odrzucono cały odczyt z podglądu całej strony (1500 px) — podawał lata 1884–1886 i 1903–1914 oraz większość nazwisk niezgodnie z oryginałem. Numery aktów odczytano wyłącznie z wycinków pojedynczych komórek. Niepewne oznaczone [?]: 4 numery aktów i 6 imion/nazwisk.
+verification: pierwszy przebieg 30.12.2026 (pasma 1,65× z numerem L.p. w kadrze, osobno strona lewa i prawa), drugi przebieg 30.12.2026 na wycinkach pojedynczych komórek — numery aktów przy 3× z autokontrastem, nazwiska i imiona przy 1,65–2,2×, kolumna Uwag przy 2,2–3,2×, rogi przy 3×. Drugi przebieg poprawił 3 przypisania kolumn i 2 numery w rogach: L.p. 23–25 strony prawej stoją w kolumnie M (małżeństwa), nie U — pierwszy przebieg czytał je jako urodzenia, bo górna linia siatki wypadała o wiersz wyżej, a dolne trzy komórki wypadły z kadru; rogi: strona lewa „114” z atramentowym „160” (nie „120”), strona prawa atramentowe „161” z ołówkowym „115” (nie „115” z „3”). Odrzucono cały odczyt z podglądu całej strony (1500 px) — podawał lata 1884–1886 i 1903–1914 oraz większość nazwisk niezgodnie z oryginałem. Numery aktów odczytano wyłącznie z wycinków pojedynczych komórek. Niepewne oznaczone [?]: 4 numery aktów i 6 imion/nazwisk. Trzeci przebieg 30.12.2026 na pojedynczych komórkach przy 6×: potwierdzone i zdjęte [?] z L.p. 138 (13/1925/E) i L.p. 21 str. prawej (1/1939/C); L.p. 139 zostaje z [?], bo litera aktu ma kształt B, a nie E — sprzeczność opisana w Uwagach i w notatkach.
 ---
 
 # Skorowidz alfabetyczny, skan 65, strony 125–126 (folio 116–117)
@@ -51,8 +51,8 @@ Kolumna Data: 20.06.1996 przy L.p. 126 (strona lewa) i 21.06.1996 przy L.p. 1 (s
 | 135 | 20.06.1996 | Wasserlauf Salomon | 8/1923/E | | | |
 | 136 | 20.06.1996 | Weissman Chana | 26/1924/E | | | |
 | 137 | 20.06.1996 | Willner Esterka | 5/1925/E | | | |
-| 138 | 20.06.1996 | Wolmut Wigdor | 13/1925/E[?] | | | |
-| 139 | 20.06.1996 | Wild Sara | 41/1925/E[?] | | | c.d. na luźnej karcie |
+| 138 | 20.06.1996 | Wolmut Wigdor | 13/1925/E | | | |
+| 139 | 20.06.1996 | Wild Sara | 41/1925/E[?] | | | c.d. na luźnej karcie; litera aktu: E (II przebieg) albo B (III przebieg, 6×, dolna pętla zamknięta) — do rozstrzygnięcia |
 | 140 | 20.06.1996 | Wistreich Dwojra | 4/1926/E | | | |
 | 141 | 20.06.1996 | Weintraub Berl | 7/1926/E | | | |
 | 142 | 20.06.1996 | Wigdor Sossna[?] | 16/1926/E | | | |
@@ -89,7 +89,7 @@ Kolumna Data: 20.06.1996 przy L.p. 126 (strona lewa) i 21.06.1996 przy L.p. 1 (s
 | 18 | 21.06.1996 | Weg Fiszel | 1/1938/C | | | |
 | 19 | 21.06.1996 | Weintraub Laja | 3/1938/C | | | |
 | 20 | 21.06.1996 | Wieliczer Jakob | 12/1938/C | | | |
-| 21 | 21.06.1996 | Weg Renata | 1/1939/C[?] | | | |
+| 21 | 21.06.1996 | Weg Renata | 1/1939/C | | | dolny zapis przekreślony z literą B |
 | 22 | 21.06.1996 | Weintraub Berl | 6/1939/C | | | |
 | 23 | 21.06.1996 | Weinstein vel Rajchman Lessla[?] | | 1/1905 | | akt małż. podwojny |
 | 24 | 21.06.1996 | Wolosker Simul[?] | | 2/1914 | | |
@@ -109,5 +109,7 @@ Kolumna Data: 20.06.1996 przy L.p. 126 (strona lewa) i 21.06.1996 przy L.p. 1 (s
 - Lp. 11 strony prawej: „Weinstein vel Elefant Henoch” — drugie nazwisko spięte „vel”, tak w oryginale; imię „Henoch” czytane z trudem (możliwe „Heman”).
 - Lp. 21 strony prawej: litera księgi to „C” pisane grubo, z dużą pętlą — nie „E”.
 - Lp. 138: numer aktu 13/1925, pierwsza cyfra na linii kolumny. Lp. 139: 41/1925, górna cyfra zamazana, dolny przekreślony zapis też nieczytelny. Lp. 146: 23/1927 (możliwe 25).
+
+**Trzeci przebieg 30.12.2026 (pojedyncze komórki, 6× z autokontrastem), trzy komórki oznaczone [?]:** L.p. 138 str. lewej — górny zapis „13/1925/E”, litera E czytelna (trzy poziome kreski), dolny zapis przekreślony z nieczytelną literą; wartość potwierdzona, [?] zdjęty. L.p. 139 str. lewej — górny zapis „41/1925/” z literą o zamkniętej dolnej pętli, czyli kształt B, nie E; drugi przebieg odczytał ją jako E, więc wartość zostawiono jako E z [?], a sprzeczność zapisano w Uwagach. L.p. 21 str. prawej — górny zapis „1/1939/C”, litera C pewna (gruba, otwarta), dolny zapis przekreślony z literą B; wartość potwierdzona, [?] zdjęty. Wszystkie trzy komórki są zapisami podwójnymi (górny bieżący, dolny przekreślony), zgodnie z uwagą o wpisach podwójnych wyżej.
 - Lp. 24 strony prawej: imię czytane „Simul” (możliwe „Szymel”); nazwisko „Wolosker”, nie „Weisser”.
 - Nota ołówkowa pod tabelą strony lewej skanu 64 (dolny margines, „…mok(?) że Nowiu / …łańcuchach”) nie powtarza się na tym skanie; pozostaje do sprawdzenia.

@@ -12,10 +12,16 @@ scan_url: https://photos.szukajwarchiwach.gov.pl/96062df79533c4b6562b9388eafaf5d
 unit_url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766
 letters: W
 years: 1877-1886
-verification: pierwszy przebieg 30.12.2026 (pasma 3,4× z numerem L.p. w kadrze, osobno strona lewa i prawa), drugi przebieg 30.12.2026 na wycinkach pojedynczych komórek — numery aktów przy 4,8–7×, nazwiska i imiona przy 2,4× i wyżej. Drugi przebieg poprawił 12 pól: numery aktów Lp. 51 (85/1882, nie 05/1882), Lp. 67 (30/1885, nie 50/1885), Lp. 41 (7/1881, w pierwszym przebiegu cyfra ucięta), Lp. 42 (14/1881, nie 24/1881), Lp. 50 (66/1882, nie 6/1882), Lp. 46 (19/1882), Lp. 48 (75/1882), Lp. 49 (65/1882); imiona Lp. 62 i 63 (Naftali, nie Michel), Lp. 60 (Zelman, nie Szymon), Lp. 64 (Wildstein, nie Wistreich). Odrzucono cały odczyt z podglądu całej strony (1500 px) — podawał lata 1890–1891 tam, gdzie strona lewa ma 1877–1882. Niepewne oznaczone [?]: 12 numerów aktów (drobne cyfry w gęstym ręku) i 6 nazwisk/imion.
+verification: pierwszy przebieg 30.12.2026 (pasma 3,4× z numerem L.p. w kadrze, osobno strona lewa i prawa), drugi przebieg 30.12.2026 na wycinkach pojedynczych komórek — numery aktów przy 4,8–7×, nazwiska i imiona przy 2,4× i wyżej. Drugi przebieg poprawił 12 pól: numery aktów Lp. 51 (85/1882, nie 05/1882), Lp. 67 (30/1885, nie 50/1885), Lp. 41 (7/1881, w pierwszym przebiegu cyfra ucięta), Lp. 42 (14/1881, nie 24/1881), Lp. 50 (66/1882, nie 6/1882), Lp. 46 (19/1882), Lp. 48 (75/1882), Lp. 49 (65/1882); imiona Lp. 62 i 63 (Naftali, nie Michel), Lp. 60 (Zelman, nie Szymon), Lp. 64 (Wildstein, nie Wistreich). Odrzucono cały odczyt z podglądu całej strony (1500 px) — podawał lata 1890–1891 tam, gdzie strona lewa ma 1877–1882. Trzeci przebieg 30.12.2026 (kontrola granic wierszy: montaże po 5 wierszy przy 2,5×, czerwona linia na górnej, niebieska na dolnej granicy wiersza, etykieta z numerem L.p. i numerem aktu z pliku w marginesie) poprawił 5 numerów aktów: Lp. 35 — 2/1880/B → 7/1880/B (pierwsza cyfra to „7” z poprzeczką i zejściem poniżej linii, jak „7” w 73/1879 w wierszu wyżej, sprawdzone przy 7,5×), Lp. 36 — 3/1880/B → 9/1880/B, Lp. 38 — 48/1880/B → 18/1880/B, Lp. 39 — 34/1880/B → 31/1880/B, Lp. 56 — 46/1883/B → 45/1883/B. Kontrola potwierdziła też zgodność wszystkich pozostałych numerów aktów, lat i liter księgi wiersz po wierszu na obu stronach oraz liczbę wierszy (25 + 25). Niepewne oznaczone [?]: 12 numerów aktów (drobne cyfry w gęstym ręku) i 6 nazwisk/imion.
 ---
 
 # Skorowidz alfabetyczny, skan 63, strony 121–122 (folio 112–113)
+
+> **Poprawka 30 XII: wyrównanie wierszy sprawdzone.** Trzeci przebieg (kontrola granic wierszy)
+> poprawił pięć numerów aktów na tej karcie: Lp. 35 (7/1880/B), Lp. 36 (9/1880/B), Lp. 38
+> (18/1880/B), Lp. 39 (31/1880/B) i Lp. 56 (45/1883/B). Pozostałe numery aktów, lata i litery
+> księgi potwierdzono wiersz po wierszu na obu stronach, podobnie liczbę wierszy (25 + 25).
+
 
 [Zdjęcie jednostki](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/22557766)
 
@@ -42,11 +48,11 @@ Lp. 26–50. Kolumna Data: 18.06.1996 przy Lp. 26, znaki powtórzenia do Lp. 50.
 | 32 | 18.06.1996 | Winter Malka | 21/1879/B | | | |
 | 33 | 18.06.1996 | Weinstein Abraham | 51/1879/B[?] | | | |
 | 34 | 18.06.1996 | Weiser Mendel | 73/1879/B | | | |
-| 35 | 18.06.1996 | Weinberger Zacharje | 2/1880/B | | | |
-| 36 | 18.06.1996 | Walter Freide | 3/1880/B[?] | | | |
+| 35 | 18.06.1996 | Weinberger Zacharje | 7/1880/B | | | |
+| 36 | 18.06.1996 | Walter Freide | 9/1880/B | | | |
 | 37 | 18.06.1996 | Weinfeld Scheindla | 11/1880/B | | | |
-| 38 | 18.06.1996 | Weinfeld Mechel | 48/1880/B[?] | | | |
-| 39 | 18.06.1996 | Wistreich Rose | 34/1880/B[?] | | | |
+| 38 | 18.06.1996 | Weinfeld Mechel | 18/1880/B | | | |
+| 39 | 18.06.1996 | Wistreich Rose | 31/1880/B | | | |
 | 40 | 18.06.1996 | Weinfeld Fajkas[?] | 68/1880/B | | | |
 | 41 | 18.06.1996 | Weinberger (bezimienne) | 7/1881/B | | | |
 | 42 | 18.06.1996 | Weiser Szyja | 14/1881/B[?] | | | |
@@ -70,7 +76,7 @@ Lp. 51–75 (numeracja w zagięciu, patrz uwaga wyżej). Kolumna Data: 18.06.199
 | 53 | 18.06.1996 | Weinstein Dwojre | 11/1883/B | | | |
 | 54 | 18.06.1996 | Waldman Rachel | 15/1883/B | | | |
 | 55 | 18.06.1996 | Wilk Ester | 42/1883/B | | | |
-| 56 | 18.06.1996 | Wistreich Sara | 46/1883/B | | | |
+| 56 | 18.06.1996 | Wistreich Sara | 45/1883/B | | | |
 | 57 | 18.06.1996 | Walter Chaje | 55/1883/B | | | |
 | 58 | 18.06.1996 | Winter Samuel | 1/1884/B | | | |
 | 59 | 18.06.1996 | Weser Chaje | 64/1884/B | | | |
