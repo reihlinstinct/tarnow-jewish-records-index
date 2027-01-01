@@ -2,4 +2,15 @@
 layout: default
 ---
 {% include table_guide.html %}
+{% assign act_year = page.act | split: '/' | last %}
+{% if page.path contains 'marriages-1892-1898' %}
+{% if act_year == '1893' or act_year == '1894' or act_year == '1895' %}
+<div class="recheck-note" markdown="0">
+<p><strong>Uwaga (31 XII 2026):</strong> rubryka 3 (panna młoda i jej rodzice) w rocznikach 1893-1895
+jest w trakcie ponownej kontroli; do jej zakończenia te dane są niepotwierdzone.
+<a href="../../recheck-rubric-3-1893-1895.html">Szczegóły kontroli</a>.
+Pozostałe rubryki nie są objęte tą kontrolą.</p>
+</div>
+{% endif %}
+{% endif %}
 {{ content }}
