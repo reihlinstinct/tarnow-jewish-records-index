@@ -14,14 +14,14 @@ Hofstetten steht in diesem Band als eigene Abteilung hinter dem Eschauer Teil: D
 | [042](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/42/full/max/0/default.jpg) | — | Leere Doppelseite | Kein Eintrag |
 | [043](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/43/full/max/0/default.jpg) | 73 | Zweites Titelblatt „Geburten zu Hofstetten 1821" (linke Seite leer), Beginn der fortlaufenden Prosa-Reihe | Vorhanden, kein Eintrag |
 | [044](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/44/full/max/0/default.jpg) | 74/75 | Geburten in fortlaufendem Text | Noch nicht abgeschrieben |
-| [045](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/45/full/max/0/default.jpg) | 77 | Titelblatt des ab 1852 geführten Teils: „II. Abtheilung … von Hofstetten … vom Jahre 1852 an" (linke Seite leer) | Vorhanden, kein Eintrag |
+| [045](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/45/full/max/0/default.jpg) | 47/77[?] | Titelblatt des ab 1852 geführten Teils: „II. Abtheilung … von Hofstetten … vom Jahre 1852 an" (linke Seite leer); die Seitenzahl oben rechts ist klein und wird als 47 oder 77 gelesen | Vorhanden, kein Eintrag |
 | [046](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/46/full/max/0/default.jpg) | 78/79 | Titelblatt „Sterbefälle von Hofstetten" (S. 78); auf S. 79 beginnt die Tabelle der Sterbefälle | Noch nicht abgeschrieben |
 | [047](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/47/full/max/0/default.jpg)–[050](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/50/full/max/0/default.jpg) | 80–87 | Sterbefälle in Tabellenform | Noch nicht abgeschrieben |
 | [051](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/51/full/max/0/default.jpg) | — | Leere Doppelseite (Bandende) | Kein Eintrag |
 | [052](https://www.gda.bayern.de/digitalisat/iiif/153df66f-9a94-4625-84eb-816075da7ed2/52/full/max/0/default.jpg) | — | Hinterer Buchdeckel | Kein Eintrag |
 
 
-Die Registerzählung läuft nicht durch: auf Seite 51 folgt Seite 53, die Seite 52 fehlt im Digitalisat, und der ab 1852 geführte Teil trägt eine eigene Zählung. Das auf dem Titelblatt genannte Trauungsregister kommt in den Digitalbildern 30–52 nicht vor; dort stehen nur Geburten (Prosa und Tabellen) und Sterbefälle. Die Seitenzahlen der Sterbefall-Tabellen sind klein an den Blatträndern geschrieben und bei 57, 62 und 84–87 unsicher gelesen.
+Die Registerzählung läuft nicht durch: auf Seite 51 folgt Seite 53, die Seite 52 fehlt im Digitalisat, und der ab 1852 geführte Teil trägt eine eigene Zählung. Das auf dem Titelblatt genannte Trauungsregister kommt in den Digitalbildern 30–52 nicht vor; dort stehen nur Geburten (Prosa und Tabellen) und Sterbefälle. Die Seitenzahlen sind klein an den Blatträndern geschrieben. Unsicher gelesen sind 57, 62 und 84–87; am Titelblatt von Digitalbild 45 steht entweder 47 oder 77, und welche der beiden Ziffern gilt, ist offen - die eine Lesung folgt dem Blatt, die andere dem Zahlenlauf der umgebenden Seiten.
 
 ## Warum die Tabellen noch fehlen
 
