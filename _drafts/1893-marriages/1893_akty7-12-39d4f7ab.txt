@@ -1,0 +1,206 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 14 (p014) — AKTY 7–12 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 14 (p014), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/8d0f98a705a64a27ecd2201678931df94ef7ac323da485d3429626d9a83be29b_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 200 (x200), plik _max (nagłówek „1893”,
+    stemple strony „376” i „379”):
+    https://photos.szukajwarchiwach.gov.pl/b778ffff101748c1ca56d33693ddce93109d7aa25cad2ff1168a23aceb6f1044_max
+
+NUMERACJA I UKŁAD STRONY — odczytane wprost z kolumny 1 obu kopii
+  p014 (PL) to ROZKŁADÓWKA: lewa strona = kolumny osobowe, prawa strona = data, rejent,
+  świadkowie, Uwaga. Kolumna nr czyta się 7, 8, 9, 10, 11, 12 — ciąg dalszy numeracji 1893
+  (bez restartu; rok 1893 rozpoczął się na p013 aktami 1–6). Kopia DE x200 ma te same sześć
+  aktów pod numerami 7–12 i w kolumnie Jahr wpisane „1893”.
+  Daty na tej karcie: 29 I – 4 II 1893 (styczeń/luty).
+
+UWAGI O SKANIE I RĘCE
+  Kolumny prawej strony: 4 = data zaślubin i miejsce, 5 = podpis rejenta, 6 = podpisy świadków
+  z zajęciem, 7 = Uwaga.
+  UWAGA O STANIE CYWILNYM: pisze się „wolny”/„wolna”, nie „kawaler”/„panna”.
+  UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („23 / 2” = 23 lata 2 miesiące); tam gdzie
+  ukośnika nie ma, wpisano same lata.
+  UWAGA O ŚWIADKACH: w kopii polskiej podpisy leżą wyżej niż linie tabeli — świadków przypisano
+  do aktu po odczytaniu całej komórki, nie po linii wiersza.
+  UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki, nie drugie
+  nazwisko osoby.
+  UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu, nazwisku, zawodzie
+  albo miejscu, w pliku podano OBA brzmienia i wskazano kopię — nie wybierano jednego.
+  UWAGA O KOLUMNIE 7: na tej karcie to blade adnotacje późniejsze (przedstawione metryki,
+  zapowiedzi, daty i liczby ksiąg), czytelne tylko częściowo. Podano odczyt częściowy;
+  nie uzupełniano domysłem. Akt 12 nie ma wpisu w tej kolumnie.
+
+====================================================================
+AKT 7 — data: 29 stycznia 1893 — miejsce: Tarnów
+Młody: Chaim[?] Hersz [?]im[?] Lichtblau
+  (imię sporne: kopia DE czyta „Maxim[?] Hirsch[?]”; między imieniem a nazwiskiem w PL stojí
+   nieodczytany token — por. DO SPRAWDZENIA poz. 1)
+  urodzony w Tarnowie
+  zawód: nieodczytane — PL „przywa…wany[?]”, kopia DE „privat[?]”
+  zamieszkały w Tarnowie, pod L. 46, „Karasola[?]”
+  ojciec: Sutka[?] Lichtblau, mielcarz[?]/rzeźnik[?] (kopia DE „Fleischhauer[?]”), w Tarnowie
+    (w kolumnie 7 podpis „Jankel[?] Lichtblau” — możliwa rozbieżność imienia ojca, poz. 2)
+  matka: Hendla[?] z domu Prager, w Tarnowie
+  wiek: 23 lata 2 miesiące; stan: wolny
+Panna młoda: Golde[?] Knerz[?] (kopia DE: „Golara[?] Nerz[?]”)
+  rodem w Broniszowie[?] (kopia DE: „Bremen[?]” — rozbieżność miejsca, poz. 4)
+  ojciec: Dawid[?] Knerz[?], zawód nieczytelny (kopia DE: „Wollhändler[?]”, w Lwowie[?])
+  matka: Chawa[?] z domu […]sziba[?] (kopia DE: „Ryfka[?] Rzeszowska[?]”)
+  wiek: 23 lata 2 miesiące; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, w Tarnowie (kopia DE: „Getraut von Naftali Goldberg,
+  Relig. Beamter, in Tarnow”)
+Świadkowie: Moses Abraham Oestricher[?], kupiec[?] w Tarnowie (kopia DE: „Oesterreicher[?]”,
+  zajęcie „Wirthschafter[?]”); Lewi Bild, pisarz gminny izraelicki w Tarnowie (kopia DE:
+  „Gerichtsschreiber”)
+Uwaga (odczyt częściowy): „Zaświadczenie urodzenia przedstawione, wystawione […] 27/2 1890
+  L. 279[?]; zaświadczenie zapowiedzi […]; na zasadzie małżeństwa tego — Jankel[?] Lichtblau,
+  Dawid[?] Kner[?], podpisujący Lewi Bild”.
+
+====================================================================
+AKT 8 — data: 29 stycznia 1893 — miejsce: Tarnów
+Młody: Chygel[?]/Chiel[?] Blauer
+  urodzony w Tarnowie
+  zawód: handlarz konny[?] (kopia DE: „Handelsmann[?]”)
+  zamieszkały w Tarnowie, pod L. 147/156[?]
+  ojciec: Lejba[?]/Chaim[?] Blauer, handlarz[?], w Tarnowie (kopia DE czyta imię „Chaim” —
+    rozbieżność, poz. 6)
+  matka: Gitla z domu Mosen[?], w Tarnowie
+  wiek: 56 lat 4 miesiące; stan: wolny
+Panna młoda: Hinda[?] Kranz[?]/Krerz[?] (kopia DE: „Heindla[?] Franz[?]”)
+  rodem w Dębicy
+  ojciec: Aron[?] Kranz[?], handlarz[?] towarami kramarskimi[?] (kopia DE: „Israel[?] Franz[?]”,
+    „Handelsmann[?]” — rozbieżność imienia, poz. 5)
+  matka: Ryfka[?] Kranz[?] (kopia DE: „Fejga[?] Franz[?]”)
+  wiek: 52 lata; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, w Tarnowie
+Świadkowie: Lewi Bild, pisarz gminny izraelicki w Tarnowie; Szya[?] Handgriff, kupiec[?]
+  w Tarnowie (kopia DE: „Realitätenbesitzer[?]”)
+Uwaga (odczyt częściowy): „Zaświadczenie urodzenia przedstawione, wystawione Dębica [d.]
+  10/1 1893 L. 4”.
+  Nota ołówkiem pod kolumną 6: „r.p. 10/1 91[?]”.
+
+====================================================================
+AKT 9 — data: 31 stycznia 1893 — miejsce: Tarnów
+Młody: Dawid Weiss
+  urodzony w Gorlicach
+  zawód: handlarz[?] (kopia DE: „Handelsexpeditor[?]”)
+  zamieszkały w Gorlicach
+  ojciec: Eliasz[?] Chaskel[?], handlarz[?]/kupiec[?], w Gorlicach (kopia DE czyta „Elieser[?]” —
+    rozbieżność, poz. 7)
+  matka: Chawa z domu Kornblum[?], w Gorlicach
+  wiek: 26 lat 9 miesięcy; stan: wolny
+Panna młoda: Rywka Weiss (kopia DE: „Rywka[?] Welsch[?]” — rozbieżność nazwiska, poz. 7)
+  rodem w Tarnowie
+  ojciec: Benjamin[?] Weiss, handlarz[?], w Tarnowie (kopia DE: „Welsch”)
+  matka: Mecha[?] z domu Kreis[?]/Kreiz[?] (kopia DE: „Mejta[?] Wein[?]”)
+  wiek: 21 lat; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, w Tarnowie
+Świadkowie: Moses Liposchütz[?], kantor bóżniczy w Tarnowie; Moses Neugasser, sługa bóżniczy[?]
+  w Tarnowie (kopia DE: „Kantor” i „Synag. Diener[?]” — zgodne)
+Uwaga (odczyt częściowy): „Zaświadczenie urodzenia: tom 344[?] L. 27, r. 1892 L. 47[?],
+  wystawione przez [urząd] w Gorlicach, metryka w Gorlicach 1892 L. 217. Zaświadczenie
+  zamieszkania[?] w Gorlicach z d. 28/1 1893 L. 1375. […] na zasadzie małżeństwa tego —
+  Benjamin[?] Weiss[?], podpisujący Lewi Bild”.
+
+====================================================================
+AKT 10 — data: 1 lutego 1893 — miejsce: Tarnów
+Młody: Hersch Weiss
+  urodzony w Tarnowie
+  zawód: nieodczytane — PL „przywa…wany[?]”, kopia DE „privat[?]” (por. poz. 3)
+  zamieszkały w Tarnowie, pod L. 1, „Stawowa[?]”/„Star…owa[?]”
+  ojciec: Mendel[?] Weiss, szynkarz[?], w Tarnowie (kopia DE czyta ojca „Josef[?] Schenber[?]
+    Weiss”, „Fleischhauer[?]” — rozbieżność, poz. 8)
+  matka: Chawa[?] z domu Gotblat[?]/Gocblat[?], w Tarnowie
+  wiek: 23 lata 7 miesięcy; stan: wolny
+Panna młoda: Debora Rosenfeld
+  rodem w Tarnowie
+  ojciec: Mojżesz Rosenfeld, buchalter[?] (PL gloss czytany też „felczer[?]”; kopia DE
+    „Buchhalter[?]”)
+  matka: Jenta[?] z domu Springer, w Tarnowie
+  wiek: 22 lata; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, w Tarnowie
+Świadkowie: Moses Liposchütz[?], kantor bóżniczy w Tarnowie; Moses Neugasser, sługa bóżniczy
+  w Tarnowie
+Uwaga (odczyt częściowy): „Zaświadczenie urodzenia z r. 14[?] M[…] w Tarnowie z d. 3/1 1893
+  L. 46[?] oraz zaświadczenie zapowiedzi wystawione […]; na zasadzie małżeństwa tego —
+  Moses Rosenfeld[?], podpisujący Moses Gottlieb[?]”.
+  Nota ołówkiem nad kolumną 5: „№ 10/5 917”.
+
+====================================================================
+AKT 11 — data: 1 lutego 1893 — miejsce: Tarnów
+Młody: Józef Tellermann[?]
+  urodzony w Warężu
+  zawód: kramarz[?] (kopia DE: „Fleischer[?]”/„Pächter[?]” — rozbieżność, poz. 9)
+  zamieszkały w Warężu, pod „Bojkowa[?]”
+  ojciec: Mendel Mayer Teller[?], kramarz[?]/propinator[?], w Warężu
+  matka: Chana Teller[?], w Warężu
+  wiek: 24 lata; stan: wolny
+Panna młoda: Feizel[?] Neughauser[?]
+  rodem w Tarnogrodzie
+  ojciec: Feiwel Neughauser, propinator[?], w Tarnogrodzie (kopia DE: „Handelsmann[?]”)
+  matka: Chaja[?] z domu Mahler[?] (kopia DE: „Chaja[?] Raj[?] z d. Malka[?]” — rozbieżność,
+    poz. 9)
+  wiek: 23 lata; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, w Tarnowie
+Świadkowie: Mendel Müller, sługa bóżniczy w Tarnowie; Nochem Manheimer[?], przedsiębiorca[?]
+  w Tarnowie (kopia DE: „Stadt…[?]”)
+Uwaga (odczyt częściowy): „Zaświadczenie urodzenia matrycznego[?] z [urzędu] gminy
+  w Dzikowie[?] z d. 19/1 1893 L. 28. Zaświadczenie zapowiedzi z [urzędu] w Tarnowie
+  z d. 18/1 1893 L. 1008. […] na zasadzie małżeństwa tego — Feiwel Neughauser, podpisujący
+  Lewi Bild”.
+  Nota ołówkiem nad kolumną 6: „№ 6/6 917”.
+
+====================================================================
+AKT 12 — data: 4 lutego 1893 — miejsce: Tarnów
+Młody: Chaim[?] Horn[?] (kopia DE: „Chaim[?] Norn[?]” — rozbieżność nazwiska, poz. 10)
+  urodzony w Niecisłach[?] (kopia DE: „Niecisl[?]”)
+  zawód: nieodczytane — PL „przywa…wany[?]”, kopia DE „privat[?]” (por. poz. 3)
+  zamieszkały w Tarnowie, pod L. 183, „Zawadzkie[?]”
+  ojciec: Mayer Horn[?], szynkarz[?], w Niecisłach[?] (kopia DE: „Pächter[?]”)
+  matka: Ryfka Horn[?], w Niecisłach[?]
+  wiek: 55 lat; stan: wolny
+Panna młoda: Bloome[?] Schmerling[?]
+  rodem w Tarnowie
+  ojciec: Hersch Schmerling[?], introligator[?], w Tarnowie (kopia DE: „Handelsmann[?]”,
+    „Beisitzer[?]” — rozbieżność zawodu)
+  matka: Estera z domu Grunzer[?], w Tarnowie
+  wiek: 47 lat; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, w Tarnowie
+Świadkowie: Lewi Bild, pisarz gminy izraelickiej w Tarnowie; Josef Ankler[?], krawiec męski[?]
+  w Tarnowie (kopia DE: „Josef Kuschner[?]”, „Schneider[?]” — rozbieżność nazwiska, poz. 10)
+Uwaga: BRAK WPISU w kolumnie 7.
+
+====================================================================
+DO SPRAWDZENIA (p014 / x200)
+
+ 1. Akt 7, imię młodego: PL „Chaim[?] Hersz [?]im[?] Lichtblau” vs DE „Maxim[?] Hirsch[?]”.
+    Między imieniem a nazwiskiem w PL stoi nieodczytany token (wygląda jak „2im”) — czytany
+    przy 6–7x, nieustalony. Do rozstrzygnięcia z lepszego skanu.
+ 2. Akt 7, imię ojca młodego: PL komórka „Sutka[?] Lichtblau” (DE też „Sutka[?]”), ale podpis
+    w kolumnie 7 czyta się „Jankel[?] Lichtblau”. Czy ojciec to Sutka, czy Jankel — nieustalone.
+ 3. Akty 7, 10 i 12, zawód młodego: PL forma „przywa…wany[?]” (trzy razy ta sama), kopia DE
+    „privat[?]”. Brzmienie polskie nieustalone; nie wpisywano domysłu.
+ 4. Akt 7, panna młoda: miejsce urodzenia PL „Broniszów[?]” vs DE „Bremen[?]”; nazwisko PL
+    „Knerz[?]” vs DE „Nerz[?]”; imię PL „Golde[?]” vs DE „Golara[?]”; matka PL „[…]sziba[?]”
+    vs DE „Rzeszowska[?]”. Cała komórka do ponownego odczytu.
+ 5. Akt 8, panna młoda: nazwisko PL „Kranz[?]/Krerz[?]” vs DE „Franz[?]”; imię ojca PL „Aron[?]”
+    vs DE „Israel[?]”; matka PL „Ryfka[?]” vs DE „Fejga[?]”.
+ 6. Akt 8, imię ojca młodego: PL „Lejba[?]” vs DE „Chaim”.
+ 7. Akt 9: imię ojca młodego PL „Eliasz[?] Chaskel[?]” vs DE „Elieser[?]”; nazwisko panny młodej
+    i jej ojca PL „Weiss” vs DE „Welsch[?]”; matka PL „Mecha[?] Kreis[?]” vs DE „Mejta[?] Wein[?]”.
+ 8. Akt 10, ojciec młodego: PL „Mendel[?] Weiss, szynkarz[?]” vs DE „Josef[?] Schenber[?] Weiss,
+    Fleischhauer[?]” — różnica dotyczy i imienia, i zawodu.
+ 9. Akt 11: zawód młodego PL „kramarz[?]” vs DE „Fleischer[?]/Pächter[?]”; matka panny młodej
+    PL „Mahler[?]” vs DE „Malka[?]”; miejsce zamieszkania młodego PL „Bojkowa[?]” nieczytelne.
+10. Akt 12: nazwisko młodego PL „Horn[?]” vs DE „Norn[?]”; miejsce urodzenia „Niecisłach[?]”
+    nieustalone; świadek 2 PL „Josef Ankler[?]” vs DE „Josef Kuschner[?]”; zawód ojca panny
+    młodej PL „introligator[?]” vs DE „Handelsmann[?]”.
+11. Kolumna 7 (akty 7–11): odczyt częściowy; akt 12 bez wpisu. Daty i liczby ksiąg podano
+    z [?] — do ponownego odczytu albo kwerendy archiwalnej.
+12. Noty ołówkowe: akt 8 „r.p. 10/1 91[?]”, akt 10 „№ 10/5 917”, akt 11 „№ 6/6 917” — odczyt
+    niepewny, znaczenie nieustalone.
+13. Wiek: PL podaje lata i miesiące („23 / 2”, „56 / 4”, „26 / 9”, „23 / 7”), kopia DE dla aktów
+    7, 8, 11 i 12 podaje te same wartości; dla aktów 9 i 10 wiek DE nie został jeszcze odczytany.

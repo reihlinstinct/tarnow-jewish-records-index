@@ -1,0 +1,190 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 15 (p015) — AKTY 13–18 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 15 (p015), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/42730fb0cf7d321faf208b500cd540db6fb252687cb702a25d4ceb131a910d77_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 201 (x201), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/4095be6ba05b08a78136e7cbcc050acce0f6e20ae879a080189ee3183aca63f9_max
+
+NUMERACJA I UKŁAD STRONY — odczytane wprost z kolumny 1 obu kopii
+  Kolumna nr czyta się 13, 14, 15, 16, 17, 18 — ciąg dalszy numeracji 1893 (bez restartu;
+  p014 skończyła się na akcie 12). Kopia DE x201 ma te same sześć aktów pod numerami 13–18.
+  Daty: 5 II – 17 II 1893, wszystkie w Tarnowie.
+
+UWAGI O SKANIE I RĘCE
+  p015 (PL) to rozkładówka: lewa strona = kolumny osobowe, prawa strona = data, rejent,
+  świadkowie, Uwaga.
+  UWAGA O STANIE CYWILNYM: pisze się „wolny”/„wolna”, nie „kawaler”/„panna”.
+  UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („29 / 8” = 29 lat 8 miesięcy); tam gdzie
+  miesiąca nie ma, wpisano same lata.
+  UWAGA O ŚWIADKACH: w kopii polskiej podpisy leżą wyżej niż linie tabeli — świadków przypisano
+  do aktu po odczytaniu całej komórki, nie po linii wiersza. Kolumny 5 i 6 sprawdzone drugi raz
+  przy powiększeniu 2,4–3,5x.
+  UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki, nie drugie
+  nazwisko osoby.
+  UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu, nazwisku, zawodzie
+  albo miejscu, w pliku podano OBA brzmienia i wskazano kopię — nie wybierano jednego.
+  UWAGA O KOLUMNIE 7: adnotacje blade, czytelne tylko częściowo; podano odczyt częściowy.
+  Akty 14, 15 i 18 nie mają wpisu w tej kolumnie.
+
+====================================================================
+AKT 13 — data: 5 lutego 1893 — miejsce: Tarnów
+Młody: Hensch[?]/Hersch[?] Zunichel[?]
+  (imię sporne: PL czyta „Hensch[?]”, kopia DE „Hersch” — poz. 1)
+  urodzony w Tarnowie
+  zawód: fryzjer[?] (PL „fryzyer[?]”, kopia DE „Friseur[?]”)
+  zamieszkały w Tarnowie, pod L. 378, „Krucza[?]”
+  ojciec: Machol[?] Zunichel[?], fryzjer[?], w Tarnowie (PL czyta imię „Macchal[?]”)
+  matka: Doba[?] z domu Zunichel[?], w Tarnowie
+  wiek: 24 lata; stan: wolny
+Panna młoda: Chawa Mandel[?]
+  rodem w Tarnowie
+  ojciec: Abraham[?] Mandel[?], zajęcie nieczytelne (kopia DE brzmienie „Zigeuner[?]”)
+  matka: Ryfka[?] z domu Bier[?], w Mościcach małych[?]
+  wiek: 20 lat; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, zastępca Rabina w Tarnowie
+Świadkowie: Moses Liposchütz, kantor bóżniczy w Tarnowie; Moses Neugasser, sługa bóżniczy
+  w Tarnowie
+Uwaga (odczyt częściowy): „Zaświadczenie c.k. [urzędu] … w Tarnowie z d. 2 [V?] 1892 L. 694[?] /
+  5204[?] małżeństw[a?]”.
+  Noty ołówkiem: „m. 21/5-921[?]” i „L. 141/1 921[?]”.
+
+====================================================================
+AKT 14 — data: 6 lutego 1893 — miejsce: Tarnów
+Młody: Mojżesz[?] Rosenfeld (PL pisane niejasno, kopia DE „Moses[?]”)
+  urodzony w Rzeszowie[?]
+  zawód: piekarz[?] (kopia DE oddaje to miejsce niezrozumiale)
+  zamieszkały w Tarnowie, pod L. 490, „Zasowe[?]”
+  ojciec: [Dawid?] Rosenfeld, [piekarz?], w Tarnowie (imię w obu kopiach niepewne)
+  matka: Chawa[?] z domu Rosenfeld, w Tarnowie
+  wiek: 69[?] lat; stan: wolny
+Panna młoda: Lieba Leontina[?] Springer[?]
+  rodem w Tarnowie
+  ojciec: Mojżesz[?] Springer, [buchalter?], w Tarnowie (kopia DE „Moses[?]”)
+  matka: Chaja Springer, w Tarnowie
+  wiek: 64 lata; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, zastępca Rabina w Tarnowie
+Świadkowie: Icchok Tuchwerder[?], „właściciel chleba[?]” w Tarnowie (brzmienie zajęcia
+  niejasne, poz. 8); Lewi Bild, pisarz gminy izraelickiej w Tarnowie
+Uwaga: brak wpisu. Nota ołówkiem: „m. 2?/8 915[?]”.
+
+====================================================================
+AKT 15 — data: 7 lutego 1893 — miejsce: Tarnów
+Młody: Icchak[?] Pfeffel[?]/Pfeffer[?]
+  urodzony w Tarnowie
+  zawód: szklarz[?] (kopia DE „Glaser[?]”)
+  zamieszkały w Tarnowie, pod L. 16, „Grabowskiego[?]”
+  ojciec: Mojżesz[?] Pfeffel[?], szklarz, w Tarnowie (kopia DE czyta imię inaczej — poz. 5)
+  matka: Mycha[?] z domu Pfeffer[?], w Tarnowie
+  wiek: 24 lata; stan: wolny
+Panna młoda: Blume[?] Scharyghaus[?]
+  rodem w Tarnowie
+  ojciec: Abraham[?] Dawid[?] Scharyghaus[?], „Mojżeszowicz[?]”, w Tarnowie (druga linia imion
+    niejasna — poz. 6)
+  matka: Jacheta[?] z domu Thoret[?]/Choret[?], w Tarnowie
+  wiek: 29 lat 11 miesięcy; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, zastępca Rabina w Tarnowie
+Świadkowie: Moses Neugasser, sługa bóżniczy w Tarnowie; Moses Liposchütz, kantor bóżniczy
+  w Tarnowie
+Uwaga: brak wpisu. Nota ołówkiem: „m. 27/8 915[?]”.
+
+====================================================================
+AKT 16 — data: 7 lutego 1893 — miejsce: Tarnów
+Młody: Schnapse[?] Haller
+  (imię sporne: PL „Schnapse[?]”, kopia DE „Schn?pse[?]” — poz. 2)
+  urodzony w Tarnowie
+  zawód: krawiec[?] (PL „tandeciarz[?] pomocniczy[?]”, kopia DE „Kürschner[?]”)
+  zamieszkały w Tarnowie, pod L. 67, „Zbylitowskie[?]”
+  ojciec: Hersch[?] Haller, krawiec[?] (kopia DE „Kürschner[?]”)
+  matka: Jacheta[?] z domu Oberkiewicz[?], w Tarnowie
+  wiek: 25 lat; stan: wolny
+Panna młoda: Ita Neumann
+  rodem w Tarnowie
+  ojciec: Mojżesz Josef[?] Neumann, przekupień[?] (kopia DE „Moses Josef[?] Neumann”)
+  matka: Alta[?] z domu Anker[?], w Tarnowie
+  wiek: 20 lat; stan: wolna
+Rejent: Naftali Goldberg, religijny urzędnik, zastępca Rabina w Tarnowie
+Świadkowie: Moses Neugasser, sługa bóżniczy w Tarnowie; Moses Liposchütz, kantor bóżniczy
+  w Tarnowie
+Uwaga (odczyt częściowy): „Zaświadczenie c.k. [Starostwa] … w Tarnowie z d. 11/2 1893 L. 694[?]
+  … zaświadczone co do [osób?] … przez …”.
+  Nota ołówkiem: „m. 41/11 916[?]”.
+
+====================================================================
+AKT 17 — data: 14 lutego 1893 — miejsce: Tarnów
+Młody: Hetzel[?] Dessig[?]
+  urodzony w Nepolomicach[?] (kopia DE czyta to miejsce całkiem inaczej, „Tralle[?]” — poz. 3)
+  zawód: krawiec[?] (kopia DE „Kürschner[?]”)
+  zamieszkały w Tarnogrodzie[?]
+  ojciec: Dawid Dessig[?], kupiec[?] (kopia DE „Kürschner[?]”), w Tarnogrodzie[?]
+  matka: Alta[?] z domu Kueller[?]/Ruchler[?], w Tarnogrodzie[?]
+  wiek: 29 lat 8 miesięcy; stan: wolny
+Panna młoda: Chayge[?] Sure[?] Schwager[?]
+  rodem w Tarnowie
+  ojciec: Beniamin[?] Schwager[?], kupiec[?], w Tarnowie
+  matka: Krezelia[?] z domu Schwager[?]/Schwerscheid[?], w Tarnowie
+  wiek: 23 lata 8 miesięcy; stan: wolna
+Rejent: Salomon Josef Herz, zastępca Rabina w Tarnowie
+Świadkowie: Moses Neugasser, sługa bóżniczy w Tarnowie; Moses Liposchütz, kantor bóżniczy
+  w Tarnowie
+Uwaga (odczyt częściowy, kolumna gęsto zapisana): „… z d. 1867 L. 345 poz. 399 … 1893 …
+  1892 … [urodzony?] 1864 L. 26 … z d. 26/1 1893 L. 26 … z ksiąg metrykalnych … z c.k.
+  [Starostwa] … z d. 7/10 1893 L. 7209”.
+
+====================================================================
+AKT 18 — data: 17 lutego 1893 — miejsce: Tarnów
+Młody: Chaim Samuel Biechenholz[?]
+  (kopia PL pisze przy imieniu dodatkowy token czytany jako „Zicer[?]”; kopia DE podaje samo
+   „Chaim Samuel Biechenholz[?]” — poz. 4)
+  urodzony w Tarnowie
+  zawód: [stelmach?/krawiec?] (PL nieczytelne, kopia DE „Stellmacher[?]”)
+  zamieszkały w Tarnowie, pod L. 51, miasto
+  ojciec: Dawid Biechenholz[?], piekarz[?]/szewc[?], w Tarnowie (PL czyta „Dawid Zicer[?]”)
+  matka: Reizla[?] z domu Mosgegenbesser[?]/Norymberg[?], w Tarnowie
+  wiek: 33 lata 2 miesiące; stan: wolny
+Panna młoda: Chawa[?] Henna Lustgarten[?]
+  (PL: „Chawa Henna Zicer[?] Lustgarten[?]”, kopia DE: „Chaya Henna Lustgarten[?]”)
+  rodem w Tarnowie
+  ojciec: Salomon Lustgarten[?], kupiec[?], w Tarnowie
+  matka: Cypory[?]/Esther[?] z domu Hopfel[?], w Tarnowie
+  wiek: 25 lat 10 miesięcy; stan: wolna
+Rejent: Salomon Josef Herz, zastępca Rabina w Tarnowie
+Świadkowie: Meyer Arzt[?], kantor bóżniczy w Tarnowie; Moses Liposchütz, kantor bóżniczy
+  w Tarnowie
+Uwaga: brak wpisu. Nota ołówkiem: „m. d 23/9 920[?]”.
+
+====================================================================
+DO SPRAWDZENIA (p015 / x201)
+
+ 1. Akt 13, imię młodego: PL „Hensch[?]” vs DE „Hersch”. Różnica jednej litery w środku —
+    do rozstrzygnięcia z lepszego skanu. Nazwisko „Zunichel[?]” zgodne w obu kopiach, ale
+    brzmienie niepewne; imię ojca PL „Macchal[?]” vs DE „Machol[?]”.
+ 2. Akt 16, imię młodego: PL „Schnapse[?]” vs DE „Schn?pse[?]” — obie kopie niepewne;
+    czytane przy 3,5x i 6x, brzmienie nieustalone.
+ 3. Akt 17, miejsce urodzenia młodego: PL „Nepolomice[?]” vs DE „Tralle[?]” — kopie całkowicie
+    różne; do ponownego odczytu obu przy 7x albo kwerendy.
+ 4. Akt 18, nazwisko młodego: kopia PL pisze po imieniu dodatkowy token („Zicer[?]”), którego
+    kopia DE nie ma; nazwisko PL czytane też jako „Biechenholz[?]”. Ta sama dodatkowa forma
+    „Zicer[?]” występuje w wierszu panny młodej. Sprawdzić, czy to druga część nazwiska,
+    przydomek, czy osobny wyraz.
+ 5. Akt 15, imię ojca młodego: PL „Mojżesz[?]” vs DE odczyt niepewny („Alter[?]”).
+ 6. Akt 15, panna młoda: nazwisko „Scharyghaus[?]” (obie kopie podobnie), druga linia imion
+    ojca („Mojżeszowicz[?]”) niejasna; matka PL „Jacheta[?] z domu Thoret[?]”.
+ 7. Akt 17, panna młoda: imię „Chayge[?] Sure[?]” vs DE „Chaya Sara[?]”; matka PL „Krezelia[?]
+    z domu Schwager[?]” vs DE „Krezelie[?] geb. Schwer[?]scheid[?]”.
+ 8. Akt 14, świadek 1: „Icchok Tuchwerder[?]” — nazwisko i zajęcie („właściciel chleba[?]”)
+    niejasne; czytane przy 2,4x. Pozostali świadkowie na tej karcie to stale Moses Neugasser
+    i Moses Liposchütz.
+ 9. Akt 18, imię matki panny młodej: PL „Cypory[?]” vs DE „Esther[?]”.
+10. Akty 13, 16, 17 — kolumna 7: adnotacje blade i gęste, odczyt częściowy (daty, liczby ksiąg,
+    „zaświadczenie c.k. Starostwa”). Do ponownego odczytu z lepszego skanu albo kwerendy.
+11. Noty ołówkowe nad kolumną 6: „m. 21/5-921[?]” (akt 13), „m. 2?/8 915[?]” (14), „m. 27/8
+    915[?]” (15), „m. 41/11 916[?]” (16), „m. d 23/9 920[?]” (18) — odczyt niepewny, znaczenie
+    nieustalone.
+12. Zawody młodych w aktach 16, 17 i 18: PL „krawiec[?]/tandeciarz[?]” vs DE „Kürschner[?]”,
+    „Stellmacher[?]” — do potwierdzenia.
+13. Wiek: PL podaje lata i miesiące; kopia DE odczytana dla aktów 13–18 w zakresie imion,
+    nazwisk, miejsc i zawodów, bez pełnego odczytu kolumn wieku.

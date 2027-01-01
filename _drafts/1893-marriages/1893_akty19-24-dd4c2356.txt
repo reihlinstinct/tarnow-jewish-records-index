@@ -1,0 +1,201 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 16 (p016) — AKTY 19–24 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 16 (p016), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/5822967829704eac0a74ddabde7c861f4fcb0fac6d161d437395f51ca05241b5_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 202 (x202), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/33f0e4587ec68d40bbadcf2474175e09c7f795024680aad793eddcdd387727dc_max
+
+NUMERACJA I UKŁAD STRONY — odczytane wprost z kolumny 1 obu kopii
+  Kolumna nr czyta się 19, 20, 21, 22, 23, 24 — ciąg dalszy numeracji roku 1893 (p015
+  skończyła się na akcie 18). Numerację sprawdzono dwukrotnie: z całej strony i sześcioma
+  paskami, po jednym na wiersz. Kopia DE x202 ma te same sześć aktów pod numerami 19–24,
+  z nagłówkiem „1893”.
+  Daty (kolumna 4 kopii PL): 22 II, 26 II, 28 II, 8 III, 15 III, 19 III. W komórce kopii
+  polskiej wpisany jest tylko dzień i nazwa miesiąca; rok 1893 pochodzi z nagłówka karty
+  (w kopii DE nagłówek „1893”).
+  Wszystkie akty zawarte w Tarnowie.
+
+UWAGI O SKANIE I RĘCE
+  p016 (PL) to rozkładówka: lewa strona = kolumny osobowe, prawa strona = data, rejent,
+  świadkowie, Uwaga. Kolejność kolumn prawej strony (od lewej): dzień/miesiąc/rok + Ort,
+  rejent, świadkowie, Uwaga — układ potwierdzony odczytem paska nagłówkowego.
+  UWAGA O STANIE CYWILNYM: pisze się „wolny”/„wolna”, nie „kawaler”/„panna”.
+  UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („24 / 11” = 24 lata 11 miesięcy).
+  UWAGA O ŚWIADKACH: w kopii polskiej podpisy leżą wyżej niż linie tabeli — świadków
+  przypisano do aktu po odczytaniu całej komórki z marginesem, nie po linii wiersza.
+  Kolumny 5 i 6 sprawdzone drugi raz przy powiększeniu 2,5–5x.
+  UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki, nie drugie
+  nazwisko osoby.
+  UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu, nazwisku, zawodzie
+  albo miejscu, w pliku podano OBA brzmienia i wskazano kopię — nie wybierano jednego.
+  UWAGA O KOLUMNIE 7: adnotacje blade, pisane dwiema rękami (atrament + ołówek), czytelne
+  tylko częściowo; podano odczyt częściowy. Akty 19 i 23 nie mają wpisu w tej kolumnie.
+
+====================================================================
+AKT 19 — data: 22 lutego 1893 — miejsce: Tarnów
+Młody: Abraham Leser
+  urodzony w Tarnowie
+  zawód: kupiec
+  zamieszkały w Tarnowie, pod L. 92, miasto
+  ojciec: Lejba[?] Leser, przekupień[?], w Tarnowie
+  matka: Reizla[?] z domu Pomeranz[?], w Tarnowie
+  wiek: 40 lat; stan: wolny
+Panna młoda: Lea Rosenblum
+  urodzona w Krakowie
+  ojciec: Aron Samuel Zyrn[?] Rosenblum, rzeźnik[?] (kopia DE „Fleischer[?]”), w Krakowie
+  matka: Pfütze[?] z domu Rosenblum, w Krakowie
+  wiek: 64 lata; stan: wolna
+Rejent: Moses Apfel, zastępca Rabina w Tarnowie
+Świadkowie: Mendel Brunner[?], mieszkaniec[?] w Majerowskiej[?] w Tarnowie; Lewi Bild,
+  pisarz[?] okręgowy[?] sądowy[?] w Tarnowie
+Uwaga: brak wpisu.
+
+====================================================================
+AKT 20 — data: 26 lutego 1893 — miejsce: Tarnów
+Młody: Wolf Riwner
+  urodzony w Brzesku
+  zawód: pomocnik handlowy
+  zamieszkały w Tarnowie; wymienione Mościce (PL „w Mościcach”)
+  ojciec: Mojżesz Lejba Riwner, przekupień[?], w Dąbrowie
+  matka: Małka Riwner, w Dąbrowie
+  wiek: 24 lata 11 miesięcy; stan: wolny
+Panna młoda: Brandel Feige Zim[?] Ziegler
+  urodzona w Tarnowie
+  ojciec: Icchak[?] Ziegler, szynkarz[?], w Tarnowie pod L. 12
+  matka: Ryfka z domu Fischel, w Tarnowie
+  wiek: 30 lat 10 miesięcy; stan: wolna
+Rejent: Salomon Josef Herz, zastępca Rabina w Tarnowie
+Świadkowie: Moses Dyrszlag[?], nauczyciel[?] bożniczy[?] w Tarnowie; Moses Neugasser, sługa
+  bożniczy w Tarnowie
+Uwaga (odczyt częściowy): blok uwierzytelnienia metryki urodzenia narzeczonego — „Metryka
+  urodzenia narzeczonego … akt 57 poz. 22 … wydana … 18/1 1893 l. 5 … zaświadczenie …
+  18/1 1893 l. 1365 … zapowiedzi … zastępca rabina w Tarnowie … c.k. Sąd[?] powiatowy …
+  dopisano na mocy polecenia c.k. … l. 34690”.
+  Osobna nota poza tabelą, na marginesie: „… Starostwo w Tarnowie, l. 1078/1904, l. 34640[?]”.
+
+====================================================================
+AKT 21 — data: 28 lutego 1893 — miejsce: Tarnów
+Młody: Berisch[?] Silber (kopia DE „Berek Silber”)
+  urodzony w Tarnowie
+  zawód: kupiec towarów bławatnych
+  zamieszkały w Tarnowie, pod L. 293, Nowa[?]
+  ojciec: Chaim[?] Silber, kupiec, w Tarnowie
+  matka: Cypla[?] z domu Silber, w Tarnowie
+  wiek: 69[?] lat; stan: wolny
+Panna młoda: Beila Rebeka[?] (nazwisko nieustalone — patrz DO SPRAWDZENIA poz. 7)
+  urodzona w Tarnowie
+  ojciec: Hersch[?] Rebeka[?], kupiec, w Tarnowie
+  matka: Chawa Cypla[?] z domu Hopfen[?], w Tarnowie
+  wiek: 69 lat 11 miesięcy; stan: wolna
+Rejent: Naftali Goldberg, zastępca Rabina w Tarnowie
+Świadkowie: Salomon Biersthin[?], kupiec[?] w Tarnowie; Lewi Bild, pisarz[?] okręgowy[?]
+  w Tarnowie
+Uwaga: pierwszy wiersz komórki zaczyna się od zdania, które wygląda na dokończenie noty
+  rozpoczętej w komórce aktu 20: „słub uboczny[?] poprzedzającego[?] … Jakób Baszygier[?]
+  … w Tarnowie”. Przypisanie tego wiersza do aktu 20 albo 21 — patrz DO SPRAWDZENIA poz. 1.
+
+====================================================================
+AKT 22 — data: 8 marca 1893 — miejsce: Tarnów
+Młody: Salomon Laufer
+  urodzony w Kolbuszowej
+  zawód: przekupień
+  zamieszkały: PL „w Tarnowie”, kopia DE „wohnhaft in Kolbuszowa” — różnica kopii,
+  podano oba brzmienia
+  ojciec: Lejzor[?] Laufer, przekupień[?], w Kolbuszowej
+  matka: Itta z domu Niedźwiedz[?], w Kolbuszowej
+  wiek: 29 lat 11 miesięcy; stan: wolny
+Panna młoda: Mirel Laufer
+  urodzona w Tarnowie
+  ojciec: Wolf Laufer, kupiec[?], w Tarnowie
+  matka: Tauba z domu Chorner[?], w Tarnowie
+  wiek: 25 lat; stan: wolna
+Rejent: Salomon Josef Herz, zastępca Rabina w Tarnowie
+Świadkowie: Mojżesz[?] Howorisch[?], krawiec[?] w Tarnowie; Meyer Arzt, kantor bóżniczy
+  w Tarnowie
+Uwaga (odczyt częściowy): metryka urodzenia narzeczonego i zezwolenie opiekuna — „Metryka
+  urodzenia narzeczonego … akt 57 poz. 22 … 18/1 1893 l. 5 … zaświadczenie c.k. Starostwa
+  w Kolbuszowej z d. 7/2 1893 l. 1638 … jako opiekun narzeczonego zezwalam[?] na zawarcie[?]
+  małżeństwa[?] … Lejz[?] Laufer … za[?] nieobecnego[?] Lewi Bild”.
+  Nota ołówkiem: „20/2 1893[?]”.
+
+====================================================================
+AKT 23 — data: 15 marca 1893 — miejsce: Tarnów
+Młody: Abraham Majer Mahler
+  urodzony w Wiśniczu Nowym[?]
+  zawód: pomocnik kupiecki
+  zamieszkały w Tarnowie, pod L. 108, miasto
+  ojciec: Lejbisch[?] Mahler, handlarz[?]
+  matka: Szyfa[?] z domu Spira[?]
+  wiek: 27 lat 8 miesięcy; stan: wolny
+Panna młoda: Hene Bremer
+  urodzona w Tarnowie
+  ojciec: Josef Bremer, przekupień[?], w Tarnowie pod L. 106, miasto
+  matka: Brandla[?] z domu Schweber[?], w Tarnowie
+  wiek: 26 lat 9 miesięcy; stan: wolna
+Rejent: Chaskiel Ellend, w Tarnowie (nad podpisem słowo zamazane atramentem)
+Świadkowie: podpis nieodczytany — duży, ozdobny „Mendel[?] …”, glosa „A.j. Ma…[?] …
+  w Tarnowie”; Moses Neugasser, sługa bożniczy w Tarnowie
+Uwaga: brak wpisu. Nota ołówkiem: „m 1/3 1916”.
+
+====================================================================
+AKT 24 — data: 19 marca 1893 — miejsce: Tarnów
+Młody: Józef Borgenicht
+  urodzony w Łańcucie[?]
+  zawód: handlarz[?]
+  zamieszkały w Myślenicach[?]
+  ojciec: Icek[?] Borgenicht, handlarz[?]
+  matka: Rachela z domu Borgenicht
+  wiek: 26 lat; stan: wolny
+Panna młoda: Chaya Lichtenstein
+  urodzona w Tarnowie
+  ojciec: Mayer[?] Lichtenstein (kopia DE „Mayer”)
+  matka: Estera z domu Turner[?] (kopia DE „Esther geb. Turner”)
+  wiek: 26 lat 10 miesięcy; stan: wolna
+Rejent: Salomon Josef Herz, zastępca Rabina w Tarnowie
+Świadkowie: Izaak Glaser[?], malarz[?] pokojowy[?] w Tarnowie; Moses Neugasser, sługa
+  bożniczy w Tarnowie
+  Nota ołówkiem pod podpisem świadka 1: „m 1/3 1916”.
+Uwaga (odczyt częściowy): „Zaświadczenie[?] urodzenia nowozapowiedzianego[?] z Nieszczanowic[?]
+  … gminy w Kolbuszowej z d. 1/3 1893 l. 94. Zaświadczenie[?] … c.k. Starostwa … w Brzesku
+  z d. 29/2 1893 l. 3893”.
+
+====================================================================
+DO SPRAWDZENIA (p016 / x202)
+
+ 1. Akty 20 i 21, kolumna 7 — granica komórek: górny wiersz komórki aktu 21 wygląda na
+    dokończenie noty rozpoczętej w akcie 20 („słub uboczny[?] poprzedzającego[?] … Jakób
+    Baszygier[?] … w Tarnowie”). Przeczytać pas graniczny przez obie komórki przy 4x
+    i przypisać wiersz do jednego aktu.
+ 2. Akt 23, świadek 1: duży ozdobny podpis nieodczytany („Mendel[?] …”), glosa „A.j. Ma…[?]
+    … w Tarnowie”; odczyt przy 5x nie rozstrzygnął nazwiska. Do 7x albo kwerendy.
+ 3. Akt 19, świadek 1: „Mendel Brunner[?]” — nazwisko czytane też jako „Bruin[?]”; glosa
+    „mieszkaniec[?] w Majerowskiej[?], w Tarnowie” — brzmienie miejsca nieustalone.
+ 4. Akt 19, świadek 2: Lewi Bild, „pisarz[?] okręgowy[?] sądowy[?]” — trzeci wyraz glosy
+    niejasny (w innych aktach ten sam świadek pisany „pisarz okręgowy”).
+ 5. Akt 20, świadek 1: „Moses Dyrszlag[?]” i „nauczyciel[?] bożniczy[?]” — nazwisko
+    do potwierdzenia przy 7x.
+ 6. Akt 21, świadek 1: „Salomon Biersthin[?]” (możliwe też Bierstein); glosa „kupiec[?]
+    w Tarnowie”.
+ 7. Akt 21, panna młoda: nazwisko nieustalone — w komórce czytane „Beila Rebeka[?]”, a to
+    samo brzmienie występuje jako nazwisko ojca („Hersch[?] Rebeka[?]”). Sprawdzić, czy
+    nazwisko panieńskie nie zostało pominięte w odczycie.
+ 8. Akt 22, świadek 1: „Mojżesz[?] Howorisch[?]” i „krawiec[?] w Tarnowie” — nazwisko do 7x.
+ 9. Akt 24, świadek 1: „Izaak Glaser[?]” (możliwe Glaser/Gläser), zawód „malarz[?]
+    pokojowy[?]”; w kopii PL imię czytane też jako „Jakób”. Do 7x.
+10. Akty 19–24, kolumna 4: daty odczytane z kopii PL (dzień + polska nazwa miesiąca).
+    Kolumny dat kopii DE nie odczytano dla tych sześciu aktów. Rok 1893 pochodzi z nagłówka
+    karty.
+11. Akty 20, 22 i 24 — kolumna 7: adnotacje blade i gęste, odczyt częściowy (metryki
+    urodzenia, zapowiedzi, zaświadczenia starostw, liczby ksiąg). Do ponownego odczytu
+    z lepszego skanu albo kwerendy.
+12. Akt 22: miejsce zamieszkania młodego — PL „w Tarnowie”, DE „wohnhaft in Kolbuszowa”;
+    podano oba brzmienia, do rozstrzygnięcia przez edytora.
+13. Noty ołówkowe: „20/2 1893[?]” (akt 22) oraz „m 1/3 1916” (akty 23 i 24) — odczyt
+    niepewny, znaczenie nieustalone.
+14. Akt 20, panna młoda: „Brandel Feige Zim[?] Ziegler” — środkowy token niejasny (druga
+    część imienia albo skrót); kopia DE czyta „Brandel Feige Ziegler”.
+15. Akt 21, wiek młodego: „69[?] lat” — liczba nietypowa dla młodego, sprawdzić (może 39).

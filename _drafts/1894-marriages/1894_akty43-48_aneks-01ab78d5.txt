@@ -1,0 +1,68 @@
+TARNÓW — KSIĘGA MAŁŻEŃSTW 1892-1898
+ANEKS do aktów 43-48 (rok 1894)
+Zawartość: (A) kolumna 4 — co zawiera; (B) kontrola kopii niemieckiej x224;
+(C) świadek "Neugrosze/Neugasser" — ustalenie dla całej serii.
+Szkic roboczy, niezweryfikowany.
+
+================================================================
+A. KOLUMNA 4 — USTALENIE
+Kolumna oznaczona w nagłówku "4 / Zajęcie der Trauung" (z podkolumnami
+"miejsc.?", "stan?", "Ort") NIE zawiera zawodu. W wierszach aktów 43-48
+wypełniona jest wartością "1894 / Tarnów" — czyli rokiem i miejscem zawarcia
+małżeństwa. Przy wszystkich sześciu aktach wpis identyczny.
+Zawód pana młodego jest zapisany w jego własnym bloku (kolumna 2), razem z imionami
+rodziców — i został odczytany w pliku głównym:
+  43 handlarz rogaczyzny[?]
+  44 ciast[?] (odczyt niepewny)
+  45 brak (nie podano)
+  46 brak (nie podano)
+  47 rzeźnik[?]
+  48 [?] nieczytelne ("drobne bydło[?], mynice[?]")
+Tak więc pozycja "kolumna 4" z listy DO SPRAWDZENIA (pkt 15) jest zamknięta jako
+nieporozumienie: nie ma tam zawodów do odczytania.
+
+================================================================
+B. KONTROLA KOPII NIEMIECKIEJ — x224
+Źródło: https://photos.szukajwarchiwach.gov.pl/0c2df9fb8db265bc454acae6eccb5b222e8a0f09f69ebfeba88c7e048210c86e_max
+Strony 426/427, nagłówek roku 1894.
+
+MAPOWANIE (po nazwiskach, nie po numerach):
+  DE 43 = PL 43  (Fajner / Lenkiewicz), 13 Juni
+  DE 44 = PL 45  (Blumenfeld / Anker), 14 Juni
+  DE 45 = PL 46  (Osterweib / Osterweib), 17 Juni
+  DE 46 = PL 47  (Grünspan / Wörnicer), 17 Juni
+  DE 47 = PL 48  (Feuerstein / Holländer), 19 Juni
+  DE 48 = PL 49  (następna para: pan młody "Bert Gans[?]", panna młoda
+                   "Springa[?] Honigfeld[?]", 20 Juni)
+WNIOSEK: kopia niemiecka POMIJA parę PL 44 (Chaskel Dikstein[?] / Chana Gitel
+Lisshauer[?], 13 czerwca). Od DE 44 numeracja jest o jeden niższa niż w kopii
+polskiej. To pierwszy stwierdzony przypadek opuszczenia całego aktu (dotąd
+obserwowałem tylko przesunięcia i zamiany kolejności na x219, x221, x222).
+
+RÓŻNICE W ODCZYCIE (PL vs DE):
+  PL 45 pan młody "Bachmetyel[?] Blumenfeld[?]" / DE "Rachmil[?] Blumenfeld[?]"
+  PL 45 panna młoda "Jachet[?] Anker[?]"        / DE "Sara[?] Anker[?]"
+  PL 46 pan młody "Eliasz[?] Osterweib[?]"      / DE "Eleazer[?] Osterweib[?]"
+    (Eliasz i Eleazer to to samo imię w dwóch zapisach — nie konflikt)
+  PL 43-48 pozostali: zgodne z DE (Fajner, Grünspan, Feuerstein, Holländer,
+    Wörnicer, Lenkiewicz, Osterweib).
+Rejent wg DE przy wszystkich: "von Saul Rapaport, Rabbinats-Verweser in Tarnow".
+
+================================================================
+C. ŚWIADEK "NEUGROSZE / NEUGASSER" — USTALENIE DLA CAŁEJ SERII
+Ten sam człowiek, "sługa bożniczy w Tarnowie" / "Synagogendiener in Tarnow",
+występuje jako świadek przy aktach 37-42 i 43-48 (43, 45, 47, 48) i dalej.
+
+Kopia polska (akt 47, zbliżenie 3,2x): podpis "Moses Neugrosze[?]", pod nim
+"sługa bożniczy w Tarnowie". Litery: N-e-u-g-r-o-s-z-e.
+Kopia niemiecka (x223, x224, kolumna "Namen der Trauungs-Zeugen"): stale
+"Moses Neugasser[?] / Synagogendiener in Tarnow".
+
+WNIOSEK: dwie kopie dają różne spolszczenia/niemczenia tego samego nazwiska.
+Nie rozstrzygam. W plikach serii należy pisać: "Moses Neugrosze[?] (w kopii
+niemieckiej: Neugasser[?])". Wcześniejsze zapisy "Moses Neugr[?]" w aktach
+25-42 są tym samym człowiekiem i można je ujednolicić do tej formy.
+
+Drugi stały świadek: "Moses Lipschütz[?], kantor bożniczy w Tarnowie"
+(DE: "Moses Lipschitz, Kantor in Tarnow") — pisownia niemiecka bez przegłosu,
+polska z ü. Ten sam człowiek, co "Moses Lipschütz[?]" w aktach 25-42.

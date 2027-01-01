@@ -1,0 +1,229 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 27 (p027) — AKTY 85–90 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 27 (p027), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/c42a8ae703fe16411884054db02920b88aa7431fe2e8507abdd8bef7225743ec_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 213 (x213), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/0039c45509d41cf62fae8b9007ce86671ba48bf0d4e6bbb5ab941b267a96d897_max
+
+NUMERACJA I UKŁAD STRONY — UWAGA, TU SIĘ KOPIE ROZCHODZĄ
+  Kopia PL: sześć wierszy, numery 85, 86, 87, 88, 89, 90. Ostatni wiersz strony to akt 90
+  (Mojżesz Ungar); pod nim nie ma już wiersza, tylko margines i pasmo znaku Archiwum.
+  Kopia DE (Post Nro): 85, 86, 87, 88, 89, 90 — ale KOLEJNOŚĆ INNA:
+    DE 87 = Landau (PL 88), DE 88 = Vogel (PL 87), DE 89 = Kreisa/Ringelheim (PL 89),
+    DE 90 = Mehlhauer/Mechlówicz + Fisch (11 XI) = w rzeczywistości AKT 91 kopii PL
+    (pierwszy wiersz skanu 28: „Majer Mechlówicz[?], rodem w Baranowie, 25 lat, wolny”).
+  Wniosek: kopia DE ma na tej stronie akty 85, 86, 88, 87, 89 i 91 — aktu 90 (Ungar)
+  na x213 NIE MA. Do sprawdzenia na x214, czy Ungar otwiera następną stronę kopii DE.
+  Numerów nie ujednolicamy: przy każdym akcie podany numer PL i numer DE.
+  Daty: PL — 22, 22, 27 X, 9, 9, 21 XI 1893; DE — 24, 24 X, 9 XI, 27 X, 19 XI, 11 XI.
+  Rozbieżność dat przy aktach 85 i 86 (22 vs 24 X) oraz 89 (9 vs 19 XI) — do sprawdzenia.
+  Wszystkie akty zawarte w Tarnowie.
+
+GEOMETRIA
+  Pasma wierszy p027 (PL, 3500x3181): 561–938, 938–1319, 1319–1700, 1700–2081,
+  2081–2462, 2462–2843. Nagłówek 200–561.
+  Lewa strona: 95–1770 (Nr | młody | wiek | stan | panna młoda | wiek | stan).
+  Prawa strona: rejent ok. 2274–2950 (duży podpis + mała legenda), świadkowie ok. 2950
+  (dwa podpisy z legendami), Uwaga 2985–3420 (zapis gęsty, ciągły).
+  Kopia DE x213 (3500x2940): pasma 415–2696, linie pionowe prawnej strony
+  1835 | 1986 | 2359 | 2737 | 3053 | 3382.
+
+REJENT — ROZSTRZYGNIĘTE
+  Na p027 podpis rejenta czytany wyraźnie: „Saul Rapaport, Zastępca Rabina w Tarnowie”
+  (akty 85, 88, 90). Wcześniejszy odczyt „Jakub” z tej strony był błędny. Sprawa imienia
+  pozostaje jednak otwarta dla całej księgi (Josef — Jakob — Saul) i NIE ujednolica się;
+  na tej stronie trzej inni rejenci:
+    86 — Salomon Josef Auer[?] (PL legenda niepewna, DE „Salomon Josef Auer[?]”)
+    87 — Naftali Goldstein, Zastępca Rabina w Tarnowie
+    89 — Dr J. Landau, Rabin i kaznodzieja w Tarnowie (PL i DE zgodnie)
+
+────────────────────────────────────────────────────────────────────────────
+AKT 85 — 22 października 1893 (DE: 24 X), Tarnów; nr DE 85
+
+MŁODY: Abraham Izaak Bardach[?] (PL zapis niepewny — wstępnie czytane „…Marilach[?]”/
+  „Brandel[?]”, DE: „Abraham Izaak Bardach”), rodem w Tarnowie (DE: „geb. daselbst
+  Tarnów”), zam. w Tarnowie; syn Rubena Bardacha, rzeźnika[?] (PL „…Brandla[?]”,
+  DE: „Fleischner[?]”) i Fejgi Bardach, w Lembergu[?] (DE: „in Lemberg”); wiek 20 / 9[?],
+  wolny.
+PANNA MŁODA: Rykel[?] Lacher (DE: „Edel Lacher”) — imię rozbieżne w kopiach; rodem
+  w Tarnowie; córka Markusza Dawida Laubera/Lachera (PL kol. 7: „Markus Dawid Lauber”,
+  DE: „Markus Dawid Lacher”), krawca[?] (DE zawodu nie podaje) i Fejgi z domu
+  Leig[?] (DE: „Feige Regner[?]”), w Tarnowie pod L. 139, Grabówka[?]; wiek 19, wolna.
+ŚWIADKOWIE: Moses Neigasser, sługa bożniczy w Tarnowie; Meyer Arzt, nauczyciel bożniczy
+  w Tarnowie. DE: „Meyer Arzt, Cantor, Tarnów”; „Moses Neigasser, Schuldiener, Tarnów”
+  — ta sama dwójka, kolejność odwrotna.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie (PL i DE zgodnie).
+UWAGA (kol. 7, zapis gęsty, odczyt częściowy): metryka urodzenia młodego — „…12, str. 353
+  poz. 91, wydana … metryki w Lwowie … 18/6 1856[?]”; dalej oświadczenie dotyczące matki
+  narzeczonej („…zeznaniem … o pozostawaniu małżeństwa jego…”), podpis
+  „Markus Dawid Lauber”. Całość do 5x.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 86 — 22 października 1893 (DE: 24 X), Tarnów; nr DE 86
+
+MŁODY: Izak[?] Meser (DE: „Leib Meser”) — imię rozbieżne; rodem w Tuchowie[?] (DE:
+  „Sokołów”; kol. 7 PL mówi o metryce wydanej „w Sokołowie” — wskazuje na Sokołów),
+  handlarz[?], zam. w Tarnowie; syn Srula Mesera, szynkarza[?] (DE: „Schankwirt[?]”)
+  i Bejli Meser, w Tuchowie[?]/Sokołowie; wiek 28 / 5, wolny.
+PANNA MŁODA: Gitel Gelbwaches[?] (PL „Gitla Gelbwaches”), rodem w Tarnowie; córka Ozera
+  Gelbwachesa, kupca[?] (DE zawodu nie podaje) i Szeindli z domu Peig[?] (DE:
+  „Scheindel Perl[?]”), w Tarnowie pod L. 29; wiek 27 / 11, wolna.
+ŚWIADKOWIE: Leon Schenkel, kupiec hurtowy w Tarnowie; Abi[?] Silberman, kupiec hurtowy
+  w Tarnowie. DE: „Leser Silberman, Kaufmann, Tarnów”; „Leon Schenkel, Kaufmann, Tarnów”
+  — ta sama dwójka, kolejność odwrotna, imię pierwszego różne (Abi[?] / Leser).
+REJENT: Salomon Josef Auer[?] (PL legenda niepewna; DE „Salomon Josef Auer[?],
+  Religions…[?] in Tarnów”).
+UWAGA (kol. 7, częściowo): „Metryka urodzenia naznaczonego … r. 1865 akt 40, wydana przez
+  … w Sokołowie … 19/7 1893 L. 64”.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 87 — 27 października 1893, Tarnów; nr DE 88 (kopia DE stawia ten akt po Landauu)
+
+MŁODY: Menachem[?] Vogel (DE: „Nechemje Vogel”) — imię rozbieżne; rodem w Tarnowie,
+  pozostający przy rodzicach[?], zam. w Tarnowie; syn Mendla[?] Vogla (DE: „Nissen Vogel”)
+  i Sary[?] z domu Brand[?] (DE: „Taube geb. Rand[?]”) — dane rodziców mocno rozbieżne,
+  do 7x w obu kopiach; wiek 22 / 3, wolny.
+PANNA MŁODA: Hudes Perlowin[?] Feld (DE: „Hudes Pesel Feld”) — drugie imię rozbieżne;
+  rodem w Tarnowie; córka Hirsza Felda (DE: „Hirsch Feld”), handlarza[?] (DE: „Handelsmann”)
+  i Rejli[?] z domu … (PL nieczytelne; DE: „Reise[?] Grünthal[?]”), w Tarnowie pod L. 72,
+  Zabułcze[?]; wiek 21, wolna.
+ŚWIADKOWIE: Ascher Horowitz, nauczyciel bożniczy w Tarnowie; Herman Ellend, kupiec
+  w Tarnowie. DE: „Ascher Horneich[?] (= Horowitz), in Tarnów”; „Hermann Ellend, in Tarnów”
+  — ta sama dwójka i ta sama kolejność. Podpis drugiego świadka w PL czyta się
+  „Nusym Mand[?]” — do 7x.
+REJENT: Naftali Goldstein, Zastępca Rabina w Tarnowie (PL i DE zgodnie).
+UWAGA (kol. 7, częściowo): „…zaświadczenie … c.k. … 11/6 1893 L. 15 384”; „…6/6 1892
+  L. 55 36”; oświadczenie matki narzeczonej; podpis „Hersch Feld”.
+OŁÓWKIEM: „m/6 916[?]” u góry kolumny (data czy sygnatura — do sprawdzenia).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 88 — 9 listopada 1893, Tarnów; nr DE 87 (kopia DE stawia ten akt przed Voglem)
+
+MŁODY: Ichel[?] Landau (DE: „Leib Landau”) — imię rozbieżne; rodem w Krakowie, kupiec,
+  zam. w Tarnowie pod L. 12, ul. Szczepańska[?]; syn Majera Landaua, kupca[?] (DE:
+  „Mayer Landau”; zawód w DE nieczytelny), i Chai z domu Neuhauser[?] (DE: „Chaje
+  Eigenschafter[?]”, a obok „Feigel Rakower[?]” — DE podaje dwa imiona, do 7x); wiek
+  39 / 3, wolny.
+PANNA MŁODA: Matla Landau (DE: „Malke Landau”) — imię rozbieżne; rodem w Krakowie;
+  córka Lejzora[?] Landaua (DE: „Leser Landau”) i Sary z domu Kronengold[?] (DE: „Sara
+  Kronengold”), w Krakowie; wiek 34 / 5, wolna.
+ŚWIADKOWIE: Nuchen Manheimer, kupiec zbożowy w Tarnowie; Abraham Kurz, prywatny[?]
+  w Tarnowie. DE: „Abraham Izaak Auer[?], Kaufmann, Tarnów”; „Nuchim Mansheimer[?],
+  Lieferant in Tarnów” — ta sama dwójka, kolejność odwrotna; nazwisko pierwszego
+  rozbieżne (PL „Kurz” / DE „Auer[?]”).
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie (PL i DE zgodnie).
+UWAGA (kol. 7, częściowo): dwie metryki urodzenia — „…158 poz. 35[?] wydana …
+  w Krakowie 24/5 187?[?]” oraz „…109 poz. 321 … 9/5 1877”; dalej „… z 1892 Tom 10,
+  str. 255 poz. 229”.
+OŁÓWKIEM: „m. 20/X 920[?]” u góry kolumny.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 89 — 9 listopada 1893 (DE: 19 XI), Tarnów; nr DE 89
+
+MŁODY: Emanuel Hirsch[?] (DE: „Emanuel Kreisa[?]”) — nazwisko rozbieżne; rodem
+  w Rzeszowie, urzędnik[?] (DE zawodu nie podaje), zam. w Rzeszowie; syn Jozefa[?]
+  Hirsza (DE: „Josef Kreisa[?]”) i Franciszki z domu Ryser[?] (DE: „Franciszka Ryser[?]”),
+  w Rzeszowie; wiek 38 / 8, wolny.
+PANNA MŁODA: Helena Zofia[?] Ringelheim (PL zapis wstępny „Zorach[?] Bingelheim[?]”,
+  DE: „Helene Zorefine[?] Ringelheim”); rodem w Tarnowie; córka Dra Adolfa Ringelheima
+  i Sabiny z domu Hoppen[?] (DE: „Sabina Hoppen”), w Tarnowie pod L. 213/214; wiek
+  21 / 2, wolna.
+ŚWIADKOWIE: Jacob Fässmann[?], nauczyciel bożniczy w Tarnowie; Dr Leopold Glaser, lekarz
+  w Tarnowie. DE: „Dr Glaser, in Tarnów”; „Moses Neigasser, Synagogen-Diener in Tarnów”
+  — kopie różnią się składem: PL drugi świadek Fässmann, DE Neigasser. Do sprawdzenia.
+REJENT: Dr J. Landau, Rabin i kaznodzieja w Tarnowie (PL i DE zgodnie) — inny rejent
+  niż w pozostałych aktach tej strony.
+UWAGA (kol. 7, częściowo): „…metryka urodzenia … z t. 1855 Tom 2 str. 102, wydana przez
+  Urząd … z d. 2/10 1874”; oświadczenie matki narzeczonej; duży podpis
+  „Dr J. Ringelheim[?]” na dole wpisu.
+OŁÓWKIEM: brak (do potwierdzenia).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 90 — 21 listopada 1893, Tarnów; numer DE — BRAK ODPOWIEDNIKA na x213
+  (kopia DE ma w tym miejscu akt 91: Mehlhauer/Mechlówicz + Fisch, 11 XI)
+
+MŁODY: Mojżesz Ungar, rodem w Tarnowie, szewc[?], zam. w Tarnowie pod L. 204,
+  „Ławale[?]”; syn Wolfa Ungara, szlifierza[?] i Chai Dry[?] z domu Frost[?], w Tarnowie;
+  wiek 44 / …[?] (miesiące obcięte krawędzią skanu), wolny.
+PANNA MŁODA: Szyndel[?] Trop[?], rodem w Tarnowie; córka Trachma[?] Tropa, krawca[?]
+  i Bejli Matli[?] z domu Reiber[?], w Tarnowie; wiek 34 / 4, wolna.
+ŚWIADKOWIE: Berek[?] Brandblum (legenda: „…Brandblum, prywatny w Tarnowie”); Izak Neuberg,
+  bławatnik w Tarnowie.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie.
+UWAGA (kol. 7): pusta — w paśmie brak wpisu.
+OŁÓWKIEM: „4/5 923[?]” u góry kolumny.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. NUMERACJA I KOMPLETNOŚĆ
+ 1. Kopia DE x213 nie ma aktu 90 (Ungar) — jej ostatni wiersz to akt 91 kopii PL
+    (Mechlówicz/Mehlhauer, 11 XI). Sprawdzić pierwszy wiersz x214: czy otwiera go Ungar.
+ 2. Kolejność aktów 87/88 jest w kopii DE odwrócona (Landau przed Voglem). Nie
+    ujednolicać numerów; ustalić, która kolejność jest pierwotna w księdze.
+ 3. Daty: 85 i 86 — PL 22 X, DE 24 X; 89 — PL 9 XI, DE 19 XI. Do rozstrzygnięcia.
+
+B. AKT 85
+ 4. Nazwisko młodego: PL nieczytelne („…Marilach[?]”/„Brandel[?]”), DE „Bardach” — 7x.
+ 5. Imię panny młodej: PL „Rykel[?]”, DE „Edel” — dwie formy.
+ 6. Nazwisko ojca panny młodej: PL kol. 7 „Lauber”, DE „Lacher” — dwie formy.
+ 7. Matka panny młodej: PL „z domu Leig[?]”, DE „Regner[?]” — 7x.
+ 8. Zawód ojca młodego: PL „rzeźnik[?]”, DE „Fleischner[?]” — do 5x.
+ 9. Numer domu 139 i nazwa części miasta („Grabówka[?]”) — 7x.
+10. Kol. 7: całość wpisu (metryka urodzenia, rok 1856[?]) — 5x.
+
+C. AKT 86
+11. Imię młodego: PL „Izak[?]”, DE „Leib” — dwie formy.
+12. Miejsce urodzenia młodego i jego rodziców: PL „Tuchów[?]”, DE „Sokołów” — kol. 7
+    wspiera Sokołów; potwierdzić na 7x w PL.
+13. Nazwisko matki panny młodej: PL „Peig[?]”, DE „Perl[?]” — 7x.
+14. Imię pierwszego świadka: PL „Abi[?]”, DE „Leser” — 7x.
+
+D. AKT 87
+15. Imię młodego: PL „Menachem[?]”, DE „Nechemje” — 7x.
+16. Imię ojca młodego: PL „Mendel[?]”, DE „Nissen” — rozbieżność duża, 7x w obu kopiach.
+17. Matka młodego: PL „Sara z domu Brand[?]”, DE „Taube geb. Rand[?]” — rozbieżność duża.
+18. Drugie imię panny młodej: PL „Perlowin[?]”, DE „Pesel” — 7x.
+19. Matka panny młodej: PL nieczytelne, DE „Reise[?] Grünthal[?]” — 7x.
+20. Nazwa części miasta przy L. 72 („Zabułcze[?]”) — 7x.
+21. Podpis drugiego świadka: „Nusym Mand[?]” wobec legendy „Herman Ellend” — wyjaśnić.
+22. Ołówek „m/6 916[?]” — co oznacza.
+
+E. AKT 88
+23. Imię młodego: PL „Ichel[?]”, DE „Leib” — 7x.
+24. Imię matki młodego: PL „Chaja z domu Neuhauser[?]”, DE „Chaje Eigenschafter[?]”,
+    a obok „Feigel Rakower[?]” — ustalić, które imię jest matki, a które macochy.
+25. Imię ojca panny młodej: PL „Lejzor[?]”, DE „Leser” — dwie formy.
+26. Imię panny młodej: PL „Matla”, DE „Malke” — dwie formy.
+27. Nazwisko pierwszego świadka: PL „Abraham Kurz”, DE „Abraham Izaak Auer[?]” — 7x.
+28. Nazwa ulicy przy L. 12 („Szczepańska[?]”) — 7x.
+
+F. AKT 89
+29. Nazwisko młodego: PL „Hirsch[?]”, DE „Kreisa[?]” — 7x w obu kopiach.
+30. Drugie imię panny młodej: PL „Zofia[?]” (wstępnie „Zorach[?]”), DE „Zorefine[?]” — 7x.
+31. Skład świadków różny w kopiach (PL Fässmann + Glaser, DE Glaser + Neigasser) — 7x.
+32. Numer domu „213/214” i nazwa części miasta — 7x.
+
+G. AKT 90
+33. Zawód młodego („szewc[?]”) i zawód ojca („szlifierz[?]”) — 7x.
+34. Imię matki młodego „Chai Dry[?]” i nazwisko „Frost[?]” — 7x.
+35. Imię ojca panny młodej „Trachma[?]” i jej własne imię „Szyndel[?]” — 7x.
+36. Nazwisko panny młodej „Trop[?]” — 7x.
+37. Imię pierwszego świadka: „Berek[?]” / legenda „…Brandblum” — 7x.
+38. Miesiące wieku młodego (obcięte krawędzią) — do odczytu z kopii DE (x214?).
+
+H. WSPÓLNE
+39. Kol. 7 na tej stronie jest zapisana gęsto i ciągle (inaczej niż na p026) — wszystkie
+    wpisy odczytane tylko częściowo; do pełnego odczytu na 5x.
+40. Wpisy ołówkiem w kolumnie dat: 87 „m/6 916[?]”, 88 „m. 20/X 920[?]”, 90 „4/5 923[?]” —
+    do rozczytania i datowania.
+41. Imię rejenta: na p027 czytane „Saul” (akty 85, 88, 90); sprawa dla całej księgi
+    pozostaje otwarta (Josef — Jakob — Saul), nie ujednolica się.
+42. Rejenci tej strony są różni (Rapaport, Auer[?], Goldstein, Dr Landau) — ustalić, czy
+    to zastępstwa, czy wpisy różnych urzędników.

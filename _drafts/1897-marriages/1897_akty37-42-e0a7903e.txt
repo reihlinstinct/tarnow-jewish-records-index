@@ -1,0 +1,135 @@
+1897 — AKTY 37-42 (Tarnów)
+Źródło: kopia polska, skan 92 (rozkładówka 3500x3185, orientacja pionowa),
+numery aktów na lewym marginesie: 37-42. Formularz drukowany dwujęzyczny
+(polsko-niemiecki), wpisy odręczne po polsku. Kontrola niemiecka: jeszcze
+nie zrobiona dla tych aktów.
+
+GEOMETRIA SKANU 92 (ustalona pomiarem, do dalszych aktów):
+  wysokości wierszy: 37: 600-930, 38: 940-1290, 39: 1315-1650,
+  40: 1675-2020, 41: 2050-2410, 42: 2430-2760.
+  kolumny: pan młody x230-905 | lat/stan x905-1150 | panna młoda
+  x945-1610 (tekst od ~x970) | lat/stan x1610-1690 | data+miejsce
+  x1700-2076 | świadkowie x2100-2650 | uwagi x2650-3400.
+  UWAGA: komórki tekstu zachodzą na siebie (tekst pana młodego sięga
+  x~900), więc kadrowanie wg sztywnej granicy kolumny ucina końce wersów.
+
+--------------------------------------------------------------------------------
+AKT 37 — 23 Marca 1897, „Krzyżanowice"[?] (miejsce w komórce daty)
+PAN MŁODY: „Dawid Seiden", rodem w „Krzyżanowicach", „wolny", zamieszkały
+  w „Krzyżanowicach"; syn „Mechesa"[?] „Berka Seidena"[?], „szynkarza"[?],
+  i „Rywki Rozy"[?] z domu „Landner"[?]; w Krzyżanowicach; lat 24, wolny.
+PANNA MŁODA: „Chaja Sara", 2-gie im. „Seiden", rodem w „Krzyżanowicach";
+  córka „Izraela Seidena", „…"[?], i „Noechy"[?] z domu „Seiden"[?];
+  w Krzyżanowicach pod L. 9; lat 17, 3 miesiące, wolna.
+ŚWIADKOWIE: „Siskind Rosenbaum"[?], kantor bożniczy w Tarnowie; „Mendel
+  Müllner"[?].
+REJENT: „Salomon Józef Hirsz", Zastępca Rabina w Tarnowie.
+UWAGA: zapis o zapowiedziach; podpis „Izrael Seiden"[?]; odcisk pieczęci
+  „Josef Dostal … doniesienia c.k. Dyrekcji Policji w Tarnowie z dnia
+  30/5 1900 L. 1274/00"[?].
+
+AKT 38 — 23[?] Marca 1897, Tarnów
+PAN MŁODY: „Mathias"[?] „Scheier"[?], rodem w „Krakowie", „kupiec"[?]
+  („właściciel składu galanteryjnego"[?]), zamieszkały w „Krakowie"; syn
+  „Mojżesza Scheiera"[?] i „Chany Fejgi"[?] z domu „Bernstein"[?];
+  w Krakowie; lat — nie odczytane (komórka wieku zasłonięta plamą), wolny.
+PANNA MŁODA: „Franciszka"[?] „Rosenthal", rodem w „Tarnowie"; córka
+  „Józefa Rosenthala"[?], „…"[?], i „…"[?] z domu „Grüss"[?]; w Tarnowie
+  pod L. 91; lat — nie odczytane, wolna.
+ŚWIADKOWIE: „Moses Neugosser"[?], sługa bożniczy w Tarnowie; „Pinchas
+  Unsterberg"[?], sługa bożniczy.
+REJENT: „Salomon Józef Hirsz", Zastępca Rabina w Tarnowie.
+UWAGA: „Metryka urodzenia z r. 1872 … 113 poz. 459 …"; podpis
+  „Josef Rosenthal"[?].
+
+AKT 39 — 24 Marca 1897, Tarnów
+PAN MŁODY: „Bert"[?] „Helanu"[?], rodem w „Tarnowie", „kupiec",
+  zamieszkały w „Tarnowie pod L. 59" (+ wyraz nieczytelny, może nazwa
+  ulicy); syn „Lejby"[?] „Helanu"[?] i „Frymety"[?] z domu „Mleczna"[?]
+  (przed imieniem matki wyraz nieczytelny, może drugie imię ojca);
+  w Tarnowie; lat 38, 10 miesięcy, wolny.
+PANNA MŁODA: „Regina" „Rausch"[?], rodem w „Tarnowie"; córka „Salomona"[?]
+  „…ga"[?] „Rauscha"[?] „przy mężu"[?] i „…" z domu „Lipsteina"[?]
+  (dwa wyrazy nieczytelne); w Tarnowie; lat 19, 9 miesięcy, wolna.
+ŚWIADKOWIE: „Mases"[?], sługa bożniczy; „Jacob"[?], handlarz w Tarnowie.
+REJENT: „Salomon Józef Hirsz", Zastępca Rabina w Tarnowie.
+
+AKT 40 — 25 Marca 1897, Tarnów
+PAN MŁODY: „…" (imię nieczytelne, zapis z „2-gim im.") „Schiff"[?]
+  (może „Schrift"), rodem w „…"[?] (wyraz nieczytelny, może „Rzeszowie"),
+  „kawaler", „zamieszkały w Tarnowie pod L. 298"; syn „Mauchmana"[?]
+  „Schiffa"[?] i „Ity"[?] „Schiff"[?]; w Tarnowie; lat 68[?] (może 28),
+  wolny.
+PANNA MŁODA: „Gitel"[?] „Fintel"[?] (może „Fintel"/„Finkel"), rodem
+  w „Tarnowie"; córka „Mojżesza Fintla"[?] i „Estery" z domu „Gewirc"[?];
+  w Tarnowie; lat 54, 5 miesięcy, wolna.
+ŚWIADKOWIE: „Aaron"[?] „Fischel"[?]; „Israel"[?], handlarz bożniczy.
+REJENT: „Salomon Józef Hirsz", Zastępca Rabina w Tarnowie.
+
+AKT 41 — 6 Kwietnia 1897, Tarnów
+PAN MŁODY: „Eisig" „Theodisch"[?], rodem w „Drohomirczu"[?], „prywatny"[?],
+  zamieszkały w „Dołeckowie"[?] (może „Doleckowie"); syn „Matisi"[?]
+  „Theodischa"[?]; w „Dołeckowie"[?]; lat 27, wolny.
+  UWAGA: w akcie podany tylko ojciec — brak wpisu matki.
+PANNA MŁODA: „Chaja Sara", 2-gie im. „Spieger"[?], rodem w „Tarnowie";
+  córka „Joela Spiegla"[?], „nauczyciela"[?] (religii?), i „Liny"[?] z domu
+  „Brandstädter"[?]; w Tarnowie pod L. 26; lat 18, 1 miesiąc, wolna.
+ŚWIADKOWIE: „Israel"[?], (sługa) bożniczy; „Mases"[?], sługa bożniczy.
+REJENT: „Naftali Goldberg", Zastępca Rabina w Tarnowie (pieczęć:
+  „wyd. 207/5920", nadruk „N 7093"[?]).
+
+AKT 42 — 9 Kwietnia 1897, Tarnów
+PAN MŁODY: „Szymon"[?] „Trabitz"[?], 2-gie im. „Beder"[?], rodem
+  w „Nowym Sączu", „handlarz drzewa"[?], zamieszkały w „Nowym Sączu";
+  syn „Pincza"[?] „Herscha Bedera"[?], „handlarza"[?], i „Sury" z domu
+  „Gehler"[?]; w Nowym Sączu; lat 27, 7 miesięcy, wolny.
+PANNA MŁODA: „Sara" „Freindel"[?], 2-gie im. „Morgenroth"[?], rodem
+  w „Tarnowie"; córka „Eliasza Morgenrotha"[?], „majstra"[?], i „Dobry"
+  z domu „Scheindler"[?]; w Tarnowie; lat 25, 6 miesięcy, wolna.
+ŚWIADKOWIE: „Mendel"[?], sługa bożniczy w Tarnowie; „Moses"[?], handlarz.
+REJENT: „Salomon Józef Hirsz", Zastępca Rabina w Tarnowie (w komórce
+  również podpis „Naftali Goldberg" — dwa podpisy w jednej komórce).
+
+Kolejność dat w obrębie skanu (nie sortować): 37 — 23 III, 38 — 23[?] III,
+39 — 24 III, 40 — 25 III, 41 — 6 IV, 42 — 9 IV 1897.
+
+--------------------------------------------------------------------------------
+DO SPRAWDZENIA (1897, akty 37-42)
+
+1. AKT 37: para o tym samym nazwisku — „Seiden" i „Seiden", matka panny
+   młodej też „z domu Seiden". Możliwe małżeństwo w rodzinie; sprawdzić
+   w DE i w alegatach.
+2. AKT 37: imię ojca pana młodego „Meches"[?] (może „Mechel"), zawód
+   „szynkarz"[?], imię matki „Rywka Roza"[?] (podwójne czy dwa wyrazy).
+3. AKT 37: miejsce w komórce daty to „Krzyżanowice", nie Tarnów — czy akt
+   spisano poza Tarnowem, czy komórka podaje miejsce zamieszkania.
+4. AKT 38: imię pana młodego „Mathias"[?] (może „Nathan"/„Nathanael"),
+   nazwisko „Scheier"[?] (może „Scheuer"); wiek obojga nie odczytany.
+5. AKT 38: między „Franciszka" a „Rosenthal" stoi wyraz nieodczytany;
+   imię matki panny młodej czyta się jak męskie („Eleazar"?) — do
+   ustalenia; nazwisko panieńskie matki „Grüss"[?].
+6. AKT 38: pan młody rodem i zamieszkały w Krakowie — nietypowe dla tego
+   rejestru; potwierdzić w DE.
+7. AKT 39: nazwisko pana młodego „Helanu"[?] — bardzo niepewne (może
+   „Helan"/„Kelan"); to samo u ojca „Lejby". Wyraz po „pod L. 59" nie
+   odczytany (może nazwa ulicy).
+8. AKT 39: panna młoda „Regina Rausch"[?] — dwa wyrazy w opisie rodziców
+   nieodczytane („córka Salomona … Rauscha przy mężu i … z domu
+   Lipsteina"). Możliwe, że matka powtórnie zamężna.
+9. AKT 40: imię pana młodego nieodczytane (zapis „… 2-gim im. Schiff"),
+   miejsce urodzenia nieodczytane; wiek „68" bardzo niepewny (może 28) —
+   przy 54 latach panny młodej wymaga potwierdzenia w DE.
+10. AKT 40: nazwiska „Schiff"[?]/„Fintel"[?]/„Gewirc"[?] — wszystkie
+    niepewne, do rozstrzygnięcia kopią niemiecką.
+11. AKT 41: „Theodisch"[?] i miejsce „Drohomircz"[?]/„Dołecków"[?] —
+    niepewne; w akcie brak wpisu matki pana młodego (tylko ojciec).
+12. AKT 41: „Brandstädter"[?] jako nazwisko panieńskie matki panny młodej
+    — to samo nazwisko występuje w akcie 34 (panna młoda „Berstädter"/
+    „Brandstädter"); sprawdzić, czy to ta sama rodzina.
+13. AKT 42: „Trabitz"[?] / „Beder"[?] / „Gehler"[?] / „Freindel"[?] /
+    „Morgenroth"[?] / „Scheindler"[?] — wszystkie do potwierdzenia w DE;
+    pan młody z Nowego Sącza (poza Tarnowem).
+14. ŚWIADKOWIE i REJENT dla aktów 39-42 odczytani tylko częściowo — prawa
+    krawędź kolumny świadków była ucięta w kadrze; do powtórzenia.
+15. AKT 42: w komórce rejenta dwa podpisy (Hirsz i Goldberg) — ustalić,
+    kto był rejentem, a kto podpisał się pomocniczo.

@@ -1,0 +1,151 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 29 (p029) — AKTY 99–102 ROKU 1893 (grudzień) — KONIEC ROKU 1893
+WERSJA 1 (30 XII) — pierwsze zestawienie; odczyt roboczy.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA: tymi czterema aktami rok 1893 się kończy (102 akty). Następny rok — 1894 — od aktu 1.
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 29 (p029), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/ad11c288dd0168f9e5a74713fab7ea52a064f08321bfdb933d3209065e1eb760_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 215 (x215), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/1626bbdb17b7268f56fbf03f5dfd81b10092e560b8651abea5acd7f10be6106f_max
+
+NUMERACJA — KOPIA DE PRZESUNIĘTA O JEDEN AKT (potwierdzone na tym skanie)
+  PL p029: 97 (17 XII), 98 (17 XII), 99 (24 XII), 100 (25 XII), 101 (26 XII), 102 (31 XII).
+  DE x215: 97 (17 XII) = Maschler + Liebschütz, 98 (17 XII) = Rosenstok + Gewölber,
+  99 (24 XII) = Berger + Gottlieb, 100 (25 XII) = Franzbłai + Kampf,
+  101 (26 XII) = Trau + Roth, 102 (31 XII) = Kupfermann + Buchholz.
+  Czyli: DE 97 = PL 98, DE 98 = PL 97, DE 99 = PL 99 i dalej zgodnie.
+  Akty dopasowuję po nazwiskach, nie po numerze ani po miejscu wiersza.
+
+GEOMETRIA p029 (PL 3500x3181)
+  Lewa strona: Nr | młody | wiek | stan | panna młoda | wiek | stan.
+  Prawa strona: data | rejent z legendą | świadkowie | Uwaga.
+  Pasma wierszy (pomiar zgrubny, przesunięty wobec notatki przy aktach 97–98):
+  99 ok. 1510–1780, 100 ok. 1790–2050, 101 ok. 2050–2360, 102 ok. 2380–2650.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 99 — 24 grudnia 1893, Tarnów; nr DE 99
+
+MŁODY: Samuel Berger[?], rodem w Tarnowie, szklarz[?], zam. w Tarnowie pod L. 38
+  „Zabułcze[?]”; syn Tobiasza[?] Bergera[?] i Gitli[?] z domu Kehane[?], w Tarnowie;
+  wiek 35, wolny. (DE: „Samuel Berger, Sohn des Tobias Berger und Gitel Kehane, ledig”
+  — zgadza się.)
+PANNA MŁODA: Frymeta[?] Gottlieb[?], rodem w Tarnowie; córka Mejera[?] Gottlieba[?],
+  nauczyciela[?] i Cyli[?] z domu Najsztetera[?], w Tarnowie; wiek 18, wolna.
+  (DE: „Frymel[?] Gottlieb, Tochter des Moses[?] Gottlieb und Eta Kristonopol[?]” —
+  ROZBIEŻNOŚĆ: imię ojca i matka; patrz lista A.)
+ŚWIADKOWIE: Icyk[?] Bień[?], krawiec[?] wyrobów wełnianych[?] w Tarnowie;
+  Samuel Graubart[?], syn Samuela Graubarta[?], w Tarnowie.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie.
+UWAGA (kol. 7): brak wpisu.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 100 — 25 grudnia 1893, Tarnów; nr DE 100
+
+MŁODY: Abraham Franzbłau[?] (DE: „Franzbłai[?]”), rodem w Tarnowie, murarz[?],
+  zam. w Tarnowie pod L. 124[?]; syn Fiszla[?] Franzbłaua[?], murarza[?] i Matli[?]
+  z domu Fejg[?], w Tarnowie; wiek 26 / 3, wolny.
+  (DE: „Sohn des Lewi[?] Franzbłai und Matel Fejg” — ROZBIEŻNOŚĆ: imię ojca.)
+PANNA MŁODA: Kreindel[?] Krampf[?] (DE: „Kreindel Kampf”), rodem w Tarnowie;
+  córka Abrahama[?] Krampfa[?], szewca[?] i Jentli[?] z domu Wand[?], w Tarnowie;
+  wiek 24 / 9, wolna.
+  (DE: „Tochter des Abraham Kampf und Gela[?] Wand” — ROZBIEŻNOŚĆ: imię matki.)
+ŚWIADKOWIE: Jozef[?] Speltz[?], murgrabia[?] w Tarnowie (dopisane „poręczyciel[?]
+  Icyk[?] Bień[?]”); Icyk[?] Bień[?], pisarz gminy[?] w Tarnowie.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie.
+UWAGA (kol. 7, częściowo): „Metryka urodz. naznacz. z t. 1868 wydana przez [prowadz.
+  metryki] w Tarnowie … d. 30/12 1892 L. 11 … Tom 1 str. 364[?] poz. 5”.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 101 — 26 grudnia 1893, Tarnów; nr DE 101
+
+MŁODY: Saul[?] Dawid Trau[?] (DE: „Dawid Trau[?]”), rodem w Dębicy, rzeźnik[?],
+  zam. w Dębicy; syn Dawida Traua[?], rzeźnika[?] i Ryfki[?] z domu Turnau[?],
+  w Dębicy; wiek 25 / 9, wolny[?] (w kolumnie stanu zapis niejasny: „wice[?]”).
+PANNA MŁODA: Hinda[?] Roth[?] (DE: „Hinde Roth”), rodem w Tarnowie; córka Josefa[?]
+  Rotha[?], przechowywacza[?] i Cygi[?] z domu Goldmünz[?], w Tarnowie; wiek 25, wolna.
+  (DE: matka „Eiga[?] geb. Goldmünz” — ta sama osoba, inny zapis imienia.)
+ŚWIADKOWIE: Moses Lipschütz, handlarz bożniczy w Tarnowie; Meyer Arzt, nauczyciel
+  bożniczy w Tarnowie.
+REJENT: Chaskel Ellend[?], Zastępca[?] Rabina w Tarnowie (legenda pod nazwiskiem).
+UWAGA (kol. 7, częściowo): dwie metryki urodzenia: „… z t. 1868 Tom 3 str. 85[?]
+  poz. 74[?] wydana przez prowadz. metryki w Dębicy 27/10 1893 L. 194[?]” oraz
+  „Metryka urodz. … z r. 1868 … wydana przez prowadz. metryki w Tarnowie d. 4/12 1893
+  L. 163”.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 102 — 31 grudnia 1893, Tarnów; nr DE 102
+
+MŁODY: Hersz[?] vel Henryk[?] Kupfermann[?] (DE: „Hirsch / Heinrich Kupfermann”),
+  rodem w Jarosławiu[?], c.k. podoficer[?] rezerwy[?] 1 klasy[?], zam. w Tarnowie;
+  syn Markusa[?] Kupfermanna[?] i Szewy[?] Beili[?] z domu [nazwisko nieczytelne],
+  w Tarnowie; wiek 29, wolny.
+PANNA MŁODA: Pena[?] Sara[?] (2-go imienia) Buchholz[?], rodem w Tarnowie; córka
+  Abrahama[?] Buchholza[?], kupca[?] wekslarza[?] i Frajdli[?] z domu Buchholz[?],
+  w Tarnowie; wiek 24, wolna.
+  (DE: „Pena Sara Buchholz, Tochter des Abraham Buchholz und Frejdel Buchholz” —
+  zgadza się.)
+ŚWIADKOWIE: Moses Lipschütz, handlarz bożniczy w Tarnowie; Moses[?] Chayes[?],
+  sługa bożniczy w Tarnowie.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie.
+UWAGA (kol. 7, częściowo): „Zezwolenie c.k. Namiestnictwa … N-r 4? 2 … 1872[?] …
+  1893” (drobne pismo, do pełnego odczytu).
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+POPRAWKA DO AKTU 97 (plik 1893_akty97-98.txt) — na podstawie kopii DE x215, nr 98
+
+  Kopia DE czyta akt 97 (17 XII, para z Ryglic) inaczej niż pierwszy odczyt PL:
+    młody: „Szymche[?] Rosenstok[?], syn Chaima Lejby[?] Rosenstoka i Fejgi Riw[ki?]”,
+    panna młoda: „Alta Gewölber[?], córka Naftalego[?] Majera[?] Gewölbera i Racheli[?]
+    Szmulowicz[?]”.
+  W pliku 97–98 wpisano „Jankiel[?] Berenblatt[?]” i matkę panny młodej „Estera[?]
+  Mandelbaum[?]” — te dwa odczyty należy uznać za wątpliwe i poprawić w drugim
+  przejściu. Reszta aktu 97 (data, rejent Goldstein, świadkowie) bez zmian.
+  Akty 98–102 zgodne z DE co do osób; drobne różnice zapisu podano wyżej.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. AKT 99
+ 1. Nazwisko młodego: PL „Berger[?]” (w pierwszym odczycie „Szejger[?]”) — 7x.
+ 2. Zawód młodego „szklarz[?]” — 7x.
+ 3. Adres „pod L. 38 Zabułcze[?]” — 7x.
+ 4. Ojciec panny młodej: PL „Mejer[?]” (może „Mojżesz[?]”), DE „Moses” — 7x.
+ 5. Matka panny młodej: PL „Cyli[?] z domu Najsztetera[?]”, DE „Eta Kristonopol[?]”
+    — zdecydowana rozbieżność, wymaga porównania obu kopii przy dużym powiększeniu.
+ 6. Wiek panny młodej „18” — sprawdzić (DE nieczytelne).
+ 7. Drugi świadek „Samuel Graubart[?], syn Samuela Graubarta[?]” — 7x.
+
+B. AKT 100
+ 8. Nazwisko młodego: PL „Franzbłau[?]”, DE „Franzbłai[?]” — ustalić formę.
+ 9. Ojciec młodego: PL „Fiszel[?]”, DE „Lewi[?]” — rozbieżność, 7x.
+10. Matka panny młodej: PL „Jentli[?]”, DE „Gela[?]” — 7x.
+11. Zawód ojca panny młodej „szewc[?]” i drugi świadek „Jozef Speltz[?]” (murgrabia[?])
+    — 7x.
+12. Kol. 7 — pełny odczyt obu metryk (Tom 1 str. 364 poz. 5) — 5x.
+
+C. AKT 101
+13. Imię młodego: PL „Saul[?] Dawid”, DE „Dawid” — 7x.
+14. Nazwisko młodego: „Trau[?]”/„Traube[?]” — 7x.
+15. Nazwisko panieńskie matki młodego: PL „Turnau[?]”, DE „Ta…miel[?]” — 7x.
+16. Kolumna stanu młodego: zapis „wice[?]” zamiast „wolny” — 7x.
+17. Rejent „Chaskel Ellend[?]” — 7x (imię i funkcja).
+
+D. AKT 102
+18. Imię młodego „Hersz[?] vel Henryk[?]” — 7x.
+19. Zawód/stopień „c.k. podoficer rezerwy 1 klasy[?]” — 7x.
+20. Nazwisko panieńskie matki młodego (nieczytelne) — 7x.
+21. Drugi świadek „Moses[?] Chayes[?], sługa bożniczy” — 7x.
+22. Kol. 7 — pełny odczyt zezwolenia Namiestnictwa — 5x.
+
+E. WSPÓLNE
+23. Poprawka aktu 97 (patrz wyżej) — do naniesienia w drugim przejściu.
+24. Imię rejenta: sprawa dla całej księgi (Josef — Jakob — Saul) pozostaje otwarta,
+    nie ujednolica się.
+25. Rok 1894 — od aktu 1, kolejny skan (PL skan 30, DE skan 216).

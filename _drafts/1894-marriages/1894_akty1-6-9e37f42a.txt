@@ -1,0 +1,174 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 30 (p030, prawa strona) — AKTY 1–6 ROKU 1894 — POCZĄTEK ROKU 1894
+WERSJA 1 (30 XII) — pierwszy odczyt; odczyt roboczy.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA GŁÓWNA
+  Kolumny 4–7 (data ślubu, rejent, świadkowie, Uwaga) dla aktów 1–6 roku 1894 NIE zostały
+  odnalezione. Lewa strona skanu 31 (p031) ma tylko JEDEN wypełniony wiersz — kolumny 4–7
+  aktu 103 z 1893 r. (data 31 grudnia 1893) — a pod nim jest pusta. Daty, świadkowie i rejent
+  podane niżej pochodzą z KOPII NIEMIECKIEJ (x217) i wymagają potwierdzenia w kopii polskiej.
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU — kolumny 1–3): jedn. 5832176, skan 30 (p030), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/b6fd1107bc3d90141f95518faa42ac1fa3b8f962c983f5c541f9660eadc2cf04_max
+  kopia polska, strona kolumn 4–7: skan 31 (p031), plik _max (dla 1894 pusta):
+    https://photos.szukajwarchiwach.gov.pl/e88df10134b7be2b34c67704d20afed1d77ff47362d38c07f31843db5551594e_max
+  kopia niemiecka (KONTROLNIE — daty, wiek, świadkowie, rejent): jedn. 5832175, skan 217 (x217):
+    https://photos.szukajwarchiwach.gov.pl/48d127f83b57f8c68c593328677777bebff34d1d7fd55b7784618985fc6cf802_max
+
+NUMERACJA I KOLEJNOŚĆ — DO USTALENIA
+  PL p030 prawa strona: numery 1–5 w kolumnie Nr (1 Goldfinger, 2 Kinder, 3 Nahngiesser,
+  4 Lemberger, 5 Straus). Ostatni wiersz strony (Bawon + Mendel) NIE MA numeru.
+  DE x217: akty 1–6; akt 6 = Wildstein + Eleas, data 7 lutego 1894, miejsce Chrzanów.
+  ROZBIEŻNOŚĆ: po akcie 5 (Straus) PL ma wiersz Bawon + Mendel, a DE ma Wildstein + Eleas.
+  Wiersz Bawon + Mendel nie ma odpowiednika w DE x217; wiersza Wildstein + Eleas nie ma na
+  prawej stronie p030. Kolejność i numeracja aktów 6–7 wymagają sprawdzenia na skanie 31
+  (prawa strona, 1894 od aktu 7) i dalej. Patrz lista A6, B.
+
+GEOMETRIA p030 (PL 3500x3209, prawa strona ok. x 1870–3490)
+  Nr | młody | wiek | stan | panna młoda | wiek | stan.
+  Pasma wierszy (pomiar zgrubny): 1 ok. 650–960, 2 ok. 960–1250, 3 ok. 1250–1530,
+  4 ok. 1530–1810, 5 ok. 1810–2090 (w tym skanie 2040–2370), 6 (bez numeru) ok. 2340–2680.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 1 — 4 stycznia 1894, Tarnów (data wg DE; kolumny daty w PL nie odczytano)
+
+MŁODY: Wolf[?] Goldfinger, rodem w Bochni, szewc[?], zam. w Tarnowie; syn Abrahama
+  Goldfingera, szynkarza[?] i Gitli[?] z domu Seidenwerk[?], w Bochni; wiek 53, wolny.
+  (DE: „Wolf Goldfinger, geb. in Bochnia, ehel. Sohn des Abraham Goldfinger, Kaufman[?]
+  und Gitl Seidenwerk[?], in Bochnia” — zgodne poza zawodem ojca: PL szynkarz[?],
+  DE Kaufman[?].)
+PANNA MŁODA: Ittes[?] Salomon, rodem w Tarnowie; córka Lejzora[?] Salomona, kupca[?]
+  (kramarza[?]) i Chai z domu Mittel[?], w Tarnowie; wiek 39, wolna.
+  (DE: „Ita[?] Salomon, Tochter des Leisor[?] Salomon, Krämer[?] und Chaja Mittel” —
+  imię panny młodej do ustalenia.)
+ŚWIADKOWIE (DE): Josek[?] Kirchheim[?], kupiec w Tarnowie; Emanuel[?] Nüssen[?], w Tarnowie.
+REJENT (DE, kol. Anmerkung): „Getraut von dem Herrn Naftali[?] Rapaport[?],
+  Rabbinats-Adjunkt[?] in Tarnów” — ta sama formuła przy aktach 1–6.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 2 — 9 stycznia 1894, Tarnów (data wg DE)
+
+MŁODY: Bert[?] Kinder[zmann?], rodem w Nowym Sączu, murarz[?], zam. w Nowym Sączu; syn
+  Mojżesza Kinder[zmanna?], murarza[?] i Cypry[?] z domu Wachster[?], w Nowym Sączu;
+  wiek 23 / 4, wolny.
+  (DE: „Bert Kinder, Maurer[?], Sohn des Moses Kinderfreund[?], Maurer und Cypre[?]
+  Wachster[?], in Neu Sandez” — nazwisko do ustalenia: Kinder / Kinderfreund /
+  Kinderzmann.)
+PANNA MŁODA: Sara Israel[?], rodem w Tarnowie; córka Abrahama Israela[?], kupca[?]
+  (kramarza[?]) i Hany[?] z domu Glasberg[?], w Tarnowie pod L. 105 miasto; wiek 28 / 9,
+  wolna. (DE: „Sara Israel[?], Tochter des Abraham Israel[?], Krämer[?] und Hane[?]
+  Glasberg” — zgodne.)
+ŚWIADKOWIE (DE): Ascher Kirschheim[?], kupiec w Tarnowie; Alter[?] Stiebel, w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 3 — 11 stycznia 1894, Tarnów (data wg DE)
+
+MŁODY: Jozef[?] Nahngiesser[?], rodem w Nowym Sączu, „gryzipiór[?]” (zawód niejasny),
+  zam. w Nowym Sączu; syn Lejba[?] Nahngiessera[?], gryzipióra[?] i Gitli[?] z domu
+  Joset[?], w Nowym Sączu (DE: w Bobowej[?]); wiek 26 / 7, wolny.
+  (DE: „Josef Nahngiesser, geb. in Neu Sandez, Sohn des Lejb Nahngiesser … und Gitl
+  Josef, in Bobowa[?]” — miejsce zamieszkania rodziców: PL Nowy Sącz, DE Bobowa[?].)
+PANNA MŁODA: Mirjama[?] Kling[?], rodem w Tarnowie; córka Arona Klinga, handlarza[?]
+  bydła[?] i Sentli[?] z domu Wachtel[?], w Tarnowie; wiek 21, wolna.
+  (DE: „Mirjam Kling, Tochter des Aron Kling … und Serle[?] Wachtel” — matka:
+  PL Sentla[?], DE Serle[?].)
+ŚWIADKOWIE (DE): Meyer Arzt, kantor w Tarnowie; Moses Neugasel[?], sługa bożniczy
+  w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 4 — 22 stycznia 1894, Tarnów (data wg DE)
+
+MŁODY: Naftali[?] Lemberger[?], rodem w Dębicy, rzeźnik[?], zam. w Tarnowie; syn Szloma[?]
+  Lembergera[?], piekarza[?] i Cypy[?] z domu Weinstock[?], w Dębicy; wiek 24 / 7, wolny.
+  (DE: „Naftali Lemberger, geb. in Dębica, Sohn des Schlome[?] Lemberger und Cypre[?]
+  Weinstock[?]” — zgodne.)
+PANNA MŁODA: Rywka[?] Lichtiger[?], rodem w Tarnowie; córka Abrahama Licha[?]
+  (Lichtiger[?]), księgowego[?] i Sary[?] z domu Teich[?], w Tarnowie pod L. 67 miasto;
+  wiek 25 / 5, wolna.
+  (DE: „Rifka[?] Lichtiger[?], Tochter des Abraham Lichtiger[?] und Ita[?] Salz[?]” —
+  ROZBIEŻNOŚĆ: matka PL „Sara[?] Teich[?]”, DE „Ita[?] Salz[?]”; patrz lista A4.)
+ŚWIADKOWIE (DE): Wolf Ringel[?], w Tarnowie; Pinkas[?] Buchholz[?], w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 5 — 25 stycznia 1894, Tarnów (data wg DE; w PL kolumna daty nie odczytana —
+  uwaga: wcześniejsza notatka robocza miała „23 I”, DE podaje 25 I)
+
+MŁODY: Kalman[?] Straus[?], rodem w Dębicy, „prywatny[?]” (określenie niejasne), zam.
+  w Dębicy; syn Pinkasa[?] Strausa[?], kupca zboża i Sary Cywii[?] z domu Halle[?],
+  w Dębicy; wiek 23 / 9, wolny.
+  (DE: „Kalman Straus, geb. in Dębica, Sohn des Pinkas[?] Straus[?] und Sare[?] Cywje[?]
+  Halle[?], in Dębica” — zgodne.)
+PANNA MŁODA: Ester[?] Springer[?] (DE: Sperling[?]), rodem w Tarnowie; córka Sery[?]
+  Springera[?], kupca zboża i Chai[?] z domu Celeris[?], w Tarnowie pod L. 94
+  „Kawęczyn[?]”; wiek 26 / 2, wolna.
+ŚWIADKOWIE (DE): Moses Neugasel[?], sługa bożniczy; Moses Lipschütz[?], kantor
+  w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 6 — wiersz BEZ numeru w kolumnie Nr na p030; brak odpowiednika w DE x217;
+  data nie odczytana
+
+MŁODY: Mojżesz[?] Bawon[?], rodem w Tarnowie, wyrobnik[?], zam. w Tarnowie pod L. 72
+  „Zabułcze[?]”; syn Abrahama Dawidowa[?] (Dawida[?]), porządkowego[?] i Chały[?] z domu
+  Dawidow[?], w Tarnowie; wiek 25 / 6, wolny.
+PANNA MŁODA: Natha[?] Mendel, 2-go imienia Trajna[?], rodem w Wielopolu[?]; córka
+  Mojżesza[?] Mendla[?] (nazwisko nieczytelne), cukiernika[?] i Gitli[?] z domu
+  Scherfstein[?], w Tarnowie; wiek 24, wolna.
+ŚWIADKOWIE / REJENT: brak — kolumny 4–7 tego wiersza nie odnalezione; brak w DE.
+
+  ODPOWIEDNIK W DE (akt 6 kopii niemieckiej) — INNA PARA, do rozstrzygnięcia:
+  7 lutego 1894, Chrzanów: Markus Wildstein, rodem w Chrzanowie, syn Arona[?] Wildsteina
+  i Jente[?], w Chrzanowie; panna młoda Chane[?] Eleas[?], córka Hersza[?] Eleasa
+  i Racheli[?] Kemet[?], w Chrzanowie; świadkowie: Meyer Arzt, kantor w Tarnowie;
+  Mendel Weller, rzeźnik[?] w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. AKTY 1–5 (kopia polska, kolumny 1–3)
+ 1. Daty ślubów 1–5 — kolumna daty w PL nie odczytana; podane daty są z DE (x217) — 7x.
+ 2. Akt 1: imię panny młodej „Ittes[?]” / DE „Ita[?]” — 7x; zawód ojca młodego
+    „szynkarz[?]” (PL) / „Kaufman[?]” (DE) — 7x.
+ 3. Akt 2: nazwisko młodego „Kinder[zmann?]” / „Kinderfreund[?]” / „Kinder” — 7x;
+    drugi świadek „Alter[?] Stiebel” — 7x.
+ 4. Akt 3: zawód młodego i jego ojca „gryzipiór[?]” — 7x; miejsce zamieszkania rodziców
+    Nowy Sącz (PL) / Bobowa[?] (DE) — 5x; matka panny młodej „Sentla[?]”/„Serle[?]” — 7x.
+ 5. Akt 4: matka panny młodej — PL „Sara[?] z domu Teich[?]”, DE „Ita[?] Salz[?]” — 7x;
+    nazwisko ojca „Lich[?]”/„Lichtiger[?]” i zawód „księgowy[?]” — 7x.
+ 6. Akt 5: data 25 I (DE) wobec wcześniejszej notatki „23 I” — 7x; określenie „prywatny[?]”
+    przy młodym — 5x; nazwisko panny młodej „Springer[?]”/„Sperling[?]” — 7x;
+    nazwisko panieńskie matki „Celeris[?]” — 5x; adres „pod L. 94 Kawęczyn[?]” — 5x.
+
+B. AKT 6 I NUMERACJA
+ 7. Czy wiersz Bawon + Mendel jest aktem 6, a Wildstein + Eleas aktem 7 (albo odwrotnie) —
+    sprawdzić kolumnę Nr na skanie 31 prawa strona i kolejnych — 5x.
+ 8. Akt 6 (Bawon): nazwisko młodego „Bawon[?]” (może „Bavon[?]”), imię ojca i nazwisko
+    rodowe matki „Dawidow[?]” — 7x; „porządkowy[?]” jako zawód — 5x.
+ 9. Akt 6 (Bawon): panna młoda „Natha[?] Mendel, 2-go im. Trajna[?]”, miejsce urodzenia
+    „Wielopole[?]”, nazwisko ojca (nieczytelne) i zawód „cukiernik[?]” — 7x.
+10. Kolumny 4–7 dla aktów 1–6 (data, rejent, świadkowie, Uwaga) — odnaleźć w dalszych
+    skanach polskich; na skanie 31 lewa strona ich nie ma — 5x.
+11. Imię rejenta w DE „Naftali[?] Rapaport[?], Rabbinats-Adjunkt[?]” — 7x; porównać z formą
+    rejenta w aktach 1893 (sprawa „Josef — Jakob — Saul” pozostaje otwarta, nie ujednolica się).
+
+C. WSPÓLNE
+12. Rok 1894 liczy co najmniej 6 aktów na tej stronie; ciąg dalszy od aktu 7 na skanie 31
+    (prawa strona).
+
+────────────────────────────────────────────────────────────────────────────
+DOPISEK (30 XII, po odczycie skanu 31 prawa strona i skanu DE 218) — AKT 6 USTALONY
+
+Kolumna Nr prawej strony skanu 31 (1894 od góry strony): wiersz 1 = Markus Wildstein,
+wiersz 2 = Markus Wolf, wiersz 3 = Abraham Zilberstein — przy wierszu 3 widoczny numer
+„9[?]”; dalej przy wierszach 5 i 6 widoczne „11[?]” i „12[?]”. Ciąg 7–12 daje się więc
+odczytać, a numer 6 przypada wierszowi poprzedniemu, tj. wierszowi Bawon + Mendel na
+prawej stronie skanu 30 (tam numer nie został wpisany — pole puste).
+
+WNIOSEK: AKT 6 ROKU 1894 = Mojżesz[?] Bawon[?] + Natha[?] Mendel (wiersz bez numeru na
+p030). AKT 7 = Markus Wildstein + Chane[?] Eleas[?]. Kopia niemiecka (x217) numeruje
+Wildsteina jako 6, czyli DE jest o JEDEN AKT ZA POLSKĄ (ten sam typ przesunięcia, co przy
+roku 1893, s. 29) — akty dopasowywać po nazwiskach, nie po numerze.
+Daty aktu 6 nie ma w żadnej z kopii (DE go nie ma; kolumny 4–7 PL nie odnalezione).
+Data aktu 6 leży między 25 I 1894 (akt 5) a 7 II 1894 (akt 7, data wg DE).

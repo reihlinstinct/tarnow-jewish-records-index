@@ -1,0 +1,60 @@
+TARNÓW — KSIĘGA MAŁŻEŃSTW IZRAELICKICH 1897
+ANEKS do aktów 7-12 (skan 87) — odczyt komórkowy 2,6-3x
+Uzupełnienie do 1897_akty7-12.txt. Wersja ROBOCZA, niezweryfikowana.
+
+Powód: komórki imion czytane ponownie pojedynczo w powiększeniu 3x
+(adnotacje Uwaga 2,6x), bo pierwszy odczyt całych wierszy zostawił
+zbyt wiele znaków zapytania.
+
+POPRAWKI (zastępują odpowiednie miejsca w pliku głównym):
+
+AKT 8, pan młody — potwierdzone w 3x:
+  imię „Cusiel"[?] (nadal niepewne, nie mylić z „Cwi"), nazwisko
+  „Altsz"[?]/„Altsch"[?].
+  „rodem w Brzesku" — lekcja pewna (nie „Brzesko" w innym brzmieniu).
+  „szewc, zamieszkały w Brzesku" — pewne.
+  Rodzice: „syna Chaima Altsza, szewca i Bejli z domu „…"wasser"[?]"
+  — nazwisko panieńskie matki nadal nieodczytane (końcówka „-wasser"
+  wyraźna).
+
+AKT 12, pan młody — poprawka nazwiska:
+  „Pinkas Springer"[?] — pierwotny odczyt „Siringer" ODRZUCONY;
+  w 3x wyraźne „Springer".
+  „rodem w Brzesku" + jeden wyraz nieodczytany (zapis łamany
+  „ex- / nis"[?], może nazwa zajęcia) + „zamieszkały w Brzesku".
+  Rodzice: „syna Józefa Springera, „członka"[?] i Sary z domu
+  Rosenzweig, w Brzesku" — po słowie „członka" brak dopełnienia
+  („rady"?); do sprawdzenia w DE.
+
+AKT 12, panna młoda — poprawka nazwiska:
+  imię „Sert"[?] (może „Sara"), nazwisko „Malinger"[?] — pierwotny
+  odczyt „Malzinger" ODRZUCONY; w 3x wyraźne „Malinger".
+  „córka Hirsza Malingera i „Hircli"[?] z domu „…"[?], w Tarnowie
+  pod L. „79"[?] miasta" — imię matki i jej nazwisko panieńskie
+  nadal nieodczytane.
+
+AKT 11, panna młoda — uzupełnienie:
+  imię „Malia"[?]/„Malcia"[?] (pierwsza litera ucięta w komórce),
+  nazwisko „Engelberg".
+  „córka Lejby Engelberga, „kupca"[?] i „Chai Sary"[?] z domu
+  „Klarweiss"[?]/„Klarnissen"[?], w Sieniawie[?]" — matka ma dwa
+  imiona (Chaja Sara); nazwisko panieńskie do potwierdzenia.
+
+AKT 7, Uwaga — częściowy odczyt (2,6x):
+  adnotacja zawiera formułę „Zezwolenie ojca małżeństwa na zawarcie
+  małżeństwa" (zgoda ojca na ślub), pod nią dalsze linie nieczytelne.
+  Treść adnotacji do pełnego odczytu w kolejnym przebiegu.
+
+BEZ ZMIAN: akty 7, 9, 10 (poza tym, co wyżej), daty, rejenci,
+świadkowie — pozostają jak w pliku głównym.
+
+DO SPRAWDZENIA (dopisek):
+29. AKT 8: imię „Cusiel"[?] — ustalić brzmienie (może „Cwi", „Cusiel",
+    „Gusiel"); nazwisko matki na „-wasser"[?].
+30. AKT 12: wyraz po „rodem w Brzesku" („ex-nis"[?]); dopełnienie po
+    „członka"[?] w zawodzie ojca pana młodego.
+31. AKT 12: imię matki panny młodej („Hircla"[?]) i jej nazwisko
+    panieńskie; adres L. 79 miasta[?].
+32. AKT 11: imię panny młodej („Malia"/„Malcia") i nazwisko panieńskie
+    matki („Klarweiss"/„Klarnissen"[?]); czy „Sieniawa" pewna.
+33. AKT 7: pełny odczyt adnotacji Uwaga (poza formułą o zgodzie ojca).

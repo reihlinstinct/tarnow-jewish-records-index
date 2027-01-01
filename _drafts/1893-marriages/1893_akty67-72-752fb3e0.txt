@@ -1,0 +1,239 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 24 (p024) — AKTY 67–72 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 24 (p024), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/aebf88bf0efc2eaf418eb39aa6be74369fc7fd989644b9dd8ed7d47498b865d6_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 210 (x210), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/7598ac67d033153c5965c03fb1da085d41ac128d4e7230503e09189c292798ae_max
+
+NUMERACJA I UKŁAD STRONY
+  Kolumna 1 kopii PL czyta się 67, 68, 69, 70, 71, 72; kolumna „Post Nro” kopii DE
+  czyta się tak samo. Daty: 13, 17, 20, 22, 24 i 25 sierpnia 1893 (dzień i miesiąc czytane
+  osobno w obu kopiach). Wszystkie akty zawarte w Tarnowie.
+  UWAGA O GEOMETRII: na p024 kolumny osobowe (lewa strona) leżą o ok. 200 px NIŻEJ niż
+  kolumny daty/rejenta/świadków (prawa strona). Pasmo wiersza czytane z jednej strony nie
+  odpowiada temu samemu aktowi po drugiej stronie. Wiersze osobowe zestawiono z aktami po
+  numerze w kolumnie 1 i po „Post Nro” kopii DE; wiek i stan aktów 71–72 wymagają
+  potwierdzenia (patrz lista, poz. 40–41).
+  Kolejność dat nie jest poprawiana.
+
+UKŁAD STRONY I RĘKA
+  p024 (PL, 3500x3181) to rozkładówka. LEWA strona = kolumny osobowe:
+  nr 60–205 | młody 205–905 | wiek 905–1005 | stan 1005–1180 | panna młoda 1180–1524 |
+  wiek 1524–1610 | stan 1610–1755. PRAWA strona: data 1861–2178 | miejsce 2178–2280 |
+  rejent 2280–2582 | świadkowie 2582–3250 | Uwaga 3250–3450.
+  Kopia DE x210 (3500x2949): Post Nro 95–175 | Tag/Monat/Haus Nr | Ort | młody 525–1272 |
+  stan 1272–1431 | panna młoda 1431–1813 | „Geburt und Alter” 2225–2639 |
+  „Namen der Trauungs-Zeugen” 2325–2655 | „Anmerkung” 2655–3000.
+  UWAGA O NAGŁÓWKACH: p024 kopii PL ma nagłówki NIEMIECKIE („Nazwisch des Bräutigams”,
+  „Nazwisch der Braut”, „Zahlung der Trauung”, „Eigenschaft, Unterschrift”,
+  „Uwaga / Anmerkung”) — inaczej niż p012–p023. Treść wpisów jest polska.
+  Ręka w obu kopiach ta sama, drobna; kopia DE jest znacznie wyraźniejsza i rozstrzyga
+  wiele liter kopii PL.
+
+REJENT
+  Podpis we wszystkich sześciu aktach kopii PL: „Saul Rapaport, Zastępca Rabina w Tarnowie”.
+  Kopia DE, kolumna „Anmerkung”, stereotypowo w każdym akcie: „…von / Saul Rapaport /
+  Rabbinats-Verwalter / in Tarnów”. To NIE jest to samo imię, które na skanie 23 (p023,
+  akty 61–66) czyta się jako „Jakub”. Obu odczytów nie ujednolica się — sprawa otwarta.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 67 — 13 sierpnia 1893, Tarnów
+
+MŁODY: Hillel Trauner[?] (DE: Hillel Reiner[?]), ur. w Tarnowie[?] (DE: „geb. wohnhaft
+  Krakau”, kolumna „Geburt und Alter”: ur. Krakau, zam. Tarnów), przekupień[?] (DE nie
+  podaje zawodu), zam. w Tarnowie; syn Chaima Traunera[?] (DE: Chaim Reiner) i Chawy[?]
+  z domu Riesen[?] (DE: „Marjem Riesen[?]”), w Tarnowie[?] (DE: „auch in Krakau”);
+  wiek 33 / 5[?], wolny.
+PANNA MŁODA: Chaja Silberberg, ur. w Tarnowie; córka Szoelma[?] (DE: Salomon) Silberberga
+  i Gitli[?] (DE: Gitel) z domu Haller; zam. w Tarnowie pod L. 106 „miasto”;
+  wiek 21 / 9, wolna.
+ŚWIADKOWIE: Mojżesz Lipschütz, kantor bożniczy w Tarnowie (DE: „Synag. Cantor, isr. Tempel
+  Tarnów”); drugi świadek w kopii PL nie uchwycony — DE: Moses Neugasser, urzędnik
+  synagogi[?] („Synagogenbeamter”), Tarnów.
+UWAGA (kol. 7): „Metryka urodzenia małżonków[?] z 1870 r. L. 285 poz. 42/69[?];
+  prowadzenie[?] … 25/7 1893; poświadczenie[?] … w Tarnowie L. 21/7 1893; jako opiekun[?]
+  małoletnich[?] …” — odczyt fragmentaryczny, koniec wpisu podpisany przez rejenta.
+OŁÓWKIEM: przy podpisie rejenta „7/5 1919”[?].
+
+────────────────────────────────────────────────────────────────────────────
+AKT 68 — 17 sierpnia 1893, Tarnów
+
+MŁODY: Abraham Grünbaum, ur. w Tarnowie, przekupień[?], zam. w Tarnowie; syn Mojżesza
+  Grünbauma, przekupnia[?], i Frajdy[?] (DE: Taube[?]) z domu Spiner[?] (DE: Spinat[?]),
+  w Tarnowie; wiek 25 / 4, wolny.
+PANNA MŁODA: Chaja Frajda[?] z im. Szmerek[?] (DE: Chaje Feige Schweizer[?]), ur. w
+  Tarnowie; córka Izraela[?] (DE: Pinkus[?]) Szmerka[?] (DE: Schweizer), „obuwnika[?]
+  fryzjer[?]” (zawód niepewny), i Szprincy[?] (DE: Chane) z domu Kempler[?] (DE:
+  „geb. Ittinger[?]”); zam. w Tarnowie pod L. 173; wiek 34 / 2, wolna.
+ŚWIADKOWIE: Elias Brandhofer[?], kantor i kaznodzieja[?] w Tarnowie (DE: „Cantor u.
+  Prediger, Tarnów”); Moses Neugasser, urzędnik synagogi[?], Tarnów (DE).
+UWAGA (kol. 7): „Metryka urodzenia małżonków[?] Tom II L. 64 poz. 234[?] … d. 28/7 1893;
+  poświadczenie … L. … z Tarnowa, rodzice … córki …” — odczyt fragmentaryczny.
+OŁÓWKIEM: przy podpisie rejenta „22/3 1917”[?] (zapisane jako „m 22/3 1917”).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 69 — 20 sierpnia 1893, Tarnów
+
+MŁODY: Hersz Melinger (DE: Hirsch Malinger), ur. w Tarnowie, krawiec, zam. w Tarnowie pod
+  L. 79 „miasto”; syn Lejzora[?] (DE: Ascher) Melingera, krawca[?], i Lai[?] (DE: Riwke[?])
+  z domu Bober[?] (DE: Sporer[?]), w Tarnowie; wiek 37, wolny.
+PANNA MŁODA: Mindel[?] (DE: Merel) Neuman[?] (DE: Kirschner), ur. w Tarnowie; córka
+  Dawida[?] (DE: Isak[?]) Neumana[?] (DE: Kirschner), „sługi[?] bożniczego[?] i
+  Mełameda[?]” (zawód niepewny), i Maryi[?] (DE: Riwke[?]) z domu Neuman[?] (DE: Sporer[?]);
+  zam. w Tarnowie; wiek 34 / 7, wolna.
+ŚWIADKOWIE: Moses Jakob Grünfeld[?], kupiec, Tarnów (DE: „Moses Jacob Grünfeld, Kaufmann”);
+  Naftali Neumark[?], kupiec, Tarnów (DE).
+UWAGA (kol. 7): wpis o nazwisku — „Nazwiska męża Melinger, a nie Melinger[?] — patrz …”
+  (sens: sprostowanie pisowni nazwiska młodego; brzmienie obu form do odczytu 7x).
+OŁÓWKIEM: nie zauważono.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 70 — 22 sierpnia 1893, Tarnów
+
+MŁODY: Tobiasz Cyzner[?] (DE: Cyrner), ur. w Chrzanowie, „prywatny[?] urzędnik[?]
+  kopalni[?] w Chrzanowie[?]” (zawód niepewny; DE nie podaje zawodu), zam. w Chrzanowie;
+  syn Gersona[?] (DE: Süssmann[?]) Cyznera[?], sługi bożniczego[?], i Sary[?] (DE: Sara)
+  z domu Mosess[?] (DE: „geb. Mayer”), w Chrzanowie; wiek 22 / 11, wolny.
+PANNA MŁODA: Brucha[?] (DE: Regina) Glaser[?] (PL imię niepewne), ur. w Tarnowie; córka
+  Markusa[?] (DE: nie odczytano) Reinera[?] (nazwisko niepewne — możliwe „Glaser”),
+  handlarza[?], i Chawy[?] z domu Bikensztok[?] (DE: nie odczytano); zam. w Tarnowie
+  pod L. 59 „Grabówka[?]”; wiek 22, wolna.
+ŚWIADKOWIE: Majer Jakob Grünfeld[?] (DE: Naftali Unger, kantor), Tarnów; Zygmunt[?]
+  Cyzner[?] (DE: Pinkus Unterberger, urzędnik gminy[?]) — kolejność i nazwiska różnią się
+  między kopiami, patrz lista (poz. 30–31).
+UWAGA (kol. 7): „…papiery … 1899 L. 58[?] …” oraz „Metryka urodzenia małżonków[?] z 1870
+  Tom I L. 64 poz. 12[?] … d. 5/7 1893 L. 262” — odczyt fragmentaryczny.
+OŁÓWKIEM: „18/2 1899 L. 58”[?].
+
+────────────────────────────────────────────────────────────────────────────
+AKT 71 — 24 sierpnia 1893, Tarnów
+
+MŁODY: Wolf Faust, ur. w Leżajsku, kupiec[?], zam. w Leżajsku; syn Dawida Fausta i Liby[?]
+  (DE: Liebe) Faust, w Leżajsku; wiek 25 / 9, wolny.
+PANNA MŁODA: Chawa[?] (DE: Chane) Brenner[?], ur. w Tarnowie; córka Menachema[?] (DE:
+  Mendel[?]) Brennera, handlarza[?], i Menuchy[?] (DE: Menuche[?]) z domu Bikensztok[?]
+  (DE: Bültenfeld[?]); zam. w Tarnowie pod L. 59 „Grabówka[?]”; wiek 22[?], wolna.
+ŚWIADKOWIE: Mendel Garfunkel[?] (DE: Mendel Karpf[?]), „nauczyciel prywatny w Tarnowie”
+  (DE: „Kaufmann”); Jakob Apfelbaum, „nauczyciel prywatny w Tarnowie” (DE: „Chorsänger[?]”),
+  Tarnów.
+UWAGA (kol. 7): „Metryka urodzenia małżonków[?] z 1870 Tom I L. 64 poz. 9[?] … L. 262[?]”;
+  w kolumnie świadków/adnotacji formuła „…popisujący Lewi Bild”.
+OŁÓWKIEM: „14/5 1919”[?].
+
+────────────────────────────────────────────────────────────────────────────
+AKT 72 — 25 sierpnia 1893, Tarnów
+
+MŁODY: Szaja Weiss, ur. w Bobowej, „przy rodzicach[?]”, zam. w Bobowej; syn Samuela[?]
+  (DE: Lamriel[?]) Weissa i Estery[?] (DE: Handel[?]) Faber[?]; wiek 25, wolny.
+PANNA MŁODA: Reisel[?] Blumen[?] (PL pisownia niepewna — możliwe „Blumenstok[?]”), ur. w
+  Tarnowie; rodzice nie odczytani (DE: „Tochter des … Blumen u. …”, do odczytu);
+  wiek 25[?], wolna.
+ŚWIADKOWIE: Mayer Arzt, kantor bożniczy w Tarnowie (DE: „Meyer Arzt, Cantor in Tarnów”);
+  drugi świadek PL „…del Meilenberg[?]” (do odczytu) — DE: Pinkas Unterberger, urzędnik
+  gminy[?] w Tarnowie.
+UWAGA (kol. 7): „Świadectwo urodz. … aktu Bobowa z 27/8 1893; świadectwo zapowiedzi[?] …
+  gminy izr. … z d. 16/5[?] 1893” — odczyt fragmentaryczny.
+OŁÓWKIEM: nie zauważono.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA
+
+A. AKT 67
+ 1. Nazwisko młodego: PL „Trauner[?]”, DE „Reiner[?]” — do 7x w obu kopiach. Ta sama
+    różnica dotyczy nazwiska ojca („Chaim Trauner/Reiner”).
+ 2. Miejsce urodzenia młodego: PL „w Tarnowie”, DE „geb. wohnhaft Krakau” + kolumna
+    „Geburt und Alter”: Krakau / Tarnów. Do rozstrzygnięcia (prawdopodobnie ur. Kraków,
+    zam. Tarnów, a kopia PL skróciła formułę).
+ 3. Imię matki młodego: PL „Chawa[?]”, DE „Marjem[?]”. Do 7x.
+ 4. Zawód młodego: PL „przekupień[?]”/„kupiec[?]” — do 7x.
+ 5. Drugi świadek PL — nie uchwycony; DE „Moses Neugasser”. Do odczytu komórki PL.
+ 6. Kol. 7 — całość do drugiego przejścia (liczby L. 285, poz. 42/69, daty 25/7 i 21/7).
+ 7. Ołówek „7/5 1919”[?] — data do potwierdzenia.
+
+B. AKT 68
+ 8. Imię matki młodego: PL „Frajda[?]”, DE „Taube[?]”; nazwisko: PL „Spiner[?]”, DE
+    „Spinat[?]”. Do 7x.
+ 9. Panna młoda — formuła „z im. Szmerek[?]” (jak w aktach 61–66) oraz nazwisko ojca:
+    PL „Szmerek[?]”, DE „Schweizer[?]”. Do 7x w obu kopiach.
+10. Imię ojca panny młodej: PL „Izrael[?]”, DE „Pinkus[?]”.
+11. Matka panny młodej: PL „Szprynca z domu Kempler[?]”, DE „Chane geb. Ittinger[?]” —
+    różnica istotna, do 7x.
+12. Zawód ojca panny młodej: PL „obuwnik[?] fryzjer[?]” — do 7x.
+13. Kol. 7 — całość do drugiego przejścia.
+14. Ołówek „22/3 1917”[?] — data do potwierdzenia.
+
+C. AKT 69
+15. Nazwisko młodego: PL „Melinger”, DE „Malinger”; kol. 7 zawiera sprostowanie pisowni —
+    odczytać obie formy 7x i podać dosłownie.
+16. Imię ojca młodego: PL „Lejzor[?]”, DE „Ascher”. Imię matki: PL „Laja[?]”, DE „Riwke[?]”;
+    nazwisko panieńskie: PL „Bober[?]”, DE „Sporer[?]”. Do 7x.
+17. Panna młoda: PL „Mindel[?] Neuman[?]”, DE „Merel Kirschner” — nazwisko różne, do 7x
+    w obu kopiach (także imiona i nazwiska jej rodziców: PL „Dawid[?] Neuman” + „Maryja[?]
+    z domu Neuman[?]”, DE „Isak[?] Kirschner” + „Riwke[?] Sporer[?]”).
+18. Zawód ojca panny młodej: „sługa bożniczy i Mełamed[?]” — do 7x.
+19. Świadek 2: PL „Naftali Unger[?]”, DE „Naftali Neumark” — do 7x.
+
+D. AKT 70
+20. Nazwisko młodego: PL „Cyzner[?]”, DE „Cyrner” — do 7x.
+21. Imię ojca młodego: PL „Gerson[?]”, DE „Süssmann[?]”. Nazwisko panieńskie matki:
+    PL „Mosess[?]”, DE „Mayer”. Do 7x.
+22. Zawód młodego: „prywatny[?] urzędnik[?] kopalni[?]” — do 7x.
+23. Panna młoda: imię PL niepewne („Brucha[?]”), DE „Regina”; nazwisko PL „Reiner[?]”,
+    DE „Glaser[?]”. Rodzice: PL „Markus[?] Reiner[?], handlarz” + „Chawa[?] z domu
+    Bikensztok[?]”; DE nie odczytane. Do 7x.
+24. Świadkowie: PL „Majer Jakob Grünfeld[?]” + „Zygmunt[?] Cyzner[?]”, DE „Naftali Unger,
+    kantor” + „Pinkus Unterberger, urzędnik gminy” — różnica istotna, do 7x.
+25. Kol. 7 — dwa różne wpisy („…1899 L. 58” i „Metryka … z 1870 Tom I L. 64 poz. 12”);
+    całość do drugiego przejścia. Ołówek „18/2 1899 L. 58”[?].
+
+E. AKT 71
+26. Nazwisko panny młodej: PL „Brenner[?]”, DE „Brenner” — potwierdzić; imię PL „Chawa[?]”,
+    DE „Chane[?]”.
+27. Ojciec panny młodej: PL „Menachem[?]”, DE „Mendel[?]”; matka: PL „Menucha[?]”,
+    DE „Menuche[?]”; nazwisko panieńskie: PL „Bikensztok[?]”, DE „Bültenfeld[?]”. Do 7x.
+28. Świadek 1: PL „Mendel Garfunkel[?], nauczyciel prywatny”, DE „Mendel Karpf[?],
+    Kaufmann” — nazwisko i zawód różne, do 7x.
+29. Świadek 2: PL „Jakob Apfelbaum, nauczyciel prywatny”, DE „Jakob Apfelbaum,
+    Chorsänger[?]” — zawód do 7x.
+30. Wiek panny młodej „22[?]” — komórka leży w paśmie granicznym, do potwierdzenia.
+
+F. AKT 72
+31. Imię ojca młodego: PL „Samuel[?]”, DE „Lamriel[?]”; imię matki: PL „Estera[?]”, DE
+    „Handel[?]”. Do 7x.
+32. Nazwisko panny młodej: PL „Blumen[?]”/„Blumenstok[?]”, DE „Blumen”; imię „Reisel[?]”.
+    Rodzice panny młodej — nie odczytani, do uzupełnienia z obu kopii.
+33. Drugi świadek PL („…del Meilenberg[?]”) — do 7x; DE podaje „Pinkas Unterberger”.
+34. Kol. 7 — całość do drugiego przejścia (daty 27/8 1893, 16/5[?] 1893).
+35. Wiek panny młodej „25[?]” — do potwierdzenia (pasmo graniczne).
+
+G. STRONA I NUMERACJA
+36. Kolumna 1: numery 67–72 czytane paskami; 71 i 72 leżą w dolnym paśmie strony — odczyt
+    potwierdzony w kopii DE („Post Nro” 67–72).
+37. Kolumny osobowe lewej strony leżą ok. 200 px niżej niż kolumny prawej strony (patrz
+    „Numeracja i układ strony”). Przy każdym dalszym odczycie tej rozkładówki pasma
+    wyznaczać OSOBNO dla lewej i prawej strony.
+38. Kolumna świadków kopii PL: podpisy leżą wysoko w komórce i przy pasmach wyznaczonych
+    z linii tabeli wpis z jednego aktu wchodzi w pasmo sąsiednie. Świadków przypisano
+    według kopii DE (kolumna „Namen der Trauungs-Zeugen”), gdzie każdy wpis leży w swoim
+    wierszu; komórki PL do potwierdzenia.
+39. Data aktu 72 = 25 sierpnia; data aktu 71 = 24 sierpnia — dzień czytany osobno w obu
+    kopiach.
+
+H. WSPÓLNE
+40. Wiek i stan aktów 71–72: komórki leżą w dolnym, przyciętym paśmie lewej strony; podane
+    wartości (71: 25/9 wolny, panna młoda 22[?]; 72: 25 wolny, panna młoda 25[?]) wymagają
+    odczytu z pasm wyznaczonych dla lewej strony.
+41. Rejent: kopia PL „Saul Rapaport, Zastępca Rabina w Tarnowie”, kopia DE „Saul Rapaport,
+    Rabbinats-Verwalter in Tarnów” — na skanie 23 (akty 61–66) to samo miejsce czyta się
+    „Jakub”. Imię do ujednolicenia w całym roku (sprawa otwarta od partii 49–54).
+42. Kol. 7: wpisy PL są długie i pisane drobną ręką; kopia DE ma w każdym akcie jeden
+    stereotypowy wpis („…von Saul Rapaport, Rabbinats-Verwalter in Tarnów”). Obie wersje
+    podano osobno, nie tłumaczono.
+43. Zapisy ołówkiem: „7/5 1919”[?] (akt 67), „22/3 1917”[?] (akt 68), „14/5 1919”[?]
+    (akt 71), „18/2 1899 L. 58”[?] (akt 70). Znaczenie i daty do ustalenia.
+44. Kolejność świadków: kopia DE odwraca kolejność względem PL w aktach 70 i 71.
+    Do decyzji redaktora o kolejności w wydaniu.

@@ -1,0 +1,129 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 35 (p035): LEWA strona = kol. 1–3 (nazwiska) · PRAWA strona = kol. 4–7
+AKTY 25–26 ROKU 1894 (marzec 1894) — plus stan odczytu aktów 27–30
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ZAKRES TEGO PLIKU
+  Akty 25–26 są odczytane w całości (kol. 1–3 i kol. 4–7, komórka po komórce) i gotowe
+  jako roboczy tekst. Akty 27–30 są w tym pliku tylko zARYSOWANE: daty, rejenci
+  i część nazwisk są już odczytane, brakuje pełnych komórek (rodzice, zawody, numery
+  domów, noty w kolumnie Uwaga). Nie dopisywać ich tutaj na wyczucie — następny
+  przebieg ma je domknąć tą samą metodą.
+
+POWIĄZANIE STRON — jak dowiedzione, że prawa strona p035 to kolumny 4–7 aktów 25–30
+  1. Ten sam rozkład zdjęcia: lewa połowa p035 to kolumny 1–3, prawa to kolumny 4–7;
+     obie mają w kolumnie Nr ten sam ciąg 25, 26, 27, 28, 29, 30, w tej samej kolejności,
+     a linie poziome wierszy przechodzą przez obie połowy bez przesunięcia.
+  2. Numer wiersza jest wpisany po obu stronach (25–30), więc wiązanie nie opiera się
+     na kolejności skanów ani na sąsiedztwie stron.
+  3. Kontrola kopią niemiecką (x221): kopia niemiecka biegnie nadal DOKŁADNIE o jeden akt
+     wcześniej niż polska.
+       DE 24 (11 III) = PL 25 (Salomon B… + Rywka S…)
+       DE 25 (12 III) = PL 26 (Abraham R… + M… J…)
+     Pary zgadzają się osobowo; DE podaje przy akcie PL 26 datę 12 III, PL 13 III.
+  4. Kolumna 4 wiersza 25 (data 11 marca 1894, Tarnów) i wiersza 26 (13 marca 1894,
+     Tarnów) odczytane w powiększeniu samej kolumny daty; wiersze 27–30 tej kolumny:
+     15 III, 20 III, 23 III, 25 III 1894 — wszystkie miejscowo Tarnów.
+
+ŹRÓDŁA
+  kopia polska, kol. 1–3 i 4–7 (PODSTAWA): jedn. 5832176, skan 35 (p035), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/69a4900419c7a8e652ef9ce4e1c28b728ca8df3ac3839f6d4c01833802d3db90_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 221 (x221):
+    https://photos.szukajwarchiwach.gov.pl/c400368b733dab40a257640dd409c7fdc9b16334e8b2c3c36c98a336695104ce_max
+
+────────────────────────────────────────────────────────────────────────────
+AKT 25 — 11 marca 1894, Tarnów
+
+MŁODY: Salomon Balsam, rodem w Tarnowie, krawiec[?], zam. w Tarnowie pod L. 254[?];
+  syn Mojżesza Balsama, obuwnika[?] (szewca[?]) i Fejgi Bejły Balsam, w Berlinie[?];
+  wiek 29 / 1, wolny.
+PANNA MŁODA: Rywka Sarzer[?], rodem w Tarnowie; córka Dawida Sarzera[?], czapnika[?]
+  i Estery[?] z domu Kirszenbaum[?], w Tarnowie; wiek 23 / 5, wolna.
+ŚWIADKOWIE: Pinkus Unterberger[?], sługa bożniczy w Tarnowie; Moses Lyrschitz[?],
+  kantor bożniczy w Tarnowie.
+REJENT: „Saul Rapaport, Zastępca Rabina w Tarnowie”.
+UWAGA: nota o zaświadczeniu — czytelny fragment „…przez Barucha Sommera[?],
+  zastępującego [?] Bilda[?]”; reszta nieczytelna.
+DE (x221, wiersz 24): „Salomon B… + Rywka S…”, 11 März, Tarnów — data i para zgodne.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 26 — 13 marca 1894, Tarnów
+
+MŁODY: Abraham Rosch[?], rodem w Tarnowie, czapnik[?], zam. w Tarnowie
+  pod L. 184[?] „Grabówka[?]”; syn Lejbuscha Roscha[?], piekarza[?] i Bejli z domu
+  Hirsch[?], w Tarnowie; wiek 23 / 6, wolny.
+PANNA MŁODA: Mirl Jassob[?] (Jakob[?]), rodem w Tarnowie; córka Dawida Jassoba[?],
+  piekarza[?] i Estery z domu Keller[?], w Tarnowie; wiek 20 / 7, wolna.
+ŚWIADKOWIE: Moses Neugasse, sługa bożniczy w Tarnowie; Moses Lyrschitz[?], kantor
+  bożniczy w Tarnowie.
+REJENT: „Saul Rapaport, Zastępca Rabina w Tarnowie”.
+UWAGA: nota o aktach ślubnych — czytelne fragmenty „…20/12 1900[?]”, „…3/2 1903[?]”;
+  reszta nieczytelna.
+DE (x221, wiersz 25): „Abraham R… + M… J…”, 12 März — DE podaje 12 III, PL 13 III;
+  patrz lista A2.
+
+────────────────────────────────────────────────────────────────────────────
+STAN ODCZYTU AKTÓW 27–30 (do domknięcia w następnym przebiegu)
+
+  Daty (kol. 4, odczytane w powiększeniu kolumny daty, wszystkie Tarnów):
+    27 — 15 marca 1894
+    28 — 20 marca 1894
+    29 — 23 marca 1894
+    30 — 25 marca 1894
+  Uwaga: pierwszy zgrubny przegląd całej strony dawał przy tych wierszach 12, 13, 20, 23,
+  25 III; odczyt komórkowy kolumny daty poprawił dwa pierwsze na 13 i 15 III.
+  Rejent: Saul Rapaport w wierszach 27, 28, 29 (wiersz 30 — do potwierdzenia).
+  Kol. 1–3, odczyt wstępny (NIE do publikacji, wymaga komórkowego przejścia):
+    27 — młody „Majer Trauberg[?]”, rodem w Trzycowicach[?], zam. w Tarnowie;
+         panna młoda „Rachel Krides[?]”, 2-gie im. Schwarz[?], rodem w Tarnowie.
+    28 — młody „Abraham Lieb[?]”; panna młoda „Bryndel Knittelbach[?]”.
+    29 — młody „Samuel Wollan[?]”; panna młoda „Estera Israel[?]”.
+    30 — młody „Gerson Goldstein[?]”; panna młoda „Bryndel Gross[?]”.
+  Te cztery wiersze nie mają jeszcze odczytanych rodziców, zawodów, numerów domów
+  ani not w kolumnie Uwaga — dlatego nie są wpisane jako akty.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. ROZBIEŻNOŚCI PL / DE
+ 1. Akt 25: nazwiska czytane w DE skrótowo („Hol[?]”, „Somer[?]”) — to ta sama para
+    co PL „Salomon Balsam + Rywka Sarzer[?]”, ale wymaga odczytu komórkowego w DE.
+ 2. Akt 26: data PL 13 III 1894, DE 12 III 1894 — rozbieżność jednodniowa (ta sama,
+    co przy akcie 21).
+ 3. Kopia niemiecka nadal biegnie o jeden akt wcześniej (DE 24 = PL 25, DE 25 = PL 26);
+    nie numerować aktów po DE.
+
+B. ODCZYT POLSKI
+ 4. Akt 25: zawód młodego „krawiec[?]” i określenie przy zawodzie (nieczytelne);
+    „pod L. 254[?]” — numer domu pewny, nazwa ulicy nie.
+ 5. Akt 25: miejsce zamieszkania rodziców młodego „w Berlinie[?]” — nietypowe dla tej
+    serii, wymaga potwierdzenia; zawód ojca „obuwnik[?]”/„szewc[?]”.
+ 6. Akt 25: nazwisko panny młodej „Sarzer[?]” (możliwe „Sarwer”); imię matki
+    „Estera[?]” (możliwe „Ita”); nazwisko matki „Kirszenbaum[?]”.
+ 7. Akt 25: świadek „Pinkus Unterberger[?]” — drugi człon nazwiska niepewny.
+ 8. Akt 26: nazwisko młodego „Rosch[?]” (w DE czytane „Koch[?]”); zawód „czapnik[?]”;
+    adres „pod L. 184 Grabówka[?]” — nazwa miejscowa niepewna (por. akt 18, „Grabówka”).
+ 9. Akt 26: nazwisko panny młodej „Jassob[?]” (możliwe „Jakob”); zawód ojca „piekarz[?]”;
+    nazwisko matki „Keller[?]” (DE: „Perl Keller[?]”).
+10. Rejenci: w aktach 25–26 „Saul Rapaport, Zastępca Rabina w Tarnowie”; forma imienia
+    pozostaje nieujednolicona (zapis per strona).
+11. Noty w kolumnie Uwaga (akty 25, 26) odczytane tylko fragmentarycznie.
+
+C. BRAKI / NASTĘPNE KROKI
+12. Akty 27–30: domknąć komórkowo (rodzice, zawody, numery domów, Uwaga) — patrz
+    „STAN ODCZYTU” wyżej. Wiązanie stron jest już dowiedzione, więc nie trzeba go
+    powtarzać; wystarczy dokończyć odczyt.
+13. Akty 31–36: lewa strona skanu 36 (p036) = kol. 1–3, prawa strona p036 = kol. 4–7;
+    daty z kolumny 4: 26, 28, 30 marca i 2, 4, 6 kwietnia 1894 — do odczytu komórkowego.
+14. Lewa strona skanu 32 (kolumny 4–7 z datami marcowymi 7, 8, 11, 12, 13, 14 III)
+    nadal nieprzypisana do żadnego zestawu aktów.
+15. Data ślubu aktu 6 (Bawon + Mendel) — nadal nieznana (patrz 1894_akty1-6.txt).
+16. Akt 104 roku 1893 — data, świadkowie i rejent nadal nieodnalezione
+    (patrz 1893_akty103-104.txt).
+
+================================================================
+NOTA O PODPISIE REJENTA (dopisana po kontroli 30 XII)
+Komórki podpisów sprawdzone przy 3-4x na skanach 35, 36, 38 i 39: podpis rejenta
+jest wszędzie ten sam i brzmi "Saul Rapaport[?], zastępca Rabina w Tarnowie"
+(DE: "Rabbinats-Verweser in Tarnow"). Pierwsza litera imienia jest dwuznaczna
+(S/J). Wiersze z innym podpisem (Offner, Goldberg) pozostają bez zmian.

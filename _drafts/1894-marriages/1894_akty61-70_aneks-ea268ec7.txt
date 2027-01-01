@@ -1,0 +1,130 @@
+1894 — AKTY 61-70
+ANEKS: korekta numeracji 62-65, kontrola niemiecka (x227) i kolumny 4-7 (skan 42)
+Stan: 30 XII, po odczycie skanów 41-43 i x227. Nadal odczyt wstępny, niezweryfikowany.
+
+================================================================
+1. KOREKTA NUMERACJI AKTÓW 61-65 (skan 41, strona lewa)
+Odczyt kolumny numerów przy zbliżeniu 3x zmienia przypisanie par. Poprawnie:
+
+  nr 0    (wiersz bez numeru)  Mojżesz Schochet / Chana Klein
+  nr 62                        Esriel Lustig / Chana Lea Eder
+  nr 63                        Mendel Abend / Roza Ziegel
+  nr 64                        Mojżesz Ehrman / Taube Friedler
+  nr 65                        Naftali Schwartz / Rachel Herbst
+
+Akt 61 (Markus Rother / Rysel Heller) leży na dole poprzedniej strony
+(skan 40, strona prawa) — bez zmian.
+W pliku 1894_akty61-65.txt pary 62-65 były przesunięte o jeden numer.
+Dane osobowe (wieki, rodzice, zawody) pozostają bez zmian — zmienia się
+wyłącznie numer aktu, pod którym są zapisane.
+
+================================================================
+2. KOLUMNY 4-7 DLA AKTÓW 61-65 (skan 42, strona lewa)
+Strona lewa skanu 42 ma 6 wierszy i jest to blok kolumn 4-7 dla aktów
+61-65 plus wiersz bez numeru (Schochet/Klein):
+
+  wiersz 1  15 VII   rejent Saul Rapaport   świadkowie Nowogroder[?], Lijaschütz[?]   -> akt 61 Rother/Heller
+  wiersz 2  0 0 0 0  —                        —                                        -> wiersz Schochet/Klein
+  wiersz 3  17 VII   rejent Moses Ader      świadkowie Nowogroder, Brandsdorfer       -> akt 62 Lustig/Eder
+  wiersz 4  22 VII   rejent Rapaport        świadkowie Meller, Fisch                  -> akt 63 Abend/Ziegel
+  wiersz 5  22 VII   rejent Rapaport        świadkowie Heilig, Hof                    -> akt 64 Ehrman/Friedler
+  wiersz 6  24 VII   rejent Rapaport        świadkowie Ratz, Bila                     -> akt 65 Schwartz/Herbst
+
+Przypisanie wierszy do par opiera się na kopii niemieckiej (x227), która
+podaje te same daty przy tych samych parach: Lustig 17 VII, Abend 22 VII,
+Ehrman 22 VII, Schwartz 24 VII, Schochet — 0000. Data aktu 61 (15 VII)
+wynika z wyliczenia (jedyne pozostałe miejsce w bloku).
+Świadkowie odczytani wstępnie z podglądu — do potwierdzenia komórkowo.
+
+================================================================
+3. KONTROLA NIEMIECKA — x227 (Post Nr 61-65, strony 432/433)
+Kopia niemiecka numeruje te akty własną serią, przesuniętą o 1-3 numery
+względem polskiej. Kolejność par na stronie: Abend/Ziegel, Ehrman/Friedler,
+Schochet/Klein (wiersz zerowy), Lustig/Eder, Schwartz/Herbst,
+Kinderfreund/Liebschütz.
+
+DE 61 — 22 Juli, Tarnów
+  Mendel Abend, ledig, syn Isaka Aschera Abend i Marianny Abend w Tarnowie;
+  Roza Ziegel, ledig, córka Frajdla Ziegla i Rodel[?] Regal[?] w Tarnowie;
+  świadkowie: Hersch Fisch, Schneider; Hersch Melinger, Schneider, w Tarnowie;
+  "Ob. Traut von Saul Rapaport, Rabinats-Verweser in Tarnów".
+  (= PL 63)
+
+DE 62 — 22 Juli, Tarnów
+  Moses Ehrman, ledig, syn Isaka Ehrmana i Jüte z d. Sade[?] Löwin[?];
+  Taube Friedler z Dzikowa, ledig, córka Josuy Friedlera i Reji Ehrman;
+  świadkowie: Chaskel Hof, Weinhändler; Josef Spielfogel[?], Schneider, w Tarnowie.
+  (= PL 64)
+
+DE 0 (wiersz bez numeru) — 0 0 0 0
+  Moses Moritz[?] Schochet / Chana Klein.
+  Uwaga: "Diese Trauung hat stattgefunden im Belegs[?]standesamte in Krakau
+  am 15/9 1894 von dem dortigen Rabbiner Hr. J. Ziegelman."
+  (= wiersz bez numeru w kopii polskiej)
+
+DE 63 — 17 Juli, Tarnów
+  Esriel Lustig, ledig, syn Samuela Lustiga i Cypli[?] z d. Brand w Nowej Wsi[?];
+  Chana Lea Eder, ledig, córka Eisiga Edera i Fejgi z d. Wollner w Tarnowie;
+  świadkowie: Elias Brandstädter[?] w Tarnowie; Moses Neugässer w Tarnowie
+  (przekreślony);
+  "Ob. Traut von Moses Ader, Rabinats-Verweser in Tarnów".
+  (= PL 62)
+
+DE 64 — 24 Juli, Tarnów
+  Naftali Schwartz, ledig, syn Abrahama Schwartza i Hinde Scheindel w Tarnowie;
+  Rachel Herbst, ledig, córka Mendla Leiba Herbst i Sary Engel w Zasławiu[?];
+  świadkowie: Lewi Bild, Gemeindediener; Samuel Baruch Ratz, Zuschauer[?],
+  w Tarnowie; "Ob. Traut von Saul Rapaport".
+  (= PL 65)
+
+DE 65 — 29 [miesiąc nie wpisany], Tarnów
+  Israel Leib Kinderfreund, ledig, syn Israela Kinderfreunda[?] i Blume z d. Wolf
+  w Tarnowie;
+  Ryfka Liebschütz z Wieliczki[?], ledig, córka Mosesa Liebschütza i Alte
+  z d. Oster w Wielepolu[?];
+  świadkowie: Schye Brodman; Berel Ringel, Kaufmann, w Tarnowie;
+  "Ob. Traut von Saul Rapaport".
+  (= PL 66)
+
+================================================================
+4. KOREKTY DO ODCZYTU AKTÓW 66-70 (na podstawie DE 65)
+  a) Akt 66, pan młody: "Kindesfreund" -> Kinderfreund (drugie imię Israel Leib).
+  b) Akt 66, matka pana młodego: "Blume z d. Wolf". Mój wcześniejszy odczyt
+     "Oty" był błędny.
+  c) Akt 66, panna młoda: Ryfka Liebschütz, córka Mosesa Liebschütza i Alte
+     z d. Oster, miejsce Wielepole (nie Wieliczka), stan "ledig".
+  d) Akt 66, data: kopia niemiecka podaje 29 (miesiąc nie wpisany). Kolumn 4-7
+     dla aktu 66 nie ma na skanach 41-43 (patrz niżej).
+
+================================================================
+5. KOLUMNY 4-7 DLA AKTÓW 66-71 — ZNALEZIONE (skan 43, strona lewa)
+Skan 43 zawiera DWIE strony kolumn 4-7:
+  - strona lewa: daty 29 Lipiec 1894, 30 Lipiec, 31 Lipiec, 1 Sierpień, 2 Sierpień
+    (i wiersz 6) -> akty 66-71;
+  - strona prawa: daty 21 Sierpień[?] 1894, 2 Wrzesień, 2 Wrzesień, 3 Wrzesień,
+    7 Wrzesień, 9 Wrzesień -> akty 72-77.
+Akt 66 (Kinderfreund/Liebschütz) = 29 Lipiec 1894 — zgodne z kopią niemiecką
+(DE 65: "29", miesiąc nie wpisany).
+Kolumny 1-3 tych aktów: akty 66-71 = skan 41 strona prawa; akty 72-77 =
+skan 42 strona prawa.
+Wcześniejsza uwaga o "braku kolumn 4-7 dla 66-71" była błędna — strona
+istnieje, tylko nie w kolejności klatek (skan 42 strona lewa należy do
+wcześniejszego bloku 61-65).
+
+================================================================
+DO SPRAWDZENIA
+1. Akt 61 — data 15 VII i świadkowie: odczyt z kolumn 4-7 (skan 42, wiersz 1)
+   wyliczony z pozycji; potwierdzić komórkowo.
+2. Akty 67-71 — daty i świadkowie: do odczytu komórkowego ze skanu 43,
+   strona lewa (wiersze 2-6).
+3. Akt 63 (Abend) — ojciec pana młodego: PL "Lejzer[?] Abend, wyrobnik"
+   vs DE "Isak Ascher Abend".
+4. Akt 64 (Ehrman) — ojciec: PL "Jakób Ehrman, introligator" vs DE "Isak
+   Ehrman"; matka z d.: PL "Seidenzug[?]" vs DE "Sade[?] Löwin[?]".
+5. Akt 65 (Schwartz) — miejsce urodzenia panny młodej: PL "Rzeszów[?]"
+   vs DE "Zasław[?]"; kolumna "Geburt und Alter" w DE podaje "Warszawa".
+6. Akt 65 — matka panny młodej: PL "Sara z d. Oseł[?]" vs DE "Sara Engel".
+7. Akt 62 (Lustig) — świadkowie: PL "Nowogroder, Brandsdorfer" vs DE
+   "Elias Brandstädter, Moses Neugässer" (Neugässer przekreślony w DE).
+8. Akt 66 — ojciec pana młodego: "Israel Kinderfreund[?]" — imię ojca powtórzone
+   jak u syna; sprawdzić w komórce.

@@ -1,0 +1,147 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 31 (p031, prawa strona) — AKTY 7–12 ROKU 1894 (luty 1894)
+WERSJA 1 (30 XII) — pierwszy odczyt; odczyt roboczy.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA O NUMERACJI (ustalone przy tym odczycie)
+  Kopia polska numeruje te wiersze 7–12 (przy wierszu Zilbersteina widoczne „9”, przy
+  Behrze i Korbelu „11” i „12”; numery wierszy 1–2 nieczytelne — uszkodzony brzeg).
+  Kopia niemiecka (x218) numeruje te same pary 7–11 i dodaje na końcu parę, której nie ma
+  na tej stronie PL (Leiser Zang + Brendel Traube, 26 II) — czyli DE jest o JEDEN AKT
+  ZA POLSKĄ na całej tej stronie, a nie odwrotnie.
+  Dopasowanie: PL 7 = DE 6 (Wildstein), PL 8 = DE 7 (Wolf), PL 9 = DE 8 (Zilberstein),
+  PL 10 = DE 9 (Keller/Müllers), PL 11 = DE 10 (Behr/Osel), PL 12 = DE 11 (Korbel).
+  Daty niżej pochodzą z DE i przypisane są do par (nie do numerów).
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU — kolumny 1–3): jedn. 5832176, skan 31 (p031), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/e88df10134b7be2b34c67704d20afed1d77ff47362d38c07f31843db5551594e_max
+  kopia niemiecka (KONTROLNIE — daty, świadkowie, rejent): jedn. 5832175, skan 218 (x218):
+    https://photos.szukajwarchiwach.gov.pl/995a0b74283b7d40e2a9154f61c66025035ebd4f8d133e8bd674e096186f31c4_max
+  UWAGA: kolumn 4–7 (data, rejent, świadkowie, Uwaga) dla tych aktów nie ma na skanie 31
+  lewa strona (strona pusta) — daty i świadkowie tylko z DE, do potwierdzenia w PL.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 7 — 7 lutego 1894, Tarnów (data wg DE, nr DE 6)
+
+MŁODY: Markus[?] Wildstein[?], rodem w Chrzanowie, prywatny[?], zam. w Chrzanowie; syn
+  Arona[?] Wildsteina[?], szynkarza[?] i Jenty[?] z domu Gruber[?], w Chrzanowie; wiek 25,
+  wolny.
+  (DE: „Markus Wildstein, geb. in Chrzanów, Sohn des Aron Wildstein und Jente[?] Gruber[?],
+  in Chrzanów” — zgodne; zawód ojca PL „szynkarz[?]”, DE nieczytelny.)
+PANNA MŁODA: Chana[?] Eleas[?], rodem w Chrzanowie; córka Hersza[?] Eleasa[?], szynkarza[?]
+  i Racheli[?] z domu Kemet[?], w Chrzanowie; wiek 20, wolna.
+  (DE: „Chane[?] Eleas, Tochter des Hirsch[?] Eleas und Rachel Kemet[?]” — zgodne.)
+ŚWIADKOWIE (DE): Meyer Arzt, kantor w Tarnowie; Mendel Weller, rzeźnik[?] w Tarnowie.
+REJENT (DE): „Getraut von dem Herrn Naftali[?] Rapaport[?], Rabbinats-Adjunkt[?] in Tarnów”.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 8 — 9 lutego 1894, Tarnów (data wg DE, nr DE 7)
+
+MŁODY: Markus[?] Wolf, rodem w Tarnowie, murarz[?], zam. w Tarnowie; syn Mojżesza[?] Wolfa,
+  murarza[?] i Cywy[?] Gitli[?] z domu Wachtel[?], w Tarnowie; wiek 23, WDOWIEC.
+  (DE: „Markus Wolf, geb. in Tarnów, Maurer[?], Sohn des Moses Wolf und Lea[?] Wachtel[?]”
+  — matka: PL „Cywa[?] Gitla[?]”, DE „Lea[?]”.)
+PANNA MŁODA: Chana[?] Beer[?] (DE: Feier[?]), rodem w Tarnowie (DE: w Zabłotowie[?]);
+  nieślubna córka Sary[?] Beer[?] i Lejzera[?] Engländer[?], szewca[?], w Tarnowie; wiek 16,
+  wolna.
+  (DE: „Chana Feier[?], geb. in Zabłotów[?], Tochter des Berl[?] Feier und Lise[?]
+  Engländer[?], in Zabłotówka[?]” — DUŻA ROZBIEŻNOŚĆ: nazwisko, miejsce urodzenia, imiona
+  rodziców; patrz lista A2.)
+ŚWIADKOWIE (DE): Moses Kirchheim[?], w Tarnowie; Markus Keller[?], rzeźnik[?] w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 9 — 11 lutego 1894, Tarnów (data wg DE, nr DE 8)
+
+MŁODY: Abraham[?] Zilberstein[?], rodem w Brzesku[?], prowadzący handel[?] (handlujący[?]),
+  zam. w Tarnowie; syn Jankiela[?] (Samuela[?]) Zilbersteina[?], szynkarza[?] i Hency[?]
+  z domu Brandstetter[?], w Brzesku[?]; wiek 24 / 1, wolny.
+  (DE: „Abraham Zilberstein, geb. in Brzesko, Sohn des Samuel Zilberstein und Heny[?]
+  Brandstetter[?], in Brzesko” — imię ojca: PL „Jankiel[?]”, DE „Samuel[?]”.)
+PANNA MŁODA: Ester[?] Teufel[?], rodem w Tarnowie; córka Berka[?] Teufela[?], krawca[?]
+  i Chany[?] z domu Katz[?], w Tarnowie pod L. 80 miasto; wiek 24 / 11, wolna.
+  (DE: „Ester Teufel, Tochter des Ber[?] Teufel und Chane[?] Katz[?]” — zgodne.)
+ŚWIADKOWIE (DE): Moses Lipschütz[?], kantor w Tarnowie; Moses Neugasel[?], sługa bożniczy
+  w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 10 — 13 lutego 1894, Tarnów (data wg DE, nr DE 9)
+
+MŁODY: Mendel[?] Müllers[?] (DE: Keller[?]), rodem w Tarnowie, pomocnik[?] handlowy[?],
+  zam. w Tarnowie pod L. 287 „Zabułcze[?]”; syn Mojżesza[?] Müllera[?] (Kellera[?]),
+  handlarza[?] i Gitli[?] z domu Degele[?], w Tarnowie; wiek 24 / 2, wolny.
+  (DE: „Mendel Keller[?], geb. in Tarnów, Sohn des Moses Keller und Marjem[?] Degele[?],
+  Tarnów” — ROZBIEŻNOŚĆ nazwiska: PL „Müllers[?]”, DE „Keller[?]”; patrz lista A3.)
+PANNA MŁODA: Debora[?] Brand[?], rodem w Tarnowie; córka Jakóba[?] Branda[?], szewca[?]
+  i Racheli[?] (Lei[?]) z domu Just[?] (Frist[?]), w Tarnowie pod L. 76 miasto; wiek 18 / 4,
+  wolna.
+  (DE: „Debora Brand, Tochter des Jacob Brand und Lea[?] Frist[?]” — matka: PL „Rachela[?]”,
+  DE „Lea[?]”.)
+ŚWIADKOWIE (DE): Moses Lipschütz[?], kantor w Tarnowie; Moses Neugasel[?], sługa bożniczy
+  w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 11 — 16 lutego 1894, Tarnów (data wg DE, nr DE 10)
+
+MŁODY: Wolf[?] Osel[?] (Behr[?]), rodem w Tarnowie, „utrzymujący się z własnych[?]
+  środków[?]” (określenie niejasne), zam. w Tarnowie pod L. 12 „Burek[?]”; syn Lejzera[?]
+  Osela[?] (Behra[?]) i Rojzy[?] z domu Klein[?], w Tarnowie; wiek 29 / 4, WDOWIEC.
+  (DE: „Wolf Behr[?], geb. in Tarnów, Sohn des Leibus[?] Behr und Rose[?] Klein” —
+  ROZBIEŻNOŚĆ nazwiska: PL „Osel[?]”, DE „Behr[?]”.)
+PANNA MŁODA: Sara[?] Kleindienstag[?] (Kleindienst[?]), rodem w Tarnowie; córka Kopy[?]
+  (Koppela[?]) Kleindienstaga[?], szewca[?] i Chany[?] z domu Teufel[?], w Tarnowie
+  pod L. 17 „Kawałek[?]”; wiek 37 / 3, wolna.
+  (DE: „Sara Kleindienst[?], Tochter des Koppel[?] Kleindienst und Chane[?] Teufel[?]” —
+  zgodne co do nazwisk; forma nazwiska PL „Kleindienstag[?]”.)
+ŚWIADKOWIE (DE): Moses Lipschütz[?], kantor w Tarnowie; Mendel Keller[?], rzeźnik[?]
+  w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 12 — 19 lutego 1894, Tarnów (data wg DE, nr DE 11)
+
+MŁODY: Mayer[?] Korbel[?], rodem w Dąbrowie, rzeźnik[?], zam. w Dąbrowie; syn Naftalego[?]
+  Korbela[?], rzeźnika[?] i Chai[?] z domu Korbel[?], w Dąbrowie; wiek 27, wolny.
+  (DE: „Mayer Korbel[?], geb. in Dąbrowa, Sohn des Naftali Korbel und Chaje[?] Korbel,
+  in Dąbrowa” — zgodne.)
+PANNA MŁODA: Rudla[?] (DE: Reisel[?]) Scheindfraund[?], rodem w Mościskach Wielkich[?];
+  córka Naftalego[?] Scheindfraunda[?], handlarza[?] drzewa[?] i Tauby[?] z domu Geller[?]
+  (PL: Beer[?]), w Mościskach Wielkich[?]; wiek 26, wolna.
+  (DE: „Reisel[?] Scheindfraund[?], geb. in Mościska Wielkie, Tochter des Naftali
+  Scheindfraund und Taube[?] Geller[?]” — imię PL „Rudla[?]”, DE „Reisel[?]”; matka
+  PL „Tauba[?] Beer[?]”, DE „Taube[?] Geller[?]”.)
+ŚWIADKOWIE (DE): Mendel Keller[?], rzeźnik[?] w Tarnowie; Moses Pfeffer[?], rzeźnik[?]
+  w Tarnowie.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. ROZBIEŻNOŚCI PL / DE (wszystkie 7x)
+ 1. Akt 8 (Wolf): nazwisko panny młodej PL „Beer[?]” / DE „Feier[?]”; miejsce urodzenia
+    PL „Tarnów” / DE „Zabłotów[?]”; rodzice PL „Sara[?] Beer[?] i Lejzer[?] Engländer[?],
+    szewc” / DE „Berl[?] Feier[?] i Lise[?] Engländer[?]”; matka młodego PL „Cywa[?] Gitla[?]
+    Wachtel[?]” / DE „Lea[?] Wachtel[?]”.
+ 2. Akt 9 (Zilberstein): imię ojca PL „Jankiel[?]” / DE „Samuel[?]”; miejsce urodzenia
+    „Brzesko[?]” (odczyt PL niepewny — możliwe też „Brześć”).
+ 3. Akt 10: nazwisko młodego PL „Müllers[?]” / DE „Keller[?]”; matka panny młodej
+    PL „Rachela[?] Just[?]” / DE „Lea[?] Frist[?]”.
+ 4. Akt 11: nazwisko młodego PL „Osel[?]” / DE „Behr[?]”; ojciec PL „Lejzer[?] Osel[?]” /
+    DE „Leibus[?] Behr[?]”; matka PL „Rojza[?] Klein[?]” / DE „Rose[?] Klein[?]”; forma
+    nazwiska panny młodej „Kleindienstag[?]”/„Kleindienst[?]”; adres „pod L. 17 Kawałek[?]”.
+ 5. Akt 12: imię panny młodej PL „Rudla[?]” / DE „Reisel[?]”; matka PL „Tauba[?] Beer[?]” /
+    DE „Taube[?] Geller[?]”; nazwisko „Scheindfraund[?]” (obie kopie niepewne).
+
+B. ODCZYT POLSKI (kolumny 1–3)
+ 6. Numery w kolumnie Nr przy wierszach 1–2 prawej strony p031 — brzeg uszkodzony;
+    numeracja 7–12 wynika z odczytu „9”, „11”, „12” w dalszych wierszach — 5x.
+ 7. Zawód młodego w akcie 11 — określenie niejasne („utrzymujący się z własnych[?]
+    środków[?]”) — 5x.
+ 8. Zawód ojca młodego w akcie 7 „szynkarz[?]” (PL) — 7x.
+
+C. BRAKI
+ 9. Kolumny 4–7 (data, rejent, świadkowie, Uwaga) dla aktów 7–12 — brak na skanie 31
+    lewa strona; daty i świadkowie tylko z DE (x218) — 5x.
+10. Akt 6 (Bawon + Mendel): data nieznana; patrz dopisek w pliku 1894_akty1-6.txt — 5x.
+11. Data ślubu aktów 7–12 do potwierdzenia w kopii polskiej, gdy odnalezione zostaną
+    kolumny 4–7 — 7x.
+12. Następny akt (13) = wg DE „Leiser[?] Zang[?]-Schulz[?] + Brendel[?] Traube[?]”,
+    26 lutego 1894 — do odczytu na kolejnej stronie PL (prawdopodobnie skan 32).

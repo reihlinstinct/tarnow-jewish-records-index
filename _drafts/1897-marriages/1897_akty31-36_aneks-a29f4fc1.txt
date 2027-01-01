@@ -1,0 +1,148 @@
+ANEKS DO 1897 AKTÓW 31-36 — KONTROLA KOPII NIEMIECKIEJ (DE)
+Stan: szkic niezweryfikowany. Kopia polska (PL) pozostaje odczytem podstawowym,
+kopia niemiecka (DE) służy jako kontrola nazwisk. Nie publikować, nie scalać.
+
+ŹRÓDŁO DE
+  Skan DE x277 (folio 532 w numeracji ołówkowej na marginesie), kolumna
+  Post-Nr 31-36. Nagłówek roku w komórce (x555-900, y100-460): „18 97".
+  Wcześniejsze ustalenie granicy roku: x275 = „18 97" (folio 528),
+  x276 = „18 97" (folio 530, pierwszy Post-Nr na stronie = 25, 3 März 1897),
+  x277 = „18 97" (folio 532, Post-Nr 31-36), x280 = „18 97" (folio 546).
+  Akty 1-24 z 1897 leżą na x272-x275.
+  Odczyt komórkowy: wycinki 3,2x i 4,5-5x, komórka po komórce.
+
+  Numeracja Post-Nr w DE zgadza się tu z numerem aktu PL dla 31-36
+  (bez przesunięć i bez opuszczeń).
+
+--------------------------------------------------------------------------------
+AKT 31
+DE, pan młody: „Beryzor Sygall"[?]; „zub. Grzymałow, k.k. Postbeamter,
+  wohnhaft Nicallau"[?]; „Sohn des Moses Sygall … u. Basia Dymes".
+DE, panna młoda: „Anna Bock"[?]; „Tochter des Izaak /: Bock, Brack :/"[?],
+  „Agent"[?]; „u. Cyrla Schützer".
+USTALENIA:
+  + Nazwisko „Sygall" potwierdzone w DE (PL: „Sygall"[?]).
+  + Imię: DE czyta „Beryzor", PL „Beryz" — zostaje PL, wariant DE zapisany.
+  + Matka: PL „Dymer"[?] — DE jednoznacznie „Dymes". POPRAWIONO w pliku głównym.
+  + Panna młoda: PL „Boh"[?] (może „Bab") — DE „Bock". Nazwisko przyjęte jako
+    „Bock"[?]. POPRAWIONO w pliku głównym.
+  + Ojciec panny młodej: zapis trójczłonowy w OBU kopiach. PL „Izaak /: Brakel,
+    Boha :/", DE „Izaak /: Bock, Brack :/". To DWIE WERSJE PISOWNI JEDNEGO
+    nazwiska, nie nazwisko + przydomek. Odpowiedź na pytanie 4 z listy
+    DO SPRAWDZENIA. POPRAWIONO w pliku głównym.
+  + Matka panny młodej: „Schützer" potwierdzona (PL „Schützer"[?]).
+  + ZAWÓD: PL „c.k. urzędnik pocztowy" = DE „k.k. Postbeamter" — zgodne.
+  - MIEJSCE ZAMIESZKANIA: NIEROZSTRZYGNIĘTE. PL czyta „Het[a]nowie"[?],
+    DE czyta „Nicallau"[?]. Odczyty się nie pokrywają; to z pewnością to samo
+    miejsce, ale żadnego odczytu nie przyjmuję. Do skorowidza miejscowości
+    albo do trzeciego podejścia na większym powiększeniu.
+
+AKT 32
+DE, pan młody: „Itzik Greibach"[?]; „zub. Sambor galiz., Kaufmann f.
+  Getreidehandel, wohnhaft Sambor"; „Sohn des …".
+DE, panna młoda: „Udel Morgen Hirsch"; „zub. Tarnow"; „Tochter des Szymon
+  Hirsch, Fleischer in …"[?].
+USTALENIA:
+  + „Greibach" potwierdzony; „Sambor" potwierdzony; „kupiec zbożowy" =
+    „Kaufmann f. Getreidehandel" — zgodne.
+  - NAZWISKO PANNY MŁODEJ: PL daje „Udel"[?], 2-gie im. „Hirsz"[?],
+    nazwisko „Morgenstern"[?]. DE daje jednym ciągiem „Udel Morgen Hirsch".
+    Skoro ojciec w OBU kopiach to „Szymon Hirsch", nazwiskiem panny młodej
+    jest prawdopodobnie „Hirsch", a „Morgen" to drugie imię — czyli PL
+    „Morgenstern" jest wątpliwe. NIE ROZSTRZYGNIĘTE, wymaga trzeciego
+    odczytu komórki PL.
+  - ZAWÓD OJCA: PL „szames"[?] (służba bożnicza) — DE „Fleischer" (rzeźnik).
+    Sprzeczność; nie wybieram jednego.
+
+AKT 33
+DE, pan młody: „Mendel Gryb"; „zub. Tarnow in Galizien, …, wohnhaft in
+  Tarnow"; „Sohn des Moses Gryb, [Handelsmann?] u. Chawa Dawid".
+DE, panna młoda: „Chawa Gitel Löw"; „zub. Tarnow"; „Tochter des Dawid Löw,
+  [Handelsmann?] … u. Cyzla Richter".
+USTALENIA:
+  + „Gryb", „Chawa Dawid", „Chawa Gitel", „Löw", „Cyzla Richter" — potwierdzone.
+  + Nazwisko panny młodej „Löw" (PL miało je tylko w imieniu ojca).
+  - ZAWÓD OJCA PANA MŁODEGO: PL „krawiec" — DE czyta się jak „Handelsmann".
+    Sprzeczność, nie rozstrzygam.
+
+AKT 34
+DE, pan młody: „Moses Samuel Norzimmer"; „zub. Petrikow …, wohnhaft
+  Petrikow"; „Sohn des Berl Norzimmer, Handelsmann … Petrikow".
+DE, panna młoda: „Ester Brandstädter"[?] (dosłownie czyta się
+  „Wershandig"[?]); „Tochter des Bergel …"[?] „… u. Hana Schnabel"[?].
+USTALENIA:
+  + Nazwisko pana młodego: PL „Norymmer"[?] — DE pisze je z „z":
+    „Norzimmer"[?]. POPRAWIONO w pliku głównym (z wariantem PL).
+  + Miejscowość: DE „Petrikow" potwierdza, że PL „Petryków"[?] to nazwa
+    miejscowości, nie zawód.
+  - IMIĘ OJCA: PL „Berek"[?] — DE „Berl". To dwa różne imiona; nie wybieram.
+  - NAZWISKO PANNY MŁODEJ: oba odpisy kończą się na „-städter"; PL czyta
+    „Berstädter"[?], DE czyta się jak „Brandstädter"[?]. NIEROZSTRZYGNIĘTE,
+    wymaga trzeciego odczytu.
+  - IMIĘ OJCA PANNY MŁODEJ: PL „Arje"[?] — DE czyta się jak „Bergel"[?].
+    Sprzeczność, nie rozstrzygam.
+  + Matka: DE „… Schnabel" potwierdza PL „Hany z domu Schnabel"[?].
+
+AKT 35
+DE, pan młody: „Ephraim Brodheim"; „zub. Tarnow Galiz., …, wohnhaft
+  Tarnow"; „Sohn des Fryji Brodheim, Handelsmann in …"[?] „u. Fleischer".
+DE, panna młoda: „Sara Scheindel Löbel"; „zub. Tarnow"; „Tochter des
+  Nafthali Leibel …"[?] „u. Lea [Jodesser?]"[?].
+USTALENIA:
+  + „Brodheim", „Efraim"/„Ephraim" — potwierdzone.
+  + Ojciec: DE „Fryji Brodheim" potwierdza PL „Fryja Brodheim"[?].
+  + Matka pana młodego: DE „Fleischer" potwierdza PL „Frymeta z domu
+    Fleischer".
+  + Panna młoda: PL czytała „Sara Treindel"[?] — DE „Sara Scheindel".
+    Imię przyjęte jako „Scheindel". POPRAWIONO w pliku głównym.
+  + Nazwisko panny młodej: DE „Löbel" — w PL „Leibel"[?] stało jako
+    2-gie imię; w DE „Löbel" jest nazwiskiem, a ojciec to „Nafthali Leibel".
+    POPRAWIONO w pliku głównym.
+  - MATKA PANNY MŁODEJ (pytanie 13 z listy DO SPRAWDZENIA): PL nie ma po
+    „z domu" żadnego wyrazu. DE MA tu wyraz po imieniu matki, ale czyta się
+    niepewnie („Lea [Jodesser?]"[?]) i imię matki w DE to „Lea", nie „Cyra".
+    Możliwe imię podwójne („Lea Cyra"). NIEROZSTRZYGNIĘTE.
+
+AKT 36
+DE, pan młody: „Israel Kelman"; „zub. Tarnow Galiz., …, wohnhaft Tarnow";
+  „Sohn des Chaskel Kelman, …"[?].
+DE, panna młoda: „Mindel Nisel …"[?] (imię czyta się „Mindel"/„Miridel",
+  po nim wyraz nieczytelny, NIE „Mikołajewicz"); „Tochter des Mechemye
+  Mikołajewicz, … u. Chaja Sprit".
+USTALENIA:
+  + Pan młody: PL „Izrael Kelman"[?] (może „Helman") — DE jednoznacznie
+    „Kelman". Wariant „Helman" ODRZUCONY. POPRAWIONO w pliku głównym.
+  + Ojciec pana młodego: „Chaskel Kelman" potwierdzony.
+  + Ojciec panny młodej: „Mechemje Mikołajewicz" potwierdzony.
+  + Matka panny młodej: „Chaja Sprit" potwierdzona.
+  - Nazwisko panny młodej w DE nieczytelne w tym przebiegu — nie potwierdza
+    ani nie zaprzecza „Mikołajewicz".
+
+--------------------------------------------------------------------------------
+CO ZMIENIONO W PLIKU GŁÓWNYM 1897_akty31-36.txt
+ 1. Akt 31, matka pana młodego: „Dymer"[?] → „Dymes".
+ 2. Akt 31, panna młoda: „Anna Boh"[?] → „Anna Bock"[?] (PL czytała „Boh").
+ 3. Akt 31, ojciec panny młodej: „/: Brakel, Boha :/" → „/: Bock, Brack :/"
+    z adnotacją, że to dwie pisownie jednego nazwiska.
+ 4. Akt 34, pan młody: „Norymmer"[?] → „Norzimmer"[?] (wariant PL w nawiasie).
+ 5. Akt 35, panna młoda: „Sara Treindel"[?] → „Sara Scheindel"[?];
+    „Leibel" jako 2-gie imię, nazwisko „Löbel"[?].
+ 6. Akt 36, pan młody: usunięty wariant „Helman"; zostaje „Izrael Kelman".
+ 7. Do listy DO SPRAWDZENIA dopisane odsyłacze do tego aneksu.
+
+DO SPRAWDZENIA (aneks DE, 1897 akty 31-36)
+ 1. Akt 31: miejsce zamieszkania pana młodego — PL „Het[a]nowie"[?] vs DE
+    „Nicallau"[?]. To samo miejsce, żaden odczyt niepewny. Skorowidz
+    miejscowości / Słownik geograficzny.
+ 2. Akt 32: nazwisko panny młodej — „Morgenstern" (PL) czy „Hirsch" (DE).
+ 3. Akt 32: zawód ojca panny młodej — „szames" (PL) czy „Fleischer" (DE).
+ 4. Akt 33: zawód ojca pana młodego — „krawiec" (PL) czy „Handelsmann" (DE).
+ 5. Akt 34: nazwisko panny młodej — „Berstädter" (PL) czy „Brandstädter" (DE).
+ 6. Akt 34: imię ojca pana młodego — „Berek" (PL) czy „Berl" (DE).
+ 7. Akt 34: imię ojca panny młodej — „Arje" (PL) czy „Bergel" (DE).
+ 8. Akt 35: imię matki panny młodej i jej nazwisko panieńskie — „Cyra"
+    (PL, bez nazwiska) vs „Lea [Jodesser?]" (DE).
+ 9. Akt 35: miejscowość przy zawodzie ojca pana młodego w DE
+    („Handelsmann in …"[?]) — nieczytelna.
+10. Akt 36: nazwisko panny młodej w DE — nieczytelne.
+11. Kolumny świadków i rejenta w DE nie były porównywane w tym przebiegu.

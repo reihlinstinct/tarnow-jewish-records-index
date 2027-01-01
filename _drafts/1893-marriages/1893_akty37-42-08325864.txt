@@ -1,0 +1,245 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 19 (p019) — AKTY 37–42 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 19 (p019), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/a42ef2cf368dc43a61022900fe8bd6424cac908dff0baeb98a07b86becc6a7c4_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 205 (x205), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/db514b8e138d572b422f019c21540514eb59ca073f1111b197dc69b77348df00_max
+
+NUMERACJA I UKŁAD STRONY — odczytane wprost z kolumny 1 obu kopii
+  Kolumna nr czyta się 37, 38, 39, 40, 41, 42 — ciąg dalszy numeracji roku 1893 (p018
+  skończyła się na akcie 36). Numerację sprawdzono paskami po jednym na wiersz; brak
+  restartu. Kopia DE x205 ma te same sześć aktów (Post Nro 37–42), strona podpisana
+  „1893”, numer karty „389”.
+  Daty (kolumna 4 kopii PL, potwierdzone w kopii DE „Tag/Monat”): 30 V, 30 V, 1 VI,
+  7 VI, 11 VI, 14 VI. Wszystkie akty zawarte w Tarnowie. Rejent wszystkich sześciu
+  aktów: Josef Rapaport, zastępca rabina w Tarnowie.
+
+UKŁAD STRONY I RĘKA
+  p019 (PL) to rozkładówka. LEWA strona = kolumny osobowe: nr 165–? | młody 165–1095
+  (wiek ok. 800–880, stan 880–960) | panna młoda 960–1650 (wiek i stan 1400–1650).
+  PRAWA strona (x 1820–3470) = dzień | miesiąc | rok | miejsce | rejent
+  („funkcyonującego przy zaślubinach rabina (szkolnika)”) | świadkowie | Uwaga/Anmerkung
+  (wąska kolumna przy prawym marginesie, x ok. 3070–3440).
+  Linie pionowe p019: 1749, 1820, 2081, 2280, 2620, 2958, 3379, 3438; poziome: 539
+  (górna krawędź wierszy) i 2830 (dolna). Pasma wierszy (sprawdzone paskami z numerami):
+  37 = 525–895, 38 = 900–1252, 39 = 1258–1604, 40 = 1610–1970, 41 = 1976–2322,
+  42 = 2328–2675.
+  Kopia DE x205 (3500x2963): Post Nro 106–180 | Tag 180–381 | Monat 381–465 |
+  Haus Nro 465–660 | Ort 660–1087 | młody 1087–? | stan młodego + wiek | panna młoda |
+  stan + wiek | „Geburt und Alter des Bräutigams / der Braut” 1997–2373 |
+  „Namen der Trauungs-Zeugen und Wohnort” 2373–2754 | „Anmerkung” 2754–3070 |
+  „Fertigung des Matriken-Führers” 3070–3440.
+  Rejent i świadkowie podpisani; w kopii polskiej podpisy leżą wyżej niż linie tabeli,
+  więc świadków przypisano po odczytaniu całej komórki z marginesem.
+  UWAGA O STANIE CYWILNYM: pisze się „wolny”/„wolna”, nie „kawaler”/„panna”.
+  UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („30 / 9” = 30 lat 9 miesięcy).
+  UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki.
+  UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu, nazwisku,
+  zawodzie, wieku albo miejscu, w pliku podano OBA brzmienia i wskazano kopię — nie
+  wybierano jednego. Kopie różnią się w tym skanie często (akty 37, 38, 39, 40, 41, 42).
+  UWAGA O ADRESIE: po numerze domu stoi jeszcze jeden wyraz pisany tą samą ręką
+  (czytany „Kawalec”/„Graboszyce”) — znaczenia nie ustalono (jak w aktach 31, 34, 36).
+  UWAGA O KOLUMNIE 7: w tym skanie kolumna Uwaga jest wąska i częściowo zasłonięta
+  zgięciem karty; odczyty w aktach 38–42 są fragmentaryczne i podane jako fragmenty.
+
+====================================================================
+AKT 37 — data: 30 maja 1893 — miejsce: Tarnów
+Młody: Hersch[?] Lauber (kopia PL czyta się „Jechy/Icyk Lauber”, kopia DE „Hersch Laeuber”)
+  urodzony w Tarnowie
+  zawód: rzeźnik[?] (kopia DE „bürgl. Fleischhauer[?]”; kopia PL — wyraz czytany „krawiec[?]”)
+    — ROZBIEŻNOŚĆ
+  zamieszkały w Tarnowie, pod L. 119/117[?] [Kawalec?]
+  ojciec: Józef[?] Lauber, cyzelerant[?] (kopia DE „Kürschner[?]”), w Chrzanowie[?]
+    (kopia PL: „w Tarnowie”) — ROZBIEŻNOŚĆ miejsca
+  matka: Chana[?] z domu Israel[?] (kopia DE „geb. Sessel[?]”) — ROZBIEŻNOŚĆ
+  wiek: 29 lat (kopia DE „23 J.”) — ROZBIEŻNOŚĆ; stan: wolny
+Panna młoda: Sara Weissglas[?]
+  urodzona w Tarnowie
+  ojciec: Mojżesz[?] Weissglas, zawód nieodczytany
+  matka: Gitla z domu Wald[?]
+  wiek: 24 lata (kopia DE 24 J.); stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Pinkus Altenberg[?], sługa boży[?] izr. w Tarnowie; Jakób Leibel
+  (kopia DE, świadek 1: „Mendel Lichtenberg[?]” — ROZBIEŻNOŚĆ)
+Uwaga (kol. 7): odczyt częściowy — zaświadczenie urodzenia i zapowiedzi[?] … gminy izr.
+  w Tarnowie L. 24/12 1893[?] … „Jak wyżej … tego Samuel Lember[?]” … „…ący Lewi Bild”.
+Nota ołówkowa pod podpisem rejenta: „Nr 29/I 915, 30/I 916[?]”.
+
+AKT 38 — data: 30 maja 1893 — miejsce: Tarnów
+Młody: Hersch[?] Wolf Reisle[?] (kopia PL czyta się „Israel Wolf Reisle”, kopia DE
+  „Hersch Wolf Reisele[?]”) — ROZBIEŻNOŚĆ imienia
+  urodzony w Tarnobrzegu
+  zawód: ślusarz (kopia DE „Schlosser”)
+  zamieszkały w Tarnobrzegu
+  ojciec: Feiwel Reisle[?], rzezak[?] (kopia DE „Schächter”), w Tarnobrzegu
+    (kopia DE dopisuje „in Chrzanów[?]”) — ROZBIEŻNOŚĆ miejsca
+  matka: Chawa z domu Kiner[?]man
+  wiek: 23 lata (kopia DE „23 J. 8 m.”); stan: wolny (w kopii PL wyraz przekreślony)
+Panna młoda: Teresa Kleinwels[?] (kopia DE „Teresa Schweiss[?]”) — ROZBIEŻNOŚĆ nazwiska
+  urodzona w Mielcu
+  ojciec: Mojżesz Kleinwels[?] / Schweiss[?], handlarz[?] (kopia DE „Handelsmann”)
+  matka: Gitla z domu Laska (kopia DE „Karpf[?]”) — ROZBIEŻNOŚĆ
+  wiek: 26 lat; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Moses Neugasser, kantor[?] w Tarnowie; Moses Lijschitz[?] (Liposchitz),
+  nauczyciel religii w Tarnowie
+Uwaga (kol. 7): odczyt częściowy — metryka urodzenia, zapowiedzi … „1868 Tarn. … 4 pkt
+  572” … zaświadczenie zapowiedzi … w Tarnowie 27/5 1893 L. 13 … metryka urodzenia
+  i małżeństwa … 1866/1867 … 28 … 29/4 1893 … „tego Feiwel Perla[?]” … „…ący Lewi Bild”.
+
+AKT 39 — data: 1 czerwca 1893 — miejsce: Tarnów
+Młody: Hersch[?] Wolf Herschthal[?] (kopia PL „Hirsz Wolf Herschthal”)
+  urodzony w Mszanowicach[?] (kopia PL czytana „Mogilany[?]”) — ROZBIEŻNOŚĆ miejsca
+  zawód: przygotowujący się[?] (kopia PL); kopia DE „Fleischer[?]” — ROZBIEŻNOŚĆ
+  zamieszkały w Mszanowicach[?] / Mogilanach[?]
+  ojciec: Lejzer[?] Herschthal, wyrobnik[?] (kopia DE „Hausierer[?]”), w Mszanowicach[?]
+  matka: Bejla[?] z domu Herschthal
+  wiek: 35 lat (kopia DE „25 J. 2 m.”) — ROZBIEŻNOŚĆ; stan: wolny
+Panna młoda: Gitel Blausner[?] (kopia PL czytana „Blumenfeld[?]”, kopia DE „Blausner”)
+  urodzona w Tarnowie
+  ojciec: Chycel[?] Blausner[?], kuśnierz[?] (kopia DE „Kürschner[?]”); kopia PL czyta
+    się „Feiwel Blumenfeld, felczer[?]” — ROZBIEŻNOŚĆ imienia i zawodu
+  matka: Hinde[?] z domu [nazwisko nieodczytane] (kopia PL: „Rywka[?] z domu Kszezepe…[?]”)
+  wiek: 23 lata 4 miesiące; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Moses Neugasser, kantor[?] w Tarnowie; Moses Lijschitz[?], nauczyciel religii
+  w Tarnowie
+Uwaga (kol. 7): odczyt częściowy — metryka urodzenia i zapowiedzi … „1893 … 45. Nr 316.
+  68 Tarn. 1893” … zaświadczenie … „z c.k. Starostwa … 2/5 1893 L. 411” … w Mszanowicach[?]
+  … „tego Chiel[?] Blausner[?]” … „…ący Lewi Bild”.
+
+AKT 40 — data: 7 czerwca 1893 — miejsce: Tarnów
+Młody: Szymon Lejb[?] Löwenberg[?] (nazwisko tylko z kopii DE „Szymon Leiz Löwenberg”;
+  w kopii PL nazwisko nieodczytane)
+  urodzony w Międzyrzecu[?]
+  zawód: rzeźnik[?] (kopia DE „Fleischer[?]”; kopia PL — wyraz czytany „Landwirt[?]”)
+    — ROZBIEŻNOŚĆ
+  zamieszkały w Tarnowie, pod L. 118 [Graboszyce?]
+  ojciec: Hersz[?] Lejb Löwenberg[?], rzezak[?] (kopia DE „Herschel Löwenberg,
+    Schlächter[?]”), w Międzyrzecu[?]
+  matka: z domu Jauer[?]/Keig[?] (brzmienie nieustalone)
+  wiek: 57 lat (kopia PL); kopia DE — pasmo wieku odczytane niepewnie — DO SPRAWDZENIA
+  stan: wolny
+Panna młoda: Rachel[?] Blumenfeld[?] (kopia DE „Rachel Blumenfeld”)
+  urodzona w Tarnowie
+  ojciec: Feiwel Blumenfeld, felczer[?] (kopia DE „Kürschner[?]”) — ROZBIEŻNOŚĆ zawodu
+  matka: Rywka[?] z domu Kszepe…[?] (kopia DE „geb. Gitel[?] …”) — ROZBIEŻNOŚĆ
+  wiek: 29 lat 9 miesięcy; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Moses Neugasser, sługa bożniczy[?] w Tarnowie; Moses Lijschitz[?],
+  nauczyciel religii w Tarnowie
+Uwaga (kol. 7): odczyt częściowy — zaświadczenie urodzenia i zapowiedzi[?] … „1895
+  L. 832” … „tego Feiwel Blumenfeld[?]” … „…ący Lewi Bild”.
+
+AKT 41 — data: 11 czerwca 1893 — miejsce: Tarnów
+Młody: Mojżesz[?] Lejzor[?] Perlstein[?] (kopia PL czyta się „Aron/Gerszon Lejzor
+  Pelzstein”, kopia DE „Moses Leiz Perlstein”) — ROZBIEŻNOŚĆ imienia
+  urodzony w Mszanowicach[?] (kopia PL „Międzyrzec[?]”)
+  zawód: handlarz[?] (kopia DE „Handelsmann[?]”; kopia PL — wyraz czytany „Landwirt[?]”)
+  zamieszkały w Tarnowie, pod L. 94[?] [Graboszyce?]
+  ojciec: Berl[?] Perlstein[?], w Rzeszowie[?] (kopia PL: „Pesach[?] Pelzstein, wyrobnik[?],
+    w Międzyrzecu[?]”) — ROZBIEŻNOŚĆ
+  matka: z domu Chwat[?] (kopia PL) / „geb. Chrzanów[?]” (kopia DE, odczyt niepewny)
+  wiek: 59 lat 4 miesiące (kopia PL); stan: wolny
+Panna młoda: Szyfra[?] Perlstein[?] (kopia PL „Szyfra Perlsteina[?]”; kopia DE „Szyfra
+  Perlstein”)
+  urodzona w Mszanowicach[?] (kopia PL „Międzyrzec[?]”) — ROZBIEŻNOŚĆ miejsca
+  ojciec: Mendel[?] Perlstein[?], handlarz[?] (kopia DE „Handelsmann[?]”)
+  matka: Hindy[?] z domu [nazwisko nieodczytane]
+  wiek: 30 lat 9 miesięcy; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Mojżesz Dawidowicz[?], handlarz [koni?] w Tarnowie; Chajem[?] Kalman[?],
+  szynkarz[?] w Tarnowie
+Uwaga (kol. 7): odczyt częściowy — metryka urodzenia … „1893 … 45. Nr 316 … 68 Tarn.
+  1893” … metryka urodzenia, małżeństwa, zapowiedzi … „Tarn. … L. 10 Tarn. 11/5 1893”.
+
+AKT 42 — data: 14 czerwca 1893 — miejsce: Tarnów
+Młody: Hirsz[?] Schachter[?] (kopia PL „Hirsz Schaichet”, kopia DE „Hersch Schachter”)
+  urodzony w Tarnowie
+  zawód: pomocnik handlowy[?] (kopia DE „Handelsgehilfe[?]”)
+  zamieszkały w Tarnowie, pod L. 169 [Grabówka?]
+  ojciec: Józef[?] Schachter[?], zawód nieodczytany
+  matka: Nicha[?] z domu Licht[?]
+  wiek: 23 lata 10 miesięcy; stan: wolny
+Panna młoda: Chaja Małka[?] Wasserzug[?] (kopia DE „Chaja Małka Wasserzug”)
+  urodzona w Tarnowie
+  ojciec: Itel[?] Wasserzug[?], [zawód nieodczytany] (kopia DE — „Kuchenbäcker[?]”)
+  matka: z domu Lichtenberg[?] (kopia DE „geb. … Lichtenberg”)
+  wiek: 24 lata 1 miesiąc; stan: wolna
+Rejent: Josef Rapaport, zastępca rabina w Tarnowie
+Świadkowie: Moses Neugasser, sługa bożniczy[?] w Tarnowie; Moses Lijschitz[?],
+  nauczyciel religii w Tarnowie
+Uwaga (kol. 7): odczyt częściowy — zaświadczenie urodzenia … „tego Josef Schachter[?]”
+  … „…ący Lewi Bild”.
+
+====================================================================
+DO SPRAWDZENIA (akty 37–42)
+1. AKT 37, młody: imię — PL „Jechy/Icyk[?]”, DE „Hersch[?]”. Nazwisko — PL „Lauber”,
+   DE „Laeuber”. Do 7x obu kopii; przy imieniu rozstrzygnąć, czy jest to „Icyk”, czy
+   „Hersch” (w kopii DE litera po H jest zlane).
+2. AKT 37, młody: zawód — PL wyraz czytany „krawiec[?]”, DE „bürgl. Fleischhauer[?]”
+   (rzeźnik miejski). Rozbieżność zawodów do rozstrzygnięcia.
+3. AKT 37, młody: miejsce ojca — PL „w Tarnowie”, DE „in Chrzanów[?]”. Do 7x.
+4. AKT 37, młody: matka — PL „Chana[?] z domu Israel[?]”, DE „geb. Sessel[?]”.
+   Rozbieżność do rozstrzygnięcia (7x obu kopii).
+5. AKT 37, młody: wiek — PL 29 lat, DE 23 lata. Rozbieżność; sprawdzić pasmo wieku
+   w obu kopiach (w PL wiek leży nisko w wierszu).
+6. AKT 37, świadek 1: PL „Pinkus Altenberg[?]”, DE „Mendel Lichtenberg[?]”. Rozbieżność
+   do rozstrzygnięcia; drugi świadek „Jakób Leibel” zgodny w obu kopiach.
+7. AKT 37, kolumna 7: odczyt częściowy; data „24/12 1893” i nazwisko „Samuel Lember[?]”
+   niepewne. Do 7x.
+8. AKT 37: nota ołówkowa pod podpisem rejenta („Nr 29/I 915, 30/I 916[?]”) — odczyt
+   niepewny; ustalić, czego dotyczy (numer aktu? sygnatura?).
+9. AKT 38, młody: imię — PL „Israel Wolf”, DE „Hersch[?] Wolf”. Rozbieżność do 7x.
+10. AKT 38, młody: nazwisko — PL „Reisle[?]”, DE „Reisele[?]”. Brzmienie do ustalenia.
+11. AKT 38, młody: miejsce ojca — obie kopie podają Tarnobrzeg, ale DE dopisuje
+    „in Chrzanów[?]”; sprawdzić, czy to nie miejsce zamieszkania ojca.
+12. AKT 38, panna młoda: nazwisko — PL „Kleinwels[?]”, DE „Schweiss[?]”. Być może
+    nazwisko dwuczłonowe („Kleinschweiss”?) — do 7x obu kopii.
+13. AKT 38, panna młoda: matka — PL „Gitla z domu Laska”, DE „geb. … Karpf[?]”.
+    Rozbieżność do rozstrzygnięcia.
+14. AKT 38, młody: wiek — PL 23 lata, DE „23 J. 8 m.”; sprawdzić miesiące w PL.
+15. AKT 39, młody: miejsce urodzenia — PL „Mogilany[?]”, DE „Mszanowice[?]”. Rozbieżność
+    do rozstrzygnięcia (7x obu kopii); to samo dotyczy miejsca zamieszkania.
+16. AKT 39, młody: zawód — PL „przygotowujący się[?]”, DE „Fleischer[?]”. Do 7x.
+17. AKT 39, młody: wiek — PL 35 lat, DE „25 J. 2 m.”. Rozbieżność (możliwe 35/25).
+18. AKT 39, panna młoda: nazwisko — PL „Blumenfeld[?]”, DE „Blausner”. Rozbieżność;
+    w PL akty 39 i 40 mają identycznie brzmiące nazwisko panny młodej, co budzi
+    podejrzenie przesunięcia odpisu — sprawdzić oba akty razem.
+19. AKT 39, panna młoda: ojciec — PL „Feiwel Blumenfeld, felczer[?]”, DE „Chycel[?]
+    Blausner, Kürschner[?]”. Rozbieżność imienia i zawodu.
+20. AKT 39, panna młoda: matka — PL „Rywka[?] z domu Kszezepe…[?]” (brzmienie
+    nieustalone), DE „Hinde[?]”. Do 7x.
+21. AKT 40, młody: nazwisko — w PL nieodczytane, w DE „Löwenberg[?]”. Do 7x obu kopii.
+22. AKT 40, młody: zawód — PL „Landwirt[?]”, DE „Fleischer[?]”. Rozbieżność.
+23. AKT 40, młody: wiek — PL 57 lat; pasmo wieku w DE odczytane niepewnie. Do 7x.
+24. AKT 40, młody: matka — „z domu Jauer[?]/Keig[?]” — brzmienie nieustalone.
+25. AKT 40, panna młoda: matka — PL „Rywka[?] z domu Kszepe…[?]”, DE „geb. Gitel[?]”.
+    Do 7x; sprawdzić, czy PL aktu 40 nie powtarza odpisu z aktu 39.
+26. AKT 41, młody: imiona — PL „Aron/Gerszon Lejzor[?]”, DE „Moses Leiz[?]”. Rozbieżność
+    do 7x obu kopii.
+27. AKT 41, młody: ojciec — PL „Pesach[?] Pelzstein, wyrobnik[?], w Międzyrzecu[?]”,
+    DE „Berl[?] Perlstein, w Rzeszowie[?]”. Rozbieżność do rozstrzygnięcia.
+28. AKT 41, młody: wiek 59 lat 4 miesiące — w DE nie odczytany. Do sprawdzenia.
+29. AKT 41, panna młoda: miejsce urodzenia — PL „Międzyrzec[?]”, DE „Mszanowice[?]”.
+30. AKT 41, świadkowie: „Mojżesz Dawidowicz[?], handlarz [koni?]” i „Chajem[?] Kalman[?],
+    szynkarz[?]” — imiona i zawody niepewne. Do 7x.
+31. AKT 42, młody: nazwisko — PL „Schaichet”, DE „Schachter”. Brzmienie do ustalenia.
+32. AKT 42, młody: ojciec — „Józef[?] Schachter[?]”, zawód nieodczytany; matka „Nicha[?]
+    z domu Licht[?]” — do 7x (komórka rodziców leży nisko w wierszu i była czytana
+    tylko górną częścią).
+33. AKT 42, panna młoda: ojciec — „Itel[?] Wasserzug[?]”, zawód nieodczytany
+    (DE: „Kuchenbäcker[?]”); matka „z domu Lichtenberg[?]” — do 7x.
+34. AKTY 40, 41, 42: kolumna 7 odczytana tylko fragmentarycznie (zgięcie i zasłonięta
+    krawędź karty). Do ponownego odczytu z marginesem i do porównania z DE „Anmerkung”.
+35. AKTY 37–42: kolumna wieku w kopii DE („Geburt und Alter”) odczytana wyrywkowo;
+    wieki w DE podano tylko tam, gdzie pasmo było czytelne. Do pełnego odczytu DE.
+36. AKTY 37, 40, 41, 42: wyraz po numerze domu („Kawalec[?]”, „Graboszyce[?]”,
+    „Grabówka[?]”) — znaczenie nieustalone (jak w aktach 31, 34, 36). Do kwerendy
+    w spisie ludności albo w literaturze o numeracji domów Tarnowa.
+37. AKT 42: dzień ślubu — w kopii PL czytany „14”, w kopii DE „14” (zgodne); data
+    wcześniej notowana jako „7[?]” — uznana za odczyt błędny, wpisano 14 czerwca.

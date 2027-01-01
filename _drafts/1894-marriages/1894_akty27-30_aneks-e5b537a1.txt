@@ -1,0 +1,71 @@
+Tarnów — księga małżeństw 1892-1898
+ANEKS KONTROLNY DO AKTÓW 27–30 ROKU 1894 — odczyt kopii niemieckiej (jedn. 5832175)
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA
+
+CO TO JEST
+  Kontrola nazwisk i dat aktów 27–30 odczytanych uprzednio z kopii polskiej (skan 35, p035).
+  Kopia niemiecka: jedn. 5832175, skan 221 (x221), strona 420/421, kolumna „Post No” 25–30.
+  https://photos.szukajwarchiwach.gov.pl/c400368b733dab40a257640dd409c7fdc9b16334e8b2c3c36c98a336695104ce_max
+
+NUMERACJA — KOPIA NIEMIECKA BIEGNIE O JEDEN AKT WCZEŚNIEJ
+  Wiersz DE 25 = akt PL 26 · DE 26 = PL 27 · DE 27 = PL 28 · DE 28 = PL 29 · DE 29 = PL 30
+  Wiersz DE 30 (Gerson Goldstein + Brynel Gross) odpowiada parze z następnego skanu polskiego
+  (p036, wiersz 31 albo 32 — do ustalenia przy odczycie p036), więc na tym skanie kopia
+  niemiecka „wyprzedza” o jeden wiersz. Nie numerować aktów po kopii niemieckiej.
+
+POTWIERDZENIA (kopia niemiecka zgadza się z polską)
+  Akt 27: Meyer Trauberg, ur. Brzozowice, zam. tamże; syn Ozeasa Trauberga i Chane z domu
+    Wisznicer. — Rachel Hudes Schwarz, ur. i zam. Tarnów.
+  Akt 28: Moses Bimber, ur. Tarnów, zam. tamże; syn Jacoba Bimbera i Tauby z domu Kramer[?].
+    — Hene Dine[?], ur. Jaworzno[?], zam. Tarnów; córka Josefa Lipnera i Gitele z domu Firtel.
+  Akt 29: Abraham Abeles Hirsch, ur. i zam. Tarnów; syn Mosesa Markusa Abelesa i Alte Hudes
+    z domu Szwarc. — Frymet Teitelbaum, ur. i zam. Tarnów; córka Naftalego Teitelbauma
+    i Ester z domu Grazer.
+  Akt 30: Samuel Holländer[?], ur. i zam. Tarnów; syn Hirscha Bera (Kocha[?]) Holländera
+    i Brande z domu Leiser. — córka Salomona i … z domu Schneidel[?].
+
+POPRAWKI DO ODCZYTU POLSKIEGO (kopia niemiecka czytelniejsza)
+  Akt 27 — panna młoda: ojciec to w DE „Jozef[?] Schwarz”, matka „Rachela z domu Schütz[?]”.
+    W kopii polskiej czytałem „Iser[?]/Szaia[?] Schwartz” i „Liebschütz[?]”. Forma DE
+    „Schütz” i PL „Liebschütz” NIEZGODNE — do rozstrzygnięcia trzecim odczytem PL.
+  Akt 28 — matka młodego: DE „Tauba z domu Kramer[?]”, PL czytałem „Kaplan[?]”. Do rozstrzygnięcia.
+    Panna młoda: DE „Hene Dine Zype[?]” (2-gie imię), PL czytałem „Hena Dyna, 2-gie im.
+    Sperber[?]”. Drugie imię niepewne w obu kopiach. Miejsce urodzenia: DE Jaworzno —
+    potwierdza niepewny odczyt PL.
+  Akt 29 — matka młodego: DE „Alte Hudes z domu Szwarc”, PL czytałem „Alta Róża z domu Szwarc”.
+    Imiona „Alte Hudes” w DE wyglądają na dwa imiona; w PL człon „Róża” niepewny.
+    Ojciec panny młodej: DE „Naftali Teitelbaum”, PL czytałem „Matatiasz[?]”. Do rozstrzygnięcia.
+  Akt 30 — PANNA MŁODA: DE „Ester Israel, córka Salomona Israela i Matli z domu Schneidel[?]”.
+    W kopii polskiej czytałem „Babet[?] Strauel[?], córka Salomona Strauela i Jochwety[?]
+    z domu Schindel[?]”. Wspólne są tylko imię ojca (Salomon) i zniekształcone nazwisko matki
+    (Schneidel/Schindel). NAJWAŻNIEJSZA POPRAWKA TEGO ANEKSU: imię i nazwisko panny młodej
+    z aktu 30 wymagają ponownego odczytu PL; „Babet Strauel” jest prawdopodobnie błędne,
+    a „Ester Israel” lepiej pasuje do kształtu liter w kolumnie 2 kopii polskiej.
+  Akt 30 — młody: DE „Hirsch Ber (Koch[?]) Holländer”; PL „Hersz Berisch[?] Holländer”.
+    Wiek młodego: w DE nie odczytany na tym powiększeniu (kolumna „Geburt und Alter” pusta
+    w tym wierszu na skanie) — nadal brak.
+
+ROZBIEŻNOŚCI DAT (PL vs DE) — zapisane obok siebie, bez wyboru
+  (Daty PL potwierdzone ponownie przy powiększeniu 3x, komórka po komórce, po zmierzeniu
+  siatki wierszy skanu 35: linie wierszy na y = 554, 931, 1314, 1695, 2077, 2459, 2843,
+  czyli akt 25 = 554–931 … akt 30 = 2459–2843. Odczyt PL: 11, 13, 15, 20, 23, 25 III 1894.)
+  akt 26: PL 13 III 1894 · DE 25: 12 III 1894 (różnica 1 dnia)
+  akt 27: PL 15 III 1894 · DE 26: 15 III 1894 (zgodne)
+  akt 28: PL 20 III 1894 · DE 27: 18 III 1894 (różnica 2 dni)
+  akt 29: PL 23 III 1894 · DE 28: 19 III 1894 (różnica 4 dni)
+  akt 30: PL 25 III 1894 · DE 29: 25 III 1894 (zgodne)
+  Kolumna daty kopii polskiej została odczytana ponownie przy powiększeniu — daty PL są
+  pewne (11, 13, 15, 20, 23, 25 III). Rozbieżności z kopią niemiecką (12, 15, 18, 19, 25 III)
+  są więc RZECZYWISTE, nie wynikiem mojego odczytu. Zostawić oba ciągi z nazwą kopii;
+  nie rozstrzygać, która kopia ma rację, bez trzeciego źródła (np. alegat lub duplikatu).
+
+DO SPRAWDZENIA (aneks)
+ A1. (WYKONANE) Daty PL w wierszach 26, 28, 29 odczytane ponownie: 13, 20, 23 III 1894.
+ A2. Ponowny odczyt PL: nazwisko matki panny młodej w akcie 27 (Schütz czy Liebschütz).
+ A3. Ponowny odczyt PL: imię i nazwisko panny młodej w akcie 30 (Ester Israel czy Babet Strauel).
+ A4. Ojciec panny młodej w akcie 29: Naftali czy Matatiasz.
+ A5. Matka młodego w akcie 28: Kramer czy Kaplan.
+ A6. Drugie imię panny młodej w akcie 28 (Zype? Sperber?).
+ A7. Wiek młodego w akcie 30 — brak w obu kopiach na dotychczasowych odczytach.
+ A8. Ustalić przy odczycie p036, której parze (wiersz 31 czy 32) odpowiada wiersz DE 30
+     (Gerson Goldstein + Brynel Gross).

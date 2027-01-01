@@ -1,0 +1,187 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 25 (p025) — AKTY 73–78 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 25 (p025), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/8af64e5fe170c59158e87e82074a0199a0062f5c1a6da9774fbdac90d6aa2a77_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 211 (x211), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/0313481f31c7ce7e61ed4dd0de1e1ddb50582123e273395d47d3bca1cb8f7c3a_max
+
+NUMERACJA I UKŁAD STRONY
+  Kolumna 1 kopii PL czyta się 73, 74, 75, 76, 77, 78; kolumna „Post Nro” kopii DE
+  czyta się tak samo — sześć wierszy, bez przerwy w numeracji.
+  Daty: 27, 28 i 31 sierpnia, 4, 6 i 21 września 1893. Wrzesień zaczyna się od aktu 76,
+  numeracja biegnie dalej bez zmiany serii.
+  Wszystkie akty zawarte w Tarnowie.
+  UWAGA O GEOMETRII: na p025 pasma wierszy kolumn osobowych (lewa strona) i kolumn
+  daty/rejenta/świadków (prawa strona) leżą w tych samych pasmach — inaczej niż na p024,
+  gdzie były przesunięte o ok. 200 px. Pasma wierszy p025 (PL): 563–939, 940–1319,
+  1321–1699, 1700–2077, 2079–2458, 2460–2816. Siatka pionowa lewej strony: 194 | 670 |
+  780 | 943 | 1371 | 1481 | 1644 | 1833; prawej strony: 2289 | 2967 | 3384.
+  Kolejność dat nie jest poprawiana.
+
+UKŁAD STRONY I RĘKA
+  p025 (PL, 3500x3181) to rozkładówka. LEWA strona = kolumny osobowe:
+  nr 100–194 | młody 194–670 | wiek 670–780 | stan 780–943 | panna młoda 943–1371 |
+  wiek 1371–1481 | stan 1481–1644 | ostatnia kolumna 1644–1833 pusta. PRAWA strona:
+  data/dzień ok. 1880–2030 | miesiąc 2036–2289 | rok + Tarnów 2290–2640 | rejent
+  2640–2960 | świadkowie 2960–3384 | Uwaga 3384–3479.
+  Kopia DE x211 (3500x2940): Post Nro 95–175 | Ort 366–525 | młody 525–1272 | stan
+  1272–1431 | panna młoda 1431–1813 | „Geburt und Alter” 2225–2639 | „Namen der
+  Trauungs-Zeugen” 2322–2639 | „Anmerkung” 2639–2900. Pasma wierszy DE: 445–827,
+  843–1241, 1257–1590, 1606–1972, 1988–2354, 2370–2751.
+  Ręka w obu kopiach ta sama, drobna; kopia DE jest wyraźniejsza i rozstrzyga litery
+  kopii PL. Imiona i nazwiska panien młodych odczytano w obu kopiach osobno i zgodnie
+  (73 Fradel Man, 74 Ester Hinde Matt, 75 Dwora Spangalet, 76 Lea Fränkel, 77 Sara Gans,
+  78 Ita Blonder).
+
+REJENT
+  Podpis we wszystkich sześciu aktach kopii PL: „Saul Rapaport, Zastępca Rabina
+  w Tarnowie”. Kopia DE, kolumna „Anmerkung”, stereotypowo w każdym akcie: „Gefertigt
+  von Saul Rapaport, Rabbinats-Verwalter in Tarnów”. To NIE jest to samo imię, które na
+  skanie 23 (p023, akty 61–66) czyta się jako „Jakub”. Obu odczytów nie ujednolica się —
+  sprawa otwarta (jak w partii 67–72).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 73 — 27 sierpnia 1893, Tarnów
+
+MŁODY: Elias Laufer, ur. w Tarnowie, przekupień[?], zam. w Tarnowie pod L. 175
+  „Graboszówka[?]”; syn Anszela Laufera (DE: Anschel) i Mindli z domu Blonar[?]
+  (DE: Mindel Blum[?]), w Tarnowie; wiek 43 / 1[?], wolny.
+PANNA MŁODA: Fradel Man (PL i DE zgodnie), ur. w Tarnowie; córka Hersza Mana[?],
+  handlarza bożniczego[?] (DE zawodu nie podaje), i Trymer[?] z domu Sobel (DE:
+  „Trymer Sobel”), w Tarnowie; wiek 39, wolna.
+ŚWIADKOWIE: Gutman Klein, handlarz win[?] w Tarnowie; Chaskel Kleinhändler, handlarz[?]
+  w Tarnowie (DE: „Hausierer[?]”). Kolejność PL i DE ta sama.
+UWAGA (kol. 7): brak (komórka pusta w obu kopiach).
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 74 — 28 sierpnia 1893, Tarnów
+
+MŁODY: Hirsch Bau (PL: Hirsz Bau), kupiec zbożowy, zam. w Tarnowie; syn Izaaka Józefa
+  Bau i Szeindli z domu Kern, w Tarnowie; wiek 44, wolny.
+PANNA MŁODA: Ester Hinde Matt (PL: „Ester Hinde z im. Matt”), ur. w Brodach (DE: Brody);
+  córka Naftalego Löwina, kupca prywatnego[?] (DE: tylko „Naftali Löwin”), i Chany Hinde
+  z domu Matt, w Brodach; wiek 49 / 11, wolna.
+ŚWIADKOWIE: Saul Hirsch, kupiec zbożowy w Tarnowie; Naftali Geldzähler, kupiec zbożowy
+  w Tarnowie (DE: „Getreidehändler in Tarnów”). Kolejność PL i DE ta sama.
+UWAGA (kol. 7): brak.
+OŁÓWKIEM: w komórce daty zapis „13/IX 1919” (znak przed datą nieczytelny — może „n.” lub
+  „L.”); znaczenie do ustalenia.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 75 — 31 sierpnia 1893, Tarnów
+
+MŁODY: Ascer Ber Waler (PL: „Oser Ber z im. Wallerstein”; DE: „Ascer Ber Waler, Sohn des
+  Naftali Waler Stein”), zam. w Tarnowie pod L. 51 „miasto”; syn Naftalego Walera/Steina[?]
+  i Alty Chaje z domu Rubin, w Tarnowie; wiek 53, wolny.
+PANNA MŁODA: Dwora Spangalet (komórka PL „Dwora Spangalet”; kol. 7 PL „Feiwel Szangalet”;
+  DE „Spangalet”), ur. w Tarnowie; córka Peiwela Spangaleta[?] i Sprincy z domu
+  Flechsfeder[?], w Tarnowie; wiek 22, wolna.
+ŚWIADKOWIE: Pinkas Unterberger, sługa bożniczy w Tarnowie (DE: „Gemeindediener”); Elias
+  Brandsdorfer, kantor bożniczy w Tarnowie (DE: „Cantor”). UWAGA: kopia DE podaje ich
+  w odwrotnej kolejności (Brandsdorfer pierwszy).
+UWAGA (kol. 7): „Jak wyżej opisano narzeczonego[?], na żądanie matki małżeństwa[?] tego —
+  Feiwel Szangalet, …[?]ujący Löwi Bild” — odczyt fragmentaryczny, do drugiego przejścia.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 76 — 4 września 1893, Tarnów
+
+MŁODY: Ejzyk Kleinhändler, zam. w Tarnowie pod L. 36 „miasto”; syn Hersza Kleinhändlera,
+  kupca zbożowego, i Maryem Blume Leiser[?], w Tarnowie; wiek 49, wolny.
+PANNA MŁODA: Lea Fränkel, ur. w Tarnowie; córka Arona Fränkla, sukiennika[?] (DE zawodu
+  nie podaje), i Rejsli Kesler[?] (DE: Reisel Kessler), w Tarnowie; wiek 47, wolna.
+ŚWIADKOWIE: Moses Mellinger, kupiec w Tarnowie; Samuel Baruch Ratz, adwokat w Tarnowie
+  (DE: „Advokat”). UWAGA: kopia DE podaje ich w odwrotnej kolejności (Ratz pierwszy).
+UWAGA (kol. 7): brak.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 77 — 6 września 1893, Tarnów
+
+MŁODY: Natan Klapholz, zam. w Tarnowie pod L. 75 „miasto”; syn Dawida Klapholza i Malki
+  z domu Grobticht[?], w Tarnowie; wiek 24, wolny.
+PANNA MŁODA: Sara Gans, ur. w Tarnowie; córka Mojżesza Gansa i Racheli z domu Man,
+  w Tarnowie; wiek 24 / 7, wolna.
+ŚWIADKOWIE: Osias Landau, kupiec w Tarnowie; Löwi Bild, pisarz gminy izraelickiej
+  w Tarnowie (DE: „Gemeindediener”). Kolejność PL i DE ta sama.
+UWAGA (kol. 7): „Odbiór[?] pełnomocnictwa narzeczonego / z c.k. …[?] w Tarnowie /
+  z d. 25/4 1890 L. 9708” — druga linia nieczytelna (nazwa urzędu c.k.), do drugiego
+  przejścia.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+AKT 78 — 21 września 1893, Tarnów
+
+MŁODY: Izaak Mojżesz Neselroth, ur. w Brzesku (kopia PL; miejscowość do potwierdzenia
+  w kopii DE — wstępny podgląd DE czytał „Brodsko”), zam. w Tarnowie pod L. 57/65
+  „miasto”; syn Judy Leiby Neselrotha i Liebe Cirel Neselroth; wiek 50, wolny.
+PANNA MŁODA: Ita Blonder, ur. w Brzesku; córka Chaskela Abrahama Blondera,
+  przedsiębiorcy[?] (DE: „Unternehmer[?]”), i Sary Racheli Taubenbaum[?], w Brzesku;
+  wiek 47, wolna.
+ŚWIADKOWIE: Samuel Kaufthal, kupiec w Tarnowie; Hirsch Feld, kupiec w Tarnowie.
+  Kolejność PL i DE ta sama.
+UWAGA (kol. 7): brak.
+OŁÓWKIEM: brak.
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (numeracja ciągła w obrębie partii)
+
+A. AKT 73
+ 1. Imię ojca młodego: PL „Anszela”, DE „Anschel” — do potwierdzenia litera po „An”.
+ 2. Nazwisko matki młodego: PL „Blonar[?]”, DE „Blum[?]” — obie kopie niepewne, do 7x.
+ 3. Zawód ojca panny młodej: PL „handlarz bożniczy[?]”; kopia DE zawodu nie podaje.
+    Wyraz do 7x (możliwe inne zakończenie niż „-niczego”).
+ 4. Nazwa części Tarnowa przy L. 175: „Graboszówka[?]” — do sprawdzenia (możliwe
+    „Grabówka”).
+ 5. Wiek młodego „43 / 1[?]” — druga liczba (miesiąc) niepewna.
+ 6. Zawody świadków: Klein „handlarz win[?]”, Kleinhändler „handlarz[?]” (DE „Hausierer[?]”)
+    — oba do 7x.
+
+B. AKT 74
+ 7. Data 28 sierpnia — poprawiona wobec wstępnego podglądu (WIP podawał 29); dzień czytany
+    osobno w obu kopiach.
+ 8. Miejsce urodzenia panny młodej: Brody (DE „Brody”), nie Tarnów; rodzice w Brodach.
+    Wstępny podgląd czytał „Brodsko” — mylnie.
+ 9. Formuła PL „Ester Hinde z im. Matt” — „z im.” do sprawdzenia (może „z imienia”).
+10. Wiek panny młodej „49 / 11[?]”.
+11. Zawód ojca panny młodej: PL „kupiec prywatny[?]”; kopia DE podaje tylko imię
+    i nazwisko.
+12. Ołówek „13/IX 1919” w komórce daty — znak przed datą i znaczenie do ustalenia.
+
+C. AKT 75
+13. Nazwisko młodego w trzech formach: PL „Oser Ber z im. Wallerstein”, DE „Ascer Ber
+    Waler”, ojciec „Naftali Waler Stein” — nie ujednolicać, do decyzji redaktora.
+14. Nazwisko panny młodej w jednym akcie w dwóch formach: komórka PL „Spangalet”,
+    kol. 7 PL i DE „Szangalet/Spangalet”.
+15. Kol. 7 — całość do drugiego przejścia (pierwsze zdanie, imię „Feiwel Szangalet”,
+    wyraz przed „Löwi Bild”).
+16. Kolejność świadków: PL Unterberger, Brandsdorfer; DE odwrotnie.
+
+D. AKT 76
+17. Zawód ojca panny młodej: PL „sukiennik[?]”; kopia DE zawodu nie podaje.
+18. Nazwisko matki: PL „Kesler[?]”, DE „Kessler”.
+19. Kolejność świadków: PL Mellinger, Ratz; DE odwrotnie (Ratz pierwszy).
+
+E. AKT 77
+20. Nazwisko matki młodego „Grobticht[?]” — obie kopie zgodne co do kształtu, do 7x.
+21. Kol. 7 — trzy linie: „Odbiór[?] pełnomocnictwa narzeczonego”, urząd c.k. w Tarnowie
+    (nieczytelny), „z d. 25/4 1890 L. 9708”. Do drugiego przejścia.
+
+F. AKT 78
+22. Miejsce urodzenia obojga: PL „Brzesko”; wstępny podgląd DE czytał „Brodsko” —
+    do potwierdzenia w kopii DE.
+23. Adres młodego „pod L. 57/65” — dwa numery, do sprawdzenia.
+24. Zawód ojca panny młodej „przedsiębiorca[?]” (DE „Unternehmer[?]”) i nazwisko matki
+    „Taubenbaum[?]” — do 7x.
+
+G. WSPÓLNE
+25. Rejent: PL „Saul Rapaport, Zastępca Rabina w Tarnowie”, DE „Saul Rapaport,
+    Rabbinats-Verwalter in Tarnów”; na skanie 23 to samo miejsce czyta się „Jakub” —
+    sprawa otwarta od partii 49–54, nie ujednolicać.
+26. Kol. 7 pusta w aktach 73, 74, 76 i 78 (obie kopie); wpisy tylko w 75 i 77.
+27. Zapis ołówkiem tylko w akcie 74; w aktach 73, 75–78 brak.

@@ -1,0 +1,92 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 29 (p029) — AKTY 97–98 ROKU 1893 (grudzień)
+WERSJA 1 (30 XII) — pierwsze zestawienie; odczyt roboczy.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+UWAGA: 1893 NIE kończy się na akcie 96. Na skanie 29 są akty 97–102 (grudzień 1893);
+ten plik obejmuje 97–98. Akty 99–102 (24, 25, 26 i 31 XII) pozostają do zrobienia
+z tego samego skanu.
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 29 (p029), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/ad11c288dd0168f9e5a74713fab7ea52a064f08321bfdb933d3209065e1eb760_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 215 (x215), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/1626bbdb17b7268f56fbf03f5dfd81b10092e560b8651abea5acd7f10be6106f_max
+
+NUMERACJA — KOPIA DE PRZESUNIĘTA O JEDEN AKT
+  PL p029: 97, 98, 99, 100, 101, 102.
+  DE x215 (nagłówek nadal „1893”): 97, 98, 99, 100, 101, 102 — ale DE 97 to para, którą
+  PL numeruje 98 (Maschler + Lipschütz). Kopia DE zaczyna więc o jeden akt później:
+  PL 97 (Berenblatt + Gewelber) należy szukać na końcu skanu DE x214, nie na x215.
+  Od tego miejsca akty dopasowuję po nazwiskach, nie po numerze ani po miejscu wiersza;
+  przy każdym akcie podaję numer PL i numer DE.
+  Daty obu aktów: 17 grudnia 1893. Śluby w Tarnowie.
+
+GEOMETRIA p029 (PL 3500x3181)
+  Pasma wierszy ok. 250–260 px: 97 ok. 545–810, 98 ok. 815–1080, 99 ok. 1085–1345,
+  100 ok. 1350–1610, 101 ok. 1615–1875, 102 ok. 1880–2130 (pomiar zgrubny).
+  Lewa strona: Nr | młody | wiek | stan | panna młoda | wiek | stan.
+  Prawa strona: data | rejent z legendą | świadkowie | Uwaga (2990–3420).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 97 — 17 grudnia 1893, Tarnów; nr DE — do odnalezienia na końcu x214
+
+MŁODY: Jankiel[?] Berenblatt[?], rodem w Tarnowie, handlarz[?] drobny[?], zam. w Tarnowie
+  pod L. 5[?] (nazwa części miasta nieczytelna: „Rzędzin[?]”/„Ryngzin[?]”); syn Chaima
+  Lejby[?] Berenblatta[?], krawca[?] i Fejgi z domu Kütten[?], w Tarnowie; wiek 27, wolny.
+PANNA MŁODA: Alta Gewelber[?], rodem w Ryglicach; córka Matiasa[?] Majera[?] Gewelbera[?],
+  właściciela[?] i Estery[?] z domu Mandelbaum[?], w Ryglicach; wiek 20, wolna.
+ŚWIADKOWIE: Maurycy[?] Müller, kupiec zbożowy w Tarnowie; Markus[?] Finkelstein[?], kupiec
+  w Tarnowie (dopisane „poręczyciel[?]”).
+REJENT: Naftali Goldstein, Zastępca[?] Rabina w Tarnowie.
+UWAGA (kol. 7, częściowo): wzmianka o zaświadczeniu „… z 27/8 1893 L. 3940 …”.
+OŁÓWKIEM: brak (do potwierdzenia).
+
+────────────────────────────────────────────────────────────────────────────
+AKT 98 — 17 grudnia 1893, Tarnów; nr DE 97
+
+MŁODY: Salke Maschler[?] (DE: „Salke Maschler”), rodem w Tarnowie, [zawód nieczytelny:
+  „margrabia[?]” — zapewne przekręcony zapis „majster[?]”/„murgrabia[?]”], zam. w Tarnowie
+  pod L. 204 „Ławale[?]”; syn Seliga Maschlera[?] (DE: „Srul Selig Maschler[?]”),
+  właściciela realności[?] i Bejli Rosy[?] z domu Neufeld[?] (DE: „Beile Rose[?]”,
+  nazwisko panieńskie matki w DE nieczytelne), w Tarnowie; wiek 32 / 8, wolny.
+PANNA MŁODA: Chana Chana[?] Lipschütz[?] (DE: „Anna J. Chane Lipschütz”), rodem
+  w Tarnowie; córka Anszela Lipschütza[?] (DE: „Anschel Lipschütz”), kupca hurtowego[?]
+  i Szeindli Sary[?] z domu Szapiro[?] (DE: „Scheindel Sara”), w Tarnowie; wiek 25 / 4,
+  wolna.
+ŚWIADKOWIE: Meyer Arzt, nauczyciel bożniczy w Tarnowie; Moses Lipschütz[?], nauczyciel
+  bożniczy w Tarnowie.
+REJENT: Saul Rapaport, Zastępca Rabina w Tarnowie.
+UWAGA (kol. 7): do odczytu (wpis istnieje, nieczytelny przy tym powiększeniu).
+OŁÓWKIEM: brak (do potwierdzenia).
+
+────────────────────────────────────────────────────────────────────────────
+DO SPRAWDZENIA (drugie przejście)
+
+A. AKT 97
+ 1. Nazwisko młodego: „Berenblatt[?]” — 7x.
+ 2. Imię ojca młodego: „Chaim Lejba[?]” — 7x.
+ 3. Nazwisko matki młodego: „Kütten[?]” — 7x.
+ 4. Zawód młodego „handlarz drobny[?]” — 7x.
+ 5. Numer domu „5[?]” i nazwa części miasta — 7x.
+ 6. Nazwisko panny młodej „Gewelber[?]” i imię ojca „Matias Majer[?]” — 7x.
+ 7. Nazwisko matki panny młodej „Mandelbaum[?]” — 7x.
+ 8. Drugi świadek „Markus[?] Finkelstein[?]” i dopisek „poręczyciel[?]” — 7x.
+ 9. Kol. 7 — pełny odczyt (L. 3940) — 5x.
+10. Odszukać odpowiednik aktu 97 w kopii DE (koniec x214) i porównać nazwiska.
+
+B. AKT 98
+11. Zawód młodego — słowo niejasne („margrabia[?]”) — 7x.
+12. Imię ojca młodego: PL „Selig[?]”, DE „Srul Selig[?]” — dwie formy.
+13. Nazwisko panieńskie matki młodego: PL „Neufeld[?]”, DE nieczytelne — 7x.
+14. Imię panny młodej: PL „Chana Chana[?]”, DE „Anna J. Chane[?]” — 7x.
+15. Matka panny młodej: PL „Szeindla Sara z domu Szapiro[?]”, DE „Scheindel Sara” —
+    ustalić, czy „Szapiro” to nazwisko panieńskie.
+16. Drugi świadek „Moses Lipschütz[?]” — 7x.
+17. Kol. 7 — pełny odczyt — 5x.
+
+C. WSPÓLNE
+18. Przesunięcie numeracji PL/DE o jeden akt na tym skanie — potwierdzić na aktach 99–102.
+19. Imię rejenta: sprawa dla całej księgi (Josef — Jakob — Saul) pozostaje otwarta,
+    nie ujednolica się.
+20. Akty 99–102 (24, 25, 26, 31 XII 1893) — do zrobienia z tego samego skanu.

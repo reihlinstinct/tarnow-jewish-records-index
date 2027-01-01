@@ -1,0 +1,291 @@
+Tarnów — księga małżeństw 1892-1898 (jedn. arch. 5832176)
+Skan 21 (p021) — AKTY 49–54 ROKU 1893
+WERSJA 1 (30 XII) — pierwsze pełne zestawienie tego skanu.
+ODCZYT ROBOCZY — NIE DO PUBLIKACJI BEZ SPRAWDZENIA (lista na końcu pliku)
+
+ŹRÓDŁA
+  kopia polska (PODSTAWA ODCZYTU): jedn. 5832176, skan 21 (p021), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/6b0247a12aeca24a6da4ec9db174fc0e1b4f996e6f002561dacb1205bab77043_max
+  kopia niemiecka (KONTROLNIE): jedn. 5832175, skan 207 (x207), plik _max:
+    https://photos.szukajwarchiwach.gov.pl/9dc174f942f55be1bb56562d0fe4c0b2288a774cd1032d926171fe18a56c8ee4_max
+
+NUMERACJA I UKŁAD STRONY
+  Kolumna 1 kopii PL czyta się 49, 50, 51, 52, 53, 54 — ciąg dalszy numeracji roku 1893
+  (p020 skończyła się na akcie 48). Numerację sprawdzono w kolumnie „Post Nro” kopii DE
+  (49–54, bez restartu) i pasem w kolumnie 1 kopii PL (wiersz 1 = 49). Wiek w obu kopiach
+  zgodny we wszystkich sześciu aktach (49: 40 i 44; 50: 26 i 25; 51: 41 i 40; 52: 77 i
+  24 lata 4 m.; 53: 33 l. 6 m. i 34; 54: 40 i 22), co potwierdza mapę wierszy.
+  Daty (kolumna 4 kopii PL, potwierdzone w kopii DE „Tag/Monat”): 29 VI, 27 VI, 29 VI,
+  2 VII, 24 VII, 28 VII 1893.
+  UWAGA O KOLEJNOŚCI DAT: akty nie idą w porządku dat — akt 50 ma datę 27 czerwca, czyli
+  wcześniejszą niż akty 49 i 51 (29 czerwca). Tak w obu kopiach; nie poprawiano.
+  UWAGA O KOLUMNIE „MIEJSCE”: nagłówek brzmi „miejsce / Ort — z wymienieniem miejsca
+  zamieszkania / unter Angabe des Wohnortes”, więc wpis „Tarnów” w tej kolumnie to
+  miejsce zamieszkania, nie miejsce zawarcia małżeństwa.
+
+UKŁAD STRONY I RĘKA
+  p021 (PL, 3500x3176) to rozkładówka. LEWA strona (x 0–1745) = kolumny osobowe:
+  nr 0–224 | młody 224–696 | wiek młodego 696–807 | stan 807–970 | panna młoda
+  970–1398 | wiek 1398–1509 | stan 1509–1671. PRAWA strona (x 1828–3500) = dzień/
+  miesiąc/rok (1828–2210) | miejsce (2210–2285) | rejent 2285–2650 | świadkowie
+  2650–2960 | Uwaga (wąska kolumna przy prawym marginesie, ok. 2960–3440).
+  Pasma wierszy: lewa strona 480–880, 880–1290, 1290–1695, 1695–2105, 2105–2500,
+  2500–2900; prawa strona 477–874, 874–1271, 1271–1667, 1667–2064, 2064–2461,
+  2461–2858.
+  Kopia DE x207 (3500x2962): Post Nro ok. 60–180 | Tag 180–380 | Monat 380–470 |
+  Haus Nro 470–660 | Ort 660–1080 (do 1230 razem ze stanem) | młody 725–1090 |
+  stan (Ledig/Wiwer) 1090–1230 | panna młoda 1230–1842 | „Geburt und Alter” 1842–1990 |
+  „Namen der Trauungs-Zeugen und Wohnort” 2370–2760 | „Anmerkung” 2760–3070 |
+  „Fertigung des Matriken-Führers” 3070–3400.
+  Rejent i świadkowie podpisani. W kopii polskiej podpisy leżą wyżej niż linie tabeli,
+  więc świadków przypisano po odczytaniu całej komórki z marginesem.
+  UWAGA O STANIE CYWILNYM: PL pisze „wolny”/„wolna”, DE „Ledig”.
+  UWAGA O WIEKU: lata i miesiące rozdziela ukośnik („24 / 4” = 24 lata 4 miesiące;
+  „33 / 6” = 33 lata 6 miesięcy).
+  UWAGA O NAZWISKACH: nazwisko na końcu komórki to nazwisko panieńskie matki.
+  UWAGA O RÓŻNICACH: gdzie kopia polska i niemiecka różnią się w imieniu, nazwisku,
+  zawodzie albo miejscu, w pliku podano OBA brzmienia i wskazano kopię.
+  UWAGA O ADRESIE: po numerze domu stoi jeszcze jeden wyraz pisany tą samą ręką
+  (czytany „Grabowa”/„Grabówka”) — znaczenia nie ustalono (jak w aktach 31–48).
+  UWAGA O KOLUMNIE 7 (najważniejsza różnica tego skanu): kopia PL ma w kolumnie Uwaga
+  długie, miejscami nieczytelne noty o metrykach urodzenia; kopia DE ma w „Anmerkung”
+  dla WSZYSTKICH SZEŚCIU aktów jeden krótki, stereotypowy wpis („Urkund von … Rapaport,
+  Rabbinats-Verwalter in Tarnów”). Kolumny nie są dosłownym tłumaczeniem jedna drugiej
+  i nie wolno żadnej z nich traktować jako kopii drugiej.
+
+====================================================================
+AKT 49 — data: 29 czerwca 1893 — miejsce zamieszkania: Tarnów
+  MŁODY: Josef Reinfeld[?]
+    ur. w Tarnowie; kupiec[?]; zam. w Tarnowie pod L. 100 miasto
+    syn Abrahama Reinfelda[?], kupca[?], i Chany z domu Weber
+    (DE: „Sohn des Abraham Reinfeld[?], Chasiel[?] …, geb. Weber, in Tarnów” — zawód
+    ojca nieustalony)
+    wiek: 40 lat — stan: wolny (DE: Ledig)
+  PANNA MŁODA: Rosia[?] Rosen[?] (PL czytane też „Hania[?]”)
+    ur. w Tarnowie
+    córka Jakóba[?] Rosena[?], handlarza[?] żelaza (DE: „Eisenwarenhändler[?] in
+    Baranów[?]”), i Rywki[?] z domu Kopf[?] (DE: „geb. Schrift[?]”)
+    wiek: 44 lata — stan: wolna (DE: Ledig)
+  REJENT: Jakób[?] Rapaport, zastępca Rabina w Tarnowie
+  ŚWIADKOWIE: 1) Michel Winder[?], kupiec w Tarnowie
+               (DE: „Michel Warschauer[?], Händler in Tarnów” — rozbieżność nazwiska)
+               2) Josef Schweinfeld[?], kupiec[?] w Tarnowie
+               (DE: „Moses Grünfeld[?], Goldarbeiter[?] in Tarnów” — rozbieżność imienia
+               i nazwiska)
+  UWAGA (kol. 7 PL): u góry wiersza ołówkiem „a 28/8 19”[?]; dalszy wpis nieczytelny
+    (kolumna zasłonięta zgięciem karty).
+  DE „Anmerkung”: „Urkund von Saul[?] Rapaport, Rabbinats-Verwalter in Tarnów”.
+
+====================================================================
+AKT 50 — data: 27 czerwca 1893 — miejsce zamieszkania: Tarnów
+  MŁODY: Samuel Zuckermandel[?] (PL czytane też „Zuchwald[?]”)
+    ur. w Radgoszczy[?] (PL niejasne, czytane „Nadgórz…”[?]; DE „Radgoszcz[?]”),
+    powiat dąbrowski[?]
+    zam. w Radgoszczy[?]
+    syn Tobiasza Zuckermandla[?], rzeźnika[?] (DE: „…wirth in Radgoszcz”[?]),
+    i Bronisławy[?]/Róży[?] z domu Prochownik[?] (DE nieczytelne)
+    wiek: 26 lat — stan: wolny
+  PANNA MŁODA: Teresa Apfel
+    ur. w Tarnowie
+    córka Józefa[?] Apfla[?], krawca[?] (DE: „… in Krakau[?]” — zawód i miejsce
+    nieustalone), i Rywki[?]/Chawy[?] z domu Wolf
+    wiek: 25 lat — stan: wolna
+  REJENT: Jakób[?] Rapaport, zastępca Rabina w Tarnowie
+  ŚWIADKOWIE (PL): 1) Adolf[?] Chrzanower[?], kupiec w Tarnowie
+                   2) Moses Grünfeld[?], kupiec[?] w Tarnowie (nad nazwiskiem ołówkiem
+                   „Liebling[?]”)
+    UWAGA: w kopii DE kolumna świadków przy akcie 50 jest PUSTA — w PL dwóch świadków.
+  UWAGA (kol. 7 PL): „Zaświadczenie urodzenia naszego[?] … wydane przez urząd gminny
+    w Radomyślu[?] d. 9/5 1893”[?]; pod tym ołówkiem „27/5 1915”[?].
+  DE „Anmerkung”: „Urkund von Saul[?] Rapaport, Rabbinats-Verwalter in Tarnów”.
+
+====================================================================
+AKT 51 — data: 29 czerwca 1893 — miejsce zamieszkania: Tarnów
+  MŁODY: Abraham Neid[?] (PL czytane też „Neib[?]”)
+    ur. w …andszycach[?] (nazwa nieustalona; DE podobnie nieczytelne)
+    zam. w Tarnowie pod L. 150 „Grabówka”[?]
+    syn Mojżesza[?] Neida[?], kupca[?], i Ruchli[?] z domu Apfel
+    wiek: 41 lat — stan: wolny
+  PANNA MŁODA: Cecylia[?] Weissenberg[?]
+    ur. w Tarnowie
+    córka Leizora[?] Weissenberga[?], kupca[?], i Sary[?] z domu Still[?]
+    wiek: 40 lat — stan: wolna
+    ROZBIEŻNOŚĆ: kopia DE ma w tym wierszu pannę młodą „Reisle[?] Abraham[?]”,
+    córkę „Lorenza[?] Abrahama[?], Chasana[?]”, matka „geb. Saal[?]” — imiona ojca
+    podobne (Leizor/Lorenz), nazwisko inne. Do rozstrzygnięcia, nie wybrano jednej wersji.
+  REJENT: Jakób[?] Rapaport, zastępca Rabina w Tarnowie
+  ŚWIADKOWIE: 1) Lewi Bild, pisarz gminy izrael. w Tarnowie
+               (DE: „Lewi Bild, Gemeindeschreiber in Tarnów”)
+               2) Leibl[?] Liebling[?], kupiec w Tarnowie (w DE tej rubryki nie
+               odczytano)
+  UWAGA (kol. 7 PL): „Zaświadczenie urodzenia naszego[?] … d. 27/8 1893”[?] —
+    odczyt fragmentaryczny.
+  DE „Anmerkung”: „Urkund von Saul[?] Rapaport, Rabbinats-Verwalter in Tarnów”.
+
+====================================================================
+AKT 52 — data: 2 lipca 1893 — miejsce zamieszkania: Tarnów
+  MŁODY: Josef Dröbliche[?]/Dröblicher[?]
+    ur. w Radomyślu[?] (PL niejasne; DE również nieczytelne)
+    handlarz[?] (DE: „Fleischer[?]” — rzeźnik; rozbieżność)
+    zam. w Tarnowie pod L. 190 „Grabówka”[?]
+    syn Nachuma Dröblichego[?] i Bejli[?] z domu Nassanek[?]
+    wiek: 77 lat — stan: wolny
+  PANNA MŁODA: Chaja Pfeffer
+    ur. w Tarnowie
+    córka Aleksandra[?] Pfeffera[?], rękawicznika[?] (PL „handlarza[?]”, DE
+    „Handschuhmacher”), i Chawy z domu Schilley[?] (PL czytane też „Tisch[?]”)
+    wiek: 24 lata 4 miesiące — stan: wolna
+  REJENT: Jakób[?] Rapaport, zastępca Rabina w Tarnowie
+  ŚWIADKOWIE: 1) Lewi Bild, pisarz gminy izrael. w Tarnowie
+               2) Moses Nussbaum[?], kupiec w Tarnowie
+               (DE: „Naftali[?] Kimmelstein[?], … in Tarnów” — rozbieżność)
+  UWAGA (kol. 7 PL): „Zaświadczenie urodzenia naszego[?] … d. 7/6 1893”[?]; miejsce
+    wystawienia czytane „Wadowice[?]” — niepewne (panna młoda z Tarnowa, młody
+    z Radomyśla).
+  DE „Anmerkung”: „Urkund von Saul[?] Rapaport, Rabbinats-Verwalter in Tarnów”.
+
+====================================================================
+AKT 53 — data: 24 lipca 1893 — miejsce zamieszkania: Tarnów
+  MŁODY: Wolf Gangel[?] (DE czytane „Bingel[?]”)
+    ur. w Tarnowie, powiat[?]
+    zam. w Tarnowie pod L. 20 „Grabówka”[?]
+    syn Wolfa Gangla[?], szewca[?] (DE: „Schuhmacher”), i Gitli[?] z domu Weitz[?]
+    wiek: 33 lata 6 miesięcy — stan: wolny
+  PANNA MŁODA: Ethel Schweinwald[?]
+    ur. w Biłgoraju[?] w Polsce (PL „Biełgorzy?u w Polsce”; DE „Biełgoraj[?], Polen”)
+    córka Wolfa[?] Schweinwalda[?], drobnego handlarza[?] (DE: „Kleinhändler[?]”),
+    i Gitli[?] z domu Nassanek[?]
+    wiek: 34 lata — stan: wolna
+  REJENT: Jakób[?] Rapaport, zastępca Rabina w Tarnowie
+  ŚWIADKOWIE: 1) Moses Samuel Lichtenberg[?], kupiec w Tarnowie
+               2) Naftali[?] Lemberger[?] (PL czytane „Komberger[?]”), szewc[?]
+               w Tarnowie
+  UWAGA (kol. 7 PL): „Metryka urodzenia naszego[?] … d. 28/8 1893; Magistrat w
+    Bielsku[?] … z d. 24/6 1893 … 20/3 1893”[?] — odczyt fragmentaryczny.
+  DE „Anmerkung”: „Urkund von Saul[?] Rapaport, Rabbinats-Verwalter in Tarnów”.
+
+====================================================================
+AKT 54 — data: 28 lipca 1893 — miejsce zamieszkania: Tarnów
+  MŁODY: Józef Dawid[?] (DE: „Josef Baruch[?]”) z im. Güttenberg[?] (PL „Gutkenberg[?]”)
+    ur. w Tarnowie; blacharz (DE: „Klempner”)
+    zam. w Tarnowie pod L. 141 „Kawalec”[?]
+    syn Berka[?] Güttenberga[?], blacharza, i Fejgi[?] Perłowej[?] z domu
+    Wiesenfeld[?] (DE: matka czytana „Chawa[?]”, nazwisko panieńskie nieczytelne)
+    wiek: 40 lat — stan: wolny
+  PANNA MŁODA: Rachel[?] R.[?] z im. Thieberger[?]/Thieberg[?]
+    (DE: „Jachet[?] Reich, geb. Wadowice, wohnhaft Tarnów”)
+    ur. w Wadowicach; zam. w Tarnowie[?]
+    córka Mojżesza Thiebergera[?], piekarza[?], i Sary[?]/Scheindli[?] z domu
+    Reich[?]
+    wiek: 22 lata — stan: wolna
+  REJENT: Jakób[?] Rapaport, zastępca Rabina w Tarnowie
+  ŚWIADKOWIE: 1) Lewi Bild, pisarz gminy izrael. w Tarnowie
+               2) Pinkus Altenberg[?], kupiec[?] w Tarnowie
+               (DE: „Pinkus Unterberger[?], … in Tarnów” — rozbieżność nazwiska)
+  UWAGA (kol. 7 PL): „Metryka urodzenia naszego[?] córki[?] … w Wadowicach[?]
+    d. 11/8 1893”[?] — odczyt fragmentaryczny.
+  DE „Anmerkung”: „Urkund von Saul[?] Rapaport, Rabbinats-Verwalter in Tarnów”.
+
+====================================================================
+DO SPRAWDZENIA — AKTY 49–54 (skan p021 / x207)
+
+A. NUMERACJA, DATY, UKŁAD
+ 1. Numeracja 49–54 potwierdzona w „Post Nro” kopii DE i pasem w kolumnie 1 PL, ale
+    kolumna 1 PL odczytana tylko dla wiersza 1 (49). Do przejścia całej kolumny paskami.
+ 2. AKTY 49 i 50: kolejność dat (29 VI, potem 27 VI) niezgodna z numeracją — tak w obu
+    kopiach. Do decyzji redaktora, czy zostawić jak w źródle (zostawiono).
+ 3. AKT 49: data dzienna — w kopii PL czytana „29”, wcześniejszy odczyt z pomniejszonego
+    obrazu dawał „29/5”. Do odczytu 7x samej cyfry dnia w obu kopiach.
+ 4. AKT 53: data dzienna „24 VII” — do potwierdzenia 7x w obu kopiach.
+ 5. Kolumna „miejsce” = miejsce zamieszkania (nagłówek „z wymienieniem miejsca
+    zamieszkania”); sprawdzić, czy w którymś akcie nie podano tam innej miejscowości
+    niż Tarnów.
+
+B. AKT 49
+ 6. Młody: nazwisko „Reinfeld[?]” — do 7x (możliwe „Reichfeld[?]”, „Reinfeld[?]”).
+ 7. Młody: zawód ojca — PL „kupiec[?]”, DE „Chasiel[?] …” — nieustalone.
+ 8. Panna młoda: imię — PL „Rosia[?]”/„Hania[?]”, DE „Rosia[?]”. Do 7x.
+ 9. Panna młoda: nazwisko „Rosen[?]” — do 7x (potwierdzone w obu kopiach).
+10. Panna młoda: matka — PL „Kopf[?]”, DE „Schrift[?]”. Rozbieżność do rozstrzygnięcia.
+11. Panna młoda: ojciec — PL „handlarz żelaza[?] w Tarnowie”, DE „Eisenwarenhändler
+    in Baranów[?]”. Rozbieżność miejsca.
+12. Świadek 1: PL „Michel Winder[?]”, DE „Michel Warschauer[?]”. Do 7x w obu kopiach.
+13. Świadek 2: PL „Josef Schweinfeld[?]”, DE „Moses Grünfeld[?]”. Do 7x w obu kopiach.
+14. Kolumna 7: wpis PL prawie w całości nieczytelny (zgięcie karty); ołówek czytany
+    „a 28/8 19”[?] (wcześniejszy odczyt „29/5 19”). Do drugiego przejścia z marginesem.
+
+C. AKT 50
+15. Młody: nazwisko — PL „Zuckermandel[?]”/„Zuchwald[?]”. Do 7x.
+16. Młody: miejsce urodzenia i zamieszkania — PL niejasne („Nadgórz…”[?]), DE
+    „Radgoszcz[?]”, w notce kol. 7 PL „Radomyśl[?]”. Trzy brzmienia — do kwerendy.
+17. Młody: ojciec „Tobiasz[?]” i matka „Bronisława[?]/Róża[?] z domu Prochownik[?]”
+    — do 7x (DE nieczytelne).
+18. Panna młoda: ojciec „Józef[?] Apfel[?]”, zawód i miejsce nieustalone
+    (PL „krawiec[?]”, DE „… in Krakau[?]”).
+19. Panna młoda: matka — PL „Rywka[?]”/„Chawa[?]”, DE „geb. Wolf[?]”.
+20. Świadkowie: w kopii DE rubryka pusta, w PL dwóch świadków. Rozbieżność do
+    rozstrzygnięcia (do przejrzenia cała kolumna DE).
+21. Kolumna 7: data „9/5 1893” i ołówek „27/5 1915” — do 7x.
+
+D. AKT 51
+22. Młody: nazwisko „Neid[?]”/„Neib[?]” — do 7x.
+23. Młody: miejsce urodzenia „…andszyce[?]” — nazwa nieustalona w obu kopiach.
+    Do kwerendy (możliwe „Radomyśl[?]”, „…szyce”).
+24. Młody: ojciec „Mojżesz[?] Neid[?]”, matka „Ruchla[?] z domu Apfel” — do 7x.
+25. Panna młoda: IMIĘ I NAZWISKO — PL „Cecylia[?] Weissenberg[?]”, DE „Reisle[?]
+    Abraham[?]”. Zasadnicza rozbieżność; nie wybrano wersji. Do odczytu 7x obu kopii.
+26. Panna młoda: ojciec — PL „Leizor[?] Weissenberg[?], kupiec[?]”, DE „Lorenz[?]
+    Abraham[?], Chasan[?]”. Do rozstrzygnięcia razem z poz. 25.
+27. Panna młoda: matka — PL „Sara[?] z domu Still[?]”, DE „geb. Saal[?]”. Do 7x.
+28. Świadek 2: „Leibl[?] Liebling[?]” — do 7x (w DE nie odczytano).
+29. Kolumna 7: data „27/8 1893”[?] — do 7x.
+
+E. AKT 52
+30. Młody: nazwisko „Dröbliche[?]”/„Dröblicher[?]” — zgodne w obu kopiach, ale do 7x.
+31. Młody: miejsce urodzenia — PL i DE nieczytelne; notka kol. 7 sugeruje Radomyśl[?].
+32. Młody: zawód — PL „handlarz[?]”, DE „Fleischer[?]”. Rozbieżność.
+33. Młody: matka „Bejla[?] z domu Nassanek[?]” — do 7x.
+34. Panna młoda: ojciec „Aleksander[?] Pfeffer[?]” — imię do 7x; zawód PL
+    „handlarz[?]”, DE „Handschuhmacher”.
+35. Panna młoda: matka „Chawa z domu Schilley[?]” (PL czytane też „Tisch[?]”) — do 7x.
+36. Świadek 2: PL „Moses Nussbaum[?]”, DE „Naftali[?] Kimmelstein[?]”. Do 7x.
+37. Kolumna 7: miejsce wystawienia „Wadowice[?]” i data „7/6 1893” — do 7x.
+
+F. AKT 53
+38. Młody: nazwisko — PL „Gangel[?]”, DE „Bingel[?]”. Do 7x w obu kopiach.
+39. Młody: ojciec „Wolf[?] Gangel[?], szewc[?]”, matka „Gitla[?] z domu Weitz[?]”
+    — do 7x.
+40. Panna młoda: nazwisko „Schweinwald[?]” — do 7x.
+41. Panna młoda: miejsce urodzenia — czytane „Biłgoraj[?] w Polsce” (PL i DE);
+    brzmienie nieustalone. Do kwerendy.
+42. Panna młoda: ojciec „Wolf[?] Schweinwald[?]”, matka „Gitla[?] z domu Nassanek[?]”
+    — do 7x.
+43. Świadek 2: PL „Naftali[?] Komberger[?]”, DE „Naftali[?] Lemberger[?]”. Do 7x.
+44. Kolumna 7: trzy daty i „Magistrat w Bielsku[?]” — odczyt fragmentaryczny, do
+    drugiego przejścia.
+
+G. AKT 54
+45. Młody: imię — PL „Józef Dawid[?]”, DE „Josef Baruch[?]”. Rozbieżność.
+46. Młody: nazwisko — PL „Gutkenberg[?]”, DE „Güttenberg[?]”. Do 7x.
+47. Młody: ojciec „Berek[?] Güttenberg[?]”, matka „Fejga[?] Perłowa[?] z domu
+    Wiesenfeld[?]” (DE: „Chawa[?]”) — do 7x.
+48. Panna młoda: imię i nazwisko — PL „Rachel[?] R.[?] z im. Thieberger[?]”, DE
+    „Jachet[?] Reich”. Do rozstrzygnięcia; nie wybrano wersji.
+49. Panna młoda: ojciec „Mojżesz Thieberger[?], piekarz[?]”, matka „Sara[?]” (DE
+    „Scheindel[?]”) „z domu Reich[?]” — do 7x.
+50. Panna młoda: miejsce zamieszkania — PL „w Tarnowie[?]”, DE „wohnhaft Tarnów”[?];
+    do potwierdzenia.
+51. Świadek 2: PL „Pinkus Altenberg[?]”, DE „Pinkus Unterberger[?]”. Do 7x.
+52. Kolumna 7: „w Wadowicach[?] d. 11/8 1893”[?] — do 7x.
+
+H. WSPÓLNE
+53. REJENT: podpis czytany „Jakób[?] Rapaport, zastępca Rabina w Tarnowie”. W aktach
+    1–48 roku 1893 ten sam urząd zapisywano jako „Josef Rapaport”; kopia DE w
+    „Anmerkung” podaje „Saul[?] Rapaport, Rabbinats-Verwalter”. Imię do odczytu 7x
+    i do ujednolicenia w całym roku.
+54. Kolumna 7: wszystkie sześć wpisów PL odczytane tylko fragmentarycznie (wąska
+    kolumna, zgięcie karty, ołówkowe dopiski). Kopia DE ma jeden stereotypowy wpis dla
+    wszystkich aktów. Do drugiego pełnego przejścia kolumny 7 w obu kopiach.
+55. Wyraz po numerze domu („Grabowa[?]”/„Grabówka[?]”, w akcie 54 czytany
+    „Kawalec[?]”) — znaczenie nieustalone (jak w aktach 31–48). Do kwerendy w spisie
+    ludności albo w literaturze o numeracji domów Tarnowa.
