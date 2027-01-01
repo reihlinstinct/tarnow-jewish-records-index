@@ -2,7 +2,7 @@
 
 Quelle: [Bayerisches Hauptstaatsarchiv, Jüdische Standesregister 180](https://www.gda.bayern.de/gvl/document/153df66f-9a94-4625-84eb-816075da7ed2), Eschau und Hofstetten (Lkr. Obernburg). Die Digitalisate sind über die IIIF-Schnittstelle des Archivs abrufbar; die Verweise in den einzelnen Dateien führen zu den Bildern.
 
-Hofstetten steht in diesem Band als eigene Abteilung hinter dem Eschauer Teil: Digitalbild 30 trägt den Titel „II. Abtheilung. Geburten, Trauungen und Sterbefälle von Hofstetten", Digitalbild 31 ist Regesterseite 53. Der Band endet bei Digitalbild 52–54. Die Eschauer Abteilung (Digitalbilder 4–29) ist unter `eschau/bayhsta-180/` transkribiert.
+Hofstetten steht in diesem Band als eigene Abteilung hinter dem Eschauer Teil: Digitalbild 30 trägt den Titel „II. Abtheilung. Geburten, Trauungen und Sterbefälle von Hofstetten", Digitalbild 31 ist Regesterseite 53. Der Band endet bei Digitalbild 52. Ab Digitalbild 53 liefert die IIIF-Schnittstelle für jede weitere Bildnummer dieselbe Platzhalterdatei; ob danach noch Seiten folgen, lässt sich über den Endpunkt nicht belegen. Die Eschauer Abteilung (Digitalbilder 4–29) ist unter `eschau/bayhsta-180/` transkribiert.
 
 ## Stand der Abschrift
 
