@@ -28,11 +28,13 @@ nie daje, należy potwierdzić kopią niemiecką (**5832175**).
 - Świadkowie stoją **jeden pod drugim**, nie obok siebie: podpis świadka i pod nim jego
   zatrudnienie, potem drugi podpis i pod nim formuła pisarza „l.j.” z nazwiskiem i zawodem.
 - **„l.j.” to formuła pisarza, nie numeracja.** Numeracji „1.)” w rubryce 6 nie ma na
-  skanach 4 i 5; wcześniejsze „1.)” było błędem odczytu.
+  skanach PL 4 i PL 5; wcześniejsze „1.)” było błędem odczytu.
 - Pisarz **Löwi Bild** nie występuje w rubryce 6 w każdym akcie. Tam, gdzie podpisuje, jego
-  miejsce w komórce jest różne: w aktach 26 i 29 u góry, w aktach 37-42 na dole. **Z miejsca
+  miejsce w komórce jest różne: w akcie 26 na dole, pod pierwszym świadkiem; w aktach 27 i 29
+  u góry; w aktach 37-42 na dole. **Z miejsca
   podpisu nie wolno wnioskować o kolejności świadków** - trzeba przeczytać całą komórkę.
-  W aktach 25 i 30 w rubryce 6 go nie ma; występuje tylko w rubryce 7 jako „poświadczający”.
+  W aktach 25 i 30 w rubryce 6 go nie ma; podpisuje tylko w rubryce 7 (karta 25 notuje tam sam
+  podpis, bez opisu urzędu - do uzupełnienia po powiększeniu).
   Nie ma więc ani stałej obecności, ani stałego brzmienia jego linii - nie normalizujemy.
 - Jego urząd, tam gdzie stoi pod podpisem, zapisano na kartach dwojako: „pisarz zbioru izr. w Tarnowie” (akty 26, 29) i
   „pisarz plomb izr. w Tarnowie” (akty 37-42, 55-58). Kadry porównawcze pokazują, że to nie
