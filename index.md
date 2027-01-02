@@ -36,6 +36,12 @@ Verbatim act transcriptions from the Trauungs-Matrix, Blatt 75:
 
 - [Sanok /7, selected birth-register pages 1–26, 51–82, 101–112 and 151–170](sanok/424/acts/births-1906-1913/README.md): full transcriptions for 1906 and 1907, plus first checkpoints of 1908 (scans 034–039, pages 101–112, positions 1–36) and 1909 (scans 050–059, pages 151–170, positions 1–59). The 1908 position 2 remains struck with its recorded 1909 birth year, excluded from the 1908 count. Both 1908 and 1909 remain partial. Direct archive photo links are used; scan images are not hosted here.
 
+## Marriage register 1892–1898 (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, 33/276/0/-/31)
+
+Verbatim, source-language transcriptions of the marriage acts, one page per act, with the Polish card governing and the German register (unit 5832175) used only as a control.
+
+- [All 1893 and 1894 acts, with the reading status of each page](tarnow/55222/malzenstwa-1892-1898.html): 214 published acts. Pages not yet compared with the card, or compared only in part, are labelled as such on that page; a blank status is not a claim that every cell has been read.
+
 ## Deaths index 1877-1899 (Archiwum Narodowe w Krakowie, Oddział w Tarnowie, 33/276/0/-/79)
 
 Browse by surname: [surname index](surnames/) - one page per surname with years, act numbers and scan links.
