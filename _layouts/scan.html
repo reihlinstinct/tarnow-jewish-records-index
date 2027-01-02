@@ -13,4 +13,18 @@ Pozostałe rubryki nie są objęte tą kontrolą.</p>
 </div>
 {% endif %}
 {% endif %}
+{% assign karta_nie = false %}
+{% for d in site.data.karta_nie_sprawdzona.dirs %}
+{% if page.path contains d %}{% assign karta_nie = true %}{% endif %}
+{% endfor %}
+{% for e in site.data.karta_nie_sprawdzona.except %}
+{% if page.path == e %}{% assign karta_nie = false %}{% endif %}
+{% endfor %}
+{% if karta_nie %}
+<div class="recheck-note" markdown="0">
+<p><strong>Odpis nie sprawdzony wobec karty.</strong> Ta strona powstała w zbiorczej
+transkrypcji tomu i nie została dotąd porównana z kartą w archiwum. Imiona, nazwiska,
+daty i numery domów mogą zawierać błędy odczytu i nie są potwierdzone.</p>
+</div>
+{% endif %}
 {{ content }}

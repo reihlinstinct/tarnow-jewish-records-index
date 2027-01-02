@@ -1,0 +1,12 @@
+# Strony, których odpisu nie porównano z kartą w archiwum.
+# Podstawa: historia edycji strony. Tom zgonów powstał w zbiorczej transkrypcji
+# (partie po ok. 70 stron, 21-23 XII 2026); strona jest tu wypisana, jeśli po tej
+# transkrypcji nie ma na niej żadnej edycji ani noty kontrolnej.
+# Strony z późniejszym odczytem są w "except" i nie dostają oznaczenia.
+dirs:
+  - "tarnow/55222/acts/deaths-1863-1874/"
+  - "tarnow/55222/acts/deaths-1874-1876/"
+  - "tarnow/55222/acts/deaths-1877-1880/"
+  - "tarnow/55222/acts/deaths-1880-1887/"
+except:
+  - "tarnow/55222/acts/deaths-1863-1874/act-231-1865.md"
