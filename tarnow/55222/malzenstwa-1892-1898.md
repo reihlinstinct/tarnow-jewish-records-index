@@ -122,7 +122,7 @@ Wszystkie odpisy zachowują zapis karty: niepewne odczyty oznaczono [?], pisowni
 | [101/1893](acts/marriages-1892-1898/act-101-1893.html) | Saul Dawid Trawe — Hinda Roth |  |
 | [102/1893](acts/marriages-1892-1898/act-102-1893.html) | Hersz vel Henryk Kupfermann — Pena Sara (2-go imienia) Buchholtz |  |
 | [103/1893](acts/marriages-1892-1898/act-103-1893.html) | Samuel Juda (2-gim imieniem) Schorr — Edel Pomerancz |  |
-| [104/1893](acts/marriages-1892-1898/act-104-1893.html) | MŁODY: Obfume Kreniwess (nazwisko niepewne: „Kreniwess”/„Kreiswess”) — Sara Ceder (2-go imienia Feldmann) |  |
+| [104/1893](acts/marriages-1892-1898/act-104-1893.html) | MŁODY: Obfume Kreniwess (nazwisko niepewne: „Kreniwess”/„Kreiswess”) — Sara Ceder (2-go imienia Feldmann) | akt anulowany, przekreślony w księdze |
 
 ## Akty 1894 (110)
 
